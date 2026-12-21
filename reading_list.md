@@ -16,7 +16,7 @@ The books that I have read:
 - Software
   - Clean Architecture, Robert C. Martin
   - Design Patterns in Modern C++20, Dmitri Nesteruk
-  - Clean Code. Robert C. Martin
+  - Clean Code, Robert C. Martin
   
 - Professional Development
   - Deep Work: Rules for Focused Success in a Distracted World,  Cal Newport
