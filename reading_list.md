@@ -1,7 +1,7 @@
 The books that I read:
 
 - Mathematics
-  - Polygon Mesh Processing, Mario Botsch (chapters 1, 2, 3, 5)
+  - Polygon Mesh Processing, Mario Botsch (Chapters 1, 2, 3, 5)
   - Digital Image Processing, Gonzalez & Woods (Chapters 2, 3, 4, 10, 11)
   - Signals & Systems, Oppenheim & Willsky (Chapters 1, 2, 4, 5, 7)
   - Modern Engineering Mathematics, Glyn James
