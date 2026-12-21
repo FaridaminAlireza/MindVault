@@ -1,4 +1,4 @@
-The books that I read:
+The books that I have read:
 
 - Mathematics
   - Polygon Mesh Processing, Mario Botsch (Chapters 1, 2, 3, 5)
