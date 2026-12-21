@@ -22,6 +22,7 @@
   - Blankets comics (Craig Thompson)
   - Embroideries (Marjan Satrapi)
   - Book of longing (Leonard Cohen)
+  - The Little Prince (Antoine de Saint-Exupéry)
   - A Field guide to getting lost (Rebbeca Solnit)
   - Cognitive Behavioural Therapy (Elaine Iljon Foreman)
   - Atomic habbits (James Clear)
