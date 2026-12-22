@@ -4,7 +4,7 @@ subject: Machine learning
 ---
 # Support vector machines
 
-Index: [[Machine learning index]]
+Index: [[Mathematics/Machine learning/index|Machine learning index]]
 
 ## Key idea
 

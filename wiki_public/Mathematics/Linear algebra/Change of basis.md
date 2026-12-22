@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Change of basis
 
-Index: [[Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
 
 ![[change_of_basis.png|560]]
 *Figure: Change of basis: the point (2.2, 1.9) in standard coordinates has coordinates (1.85, 1.16) in the basis b₁ = (1, 0.4), b₂ = (0.3, 1), found by solving B c = p.*

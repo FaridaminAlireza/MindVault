@@ -4,7 +4,7 @@ subject: Hash tables and prefix sums
 ---
 # Prefix sum
 
-Index: [[Hash tables and prefix sums index]]
+Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums index]]
 
 ![[prefix_sum.png|560]]
 *Figure: With prefix sums computed once in O(n), any range sum is a single subtraction: sum(a[l..r]) = P[r] − P[l−1], answered in O(1).*

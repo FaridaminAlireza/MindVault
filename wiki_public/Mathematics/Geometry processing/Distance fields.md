@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Distance fields
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 > [!abstract] ⁂
 > A **distance field** stores, for every point in space, how far it is from a shape; a **signed** distance field (SDF) also says whether the point is inside (negative) or outside (positive). The surface is then the zero level set, and the gradient of the SDF gives the surface normal. SDFs are used in [[Implicit surface approximation]], [[Marching cubes]], collision detection and rendering; see also [[Octrees]].

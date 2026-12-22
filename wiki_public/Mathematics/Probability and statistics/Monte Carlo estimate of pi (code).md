@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Monte Carlo estimate of pi (code)
 
-Index: [[Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
 
 ![[monte_carlo_pi.png|560]]
 *Figure: Monte Carlo estimate of π: random points in the unit square fall inside the quarter circle with probability π/4, so 4 × (share inside) estimates π; the error shrinks like 1/√N.*

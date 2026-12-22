@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Span and rank
 
-Index: [[Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
 
 ## Key idea
 

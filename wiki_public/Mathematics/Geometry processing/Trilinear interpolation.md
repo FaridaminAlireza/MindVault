@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Trilinear interpolation
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 > [!abstract] ⁂
 > When a function is known only at the 8 corners of a box (a voxel), **trilinear interpolation** estimates it at any point inside by doing ordinary linear interpolation three times: along $x$, then $y$, then $z$. It is the 3D version of [[Bilinear interpolation]] and is used to sample volume data, e.g. in [[Marching cubes#Marching cubes - method|marching cubes]] and [[Distance fields]]. Prerequisite: 1D linear interpolation.

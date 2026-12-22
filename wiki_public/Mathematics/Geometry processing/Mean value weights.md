@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Mean value weights
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 > [!abstract] ⁂
 > To compute a smooth function value at a mesh vertex from its neighbours (for interpolation, mesh parameterization or deformation), we need weights. Cotangent weights (see [[Discrete Laplacian on meshes]]) can be negative on obtuse triangles; **mean value weights** $w_{ij} = \frac{\tan(\alpha_{ij}/2) + \tan(\beta_{ij}/2)}{\lVert x_j - x_i \rVert}$ are always positive. This note explains where the formula comes from: the mean value theorem for harmonic functions, applied around a circle. Related: [[Tutte's embedding theorem]].

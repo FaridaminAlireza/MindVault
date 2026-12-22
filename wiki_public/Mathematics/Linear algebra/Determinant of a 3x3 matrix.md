@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Determinant of a 3x3 matrix
 
-Index: [[Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
 
 *Determinant in 3D and Its Geometric Meaning*
 

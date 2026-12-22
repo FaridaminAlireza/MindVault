@@ -4,7 +4,7 @@ subject: Machine learning
 ---
 # RBF kernel
 
-Index: [[Machine learning index]]
+Index: [[Mathematics/Machine learning/index|Machine learning index]]
 
 Support Vector Machines can use different kernels depending on the dataset and the problem:
 

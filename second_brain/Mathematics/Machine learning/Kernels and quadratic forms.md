@@ -4,7 +4,7 @@ subject: Machine learning
 ---
 # Kernels and quadratic forms
 
-Index: [[Machine learning index]]
+Index: [[Mathematics/Machine learning/index|Machine learning index]]
 
 > [!warning] ⁂ !
 > Section 7: every symmetric matrix can be diagonalized by an orthogonal matrix, not only PSD ones. And $\alpha^\top A \alpha = 1$ is an ellipse only when $A$ is positive **definite**; a PSD matrix with a zero eigenvalue gives a pair of parallel lines.

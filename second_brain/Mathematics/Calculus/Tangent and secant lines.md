@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Tangent and secant lines
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 ![[tangent_secant.png|560]]
 *Figure: Secant lines through (1, 1) on f(x) = x² with shrinking step h; their slopes 3.5, 3, 2.5 approach the tangent slope f′(1) = 2.*

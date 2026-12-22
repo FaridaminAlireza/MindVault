@@ -4,7 +4,7 @@ subject: Fluid mechanics
 ---
 # Material derivative
 
-Index: [[Fluid mechanics index]]
+Index: [[Mathematics/Fluid mechanics/index|Fluid mechanics index]]
 
 *Material derivative — study notes*
 

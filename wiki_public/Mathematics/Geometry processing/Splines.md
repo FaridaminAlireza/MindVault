@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Splines
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Tensor-product spline surfaces*
 

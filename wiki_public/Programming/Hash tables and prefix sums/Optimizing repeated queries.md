@@ -4,7 +4,7 @@ subject: Hash tables and prefix sums
 ---
 # Optimizing repeated queries
 
-Index: [[Hash tables and prefix sums index]]
+Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums index]]
 
 > [!abstract] ⁂
 > When the same array gets **many range-sum queries**, summing each range from scratch costs $O(n)$ per query. Building a [[Prefix sum|prefix sum]] once ($O(n)$) makes every query $O(1)$: $\text{sum}(L..R) = P[R] - P[L-1]$, with $P[-1] = 0$. Here the prefix values are stored in a dictionary, and `prefix.get(L-1, 0)` handles the $L = 0$ case.

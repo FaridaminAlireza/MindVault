@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Laplacian in the frequency domain (discrete)
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 ## Key idea
 

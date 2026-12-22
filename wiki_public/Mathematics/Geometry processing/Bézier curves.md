@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Bézier curves
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 ![[bezier.png|560]]
 *Figure: A cubic Bézier curve starts at P₀ and ends at P₃, tangent to the control polygon there. De Casteljau's algorithm finds the point at t = 0.4 by repeatedly interpolating 40 % along each segment (green, then red).*

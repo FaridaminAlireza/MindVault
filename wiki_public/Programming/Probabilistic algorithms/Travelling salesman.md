@@ -4,7 +4,7 @@ subject: Probabilistic algorithms
 ---
 # Travelling salesman
 
-Index: [[Probabilistic algorithms index]]
+Index: [[Programming/Probabilistic algorithms/index|Probabilistic algorithms index]]
 
 > [!abstract] ⁂
 > The **travelling salesman problem (TSP)** asks for the shortest round trip that visits every city once and returns to the start. Trying every order costs $O(n!)$, so for more than a handful of cities we use heuristics.

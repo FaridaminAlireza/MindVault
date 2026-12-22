@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Polygon mesh basic definitions
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 > [!abstract] ⁂
 > Basic vocabulary for working with polygon meshes: **topology** (how vertices, edges and faces connect), **manifold** versus **non-manifold** meshes (whether every small neighbourhood looks like a disc), and **polygon soup** (faces with no connectivity at all). The second half explains angle-weighted pseudo-normals, which give a reliable inside/outside test for points near a mesh. Next: [[Half-edge structure]].

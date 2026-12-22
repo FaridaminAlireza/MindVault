@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Plane formula
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 > [!abstract] ⁂
 > A plane in 3D is the set of points $\mathbf{x}$ whose offset from a known point $\mathbf{p}$ is perpendicular to a normal vector $\mathbf{n}$:

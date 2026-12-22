@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Surface curvature
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Surface curvature, normal curvature, and the second fundamental form*
 

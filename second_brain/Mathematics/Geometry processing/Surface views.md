@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Surface views
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Two views of a surface — based on Polygon Mesh Processing, Chapter 1*
 

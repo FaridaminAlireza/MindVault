@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Conformality of 3D triangle meshes
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Study notes: a 3D triangular mesh — from triangle gradients to conformal parameterization*
 

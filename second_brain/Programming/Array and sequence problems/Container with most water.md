@@ -4,7 +4,7 @@ subject: Array and sequence problems
 ---
 # Container with most water
 
-Index: [[Array and sequence problems index]]
+Index: [[Programming/Array and sequence problems/index|Array and sequence problems index]]
 
 > [!abstract] ⁂
 > A classic array problem that shows the **two-pointer** technique: start with the widest container and move inwards, always discarding the shorter line, because it can never be part of a larger container. This reduces $O(n^2)$ pairs to one $O(n)$ pass with $O(1)$ memory.

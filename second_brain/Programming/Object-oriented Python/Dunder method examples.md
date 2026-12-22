@@ -4,7 +4,7 @@ subject: Object-oriented Python
 ---
 # Dunder method examples
 
-Index: [[Object-oriented Python index]]
+Index: [[Programming/Object-oriented Python/index|Object-oriented Python index]]
 
 > [!abstract] ⁂
 > "Dunder" (double-underscore) methods such as `__iter__`, `__next__`, `__enter__` and `__exit__` let your own classes work with Python's built-in syntax. These examples show an **iterator** (`Countdown` works in a `for` loop because it defines `__iter__` and `__next__`, and stops by raising `StopIteration`) and a **context manager** (`FileOpener` works with `with` because it defines `__enter__`/`__exit__`; see [[Context manager]]). The basic dunder methods are in [[Dunder methods]].

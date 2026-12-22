@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Circle terms
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 *Circle geometry*
 

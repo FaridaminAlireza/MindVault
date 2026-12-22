@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Correlation theorem
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 > [!warning] ⁂ !
 > With the stated definition $(f \star h)(x) = \int f(t)\,h(t+x)\,dt$, the transform is $F^*(u)H(u)$, not $F(u)H^*(u)$; $F H^*$ belongs to $\int f(t+x)h(t)\,dt$. It is a convention mismatch (Gonzalez & Woods use $f^*(t)h(t+x)$, which gives $F^*H$).

@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Counter
 
-Index: [[Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets index]]
 
 > [!abstract] ⁂
 > `collections.Counter` is a dictionary subclass that counts how often each item occurs: `Counter([1,1,2])` gives `{1: 2, 2: 1}`. Missing items return 0 instead of raising a `KeyError`, and `most_common(k)` returns the $k$ most frequent items.

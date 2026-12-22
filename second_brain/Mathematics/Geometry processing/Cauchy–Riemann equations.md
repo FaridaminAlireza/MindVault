@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Cauchy–Riemann equations
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Study notes: the Cauchy–Riemann equations*
 

@@ -1,0 +1,6 @@
+# local backups and caches (not for GitHub)
+tools/logs/*.tgz
+tools/logs/backups/
+tools/logs/backups_added/
+__pycache__/
+.DS_Store

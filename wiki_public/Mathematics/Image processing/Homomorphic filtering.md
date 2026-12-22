@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Homomorphic filtering
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 ## Key idea
 

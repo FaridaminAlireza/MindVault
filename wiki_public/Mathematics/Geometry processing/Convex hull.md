@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Convex hull
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 ![[convex_hull.png|560]]
 *Figure: The convex hull is the smallest convex polygon containing all points (like a rubber band around them); here computed with Andrew's monotone chain, which keeps only left turns.*

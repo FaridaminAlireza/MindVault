@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # The number e
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 *The number e:*
 

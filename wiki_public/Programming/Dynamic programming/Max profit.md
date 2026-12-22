@@ -4,7 +4,7 @@ subject: Dynamic programming
 ---
 # Max profit
 
-Index: [[Dynamic programming index]]
+Index: [[Programming/Dynamic programming/index|Dynamic programming index]]
 
 > [!abstract] ⁂
 > "Best time to buy and sell a stock" (one buy, one sell). Instead of checking every buy–sell pair ($O(n^2)$), scan once and remember the cheapest price so far: the best profit for selling today is today's price minus that minimum. $O(n)$ time, $O(1)$ memory.

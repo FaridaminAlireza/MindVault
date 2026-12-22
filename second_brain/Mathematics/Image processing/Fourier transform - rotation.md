@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Fourier transform: rotation
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 > [!abstract] ⁂
 > **Rotation property:** rotating an image by an angle $\theta_0$ rotates its Fourier spectrum by the same angle. The note proves it by writing both the image and its transform in polar coordinates. Related: [[Fourier transform - translation]], [[Fourier transform - scaling]].

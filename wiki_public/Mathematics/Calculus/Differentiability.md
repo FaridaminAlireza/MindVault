@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Differentiability
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 The expression
 

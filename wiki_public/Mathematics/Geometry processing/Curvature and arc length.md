@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Curvature and arc length
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 ## Key idea
 

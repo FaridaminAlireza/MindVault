@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Integration rules and proofs
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 ## Proof / derivation
 

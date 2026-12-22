@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Finite sampling of surfaces
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 Finite sampling is the process of replacing a continuous geometric object by a finite set of samples that can be stored and processed on a computer.
 

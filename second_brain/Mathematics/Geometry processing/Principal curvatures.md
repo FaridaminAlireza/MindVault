@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Principal curvatures
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Principal curvatures, principal directions, umbilic points, locally spherical surfaces, and Euler's theorem*
 

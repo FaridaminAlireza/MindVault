@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Laplacian in the frequency domain (continuous)
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 > [!warning] ⁂ !
 > Section 13: the sharpened transform is written $F \cdot [-4\pi^2(u^2+v^2)F]$. It should be a subtraction: $F - \big(-4\pi^2(u^2+v^2)\big)F = \big[1 + 4\pi^2(u^2+v^2)\big]F$.

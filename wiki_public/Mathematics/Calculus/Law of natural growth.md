@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Law of natural growth
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 ![[compound_growth.png|560]]
 *Figure: Growth of 1 unit at 10 % a year: simple interest is linear; compounding more often approaches the continuous law of growth e^(rt) (2.72 after 10 years vs 2.59 yearly).*

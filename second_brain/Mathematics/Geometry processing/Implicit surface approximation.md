@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Implicit surface approximation
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Implicit surface approximation: from function error to geometric error*
 

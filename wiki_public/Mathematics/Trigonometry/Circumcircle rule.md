@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # Circumcircle rule
 
-Index: [[Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
 
 ## Key idea
 

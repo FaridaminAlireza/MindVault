@@ -13,9 +13,9 @@ I use this Wiki to look up concepts which I studied before and want to review to
 
 ## Indexes
 
-- [[Mathematics index]]:  book notes (calculus, linear algebra, probability, signals and images, geometry processing, …)
-- [[Programming index]]: algorithms, data structures and Python snippets
-- [[Stork project theory index]]: theory behind the white stork GPS project
+- [[Mathematics/index|Mathematics index]]:  book notes (calculus, linear algebra, probability, signals and images, geometry processing, …)
+- [[Programming/index|Programming index]]: algorithms, data structures and Python snippets
+- [[Stork project/Theory/index|Stork project theory index]]: theory behind the white stork GPS project
 - [[Repetition review]]: notes that repeat each other (candidates to merge; nothing removed)
 
 ## Projects

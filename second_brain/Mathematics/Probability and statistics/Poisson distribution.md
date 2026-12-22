@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Poisson distribution
 
-Index: [[Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
 
 ![[poisson.png|560]]
 *Figure: Poisson probabilities for mean rates λ = 1, 4 and 10: the distribution is centred near λ, its variance also equals λ, and it becomes more symmetric as λ grows.*

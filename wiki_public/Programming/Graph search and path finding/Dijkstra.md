@@ -4,7 +4,7 @@ subject: Graph search and path finding
 ---
 # Dijkstra
 
-Index: [[Graph search and path finding index]]
+Index: [[Programming/Graph search and path finding/index|Graph search and path finding index]]
 
 ![[dijkstra.png|560]]
 *Figure: Dijkstra's algorithm from A on a weighted graph: the label under each node is its shortest distance, and the red edges form the shortest-path tree (the shortest route to F is A → C → E → F, total 13).*

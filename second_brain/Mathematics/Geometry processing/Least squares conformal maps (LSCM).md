@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Least squares conformal maps (LSCM)
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Notes on: geometry, gradients, Jacobians, proofs, triangle meshes, practical example, and related questions*
 

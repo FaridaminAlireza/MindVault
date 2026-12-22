@@ -4,7 +4,7 @@ subject: Hash tables and prefix sums
 ---
 # 2D prefix sum
 
-Index: [[Hash tables and prefix sums index]]
+Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums index]]
 
 > [!abstract] ⁂
 > A **2D prefix sum** (also called a summed-area table or *integral image*) stores, for every cell $(i, j)$, the sum of all values in the rectangle from $(0,0)$ to $(i,j)$:

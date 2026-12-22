@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Vertex clustering
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 > [!warning] ⁂ !
 > Section 6 says the PSD quadric is "guaranteed" a single minimum; that holds only when $A$ is positive **definite** — section 8 itself describes the singular case with infinitely many minima. Section 2 calls $d_i$ an "absolute" distance, though it is signed (as the note then explains).

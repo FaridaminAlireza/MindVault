@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Electromagnetic spectrum
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 *Electromagnetic Waves: Frequency Ranges, Applications, and Interesting Facts*
 

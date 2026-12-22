@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Convolution and zero padding
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 *DFT convolution: periodicity, wrap-around, and zero padding*
 

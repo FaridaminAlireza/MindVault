@@ -4,7 +4,7 @@ subject: Hash tables and prefix sums
 ---
 # Find duplicates
 
-Index: [[Hash tables and prefix sums index]]
+Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums index]]
 
 > [!abstract] ⁂
 > Finds the values that occur more than once in a list. A **set** remembers the values seen so far; membership tests in a set take $O(1)$ on average, so one pass over the list is $O(n)$ instead of the $O(n^2)$ of comparing every pair.

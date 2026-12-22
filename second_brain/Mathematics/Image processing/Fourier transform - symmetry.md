@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Fourier transform: symmetry
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 > [!abstract] ⁂
 > For a **real** image, the Fourier transform is conjugate-symmetric, $F(-u, -v) = F^*(u, v)$: the magnitude spectrum is symmetric about the origin, so half of it carries all the information. The note explains why, and what the **phase** encodes.

@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Inverse Fourier transform via the forward transform
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 *Computing the inverse Fourier transform using a forward transform algorithm — Gonzalez & Woods, Digital Image Processing, Chapter 4, Section 4.6.2*
 

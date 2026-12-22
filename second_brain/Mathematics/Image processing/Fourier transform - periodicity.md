@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Fourier transform: periodicity
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 *2-D DFT: periodicity and conjugate symmetry*
 

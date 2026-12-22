@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Sampling the continuous Laplacian
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 *Using the continuous Laplacian model with a sampled image*
 

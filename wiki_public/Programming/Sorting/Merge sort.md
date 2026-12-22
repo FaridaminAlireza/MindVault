@@ -4,7 +4,7 @@ subject: Sorting
 ---
 # Merge sort
 
-Index: [[Sorting index]]
+Index: [[Programming/Sorting/index|Sorting index]]
 
 > [!abstract] ⁂
 > **Merge sort** is a divide-and-conquer algorithm: split the list in half, sort each half recursively, then **merge** the two sorted halves by repeatedly taking the smaller front element. The recurrence $T(n) = 2T(n/2) + O(n)$ gives $O(n \log n)$ in every case (see [[Recurrence relations]]). It needs $O(n)$ extra memory for the merged lists.

@@ -4,7 +4,7 @@ subject: Recursion
 ---
 # Binary search
 
-Index: [[Recursion index]]
+Index: [[Programming/Recursion/index|Recursion index]]
 
 ![[binary_search.png|560]]
 *Figure: Binary search for 23 in a sorted array: each step compares the middle element and discards half of the remaining range, so at most ⌈log₂(n+1)⌉ steps are needed (here 3 of at most 4 for n = 10).*

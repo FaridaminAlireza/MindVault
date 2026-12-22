@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # First fundamental form
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *First fundamental form of a surface: concepts and proof*
 

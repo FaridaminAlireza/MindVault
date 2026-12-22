@@ -4,7 +4,7 @@ subject: Backtracking
 ---
 # Flood fill
 
-Index: [[Backtracking index]]
+Index: [[Programming/Backtracking/index|Backtracking index]]
 
 > [!abstract] ⁂
 > **Flood fill** changes a connected region of same-coloured cells to a new colour, starting from one cell — the "paint bucket" tool in image editors. From the start cell it spreads to the four neighbours (up, down, left, right) that still have the original colour.

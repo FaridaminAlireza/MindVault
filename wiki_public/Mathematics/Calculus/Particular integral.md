@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Particular integral
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 *Particular integral: intuitive numerical example*
 

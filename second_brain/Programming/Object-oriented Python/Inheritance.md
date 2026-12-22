@@ -4,7 +4,7 @@ subject: Object-oriented Python
 ---
 # Inheritance
 
-Index: [[Object-oriented Python index]]
+Index: [[Programming/Object-oriented Python/index|Object-oriented Python index]]
 
 > [!abstract] ⁂
 > **Inheritance** lets a class reuse and extend another: `class Dog(Animal)` gets every method of `Animal` and can override some of them. The code shows three related object-oriented ideas:

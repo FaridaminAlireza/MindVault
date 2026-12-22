@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Euler's formula
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 ![[euler_formula.png|560]]
 *Figure: Euler's formula: e^(iθ) is the point at angle θ on the unit circle in the complex plane, with real part cos θ and imaginary part sin θ.*

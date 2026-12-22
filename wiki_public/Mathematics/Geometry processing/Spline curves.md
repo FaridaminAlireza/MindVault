@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Spline curves
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 > [!abstract] ⁂
 > A **spline** joins several low-degree polynomial pieces so that the whole curve passes through given data points and is smooth where the pieces meet. For a **cubic spline**, position, slope and second derivative all match at each joint ($C^2$). This note derives the equations for the unknown second derivatives $M_i$ and solves a small example. Related: [[Splines]], [[B-splines]] (a control-point version that does not interpolate), [[Lagrange interpolation]] (one high-degree polynomial instead).

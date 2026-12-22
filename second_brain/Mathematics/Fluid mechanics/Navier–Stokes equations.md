@@ -4,7 +4,7 @@ subject: Fluid mechanics
 ---
 # Navier–Stokes equations
 
-Index: [[Fluid mechanics index]]
+Index: [[Mathematics/Fluid mechanics/index|Fluid mechanics index]]
 
 *Navier–Stokes and fluid-mechanics prerequisites*
 

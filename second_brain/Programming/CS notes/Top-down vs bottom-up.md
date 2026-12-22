@@ -4,7 +4,7 @@ subject: CS notes
 ---
 # Top-down vs bottom-up
 
-Index: [[CS notes index]]
+Index: [[Programming/CS notes/index|CS notes index]]
 
 *Top-down vs bottom-up dynamic programming*
 

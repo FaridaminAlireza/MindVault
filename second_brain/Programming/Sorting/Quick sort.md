@@ -4,7 +4,7 @@ subject: Sorting
 ---
 # Quick sort
 
-Index: [[Sorting index]]
+Index: [[Programming/Sorting/index|Sorting index]]
 
 **Quick Sort** is a divide-and-conquer, comparison-based sorting algorithm.
 

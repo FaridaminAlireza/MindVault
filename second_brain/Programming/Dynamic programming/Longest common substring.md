@@ -4,7 +4,7 @@ subject: Dynamic programming
 ---
 # Longest common substring
 
-Index: [[Dynamic programming index]]
+Index: [[Programming/Dynamic programming/index|Dynamic programming index]]
 
 > [!abstract] ⁂
 > A **substring** is contiguous (unlike a *subsequence*). Dynamic programming: let $dp[i][j]$ be the length of the longest common substring that **ends** at `S1[i]` and `S2[j]`. If the characters match, $dp[i][j] = 1 + dp[i-1][j-1]$; otherwise it is 0. The largest entry gives the length, and its position gives the substring. Time and memory $O(nm)$.

@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Linear transformations: scaling and rotation
 
-Index: [[Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
 
 ## Key idea
 

@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Fourier series symmetry: even and odd harmonics
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 *Fourier Series Symmetry: Even and Odd Harmonics*
 

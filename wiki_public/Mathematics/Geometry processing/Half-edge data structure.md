@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Half-edge data structure
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 ## Key idea
 

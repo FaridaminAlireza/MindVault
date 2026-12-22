@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Butterworth filter ringing
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 ![[ringing_profiles.png|560]]
 *Figure: The spatial kernels of the lowpass filters (1D cut): the ideal filter's sinc-like kernel has strong side lobes that produce ringing around edges; Butterworth of order 2 has little and the Gaussian none.*

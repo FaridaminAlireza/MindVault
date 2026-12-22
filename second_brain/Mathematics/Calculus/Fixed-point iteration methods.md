@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Fixed-point iteration methods
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 > [!warning] ⁂ !
 > (1) $x_{n+1} = 3/x_n$ does not converge slowly: it cycles $1.5 \to 2 \to 1.5 \to \dots$ forever, because $g'(\sqrt3) = -1$ and the contraction condition $\lvert g' \rvert < 1$ fails. (2) $x_{n+1} = \arctan(\tanh x_n)$ converges to **0**, not 0.3910: $\arctan(\tanh 0.391) \approx 0.356$, and the only real solution of $\tan x = \tanh x$ near the origin is $x = 0$ (the next is near 3.93).

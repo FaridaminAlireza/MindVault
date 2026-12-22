@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Trapezoidal rule
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 ![[trapezoidal_rule.png|560]]
 *Figure: The trapezoidal rule replaces the curve between neighbouring samples by straight lines and adds the trapezoid areas.*

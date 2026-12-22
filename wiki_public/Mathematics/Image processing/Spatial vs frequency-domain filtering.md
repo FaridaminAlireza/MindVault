@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Spatial vs frequency-domain filtering
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 *Part: spatial and frequency domain filtering*
 

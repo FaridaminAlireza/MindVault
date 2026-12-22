@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Dynamic range compression
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 > [!warning] ⁂ !
 > The log examples use $\log_{10}$ of $r$ ($\log 1 = 0$, $\log 10 = 1$, …) while the stated transform is $c\log(1+r)$, and the "after logarithm 2.3 / 4.6 / 6.9" example uses the natural log $\ln$. The bases are mixed.

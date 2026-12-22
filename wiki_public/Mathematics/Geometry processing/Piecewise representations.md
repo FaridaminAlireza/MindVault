@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Piecewise representations
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Polygon Mesh Processing — Chapter 1: Surface concepts, pages 2–10*
 

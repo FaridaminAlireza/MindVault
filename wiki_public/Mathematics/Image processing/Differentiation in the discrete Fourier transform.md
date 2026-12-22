@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Differentiation in the discrete Fourier transform
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 *Part 1 — Discrete differentiation and the DFT*
 

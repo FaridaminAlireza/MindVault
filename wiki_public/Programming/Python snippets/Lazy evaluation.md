@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Lazy evaluation
 
-Index: [[Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets index]]
 
 **Lazy evaluation** is a programming concept where an expression is not evaluated until its value is actually needed. This helps improve performance by avoiding unnecessary computations and saving memory — especially when dealing with large datasets or potentially infinite sequences.
 

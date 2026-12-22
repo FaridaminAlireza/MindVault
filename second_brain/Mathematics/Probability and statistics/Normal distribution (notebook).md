@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Normal distribution (notebook)
 
-Index: [[Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
 
 > [!abstract] ⁂
 > Applications of the **normal (Gaussian) distribution** $N(\mu, \sigma^2)$. It appears everywhere because of the central limit theorem: sums of many small independent effects are approximately normal. Theory: [[Normal distribution]], [[Gaussian integral#Normal distribution and the Gaussian integral derivation|Normal distribution and the Gaussian integral derivation]].

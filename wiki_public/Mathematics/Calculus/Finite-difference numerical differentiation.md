@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Finite-difference numerical differentiation
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 > [!warning] ⁂ !
 > The three-point formula is written $f''(x) = \frac{f(x-h) - 2f(x) + f(x-h)}{h^2}$; the first term should be $f(x+h)$ (the code and a later line have it right). The Mean Value Theorem line has its order flipped: it should be $\frac{f(b) - f(a)}{b - a} = f'(c)$.

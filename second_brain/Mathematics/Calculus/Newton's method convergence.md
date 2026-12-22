@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Newton's method convergence
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 ![[newton_method.png|560]]
 *Figure: Newton's method on f(x) = x² − 2 from x₀ = 3: each tangent meets the axis closer to √2 (3 → 1.8333 → 1.4621 → 1.4150), the number of correct digits roughly doubling per step.*

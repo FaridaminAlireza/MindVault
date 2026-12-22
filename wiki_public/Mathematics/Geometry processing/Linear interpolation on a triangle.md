@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Linear interpolation on a triangle
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 ## Key idea
 

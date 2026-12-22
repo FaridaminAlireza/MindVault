@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Curvature tensor
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Curvature tensor, mean curvature, and Gaussian curvature*
 

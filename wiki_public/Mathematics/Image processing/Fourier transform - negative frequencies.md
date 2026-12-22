@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Fourier transform: negative frequencies
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 - Why do negative frequencies appear in the second half of the DFT,
 - and why do we center the Fourier spectrum?

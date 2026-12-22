@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Tutte's embedding theorem
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 
 *Tutte's theorem and mean value weights*

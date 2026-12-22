@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Curvature derivation
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Derivation of the plane curve curvature formula*
 

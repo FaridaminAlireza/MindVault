@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Array vs list
 
-Index: [[Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets index]]
 
 > [!abstract] ⁂
 > Python has two built-in sequence types for storing many values: the flexible `list`, which can hold any mix of objects, and the `array.array` from the standard library, which stores one numeric type compactly (set by a type code such as `'i'` for int or `'f'` for float).

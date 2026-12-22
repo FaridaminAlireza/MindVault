@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Numpy arrays
 
-Index: [[Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets index]]
 
 *Notes on NumPy arrays, limitations, and usage*
 

@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Interpolation error
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Interpolation error theorem*
 

@@ -4,7 +4,7 @@ subject: Sorting
 ---
 # Count sort
 
-Index: [[Sorting index]]
+Index: [[Programming/Sorting/index|Sorting index]]
 
 > [!abstract] ⁂
 > **Counting sort** sorts non-negative integers without comparing them. It counts how often each value occurs, turns the counts into running totals (a [[Prefix sum|cumulative sum]]) that give each value's last position in the output, then places the elements from right to left so equal values keep their order (it is stable). Time $O(n + k)$, where $k$ is the largest value, so it is fast when $k$ is small. It is the per-digit step inside [[Radix sort]].

@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Picturing higher-dimensional integrals
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 ## Key idea
 

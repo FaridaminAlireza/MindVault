@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # B-splines
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 ![[bspline_basis.png|560]]
 *Figure: Uniform cubic B-spline basis functions: each is non-zero over only four knot intervals (local control), all are shifted copies, and where four overlap they sum to 1 (partition of unity).*

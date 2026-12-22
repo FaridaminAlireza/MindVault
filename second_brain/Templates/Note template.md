@@ -4,7 +4,7 @@ subject:
 ---
 # {{title}}
 
-Index: [[ index]]
+Index: [[Mathematics/Subject/index|Subject index]]
 
 What it is and why it matters, in 1–3 lines.
 

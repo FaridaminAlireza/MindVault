@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Famous inverse functions (code)
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 > [!abstract] ⁂
 > A lookup table of common functions, their inverses, a worked example and the matching Python calls (`math.exp`/`math.log`, `math.sin`/`math.asin`, …). An inverse $f^{-1}$ undoes $f$: $f^{-1}(f(x)) = x$, possibly only on a restricted domain (e.g. $\arcsin$ returns angles in $[-\pi/2, \pi/2]$).

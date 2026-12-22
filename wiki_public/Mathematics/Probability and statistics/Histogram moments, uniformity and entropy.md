@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Histogram moments, uniformity and entropy
 
-Index: [[Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
 
 ## Key idea
 

@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Convolution: geometric intuition
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 ![[convolution_slide.png|560]]
 *Figure: Convolution as flip, slide and multiply: for each shift t the flipped kernel g(t − τ) is laid over f, and (f * g)(t) is the area under their product (green), giving one point of the output curve.*

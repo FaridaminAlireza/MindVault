@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Arc length of a parametric curve
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Arc length derivation and vector analysis*
 

@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Differentiation at a cusp
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 ![[cusp_sqrt.png|560]]
 *Figure: f(x) = √(1 + sin x) touches 0 at x = −π/2, where it behaves like |x + π/2|/√2: the left slope is −1/√2 and the right slope +1/√2, so f is not differentiable there.*

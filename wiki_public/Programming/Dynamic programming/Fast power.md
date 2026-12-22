@@ -4,7 +4,7 @@ subject: Dynamic programming
 ---
 # Fast power
 
-Index: [[Dynamic programming index]]
+Index: [[Programming/Dynamic programming/index|Dynamic programming index]]
 
 > [!abstract] ⁂
 > **Fast power** computes $b^e$ by splitting the exponent: $b^e = b^{\lfloor e/2 \rfloor} \cdot b^{\lceil e/2 \rceil}$. Storing the results (memoization) means each distinct exponent is computed once, so only about $\log_2 e$ distinct subproblems appear instead of $e - 1$ multiplications. The usual iterative version is *exponentiation by squaring*: $b^e = (b^{e/2})^2$ for even $e$, $b \cdot b^{e-1}$ for odd $e$. See also [[How computers compute roots and powers]].

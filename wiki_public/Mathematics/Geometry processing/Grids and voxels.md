@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Grids and voxels
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Grid and voxels in mesh processing*
 

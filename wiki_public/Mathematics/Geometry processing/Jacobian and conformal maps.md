@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Jacobian and conformal maps
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Jacobian matrices and conformal maps*
 

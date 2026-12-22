@@ -4,7 +4,7 @@ subject: Algebra and combinatorics
 ---
 # Polynomial division
 
-Index: [[Algebra and combinatorics index]]
+Index: [[Mathematics/Algebra and combinatorics/index|Algebra and combinatorics index]]
 
 *Polynomial division (long division and synthetic division)*
 

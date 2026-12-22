@@ -4,7 +4,7 @@ subject: CS notes
 ---
 # Complexity notations
 
-Index: [[CS notes index]]
+Index: [[Programming/CS notes/index|CS notes index]]
 
 ![[complexity_growth.png|560]]
 *Figure: Growth of common complexity classes: for n = 20, log₂ n ≈ 4.3, n log n ≈ 86, n² = 400 and 2ⁿ ≈ 1 million, which is why the class matters more than constant factors for large inputs.*

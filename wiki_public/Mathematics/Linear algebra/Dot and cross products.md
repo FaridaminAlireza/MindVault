@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Dot and cross products
 
-Index: [[Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
 
 ![[dot_projection.png|560]]
 *Figure: The dot product measures alignment: a·b equals the length of a's projection onto b times |b|; it is 0 when the vectors are perpendicular.*

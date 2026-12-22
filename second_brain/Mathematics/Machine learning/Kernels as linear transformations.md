@@ -4,7 +4,7 @@ subject: Machine learning
 ---
 # Kernels as linear transformations
 
-Index: [[Machine learning index]]
+Index: [[Mathematics/Machine learning/index|Machine learning index]]
 
 > [!abstract] ⁂
 > A kernel $K(x, y)$ computes a dot product $\langle\phi(x), \phi(y)\rangle$ of feature vectors without building them. This note explains why such a kernel is linear in the feature space: linear combinations of feature vectors, the quadratic form $\alpha^\top K \alpha = \lVert \sum_i \alpha_i \phi(x_i) \rVert^2 \ge 0$ that makes every kernel matrix positive semi-definite, and worked examples. Context: [[Kernels and the kernel trick]], [[Kernels and quadratic forms]].

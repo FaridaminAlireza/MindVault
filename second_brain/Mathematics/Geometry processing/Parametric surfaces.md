@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Parametric surfaces
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *1.3 Parametric surface representations*
 

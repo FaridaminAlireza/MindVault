@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Quadratic forms
 
-Index: [[Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
 
 ![[quadratic_forms.png|560]]
 *Figure: Level sets of the quadratic form xᵀAx: when both eigenvalues are positive they are ellipses (axes along the eigenvectors); with eigenvalues of opposite sign they are hyperbolas.*

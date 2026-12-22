@@ -4,7 +4,7 @@ subject: Dynamic programming
 ---
 # Tower of Hanoi
 
-Index: [[Dynamic programming index]]
+Index: [[Programming/Dynamic programming/index|Dynamic programming index]]
 
 > [!abstract] ⁂
 > A classic recursion puzzle. To move $n$ disks from rod A to rod C: move the top $n-1$ disks to B, move the largest disk to C, then move the $n-1$ disks from B onto C. The move count satisfies $T(n) = 2T(n-1) + 1$, so $T(n) = 2^n - 1$ — exponential (see [[Recurrence relations]]).

@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Multivariable calculus
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 ## Key idea
 

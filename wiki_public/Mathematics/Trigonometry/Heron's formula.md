@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # Heron's formula
 
-Index: [[Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
 
 > [!warning] ⁂ !
 > Step 3, second line: the second factor should be $(2bc - b^2 - c^2 + a^2)$; it is written $(2bc + b^2 - c^2 + a^2)$. The next line uses the correct form.

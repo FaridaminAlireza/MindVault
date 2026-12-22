@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # Principal angles
 
-Index: [[Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
 
 *Principal Angles in Trigonometry*
 

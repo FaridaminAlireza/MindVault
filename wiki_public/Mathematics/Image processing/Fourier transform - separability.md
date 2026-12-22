@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Fourier transform: separability
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 *Separability and the Fast Fourier Transform (FFT)*
 

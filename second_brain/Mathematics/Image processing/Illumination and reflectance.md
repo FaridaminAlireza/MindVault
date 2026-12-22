@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Illumination and reflectance
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 ## Key idea
 

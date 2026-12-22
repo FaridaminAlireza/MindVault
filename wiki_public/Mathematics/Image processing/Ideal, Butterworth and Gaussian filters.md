@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Ideal, Butterworth and Gaussian filters
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 ## Key idea
 

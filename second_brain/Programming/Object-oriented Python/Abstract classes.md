@@ -4,7 +4,7 @@ subject: Object-oriented Python
 ---
 # Abstract classes
 
-Index: [[Object-oriented Python index]]
+Index: [[Programming/Object-oriented Python/index|Object-oriented Python index]]
 
 > [!abstract] ⁂
 > An **abstract class** defines an interface that subclasses must fill in. Inheriting from `abc.ABC` and marking a method with `@abstractmethod` means the base class (`Vehicle`) cannot be instantiated, and any subclass (`Car`) must implement `start_engine` before it can be created — otherwise Python raises `TypeError`. It is a way to enforce a contract across related classes. See also [[Inheritance]].

@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Parametric and implicit views
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Parametric vs implicit surfaces*
 

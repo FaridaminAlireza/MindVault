@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Bilinear interpolation
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 ![[bilinear.png|560]]
 *Figure: Bilinear interpolation inside a unit cell from corner values 1, 3, 2, 6: linear along each edge, curved (but straight along x and y) inside; at (0.6, 0.3) the value is 2.86. White lines are level curves.*

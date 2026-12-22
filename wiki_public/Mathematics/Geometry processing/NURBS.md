@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # NURBS
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 NURBS stands for **Non-Uniform Rational B-Spline**. It is one of the most important mathematical representations for curves and surfaces in computer-aided design (CAD), computer graphics, animation, industrial design, automotive design, and engineering.
 

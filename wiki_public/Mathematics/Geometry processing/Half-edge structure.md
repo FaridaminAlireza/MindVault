@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Half-edge structure
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 > [!abstract] ⁂
 > The **half-edge data structure** stores a polygon mesh so that neighbourhood questions (which faces surround this vertex? what is across this edge?) are answered in constant time per step. Each edge is split into two directed half-edges, one for each adjacent face, and each half-edge points to its twin, the next half-edge around its face, its face and its start vertex. See also [[Half-edge data structure#Half-edge data structure - concept|Half-edge data structure - concept]], [[Half-edge data structure#Half-edge example|Half-edge example]], [[Polygon mesh basic definitions]].

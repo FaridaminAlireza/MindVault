@@ -4,7 +4,7 @@ subject: Sorting
 ---
 # Selection sort
 
-Index: [[Sorting index]]
+Index: [[Programming/Sorting/index|Sorting index]]
 
 **Selection sort** is a simple comparison-based sorting algorithm. It works by repeatedly selecting the smallest (or largest, depending on the order you want) element from the unsorted portion of the list and moving it to its correct position in the sorted portion.
 

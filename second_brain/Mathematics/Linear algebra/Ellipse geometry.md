@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Ellipse geometry
 
-Index: [[Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
 
 *Ellipses and ellipsoids — definitions, formulas, and proofs*
 

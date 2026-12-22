@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Integration vs differentiation of signals
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 *Integration vs Differentiation: Smoothing vs Sharpening (and Noise Amplification)*
 

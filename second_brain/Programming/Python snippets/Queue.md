@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Queue
 
-Index: [[Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets index]]
 
 > [!abstract] ⁂
 > `queue.Queue` is a **thread-safe** first-in, first-out (FIFO) queue: several threads can `put` and `get` items without corrupting it, because it locks internally. This makes it the standard way to pass work from a **producer** thread to a **consumer** thread, as in the example.

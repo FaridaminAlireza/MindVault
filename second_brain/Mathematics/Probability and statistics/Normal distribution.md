@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Normal distribution
 
-Index: [[Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
 
 ![[normal_rule.png|560]]
 *Figure: The normal density with its central areas: about 68.3 % of values lie within one standard deviation of the mean, 95.4 % within two and 99.7 % within three.*

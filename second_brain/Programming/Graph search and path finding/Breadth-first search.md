@@ -4,7 +4,7 @@ subject: Graph search and path finding
 ---
 # Breadth-first search
 
-Index: [[Graph search and path finding index]]
+Index: [[Programming/Graph search and path finding/index|Graph search and path finding index]]
 
 ![[bfs_dfs.png|560]]
 *Figure: Visit order (numbers) of breadth-first and depth-first search on the same tree: BFS finishes each level before going deeper, DFS follows one branch to a leaf before backtracking.*

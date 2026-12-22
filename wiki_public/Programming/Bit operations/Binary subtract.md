@@ -4,7 +4,7 @@ subject: Bit operations
 ---
 # Binary subtract
 
-Index: [[Bit operations index]]
+Index: [[Programming/Bit operations/index|Bit operations index]]
 
 > [!abstract] ⁂
 > CPUs do not have separate circuits for subtraction: they compute $A - B$ as $A + (-B)$, where $-B$ is stored in **two's complement** form (invert the bits, add 1). This note explains why that works — arithmetic in $n$ bits is arithmetic modulo $2^n$ (see [[Modular arithmetic]]) — with 8-bit and 64-bit examples.

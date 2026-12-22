@@ -4,7 +4,7 @@ subject: Hash tables and prefix sums
 ---
 # Subarray with sum k
 
-Index: [[Hash tables and prefix sums index]]
+Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums index]]
 
 > [!abstract] ⁂
 > To find a contiguous subarray whose sum is exactly $K$: if the [[Prefix sum|prefix sums]] satisfy $P[j] - P[i] = K$, then the elements $i+1 \dots j$ sum to $K$. So while scanning, store each prefix sum in a hash map and check whether $P[j] - K$ has been seen before. One pass, $O(n)$, instead of checking all $O(n^2)$ start–end pairs. Works with negative numbers too.

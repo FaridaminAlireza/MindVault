@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # SVD worked example
 
-Index: [[Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
 
 *Example — k-rank SVD for Image Compression*
 

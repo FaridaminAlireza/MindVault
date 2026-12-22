@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Constructive solid geometry (CSG)
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *CSG modeling (Constructive Solid Geometry)*
 

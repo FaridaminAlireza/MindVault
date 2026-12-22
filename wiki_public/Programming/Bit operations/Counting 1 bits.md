@@ -4,7 +4,7 @@ subject: Bit operations
 ---
 # Counting 1 bits
 
-Index: [[Bit operations index]]
+Index: [[Programming/Bit operations/index|Bit operations index]]
 
 > [!abstract] ⁂
 > The number of 1 bits in a number's binary form is called its *population count* or *Hamming weight*. Besides counting each number separately, there is an $O(n)$ dynamic-programming trick for all numbers $0 \dots n$: `ans[i] = ans[i >> 1] + (i & 1)` — the count for $i$ equals the count for $i$ without its last bit, plus that last bit.

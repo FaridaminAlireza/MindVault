@@ -4,7 +4,7 @@ subject: Graph search and path finding
 ---
 # A-star search
 
-Index: [[Graph search and path finding index]]
+Index: [[Programming/Graph search and path finding/index|Graph search and path finding index]]
 
 > [!abstract] ⁂
 > **A\* search** finds a shortest path from a start node to one goal node. Like [[Dijkstra]], it always expands the most promising node from a priority queue, but it ranks nodes by

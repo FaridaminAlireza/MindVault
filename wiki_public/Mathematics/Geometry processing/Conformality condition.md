@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Conformality condition
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Understanding the conformality condition*
 

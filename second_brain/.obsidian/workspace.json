@@ -11,14 +11,10 @@
             "id": "fa8e04e3c559399c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "New tab"
             }
           }
         ]
@@ -99,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +113,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +155,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md",
+                "file": "Indexes/Calculus index.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,35 +182,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "fa8e04e3c559399c",
+  "active": "e79adcea970058d6",
   "lastOpenFiles": [
-    "Programming/Bit operations/Binary sum.md",
-    "Programming/Bit operations/Binary multiply.md",
-    "Programming/Bit operations/Binary fraction.md",
-    "Programming/Sorting/Index sort.md",
-    "Programming/Sorting/Merge sort.md",
-    "Programming/Sorting/Quick sort.md",
-    "Home.md",
-    "Programming/Backtracking/Permutations (backtracking).md",
-    "Stork project/Theory/Theory 01 - Signals and variables.md",
-    "Templates/Note template.md",
-    "Programming/Sorting/Sorting comparability.md",
-    "Programming/Sorting/Selection sort.md",
-    "Programming/Sorting/Radix sort.md",
-    "Programming/Sorting/Insertion sort.md",
-    "Programming/Sorting/Heap sort.md",
-    "Programming/Sorting/Count sort.md",
-    "Programming/Sorting/Bubble sort.md",
-    "Programming/Python snippets/Counter.md",
-    "Programming/Python snippets/Context manager.md",
+    "Repetition review.md",
+    "Mathematics/Image processing/index.md",
+    "Programming/CS notes/index.md",
+    "Programming/Python snippets/index.md",
+    "Mathematics/Geometry processing/index.md",
+    "Mathematics/Reading maths books/index.md",
+    "Programming/Graph search and path finding/index.md",
+    "Mathematics/Calculus/index.md",
+    "Programming/Bit operations/index.md",
+    "Programming/Mathematical algorithms/index.md",
+    "Programming/Recursion/index.md",
+    "Programming/Dynamic programming/index.md",
+    "Mathematics/Fluid mechanics/index.md",
+    "Programming/Object-oriented Python/index.md",
+    "Mathematics/Algebra and combinatorics/index.md",
+    "Programming/Probabilistic algorithms/index.md",
+    "Programming/Greedy algorithms/index.md",
+    "Programming/Binary trees/index.md",
+    "Programming/Backtracking/index.md",
+    "Mathematics/Probability and statistics/index.md",
+    "Programming/Array and sequence problems/index.md",
+    "Programming/Linked lists/index.md",
+    "Programming/Sorting/index.md",
+    "Mathematics/Trigonometry/index.md",
+    "Mathematics/Machine learning/index.md",
+    "Programming/Hash tables and prefix sums/index.md",
     "Templates",
-    "Programming/Python snippets/Composition.md",
-    "Programming/Python snippets/Closure.md",
-    "Programming/Python snippets/Array vs list.md",
-    "Programming/Object-oriented Python/Dunder methods.md",
-    "Programming/Object-oriented Python/Dunder method examples.md",
-    "Programming/Object-oriented Python/Abstract classes.md",
-    "Programming/Linked lists/Floyd cycle detection.md",
     "attachments/fig1a_latlong_to_xyz.png",
     "attachments/fig1a_bearing_tangent_plane.png",
     "attachments/fig1_step_bearing_turn.png",

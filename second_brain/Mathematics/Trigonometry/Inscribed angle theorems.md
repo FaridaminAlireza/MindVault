@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # Inscribed angle theorems
 
-Index: [[Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
 
 ![[inscribed_angle.png|560]]
 *Figure: The inscribed angle theorem: an angle at P on the circle subtending arc AB is half the central angle AOB (here 70° and 140°), wherever P lies on the major arc.*

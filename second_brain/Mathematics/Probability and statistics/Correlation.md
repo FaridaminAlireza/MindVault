@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Correlation
 
-Index: [[Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
 
 ## Key idea
 

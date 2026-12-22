@@ -4,7 +4,7 @@ subject: Fluid mechanics
 ---
 # Newton's second law for fluids
 
-Index: [[Fluid mechanics index]]
+Index: [[Mathematics/Fluid mechanics/index|Fluid mechanics index]]
 
 *Newton's laws — study style notes: Fluid Mechanics and Navier–Stokes Preparation*
 

@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # LU decomposition intuition
 
-Index: [[Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
 
 *LU Decomposition — Intuition and Reasoning*
 

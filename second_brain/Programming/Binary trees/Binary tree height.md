@@ -4,7 +4,7 @@ subject: Binary trees
 ---
 # Binary tree height
 
-Index: [[Binary trees index]]
+Index: [[Programming/Binary trees/index|Binary trees index]]
 
 > [!abstract] ⁂
 > The **height** of a binary tree is the number of edges on the longest path from the root down to a leaf. It follows from a short recursion: the height of a node is $1 + \max(\text{height of left subtree}, \text{height of right subtree})$, with an empty tree having height $-1$ (so a single node has height 0). Every node is visited once: $O(n)$.

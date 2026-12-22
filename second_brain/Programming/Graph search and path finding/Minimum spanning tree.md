@@ -4,7 +4,7 @@ subject: Graph search and path finding
 ---
 # Minimum spanning tree
 
-Index: [[Graph search and path finding index]]
+Index: [[Programming/Graph search and path finding/index|Graph search and path finding index]]
 
 > [!abstract] ⁂
 > Given a connected, weighted, undirected graph, a **minimum spanning tree (MST)** connects all vertices with the smallest possible total edge weight. This note defines spanning trees, lists applications, and explains **Kruskal's algorithm**, which uses [[Union-find]] to detect cycles. (Prim's algorithm, which grows one tree from a start vertex with a priority queue, is the other standard method.)

@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Discrete Laplacian on meshes
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Discrete Laplacian and cotangent Laplacian — personal study notes*
 

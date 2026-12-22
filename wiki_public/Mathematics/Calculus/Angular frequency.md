@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Angular frequency
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 *Frequency vs angular (circular) frequency*
 

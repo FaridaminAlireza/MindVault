@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Pandas library
 
-Index: [[Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets index]]
 
 *Notes on the Pandas library*
 

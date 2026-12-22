@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Fourier transform: scaling
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 ![[ft_scaling.png|560]]
 *Figure: The scaling property: a box 4 times wider has a spectrum 4 times narrower (the sinc's first zero moves from 1/8 to 1/32). Stretching in space compresses in frequency.*

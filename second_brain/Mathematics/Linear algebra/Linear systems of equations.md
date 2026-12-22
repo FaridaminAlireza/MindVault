@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Linear systems of equations
 
-Index: [[Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
 
 > [!abstract] ⁂
 > A **linear system** $A\mathbf{x} = \mathbf{b}$ is a set of equations in which every unknown appears only to the first power, multiplied by a constant. This note explains what "linear" means — the unknowns must enter linearly, though the data may be non-linear functions (which is why polynomial fitting is a linear problem) — then solves an example with LU factorization. Related: [[LU decomposition]], [[Solving linear equations (code)]].

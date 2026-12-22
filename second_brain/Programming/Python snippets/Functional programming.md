@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Functional programming
 
-Index: [[Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets index]]
 
 > [!abstract] ⁂
 > **Functional programming** is a style that builds programs from functions that behave like mathematical functions: same input, same output, no hidden changes to anything else. Python is not a purely functional language, but it supports the style well.

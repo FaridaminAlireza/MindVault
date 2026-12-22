@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Second fundamental form
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 ## Key idea
 

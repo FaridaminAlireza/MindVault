@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Decorator
 
-Index: [[Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets index]]
 
 **Decorators** are functions that wrap another function to extend or modify its behavior without changing its code. They're a very Pythonic way to separate concerns like logging, timing, or access control.
 

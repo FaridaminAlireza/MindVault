@@ -4,7 +4,7 @@ subject: Sorting
 ---
 # Index sort
 
-Index: [[Sorting index]]
+Index: [[Programming/Sorting/index|Sorting index]]
 
 > [!abstract] ⁂
 > A non-comparison sort for small non-negative integers: each value is used directly as an index into a counting array. This is the idea behind [[Count sort|counting sort]], and it runs in $O(n + k)$ where $k$ is the largest value.

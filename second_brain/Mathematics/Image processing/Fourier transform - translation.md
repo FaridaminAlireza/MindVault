@@ -4,7 +4,7 @@ subject: Image processing
 ---
 # Fourier transform: translation
 
-Index: [[Image processing index]]
+Index: [[Mathematics/Image processing/index|Image processing index]]
 
 > [!abstract] ⁂
 > **Translation property:** shifting an image in space only changes the **phase** of its Fourier transform (multiplication by $e^{-j2\pi(ux_0/M + vy_0/N)}$), not its magnitude; and multiplying an image by such a complex exponential shifts its spectrum. The second fact is used to move the zero frequency to the centre of the displayed spectrum.

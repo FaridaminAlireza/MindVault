@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Area of a parametric surface
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 ## Key idea
 

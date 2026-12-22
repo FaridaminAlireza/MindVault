@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Hyperbolic functions
 
-Index: [[Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus index]]
 
 ![[hyperbolic.png|560]]
 *Figure: The hyperbolic functions: cosh is even with minimum 1, sinh is odd, both approach eˣ/2 for large x, and tanh rises from −1 to 1.*

@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Trace and the matrix inner product
 
-Index: [[Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
 
 ## Key idea
 

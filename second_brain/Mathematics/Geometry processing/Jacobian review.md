@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Jacobian review
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *Jacobian, directional derivative, and local linearization*
 

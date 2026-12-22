@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Reverse words
 
-Index: [[Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets index]]
 
 > [!abstract] ⁂
 > Reverses **each word** of a sentence while keeping the word order: `"Hello world"` → `"olleH dlrow"`. `s.split()` breaks the string at whitespace, `word[::-1]` reverses one word with [[Slicing|slicing]], and `' '.join(...)` puts the words back together with single spaces.

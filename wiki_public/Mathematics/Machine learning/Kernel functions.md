@@ -4,7 +4,7 @@ subject: Machine learning
 ---
 # Kernel functions
 
-Index: [[Machine learning index]]
+Index: [[Mathematics/Machine learning/index|Machine learning index]]
 
 
 > **Short SVM note (one line):** A support-vector machine (SVM) in its dual form uses only inner products between data points; a kernel is a function that computes an inner product in some feature space so the SVM can operate as if it worked in that space without explicitly mapping data there.

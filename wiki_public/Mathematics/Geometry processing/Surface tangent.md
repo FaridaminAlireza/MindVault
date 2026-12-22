@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Surface tangent
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 
 > **Good visual intuition.** This has figures showing the two tangent directions and how they sit inside the tangent plane. It also explains the idea of fixing one variable and varying the other.

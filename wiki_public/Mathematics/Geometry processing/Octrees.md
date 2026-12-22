@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Octrees
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 ![[quadtree.png|560]]
 *Figure: A quadtree, the 2D analogue of an octree: a cell is split into 4 (8 in 3D) children while it holds more than 3 points, so cells are small where points are dense and large where space is empty.*

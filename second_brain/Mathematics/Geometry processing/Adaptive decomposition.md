@@ -4,7 +4,7 @@ subject: Geometry processing
 ---
 # Adaptive decomposition
 
-Index: [[Geometry processing index]]
+Index: [[Mathematics/Geometry processing/index|Geometry processing index]]
 
 *To read*
 
