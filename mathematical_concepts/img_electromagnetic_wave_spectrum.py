@@ -333,7 +333,6 @@ to X-rays and gamma rays—are
 manifestations of the same physical phenomenon: 
 oscillating electromagnetic fields traveling through space 
 at the speed of light. The only thing that changes 
-across the spectrum is frequency (or equivalently wavelength),
-which determines how electromagnetic waves interact with matter.
+across the spectrum is frequency (or equivalently wavelength),which determines how electromagnetic waves interact with matter.
 
 """

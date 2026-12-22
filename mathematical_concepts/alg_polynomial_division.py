@@ -1,17 +1,6 @@
 """
 POLYNOMIAL DIVISION (LONG DIVISION AND SYNTHETIC DIVISION)
 
-
-This document summarizes polynomial division, including:
-- Polynomial long division
-- Synthetic division
-- Step-by-step procedures
-- Examples
-- When each method works or does not work
-- Common mistakes
-- Related theorems
-
----
 1. OVERVIEW
 
 Polynomial division is similar to integer division.
@@ -27,18 +16,18 @@ Where:
 
 2. POLYNOMIAL LONG DIVISION
 
-
-Used when the divisor is ANY polynomial (linear, quadratic, etc.).
+Used when the divisor is ANY polynomial 
+(linear, quadratic, etc.).
 
 Core idea:
 1. Divide leading terms
 2. Multiply
 3. Subtract
-4. Repeat until remainder degree is smaller than divisor degree
+4. Repeat until remainder degree 
+is smaller than divisor degree
 
 ---
 2.1 Long Division Example (Linear Divisor)
-
 
 Divide:
 (2x^3 + 3x^2 - x + 5) ÷ (x + 1)

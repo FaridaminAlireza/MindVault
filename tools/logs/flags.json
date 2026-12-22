@@ -1,0 +1,194 @@
+[
+ {
+  "note": "Mathematics/Linear algebra/Determinant as product of pivots.md",
+  "issue": "Numerical example: Row3 − 0.5·Row1 = [1−1, 1−0.5, 1−1.5] = [0, 0.5, −0.5], not [0, 0, −0.5]. The final answer det(A) = 0 is still right, because rows 1 and 2 are proportional."
+ },
+ {
+  "note": "SVD - explanation and examples",
+  "issue": "Section 6 writes ||A - A||_F = 1.3e-15; it presumably means ||A - UΣVᵀ||_F (the full reconstruction error)."
+ },
+ {
+  "note": "QR factorization",
+  "issue": "Numerical complexity: Householder QR of a dense m×n matrix costs about 2mn² − (2/3)n³ flops, not (2/3)mn²."
+ },
+ {
+  "note": "Hyperbolic substitution example",
+  "issue": "In your source the signs in both final answers had turned into bullet marks. I wrote them as + (a²/2)·arcsinh(x/a) + C and − (a²/2)·arccosh(x/a) + C (the standard results); please check."
+ },
+ {
+  "note": "Differentiation at a cusp",
+  "issue": "Terminology: a point where the one-sided slopes are finite but unequal (like |x|) is usually called a corner; 'cusp' normally means the one-sided slopes go to +∞ and −∞ (like |x|^(1/2))."
+ },
+ {
+  "note": "Curvature of a curve - definition",
+  "issue": "Parabola example: the values 0.5 (x=0) and 5.590… (x=1) are radii of curvature ρ = 1/κ, not κ. The curvature is κ(0) = 2 and κ(1) = 2/5^1.5 ≈ 0.179 (the note's own interpretation line already says κ = 2 at the vertex)."
+ },
+ {
+  "note": "Fixed-point iteration methods",
+  "issue": "x_{n+1} = 3/x_n does not converge slowly; it cycles 1.5 → 2 → 1.5 forever (g'(√3) = −1, so the contraction condition fails). Your own x0, x1, x2 values show the cycle."
+ },
+ {
+  "note": "Fixed-point iteration methods",
+  "issue": "x_{n+1} = arctan(tanh(x_n)) converges to 0, not 0.3910: arctan(tanh(0.391)) ≈ 0.356, and the only real solution of tan x = tanh x near the origin is x = 0 (the next one is near 3.93)."
+ },
+ {
+  "note": "Central finite difference",
+  "issue": "Section 5: the left-hand sides are missing their divisors. It should read (f(x+h) − f(x))/h = f'(x) + (h/2)f''(x) + O(h²) and (f(x+h) − f(x−h))/(2h) = f'(x) + (h²/6)f'''(x) + O(h⁴)."
+ },
+ {
+  "note": "Finite-difference numerical differentiation",
+  "issue": "The three-point formula is written f''(x) = (f(x−h) − 2f(x) + f(x−h))/h²; the first term should be f(x+h) (the code and the later line have it right). Also the Mean Value Theorem line has the order flipped: (f(b) − f(a))/(b − a) = f'(c)."
+ },
+ {
+  "note": "Taylor and Maclaurin series",
+  "issue": "Maclaurin step: after putting x = 0 the series should be in x, i.e. f(x) = f(0) + x f'(0) + x²/2! f''(0) + … (the next line, the Σ form, has it right). Also 'Putting h = 0' gives f'(x) = A₁, f''(x) = 2A₂ … rather than f'(x+h)."
+ },
+ {
+  "note": "Slope fields",
+  "issue": "Example 3: the surface z = y is a tilted plane (it rises with y), not a vertical sheet."
+ },
+ {
+  "note": "Second derivative test - Hessian determinant and eigenvalues",
+  "issue": "Section 5 example is wrong at the root: λ² − 7λ + 8 = 0 gives λ = (7 ± √17)/2 ≈ 5.56 and 1.44, not 1 and 6 (1·6 = 6 ≠ det H = 8). The listed 'eigenvectors' (−2, 3) and (2, 1) aren't eigenvectors (they aren't even orthogonal). That — not rounding — is why Σλᵢyᵢ² came out 20.43 instead of 24. With the correct eigenpairs the identity gives exactly 24. Steps 5–6 need rewriting."
+ },
+ {
+  "note": "Probability definitions",
+  "issue": "Product of sample spaces: the outcomes are elements, so ω₁ ∈ Ω₁ (not ⊂)."
+ },
+ {
+  "note": "Probability definitions",
+  "issue": "Product of sample spaces: the outcomes are elements, so ω₁ ∈ Ω₁ (not ⊂)."
+ },
+ {
+  "note": "Correlation coefficient",
+  "issue": "Spearman example: for X = [−2, −1, 0, 1, 2], Y = X² the Spearman rank correlation is also 0 (Y is not monotone in X, and the ranks are symmetric). Rank methods only help for monotone relationships; for Y = X² you need mutual information or distance correlation."
+ },
+ {
+  "note": "Heron's formula",
+  "issue": "Step 3, second line: the second factor should be (2bc − b² − c² + a²); it's written (2bc + b² − c² + a²). The next line uses the correct form."
+ },
+ {
+  "note": "Multiple angle formulas",
+  "issue": "You had cos(θ) = 2cos²θ − 1; it should be 2cos²(θ/2) − 1. I corrected this one in place because the pattern of the neighbouring lines makes the intent clear; please check."
+ },
+ {
+  "note": "Inscribed angle theorems",
+  "issue": "Case 3 has the factor 2 on the wrong side: it should be ∠COD = 2∠CAD and ∠BOD = 2∠BAD, giving ∠BOC = 2∠BAC (as the line in brackets says), not ∠BAC = 2∠BOC."
+ },
+ {
+  "note": "Compound angles - proof for restricted angles",
+  "issue": "sin(A+B) proof: the last line should read sin(A+B) = cosB sinA + cosA sinB (it says cosA sinA). cos(A+B) proof: after dividing by 2rp the result is (h² − xy)/rp, not /2rp (the next line already uses /rp)."
+ },
+ {
+  "note": "Parametric vs Cartesian arc length",
+  "issue": "Not an error: this note and 'Arc length in polar coordinates - parametric vs Cartesian' have the same text (they came from two source files). You may want to keep only one."
+ },
+ {
+  "note": "Binomial theorem",
+  "issue": "Method 2: the count is 5!/(2!·2!·1!) = 30 (as your enumeration shows), not 5!/2!. Method 1's 'simplified result' should read n!/(k₁! k₂! … k_m!)."
+ },
+ {
+  "note": "Binomial and geometric distributions",
+  "issue": "Geo(p): the support is k = 1, 2, … (first success on trial k), not k = 0, 1, …; and the parameter ranges should be 0 < p ≤ 1 (with p = 0 the first success never happens)."
+ },
+ {
+  "note": "Binomial and geometric distributions",
+  "issue": "Geo(p): the support is k = 1, 2, … (first success on trial k), not k = 0, 1, …; and the parameter ranges should be 0 < p ≤ 1 (with p = 0 the first success never happens)."
+ },
+ {
+  "note": "Kernels as linear transformations",
+  "issue": "Brownian kernel: \"finite, explicit feature map\" — 1_[0,t] lives in infinite-dimensional L²; also the Gram matrix for p1..p3 is PSD as stated (fine)."
+ },
+ {
+  "note": "Kernels and quadratic forms",
+  "issue": "Section 7: \"Any symmetric PSD matrix\" — every symmetric matrix diagonalizes; also \"PSD ⇒ αᵀAα=1 is an ellipse\" needs positive definite (PSD with a zero eigenvalue gives parallel lines)."
+ },
+ {
+  "note": "Linear SVM derivation",
+  "issue": "KKT table: α_i(C−α_i)=0 is not a KKT condition (the real one is μ_i ξ_i = 0 with μ_i = C − α_i); XOR: for x1x2=+1 the middle coordinate is +√2, not ±√2."
+ },
+ {
+  "note": "How maths books are structured",
+  "issue": "Corollary example: \"every subgroup of a cyclic group is cyclic\" does not follow from the theorem about finite subgroups of a field's multiplicative group; and the root-count lemma is not what proves the fundamental theorem of algebra."
+ },
+ {
+  "note": "How to read maths books (example)",
+  "issue": "Graph exercise 5: needs \"acyclic\" (a tree is an acyclic graph where adding any edge creates exactly one cycle); exercise numbers 6–10 were renumbered 1–5 (markdown artifact)."
+ },
+ {
+  "note": "Dynamic range compression",
+  "issue": "Log examples use log10 of r (log(1)=0, log(10)=1…) while the stated transform is c·log(1+r); the \"after logarithm 2.3/4.6/6.9\" example uses ln — mixed bases."
+ },
+ {
+  "note": "Convolution - geometric intuition",
+  "issue": "Section 9 labels are swapped: in Σ f(m)h(x−m) the summed f(m) are the values and h(x−m) is the shifted one, so \"h(m) = image values\" does not match the formula (and likewise for the second form)."
+ },
+ {
+  "note": "Laplacian in the frequency domain (continuous)",
+  "issue": "Section 13: the sharpened transform is written F·[−4π²(u²+v²)F]; it should be F − (−4π²(u²+v²))F = [1+4π²(u²+v²)]F (subtraction, not a product)."
+ },
+ {
+  "note": "Correlation theorem",
+  "issue": "With the stated definition (f⋆h)(x)=∫f(t)h(t+x)dt the transform is F*(u)H(u), not F(u)H*(u); F·H* matches ∫f(t+x)h(t)dt (or Gonzalez & Woods' f*(t)h(t+x) gives F*H). Convention mismatch."
+ },
+ {
+  "note": "Barycentric linear interpolation on a triangle",
+  "issue": "Section 10 says ∇φ_i = (0, 1/3) (upward, correct since φ_i = y/3), but the matrix example gives (0, −1/3): with i=(0,3), j=(0,0), k=(4,0) the vertices are clockwise, so 2A from the formula is −12; the matrix needs counter-clockwise order (or signed area)."
+ },
+ {
+  "note": "Spline curves",
+  "issue": "Section 15: \"four unknown second derivatives: M0, M1, M2\" — there are three. Section 5 had a typo \"aᵢ+ + … + (x − xᵢ)³\" (missing dᵢ), fixed in formatting. The note ends mid-word in Step 5 (source is truncated)."
+ },
+ {
+  "note": "Vertex clustering",
+  "issue": "Section 6 says the PSD quadric is \"guaranteed\" a single distinct minimum; that holds only when A is positive definite — section 8 itself describes the singular case with infinitely many minima. Also section 2 calls d_i an \"absolute\" distance though it is signed (as the note then says)."
+ },
+ {
+  "note": "Mathematics/Geometry processing/B-splines.md",
+  "issue": "Section 6: interior knots 1,2,3 (4 is the end knot) give spans [0,1],[1,2],[2,3],[3,4]; listed spans omit [0,1]. Section 22: n+p+2 knots with n+1=6 gives 6+3+1=10 — consistent, ok."
+ },
+ {
+  "note": "Mathematics/Geometry processing/Least squares conformal maps (LSCM).md",
+  "issue": "Section 2 has a paragraph you marked \"remove me:\" — kept (as a callout labelled remove me) since I only format; delete if you want."
+ },
+ {
+  "note": "Programming/Array and sequence problems/Container with most water.md",
+  "issue": "Step 4 'Repeat until left < right' should read 'repeat while left < right' (until they meet). Two-pointer complexity (O(n) time, O(1) space) not stated."
+ },
+ {
+  "note": "Programming/Array and sequence problems/Largest rectangle in histogram.md",
+  "issue": "'Approach using hash map' — the standard O(n) solution uses a monotonic stack; check what the code actually uses."
+ },
+ {
+  "note": "Programming/Array and sequence problems/Search rotated sorted array.md",
+  "issue": "Rotated form '[nums[k], nums[k+1], ..., nums[0], ...]' — after nums[k+1] it should run to nums[n-1], then nums[0], ..., nums[k-1]."
+ },
+ {
+  "note": "Programming/CS notes/Complexity notations.md",
+  "issue": "O/Ω/Θ are bounds on a function, not the same as worst/best/average case: each case (best, worst, average) can itself be described with O, Ω or Θ. 'Θ represents the average' is a common mix-up. Also bubble sort's best case Ω(n) assumes the early-exit version."
+ },
+ {
+  "note": "Programming/CS notes/Recurrence relations.md",
+  "issue": "'Total work per level is always n^d' holds only when a = b^d (as in merge sort). In general level j costs a^j·(n/b^j)^d, e.g. Strassen's levels grow by 7/4 each level. Numbering: original list started at '2.' with no '1.' (I added 1.)."
+ },
+ {
+  "note": "Programming/Mathematical algorithms/Common series.md",
+  "issue": "Section 4: 1·log1 + 2·log2 + ... + n·logn is Θ(n² log n), not O(n log n). It's log1 + log2 + ... + logn = log(n!) that is Θ(n log n). Section numbering skips 5."
+ },
+ {
+  "note": "Programming/Sorting/Heap sort.md",
+  "issue": "'heapify each node upwards': build-heap walks the nodes from the last non-leaf back to the root, but each heapify call sifts DOWN. Wording could mislead."
+ },
+ {
+  "note": "Programming/Sorting/Index sort.md",
+  "issue": "The steps describe counting sort (count occurrences, then rebuild), not an array of sorted positions as the first sentence says. Works only for non-negative integers."
+ },
+ {
+  "note": "Programming/Sorting/Sorting comparability.md",
+  "issue": "'Time complexity lower bound: O(n log n)' — a lower bound is written Ω(n log n) (worst case of any comparison sort)."
+ },
+ {
+  "note": "Programming/Sorting/Radix sort.md",
+  "issue": "'Radix sort (also called bucket sort)' — bucket sort is a different algorithm (distributes values into range buckets, then sorts each). Radix sort uses buckets per digit but isn't usually called bucket sort."
+ }
+]

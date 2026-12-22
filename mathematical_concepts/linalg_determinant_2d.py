@@ -40,7 +40,9 @@ u · v = |u||v| cos(θ)
 
 Then sin^2(θ) = 1 − cos^2(θ) gives:
 
-sin^2(θ) = 1 − [(u_x v_x + u_y v_y)^2 / (|u|^2 |v|^2)]  
+sin^2(θ) = 1 − [(u_x v_x + u_y v_y)^2 / (|u|^2 |v|^2)] 
+sin^2(θ) = [ (|u|^2 |v|^2) - (u_x v_x + u_y v_y)^2 ]  /  (|u|^2 |v|^2)
+
 sin(θ) = sqrt(|u|^2 |v|^2 − (u_x v_x + u_y v_y)^2) / (|u||v|)
 
 ---

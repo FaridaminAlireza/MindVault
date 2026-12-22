@@ -307,7 +307,8 @@ to reconstruct the complete 8-point DFT.
 12. THE "BUTTERFLY"
 -------------------
 
-The basic FFT combination is often called a BUTTERFLY.
+The basic FFT combination is
+often called a BUTTERFLY.
 
 Suppose we have:
 
@@ -378,8 +379,7 @@ The result is:
 
 
 14. A SMALL CONCEPTUAL EXAMPLE
-------------------------------
-
+---
 Imagine a 4 x 4 image:
 
     a b c d
@@ -394,7 +394,6 @@ First apply a 1-D FFT to each row:
     FFT(e f g h)
     FFT(i j k l)
     FFT(m n o p)
-
 
 Now the result is an intermediate 4 x 4 array.
 
@@ -419,12 +418,9 @@ The difference is that we calculated it much more efficiently.
 ---
 17. WHY THIS MATTERS FOR IMAGE PROCESSING
 
-
 Images can be large.
 
-For example:
-
-    1024 x 1024 image
+For example: 1024 x 1024 image
 
 A direct 2-D DFT is extremely expensive.
 
@@ -438,11 +434,11 @@ makes frequency-domain image processing practical.
 
 This is why operations such as:
 
-    Fourier filtering
-    low-pass filtering
-    high-pass filtering
-    frequency-domain enhancement
-    image restoration
+Fourier filtering
+low-pass filtering
+high-pass filtering
+frequency-domain enhancement
+image restoration
 
 can be implemented efficiently.
 """

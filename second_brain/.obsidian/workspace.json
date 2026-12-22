@@ -1,0 +1,279 @@
+{
+  "main": {
+    "id": "7b4e3822471055d9",
+    "type": "split",
+    "children": [
+      {
+        "id": "2eac379c66232a7f",
+        "type": "tabs",
+        "dimension": 59.25925925925925,
+        "children": [
+          {
+            "id": "fa8e04e3c559399c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mathematics/Calculus/Curvature of a curve - definition.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Curvature of a curve - definition"
+            },
+            "group": "22d5dcb71bf350e5"
+          }
+        ]
+      },
+      {
+        "id": "a9a6eeb73b83a675",
+        "type": "tabs",
+        "dimension": 40.74074074074074,
+        "children": [
+          {
+            "id": "3f828df3e536a8c9",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Mathematics/Calculus/Curvature of a curve - definition.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0.2,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": false,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 1,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph of Curvature of a curve - definition"
+            },
+            "group": "22d5dcb71bf350e5"
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1d76e7272c98327e",
+    "type": "split",
+    "children": [
+      {
+        "id": "98f5cdacf0f597b8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e79adcea970058d6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8e0b2bff8b22be90",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c0978b8fc5150c8c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 333.71484375
+  },
+  "right": {
+    "id": "1eb1cf51de6287b2",
+    "type": "split",
+    "children": [
+      {
+        "id": "d9c5a8e0353b71f1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6df4a0049ef8d543",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Mathematics/Calculus/Curvature of a curve - definition.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "e698932a4a18038f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Mathematics/Calculus/Curvature of a curve - definition.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "0ed29d0482bace7b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4e7c877c5d57c3bf",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4bdef4dd8f036b14",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Mathematics/Calculus/Curvature of a curve - definition.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "fa8e04e3c559399c",
+  "lastOpenFiles": [
+    "Maps/Repetition review.md",
+    "Maps/Calculus (map).md",
+    "Maps/Mathematics (map).md",
+    "Home.md",
+    "attachments/illustrations/binomial_geometric.png",
+    "Mathematics/Trigonometry/Compound angles.md",
+    "Mathematics/Trigonometry/Compound angle formulas.md",
+    "Mathematics/Trigonometry/Arc length in polar coordinates - parametric vs Cartesian.md",
+    "Mathematics/Reading maths books/How maths books are structured.md",
+    "Mathematics/Machine learning/Linear SVM derivation.md",
+    "Mathematics/Machine learning/Support vector machines - overview.md",
+    "Stork project/Theory/The raw signal - positions over time.md",
+    "Maps/Notes by level.md",
+    "Stork project/Theory/Theory 01 - Signals and variables.md",
+    "Stork project/White stork GPS project.md",
+    "Mathematics/Trigonometry/Arc length.md",
+    "Mathematics/Trigonometry/Arc length in trigonometry and polar coordinates.md",
+    "Mathematics/Trigonometry/Circumcircle rule.md",
+    "Mathematics/Trigonometry/Compound angles - proof for restricted angles.md",
+    "Mathematics/Trigonometry/Cosine rule.md",
+    "Mathematics/Trigonometry/General solutions of tan, sin and cos equations.md",
+    "Mathematics/Trigonometry/Cosine rule with vectors.md",
+    "Mathematics/Reading maths books/How to read maths books (example).md",
+    "Mathematics/Machine learning/RBF kernel.md",
+    "Mathematics/Machine learning/Kernel functions.md",
+    "Mathematics/Machine learning/Hyperplane equation w·x + b = 0.md",
+    "Mathematics/Image processing/Homomorphic filtering numerical example.md",
+    "attachments/illustrations/binary_search.png",
+    "attachments/illustrations/highpass_filters.png",
+    "attachments/illustrations/gram_schmidt.png",
+    "attachments/illustrations/ft_scaling.png",
+    "attachments/illustrations/euler_formula.png",
+    "attachments/illustrations/eigen_ellipse.png",
+    "attachments/illustrations/dijkstra.png",
+    "attachments/illustrations/dot_projection.png",
+    "attachments/illustrations/determinant_area.png",
+    "attachments/illustrations",
+    "Untitled.base"
+  ]
+}

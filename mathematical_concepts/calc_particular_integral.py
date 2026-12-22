@@ -42,7 +42,7 @@ Test by plugging x_c into full equation (take C1=1, C2=0 for example):
 
 x_c'' - 3 x_c' + 2 x_c = e^t - 3 e^t + 2 e^t = 0
 
-❌ Does NOT equal 5, so we need the particular integral.
+Does NOT equal 5, so we need the particular integral.
 
 ---
 
@@ -104,7 +104,8 @@ Hence, as t → ∞:
 
 x(t) → x_p = 2.5
 
-✅ The system eventually settles at the steady-state position determined by the constant force.
+The system eventually settles at the steady-state
+position determined by the constant force.
 
 ---
 

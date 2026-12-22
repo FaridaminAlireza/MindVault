@@ -2,8 +2,6 @@
 Integration vs Differentiation:
 Smoothing vs Sharpening (and Noise Amplification)
 
-============================================================
-
 Introduction
 ------------
 
@@ -21,7 +19,6 @@ are not.
 This document explores the intuition, mathematical reasoning, applications, and practical
 insights behind this idea.
 
-============================================================
 
 1. Intuition
 
@@ -44,7 +41,6 @@ Integration answers:
 Result:
     Integration smooths irregularities and reduces noise.
 
-============================================================
 
 2. Frequency Perspective (Key Insight)
 
@@ -72,7 +68,6 @@ Integration:
     Result:
         Signal becomes smoother.
 
-============================================================
 
 3. Signal Processing Interpretation
 
@@ -84,7 +79,6 @@ Integration acts like a LOW-PASS FILTER:
     - Keeps slow trends
     - Removes rapid fluctuations
 
-============================================================
 
 4. Concrete Examples
 
@@ -137,8 +131,6 @@ Integration:
     Acceleration → Velocity → Position
     Smooths measurement noise
 
-============================================================
-
 5. Numerical and Practical Insight
 
 Differentiation:
@@ -155,8 +147,6 @@ Example: PID Controller
     - D-term (derivative): fast but noisy
     - I-term (integral): smooth but slow
 
-============================================================
-
 6. Why Noise is Amplified
 
 Noise typically contains high-frequency components.
@@ -167,7 +157,6 @@ Differentiation:
 Integration:
     Divides by frequency → suppresses noise
 
-============================================================
 
 7. Trade-offs
 
@@ -179,7 +168,6 @@ Integration:
     + Smooths signal
     - Removes detail
 
-============================================================
 
 8. Deep Insight
 
@@ -190,7 +178,6 @@ This principle explains:
 - Why higher-order derivatives are unstable
 - Why filtering and regularization are necessary
 
-============================================================
 
 9. Mental Model
 
@@ -202,7 +189,6 @@ Integration = Blur Filter
     Removes imperfections
     Also removes detail
 
-============================================================
 
 10. Practical Takeaways
 
@@ -215,7 +201,4 @@ Integration = Blur Filter
 - In system design:
     Balance responsiveness (derivative) and stability (integral)
 
-============================================================
-
-End of Document
 """

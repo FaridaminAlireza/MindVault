@@ -1,0 +1,686 @@
+{
+"Programming/Probabilistic algorithms/Travelling salesman.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Array vs list.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/CSV reader.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Counter.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Deque.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Measure memory.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/N-dimensional arrays.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Queue.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Reverse dictionary.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Python snippets/Reverse words.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Swapping.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/List initialization.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Slicing.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Substring check.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Lambda.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Composition.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Functional programming.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/AST.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Greedy algorithms/Min coin change.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Mathematical algorithms/Primality test.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Recursion/Binary search.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Recursion/DFS (recursion).md": {
+"overview": true,
+"warn": false
+},
+"Programming/Recursion/Fibonacci.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Recursion/Flatten list.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Hash tables and prefix sums/2D prefix sum.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Hash tables and prefix sums/Counting with hash tables.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Hash tables and prefix sums/Find duplicates.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Hash tables and prefix sums/Optimizing repeated queries.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Hash tables and prefix sums/Range sum.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Backtracking/Flood fill.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Backtracking/Permutations (backtracking).md": {
+"overview": true,
+"warn": false
+},
+"Programming/Backtracking/Subsets (backtracking).md": {
+"overview": true,
+"warn": false
+},
+"Programming/Graph search and path finding/A-star search.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Graph search and path finding/Breadth-first search.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Graph search and path finding/Depth-first search.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Sorting/Bubble sort.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Sorting/Count sort.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Sorting/Insertion sort.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Sorting/Merge sort.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Linked lists/Floyd cycle detection.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Object-oriented Python/Abstract classes.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Object-oriented Python/Dunder method examples.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Object-oriented Python/Dunder methods.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Object-oriented Python/Inheritance.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Binary trees/Binary tree height.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Binary trees/Binary tree.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Linked lists/Linked list.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Bit operations/Binary sum.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Hash tables and prefix sums/Cumulative statistic.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Hash tables and prefix sums/Prefix sum.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Hash tables and prefix sums/Subarray with max sum.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Hash tables and prefix sums/Subarray with sum k.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Dynamic programming/Fast power.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Dynamic programming/Longest common substring.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Array and sequence problems/Median of sorted arrays.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Bit operations/Binary fraction.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Bit operations/Binary subtract.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Bit operations/Counting 1 bits.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Python snippets/Heapq module.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Greedy algorithms/Activity selection.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Greedy algorithms/Fractional knapsack.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Greedy algorithms/Greedy approach.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Array and sequence problems/Container with most water.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Array and sequence problems/Largest rectangle in histogram.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Array and sequence problems/Search rotated sorted array.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Array and sequence problems/Trapping rain water.md": {
+"overview": true,
+"warn": false
+},
+"Programming/CS notes/Complexity notations.md": {
+"overview": true,
+"warn": true
+},
+"Programming/CS notes/Network protocols.md": {
+"overview": true,
+"warn": false
+},
+"Programming/CS notes/Recurrence relations.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Dynamic programming/House robber.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Dynamic programming/Knapsack.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Dynamic programming/Max profit.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Dynamic programming/Tower of Hanoi.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Graph search and path finding/Minimum spanning tree.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Sorting/Index sort.md": {
+"overview": true,
+"warn": true
+},
+"Programming/Sorting/Sorting stability.md": {
+"overview": true,
+"warn": false
+},
+"Programming/Mathematical algorithms/Common series.md": {
+"overview": false,
+"warn": true
+},
+"Programming/Sorting/Heap sort.md": {
+"overview": false,
+"warn": true
+},
+"Programming/Sorting/Sorting comparability.md": {
+"overview": false,
+"warn": true
+},
+"Programming/Sorting/Radix sort.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Geometry processing/Curvature and arc-length parameterization.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Derivative, gradient and tangent slope.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Distance fields.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/First fundamental form, covariance and anisotropy.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Gradient in a triangle.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Gradient, tangent directions and the zero dot product.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Half-edge structure.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Marching cubes - method.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Marching cubes lookup table.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Mean value weights.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Plane formula.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Polygon mesh basic definitions.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Proof that x''(s) = \u03ba(s) n(s).md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Second fundamental form - concepts and proof.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/Spline curves.md": {
+"overview": true,
+"warn": true
+},
+"Mathematics/Geometry processing/Trilinear interpolation.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Geometry processing/B-splines.md": {
+"overview": true,
+"warn": true
+},
+"Mathematics/Geometry processing/Conformal maps and the gradient in a triangle.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/Determinant as product of pivots.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Linear algebra/SVD - explanation and examples.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Linear algebra/QR factorization.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Calculus/Hyperbolic substitution example.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Calculus/Differentiation at a cusp.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Calculus/Curvature of a curve - definition.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Calculus/Fixed-point iteration methods.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Calculus/Central finite difference.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Calculus/Finite-difference numerical differentiation.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Calculus/Taylor and Maclaurin series.md": {
+"overview": true,
+"warn": true
+},
+"Mathematics/Calculus/Slope fields.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Calculus/Second derivative test - Hessian determinant and eigenvalues.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Probability and statistics/Probability definitions.md": {
+"overview": true,
+"warn": true
+},
+"Mathematics/Probability and statistics/Correlation coefficient.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Trigonometry/Heron's formula.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Trigonometry/Multiple angle formulas.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Trigonometry/Inscribed angle theorems.md": {
+"overview": true,
+"warn": true
+},
+"Mathematics/Trigonometry/Compound angles - proof for restricted angles.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Algebra and combinatorics/Binomial theorem.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Algebra and combinatorics/Binomial and geometric distributions.md": {
+"overview": true,
+"warn": true
+},
+"Mathematics/Machine learning/Kernels as linear transformations.md": {
+"overview": true,
+"warn": true
+},
+"Mathematics/Machine learning/Kernels and quadratic forms.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Machine learning/Linear SVM derivation.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Reading maths books/How maths books are structured.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Reading maths books/How to read maths books (example).md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Image processing/Dynamic range compression.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Image processing/Convolution - geometric intuition.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Image processing/Laplacian in the frequency domain (continuous).md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Image processing/Correlation theorem.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Geometry processing/Barycentric linear interpolation on a triangle.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Geometry processing/Vertex clustering.md": {
+"overview": false,
+"warn": true
+},
+"Mathematics/Linear algebra/2D Fourier transform.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/Cholesky factorization - geometric interpretation.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/Determinant - geometric interpretation.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/Determinant and inverse.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/Determinant of a 2x2 matrix.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/Lagrange interpolation.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/Linear systems of equations.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/Mahalanobis distance in 2D with correlation.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/SPD matrices and vectors.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/Scaling transformation.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/Solving linear equations (code).md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/The zero vector.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/Trace of a matrix.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Linear algebra/What eigen-decomposition means.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Trigonometry/Arc length in polar coordinates - parametric vs Cartesian.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Trigonometry/Parametric vs Cartesian arc length.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Trigonometry/Arc length in trigonometry and polar coordinates.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Trigonometry/Polar coordinates numerical example.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Trigonometry/Rotation formula (code).md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/2D integral numerical example.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Curvature examples.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Famous inverse functions (code).md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/General integration rules and proofs.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Hessian as a quadratic form.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Integration by substitution (code).md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Lagrange interpolation (calculus notes).md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Law of natural growth.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Newton's method (code).md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Power identity (code).md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Surface area by integration.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Taylor expansion (code).md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Trapezoidal rule.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Calculus/Why we may introduce the path variable t.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Probability and statistics/Continuous random variables.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Probability and statistics/Exploratory data analysis.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Probability and statistics/Monte Carlo estimate of pi (code).md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Probability and statistics/Normal distribution (notebook).md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Probability and statistics/Variance, covariance and covariance functions.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Image processing/Fourier transform - rotation.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Image processing/Fourier transform - scaling.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Image processing/Fourier transform - symmetry.md": {
+"overview": true,
+"warn": false
+},
+"Mathematics/Image processing/Fourier transform - translation.md": {
+"overview": true,
+"warn": false
+}
+}

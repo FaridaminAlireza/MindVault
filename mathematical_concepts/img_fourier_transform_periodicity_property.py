@@ -189,5 +189,5 @@ mirror symmetry about the center point.
 
 Every bright point at one side of 
 the spectrum has a matching point 
-on the opposite side.
+on the opposite side.j
 """

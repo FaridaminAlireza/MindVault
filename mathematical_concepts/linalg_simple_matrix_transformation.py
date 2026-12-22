@@ -264,4 +264,5 @@ So:
 * stretching vectors is equivalent to shrinking axes
 * shrinking vectors is equivalent to stretching axes
 
+
 """

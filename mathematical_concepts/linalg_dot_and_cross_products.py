@@ -103,8 +103,8 @@ Define unit vectors i, j, k.
 The determinant form is:
 A × B =
 |   i     j     k  |
-| A_x   A_y   A_z |
-| B_x   B_y   B_z |
+| A_x   A_y   A_z  |
+| B_x   B_y   B_z  |
 
 Expanding this determinant gives:
 A × B = (A_yB_z - A_zB_y)i - (A_xB_z - A_zB_x)j + (A_xB_y - A_yB_x)k
