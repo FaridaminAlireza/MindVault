@@ -169,7 +169,7 @@ plugins:
       groupOptions:
         grow: true
   - source: "@quartz-community/backlinks"
-    enabled: true
+    enabled: false # backlinks section hidden
     layout:
       position: right
       priority: 50

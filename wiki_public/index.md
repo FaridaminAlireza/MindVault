@@ -1,7 +1,7 @@
 ---
-title: Notes on maths, signals and movement data
+title: Welcome to my MindVault
 ---
-# Notes on maths, signals and movement data
+# Welcome to my MindVault
 
 Personal study notes on calculus, linear algebra, probability, signal and image processing, geometry processing and algorithms, linked to the theory behind a white stork GPS project. See [[About]]. Use the graph view to see how the notes connect.
 
