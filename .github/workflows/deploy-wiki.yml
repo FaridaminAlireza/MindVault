@@ -1,0 +1,44 @@
+# Builds the Quartz website from wiki_public/ and publishes it to GitHub Pages
+# at https://faridaminalireza.github.io/MindVault/ on every push to main.
+# Only wiki_public/ is published; the rest of the vault is not part of the site.
+# Config: quartz.config.yaml, plugins pinned in quartz.lock.json,
+# extra CSS in quartz/styles/custom.scss (all at the repository root).
+name: Deploy wiki to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # also allows a manual run from the Actions tab
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # full history, for page created/modified dates
+      - uses: quartz-community/action@v1
+        with:
+          directory: wiki_public
+          # the Quartz commit the site was previewed with locally (v5.5.0);
+          # change to "latest" to follow new releases
+          quartz-version: 4f2e2224
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

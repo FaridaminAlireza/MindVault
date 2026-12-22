@@ -1,0 +1,19 @@
+@use "./variables.scss" as *;
+
+// put your custom CSS here!
+
+// Code-block line numbers: the default gutter is 1rem wide, so numbers of
+// two or more digits wrapped onto two lines ("1" above "0" for line 10), and
+// long code lines that wrap started under the number. Give the number a fixed
+// 3-character gutter and indent wrapped lines past it.
+pre > code > [data-line] {
+  padding-left: calc(4ch + 0.25rem) !important;
+  text-indent: -4ch;
+
+  &::before {
+    width: 3ch !important;
+    margin-right: 1ch !important;
+    text-indent: 0;
+    white-space: nowrap;
+  }
+}
