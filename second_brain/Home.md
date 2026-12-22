@@ -21,7 +21,11 @@ I use this Wiki to look up concepts which I studied before and want to review to
 
 ## Projects
 
+- [[Projects/index|All projects]]
 - [[White stork GPS project]]
+- [[Projects/CSVQuery|CSVQuery]]
+- [[Projects/ImageColorMorph|ImageColorMorph]]
+- [[Projects/SocialWordBook|SocialWordBook]]
 
 ## Reading
 
