@@ -9,6 +9,9 @@ Index: [[Programming/Sorting/index|Sorting]]
 > [!abstract] ⁂
 > **Insertion sort** builds a sorted prefix one element at a time: take the next element and shift the larger sorted elements one place right until its correct position appears, like sorting playing cards in your hand. Worst case $O(n^2)$, but only $O(n)$ when the list is already almost sorted. It is stable, sorts in place, and is often used for small arrays inside faster algorithms. Compare [[Bubble sort]] and [[Selection sort]].
 
+![[insertion_sort_steps.png|460]]
+*Figure: Insertion sort on [5, 2, 4, 6, 1, 3]: the sorted prefix (green) grows by one element per step; the new element (pink) is placed by shifting larger sorted elements one place right.*
+
 ## Code
 
 ```python

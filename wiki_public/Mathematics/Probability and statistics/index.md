@@ -6,8 +6,9 @@ type: index
 
 Up: [[Mathematics/index|Mathematics]] · [[index|Home]]
 
-14 topics.
+16 topics.
 
+- [[Binomial and geometric distributions]]
 - [[Continuous random variables]]
 - [[Correlation]]
     - [[Correlation#Variance, covariance and covariance functions|Variance, covariance and covariance functions]]
@@ -21,6 +22,14 @@ Up: [[Mathematics/index|Mathematics]] · [[index|Home]]
     - [[Gaussian integral#Dummy variables in the Gaussian integral|Dummy variables in the Gaussian integral]]
 - [[Histogram moments, uniformity and entropy]]
 - [[Law of large numbers]]
+- [[Mahalanobis distance]]
+    - [[Mahalanobis distance#Mahalanobis distance - introduction and properties|Mahalanobis distance - introduction and properties]]
+    - [[Mahalanobis distance#The expression (x−y)ᵀ Σ⁻¹ (x−y)|The expression (x−y)ᵀ Σ⁻¹ (x−y)]]
+    - [[Mahalanobis distance#SPD matrices and vectors|SPD matrices and vectors]]
+    - [[Mahalanobis distance#Symmetric matrices acting on vectors|Symmetric matrices acting on vectors]]
+    - [[Mahalanobis distance#What eigen-decomposition means|What eigen-decomposition means]]
+    - [[Mahalanobis distance#Inverse covariance and its eigenvectors|Inverse covariance and its eigenvectors]]
+    - [[Mahalanobis distance#Mahalanobis distance in 2D with correlation|Mahalanobis distance in 2D with correlation]]
 - [[Monte Carlo estimate of pi (code)]]
 - [[Normal distribution]]
 - [[Normal distribution (notebook)]]

@@ -6,12 +6,11 @@ type: index
 
 Up: [[Programming/index|Programming]] · [[Home]]
 
-7 topics.
+6 topics.
 
-- [[Fast power]]
 - [[House robber]]
 - [[Knapsack]]
 - [[Longest common substring]]
 - [[Max profit]]
 - [[Min coin change (dynamic programming)]]
-- [[Tower of Hanoi]]
+- [[Top-down vs bottom-up]]

@@ -9,6 +9,9 @@ Index: [[Applied mathematics/Image processing/index|Image processing]]
 > [!warning] ⁂ !
 > The log examples use $\log_{10}$ of $r$ ($\log 1 = 0$, $\log 10 = 1$, …) while the stated transform is $c\log(1+r)$, and the "after logarithm 2.3 / 4.6 / 6.9" example uses the natural log $\ln$. The bases are mixed.
 
+![[log_transform.png|440]]
+*Figure: Log transform for dynamic range compression on 8-bit values, with c = 255/ln 256 ≈ 46.0 so that 255 maps to 255: dark values are stretched (10 → 110) and bright values squeezed together (100 → 212).*
+
 ## Key idea
 
 ### Introduction

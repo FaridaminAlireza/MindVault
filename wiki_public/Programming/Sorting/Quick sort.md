@@ -8,6 +8,9 @@ Index: [[Programming/Sorting/index|Sorting]]
 
 **Quick Sort** is a divide-and-conquer, comparison-based sorting algorithm.
 
+![[quick_sort_partition.png|500]]
+*Figure: One quick-sort partition (Lomuto scheme) of [7, 2, 1, 8, 6, 3, 5, 4] with pivot 4: smaller-or-equal values end up on the left (blue), larger on the right (pink), and the pivot lands at index 3, its final position. Each side is then sorted recursively.*
+
 ## Key idea
 
 ### How it works

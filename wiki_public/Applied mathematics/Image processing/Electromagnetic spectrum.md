@@ -8,6 +8,9 @@ Index: [[Applied mathematics/Image processing/index|Image processing]]
 
 *Electromagnetic Waves: Frequency Ranges, Applications, and Interesting Facts*
 
+![[em_spectrum.png|660]]
+*Figure: The electromagnetic spectrum on a log wavelength scale, from gamma rays to radio waves (band edges are approximate; sources draw them slightly differently). All bands travel at c = 3 × 10⁸ m/s, so frequency f = c/λ rises as wavelength falls; visible light is the narrow 380–750 nm band.*
+
 ## Key idea
 
 ### Introduction

@@ -8,6 +8,9 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
 *Principal curvatures, principal directions, umbilic points, locally spherical surfaces, and Euler's theorem*
 
+![[principal_curvatures.png|480]]
+*Figure: Principal curvatures of the saddle z = (x² − y²)/2 at the origin: normal sections in the x direction curve up with κ₁ = +1 and in the y direction curve down with κ₂ = −1. They are the largest and smallest normal curvatures, the principal directions are perpendicular, and the Gaussian curvature κ₁κ₂ = −1 is negative.*
+
 ## Key idea
 
 ### 1. Principal curvatures

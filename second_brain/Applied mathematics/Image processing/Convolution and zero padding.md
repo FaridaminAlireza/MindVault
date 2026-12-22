@@ -8,6 +8,9 @@ Index: [[Applied mathematics/Image processing/index|Image processing]]
 
 *DFT convolution: periodicity, wrap-around, and zero padding*
 
+![[circular_convolution.png|680]]
+*Figure: Convolving f = (1, 2, 3, 2, 1) with h = (1, 1, 1). Multiplying DFTs of length N = 5 gives circular convolution: the last two values of the linear result (3 and 1) wrap around and add onto the first two, giving 4 and 4 instead of 1 and 3. Zero-padding both to P = 5 + 3 − 1 = 7 makes the DFT result equal the linear convolution.*
+
 ## Key idea
 
 ### 1. The main idea

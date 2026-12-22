@@ -6,6 +6,9 @@ subject: Geometry processing
 
 Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
+![[halfedge.png|500]]
+*Figure: Half-edge data structure: the edge v0–v1 is split into two directed half-edges, h (inside the upper face) and its twin (inside the lower face). Each half-edge stores its origin vertex, its twin, the next half-edge around its face and that face, so walking around a face or a vertex takes constant time per step.*
+
 ## Key idea
 
 ### Half-edge data structure - concept

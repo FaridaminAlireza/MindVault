@@ -6,6 +6,9 @@ subject: Linear algebra
 
 Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
+![[span_plane.png|460]]
+*Figure: Span and rank: v₁ and v₂ are independent and span a plane in ℝ³; v₃ = v₁ + v₂ lies in that plane, so the three vectors are dependent and the matrix [v₁ v₂ v₃] has rank 2.*
+
 ## Key idea
 
 ### Span, rank and linear independence

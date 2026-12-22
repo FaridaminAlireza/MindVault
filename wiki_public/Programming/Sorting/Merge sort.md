@@ -12,6 +12,9 @@ Index: [[Programming/Sorting/index|Sorting]]
 > [!warning] ⁂ !
 > In `merge`, the test `left[i] < right[j]` takes the element from the **right** half when two values are equal, so equal elements can change order and this version is **not stable**. [[Sorting stability]] lists merge sort as stable; that needs `left[i] <= right[j]`.
 
+![[merge_sort_tree.png|620]]
+*Figure: Merge sort on [38, 27, 43, 3, 9, 82, 10]: the list is split in halves down to single elements (blue), then neighbouring sorted runs are merged back up (green). There are about log₂ n levels and each level does O(n) work, so the total is O(n log n).*
+
 ## Code
 
 ```python

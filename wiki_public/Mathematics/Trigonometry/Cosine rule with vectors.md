@@ -6,6 +6,9 @@ subject: Trigonometry
 
 Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
+![[cosine_rule_vectors.png|440]]
+*Figure: Cosine rule with vectors: the third side is C = A − B, and expanding |C|² = (A − B)·(A − B) = |A|² + |B|² − 2A·B, with A·B = |A||B| cos θ, gives c² = a² + b² − 2ab cos θ (here 5.96 on both sides).*
+
 ## Key idea
 
 From the Law of Cosines, in any triangle with sides of lengths $a$, $b$, and $c$, and with angle $\theta$ between sides $a$ and $b$, the relationship is:

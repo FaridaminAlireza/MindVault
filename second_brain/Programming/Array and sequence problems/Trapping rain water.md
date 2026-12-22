@@ -9,6 +9,9 @@ Index: [[Programming/Array and sequence problems/index|Array and sequence proble
 > [!abstract] ⁂
 > The water above bar $i$ is limited by the **lower of the tallest bars to its left and right**, minus its own height. Precomputing left and right maxima gives an $O(n)$ solution with $O(n)$ memory; a two-pointer version needs only $O(1)$ memory. Related: [[Container with most water]].
 
+![[trapping_rain_water.png|560]]
+*Figure: Trapping rain water for height = [0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1]: above each bar the water level is min(tallest bar to the left, tallest to the right), and the water is that level minus the bar's height. The numbers give the water per column, 6 units in all.*
+
 ## Key idea
 
 ### Problem

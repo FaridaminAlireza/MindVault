@@ -9,6 +9,9 @@ Index: [[Programming/Greedy algorithms/index|Greedy algorithms]]
 > [!abstract] ⁂
 > A classic problem where a [[Greedy approach|greedy]] choice is provably optimal: always pick the activity that **finishes earliest**, because it leaves the most time for the rest. Sorting dominates the cost: $O(n \log n)$.
 
+![[activity_selection.png|580]]
+*Figure: Activity selection on 11 activities sorted by finish time: the greedy rule keeps the next activity that starts after the last kept one finishes. It keeps 4 activities ([1, 4), [5, 7), [8, 11), [12, 16)), which is optimal.*
+
 ## Key idea
 
 ### Problem

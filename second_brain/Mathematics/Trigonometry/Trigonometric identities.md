@@ -6,6 +6,9 @@ subject: Trigonometry
 
 Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
+![[unit_circle_identity.png|380]]
+*Figure: The basic identity sin²θ + cos²θ = 1 is Pythagoras' theorem in the right triangle under the point (cos θ, sin θ) on the unit circle. Dividing by cos²θ or sin²θ gives 1 + tan²θ = sec²θ and 1 + cot²θ = csc²θ.*
+
 ## Key idea
 
 ### What is an Identity in Trigonometry?

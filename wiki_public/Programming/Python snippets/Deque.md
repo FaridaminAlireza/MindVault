@@ -11,6 +11,9 @@ Index: [[Programming/Python snippets/index|Python snippets]]
 >
 > Use a deque for queues (breadth-first search, see [[Breadth-first search]]), stacks and sliding windows. For passing items between threads, use [[Queue|`queue.Queue`]] instead.
 
+![[deque_vs_list.png|540]]
+*Figure: A deque (double-ended queue) adds and removes at both ends in O(1). A Python list is O(1) only at the right end: list.insert(0, x) or list.pop(0) has to move every other element, O(n), which is why queues use collections.deque.*
+
 ## Code
 
 ```python

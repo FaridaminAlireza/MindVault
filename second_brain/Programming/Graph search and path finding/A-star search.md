@@ -13,6 +13,9 @@ Index: [[Programming/Graph search and path finding/index|Graph search and path f
 >
 > where $g(n)$ is the known cost from the start and $h(n)$ is a **heuristic** estimate of the remaining cost to the goal (for grids, often the straight-line or Manhattan distance). If $h$ never overestimates the true cost (an *admissible* heuristic), A\* returns an optimal path, and usually explores far fewer nodes than Dijkstra. With $h = 0$ it is exactly Dijkstra.
 
+![[astar_vs_dijkstra.png|680]]
+*Figure: Shortest path on a grid with walls (dark), start green and goal orange. Both find a path of length 26, but Dijkstra expands 253 cells (light blue) in every direction, while A* with the Manhattan-distance heuristic expands only 171, because f = g + h steers it towards the goal.*
+
 ## Code
 
 ```python

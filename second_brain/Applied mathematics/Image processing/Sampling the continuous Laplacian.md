@@ -8,6 +8,9 @@ Index: [[Applied mathematics/Image processing/index|Image processing]]
 
 *Using the continuous Laplacian model with a sampled image*
 
+![[laplacian_stencil.png|560]]
+*Figure: Sampling the continuous Laplacian ∂²f/∂x² + ∂²f/∂y² on a pixel grid with spacing 1: each second derivative becomes f(x+1) − 2f(x) + f(x−1), giving the 4-neighbour kernel (left). Adding the diagonal neighbours gives the 8-neighbour version (right). Both kernels sum to zero, so flat regions give 0.*
+
 ## Key idea
 
 ### Introduction

@@ -6,6 +6,9 @@ subject: Probability and statistics
 
 Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
+![[histogram_moments.png|680]]
+*Figure: Normalised gray-level histograms of three synthetic images with their mean, standard deviation and entropy: dark, low contrast: mean 60, σ 12, 5.63 bits; high contrast: mean 119, σ 82, 7.14 bits; near uniform: mean 127, σ 74, 8.00 bits. The flattest histogram has the highest entropy (at most 8 bits for 256 levels).*
+
 ## Key idea
 
 ### Introduction

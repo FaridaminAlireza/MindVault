@@ -15,6 +15,9 @@ Union-Find is a data structure that keeps track of a collection of disjoint (non
 1. Find which set an element belongs to
 2. Union two sets
 
+![[union_find.png|620]]
+*Figure: Union-find keeps each set as a tree of parent pointers; find(x) follows pointers to the root, and union links one root under the other. With union by rank and path compression, both operations take nearly constant amortised time.*
+
 ## Key idea
 
 ### Why it is fast

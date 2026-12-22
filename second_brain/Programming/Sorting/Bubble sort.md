@@ -11,6 +11,9 @@ Index: [[Programming/Sorting/index|Sorting]]
 >
 > It is mainly a teaching example. Adding a flag that stops when a pass makes no swaps gives the $O(n)$ best case on already-sorted input. Compare [[Insertion sort]] and [[Selection sort]]; see [[Sorting stability]] and [[Sorting comparability]].
 
+![[bubble_sort_passes.png|460]]
+*Figure: Bubble sort on [5, 1, 4, 2, 8, 3]: each pass swaps neighbours that are out of order, so the largest unsorted value moves to the end (green = final positions). After n − 1 passes the list is sorted; n(n − 1)/2 comparisons in all.*
+
 ## Code
 
 ```python

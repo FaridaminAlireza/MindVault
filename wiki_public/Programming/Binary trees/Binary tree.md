@@ -11,6 +11,9 @@ Index: [[Programming/Binary trees/index|Binary trees]]
 
 > In a tree, the number of edges is $E = V - 1$ (since trees are acyclic and connected).
 
+![[binary_tree.png|540]]
+*Figure: A binary tree (here also a binary search tree: smaller keys go left). Its height is the number of edges on the longest root-to-leaf path, 3 here (red path 8 → 3 → 6 → 4); recursively height(node) = 1 + max(height(left), height(right)), with an empty tree at −1.*
+
 ## Code
 
 ```python

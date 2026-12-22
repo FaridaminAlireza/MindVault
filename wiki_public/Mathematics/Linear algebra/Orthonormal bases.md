@@ -12,6 +12,9 @@ Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 ---
 
+![[gram_schmidt.png|560]]
+*Figure: One Gram–Schmidt step: remove from v₂ its projection onto u₁; what remains, u₂, is orthogonal to u₁ (normalise both to get an orthonormal basis).*
+
 ## Key idea
 
 ### 2) Orthonormalize the basis (Gram–Schmidt)

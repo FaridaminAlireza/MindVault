@@ -9,6 +9,9 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
 *Tutte's theorem and mean value weights*
 
+![[tutte_embedding.png|640]]
+*Figure: Tutte's embedding on a small triangulated disc: the boundary vertices (red) are pinned to a convex polygon, and every interior vertex (blue) is moved to the average of its neighbours, a linear system. Tutte's theorem guarantees the result has no flipped or overlapping triangles; mean value weights replace the plain average for better shapes.*
+
 ## 1. The problem: flattening a 3D mesh
 
 A 3D surface mesh is made of vertices, edges, and triangles. A parameterization assigns each 3D vertex a 2D position $(u, v)$.

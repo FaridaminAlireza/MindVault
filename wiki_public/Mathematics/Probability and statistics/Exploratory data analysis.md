@@ -9,6 +9,9 @@ Index: [[Mathematics/Probability and statistics/index|Probability and statistics
 > [!abstract] ⁂
 > Tools for looking at data before modelling it: **kernel density estimates** (a smooth histogram made by placing a small bump at every data point), empirical **quantiles**, and related summaries. Related: [[Histogram moments, uniformity and entropy]], [[Kernel functions]].
 
+![[kde_bumps.png|540]]
+*Figure: Kernel density estimate of 12 data points: a Gaussian bump of width h = 0.45 sits on each point (grey), each with area 1/n, and their sum (blue) is a smooth density. A larger h smooths more; a smaller h follows individual points.*
+
 ## Key idea
 
 ### Kernel Density Estimates

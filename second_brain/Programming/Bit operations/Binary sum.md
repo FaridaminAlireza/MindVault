@@ -9,6 +9,9 @@ Index: [[Programming/Bit operations/index|Bit operations]]
 > [!abstract] ⁂
 > The idea: adding two binary numbers bit by bit, the **sum bit** is `a XOR b XOR carry` and the **carry** is set when at least two of the three bits are 1. The code walks through the bits one position at a time. A shorter classic loop does all positions at once: `while b: a, b = a ^ b, (a & b) << 1` — XOR adds without carrying, AND-then-shift computes the carries, and the loop repeats until no carry is left (for non-negative integers; negative numbers need a fixed bit width, see [[Binary subtract]]).
 
+![[binary_addition.png|420]]
+*Figure: Binary addition of 1011 (11) and 0110 (6), column by column from the right: the sum bit is a XOR b XOR carry and a carry goes left whenever at least two of the three bits are 1. The result is 10001 (17).*
+
 ## Key idea
 
 ### Problem

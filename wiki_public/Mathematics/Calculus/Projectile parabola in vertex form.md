@@ -14,6 +14,9 @@ $$y = a(x - h)^2 + k,$$
 
 where $(h,k)$ is the vertex (turning point) of the parabola. It is used to instantly identify the maximum or minimum point of a graph and to easily graph functions through transformations, where $h$ is the horizontal shift and $k$ is the vertical shift.
 
+![[projectile.png|560]]
+*Figure: Projectile launched with horizontal speed u = 8 m/s and vertical speed v = 10 m/s (g = 9.81 m/s²). In vertex form z = k − (g/2u²)(x − h)², the top of the path is (h, k) = (uv/g, v²/2g) = (8.15 m, 5.10 m).*
+
 ## Key idea
 
 ### Vertex Explanation

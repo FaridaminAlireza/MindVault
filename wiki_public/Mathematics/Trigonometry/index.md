@@ -6,11 +6,12 @@ type: index
 
 Up: [[Mathematics/index|Mathematics]] · [[index|Home]]
 
-17 topics.
+16 topics.
 
 - [[Arc length]]
     - [[Arc length#Arc length in trigonometry and polar coordinates|Arc length in trigonometry and polar coordinates]]
     - [[Arc length#Parametric vs Cartesian arc length|Parametric vs Cartesian arc length]]
+- [[Circle terms]]
 - [[Circumcircle rule]]
 - [[Compound angles]]
     - [[Compound angles#Compound angle formulas|Compound angle formulas]]
@@ -24,7 +25,6 @@ Up: [[Mathematics/index|Mathematics]] · [[index|Home]]
 - [[Heron's formula]]
 - [[Incircle rule]]
 - [[Inscribed angle theorems]]
-- [[Jacobian of polar coordinates]]
 - [[Polar coordinates]]
     - [[Polar coordinates#Polar coordinates - introduction|Polar coordinates - introduction]]
     - [[Polar coordinates#Arc length in polar coordinates - parametric vs Cartesian|Arc length in polar coordinates - parametric vs Cartesian]]

@@ -9,6 +9,9 @@ Index: [[Programming/Dynamic programming/index|Dynamic programming]]
 > [!abstract] ⁂
 > The 0/1 knapsack is the classic 2D dynamic-programming problem: $dp[i][w]$ is the best value using the first $i$ items with capacity $w$, and each item is either skipped or taken: $dp[i][w] = \max(dp[i-1][w],\; dp[i-1][w - w_i] + v_i)$. Time $O(nW)$. Greedy does not work here — compare [[Fractional knapsack]], where items can be split.
 
+![[knapsack_table.png|560]]
+*Figure: 0/1 knapsack DP table for weights [1, 3, 4, 5], values [1, 4, 5, 7] and capacity 7: cell [i][w] is the best value using the first i items within capacity w, either skipping item i or taking it, max(dp[i−1][w], dp[i−1][w − wᵢ] + vᵢ). The answer is 9 (items of weight 3 and 4).*
+
 ## Key idea
 
 ### Problem (0/1 knapsack)

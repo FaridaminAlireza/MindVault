@@ -6,9 +6,8 @@ type: index
 
 Up: [[Mathematics/index|Mathematics]] · [[Home]]
 
-30 topics.
+27 topics.
 
-- [[2D Fourier transform]]
 - [[Algebraic properties of matrix operations]]
 - [[Change of basis]]
 - [[Cholesky factorization]]
@@ -30,7 +29,6 @@ Up: [[Mathematics/index|Mathematics]] · [[Home]]
 - [[Hyperplanes]]
     - [[Hyperplanes#Hyperplanes and the dot product|Hyperplanes and the dot product]]
     - [[Hyperplanes#Distance from a point to a hyperplane|Distance from a point to a hyperplane]]
-- [[Lagrange interpolation]]
 - [[Linear systems of equations]]
 - [[Linear transformations - scaling and rotation]]
     - [[Linear transformations - scaling and rotation#Scaling transformation|Scaling transformation]]
@@ -38,14 +36,6 @@ Up: [[Mathematics/index|Mathematics]] · [[Home]]
     - [[Linear transformations - scaling and rotation#Rodrigues' rotation formula|Rodrigues' rotation formula]]
 - [[LU decomposition]]
 - [[LU decomposition intuition]]
-- [[Mahalanobis distance]]
-    - [[Mahalanobis distance#Mahalanobis distance - introduction and properties|Mahalanobis distance - introduction and properties]]
-    - [[Mahalanobis distance#The expression (x−y)ᵀ Σ⁻¹ (x−y)|The expression (x−y)ᵀ Σ⁻¹ (x−y)]]
-    - [[Mahalanobis distance#SPD matrices and vectors|SPD matrices and vectors]]
-    - [[Mahalanobis distance#Symmetric matrices acting on vectors|Symmetric matrices acting on vectors]]
-    - [[Mahalanobis distance#What eigen-decomposition means|What eigen-decomposition means]]
-    - [[Mahalanobis distance#Inverse covariance and its eigenvectors|Inverse covariance and its eigenvectors]]
-    - [[Mahalanobis distance#Mahalanobis distance in 2D with correlation|Mahalanobis distance in 2D with correlation]]
 - [[Matrices as transformations]]
     - [[Matrices as transformations#Matrix transformations - basics|Matrix transformations - basics]]
     - [[Matrices as transformations#Square matrices as transformations|Square matrices as transformations]]

@@ -11,6 +11,9 @@ Index: [[Programming/Recursion/index|Recursion]]
 >
 > The code then shows the standard fixes: caching with `@lru_cache` or a `memo` dictionary (top-down) and an iterative loop (bottom-up), both $O(n)$. This is the classic first example of [[Top-down vs bottom-up|dynamic programming]].
 
+![[fibonacci_tree.png|680]]
+*Figure: Call tree of plain recursive fib(5): 15 calls, with the same subproblems repeated (F2 appears 3 times, red). The number of calls grows like φⁿ; caching each result (top-down) or filling a table (bottom-up) makes it O(n).*
+
 ## Code
 
 ```python

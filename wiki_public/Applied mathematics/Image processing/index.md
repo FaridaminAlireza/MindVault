@@ -6,8 +6,9 @@ type: index
 
 Up: [[Applied mathematics/index|Applied mathematics]] · [[index|Home]]
 
-23 topics.
+24 topics.
 
+- [[2D Fourier transform]]
 - [[Butterworth filter ringing]]
 - [[Convolution - geometric intuition]]
 - [[Convolution and zero padding]]

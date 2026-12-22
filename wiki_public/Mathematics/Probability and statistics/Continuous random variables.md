@@ -9,6 +9,9 @@ Index: [[Mathematics/Probability and statistics/index|Probability and statistics
 > [!abstract] ⁂
 > A **continuous** random variable takes values in an interval, so any single value has probability 0; probabilities come from areas under a **density** $f(x)$: $P(a \le X \le b) = \int_a^b f(x)\,dx$. The note defines the distribution function $F(x) = P(X \le x)$ and the uniform distribution. Related: [[Normal distribution]], [[Probability definitions]].
 
+![[pdf_area.png|540]]
+*Figure: A continuous random variable gives probabilities as areas under its density: for the standard normal, P(-0.5 ≤ X ≤ 1.2) = 0.576. The area over a single point is 0.*
+
 ## Key idea
 
 ### Continuous random variables

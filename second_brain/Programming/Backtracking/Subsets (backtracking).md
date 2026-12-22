@@ -9,6 +9,9 @@ Index: [[Programming/Backtracking/index|Backtracking]]
 > [!abstract] ⁂
 > The **subsets** (power set) of a set with $n$ elements number $2^n$, because each element is either included or excluded. The backtracking code makes exactly that two-way choice for each element in turn, and records the current `path` when it has decided for all elements. Copying each subset costs up to $O(n)$, so the total is $O(n \cdot 2^n)$. Related: [[Permutations (backtracking)]].
 
+![[subsets_tree.png|640]]
+*Figure: Backtracking tree for the subsets of {1, 2, 3}: at depth k the code decides whether to include element k, so there are 2³ = 8 leaves, one per subset.*
+
 ## Code
 
 ```python

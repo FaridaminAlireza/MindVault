@@ -8,6 +8,9 @@ Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 *Ellipses and ellipsoids — definitions, formulas, and proofs*
 
+![[ellipse_geometry.png|520]]
+*Figure: Ellipse x²/a² + y²/b² = 1 with a = 3, b = 2: the foci sit at ±c with c² = a² − b² (c = 2.24), and every point P satisfies PF₁ + PF₂ = 2a. An ellipsoid adds a third semi-axis c along z.*
+
 ## Key idea
 
 ### 1. What is an ellipsoid?

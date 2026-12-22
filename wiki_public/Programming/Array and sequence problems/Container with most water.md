@@ -12,6 +12,9 @@ Index: [[Programming/Array and sequence problems/index|Array and sequence proble
 > [!warning] ⁂ !
 > Step 4 says "Repeat until left < right"; it should be "repeat **while** left < right" (stop when the pointers meet). The two-pointer version runs in $O(n)$ time and $O(1)$ space.
 
+![[container_water.png|540]]
+*Figure: Container with most water for height = [1, 8, 6, 2, 5, 4, 8, 3, 7]: the best pair is index 1 and 8, holding min(8, 7) × 7 = 49. The two-pointer scan starts at the ends and always moves the shorter line inwards.*
+
 ## Key idea
 
 ### Problem

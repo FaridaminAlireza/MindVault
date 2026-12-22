@@ -15,6 +15,9 @@ Index: [[Programming/Sorting/index|Sorting]]
 
 **Heap type:** Usually a max-heap for ascending order.
 
+![[heap_array.png|540]]
+*Figure: A max-heap stored in an array: the node at index i has children at 2i + 1 and 2i + 2, so no pointers are needed. Heap sort swaps the root (the maximum) with the last element, shrinks the heap by one and sifts the new root down, repeating n − 1 times: O(n log n), in place.*
+
 ## Key idea
 
 ### Steps

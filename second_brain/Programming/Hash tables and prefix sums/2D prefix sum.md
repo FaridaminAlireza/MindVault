@@ -20,6 +20,9 @@ Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix su
 > [!warning] ⁂ !
 > The first (sparse dictionary) example only computes prefix values at the non-zero cells. A prefix sum needs a value at **every** cell, so lookups such as `prefix2D[(i-1, j)]` for cells between the stored ones return 0 and give wrong totals. Also, `recct_sum` indexes `prefix2D[x2][y2]` like a list of lists, which does not work with the `(i, j)`-keyed dictionary built above it. The pixel (integral image) example later in the code is the reliable version.
 
+![[prefix_sum_2d.png|440]]
+*Figure: Rectangle query with a 2D prefix sum: take the big rectangle from the origin to the query's far corner (blue outline), subtract the strip to the left and the strip below (red), and add back their overlap at the origin corner, which was subtracted twice. Four lookups, O(1) per query.*
+
 ## Code
 
 ```python

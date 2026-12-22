@@ -8,6 +8,9 @@ Index: [[Programming/Sorting/index|Sorting]]
 
 **Selection sort** is a simple comparison-based sorting algorithm. It works by repeatedly selecting the smallest (or largest, depending on the order you want) element from the unsorted portion of the list and moving it to its correct position in the sorted portion.
 
+![[selection_sort_steps.png|440]]
+*Figure: Selection sort on [64, 25, 12, 22, 11]: each step finds the minimum of the unsorted part and swaps it to the front of that part (pink); green cells are final. Always n(n − 1)/2 comparisons, at most n − 1 swaps.*
+
 ## Key idea
 
 ### Step-by-step explanation

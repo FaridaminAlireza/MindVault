@@ -6,6 +6,9 @@ subject: Machine learning
 
 Index: [[Applied mathematics/Machine learning/index|Machine learning]]
 
+![[svm_margin.png|480]]
+*Figure: Hard-margin SVM on two separable classes (50 points): the solid line is the separating hyperplane w·x + b = 0 and the dashed lines are w·x + b = ±1. Only the 2 circled support vectors touch the margin; the margin width is 2/‖w‖ = 1.63.*
+
 ## Key idea
 
 ### Support vector machines - overview

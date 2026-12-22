@@ -12,6 +12,9 @@ Index: [[Programming/CS notes/index|CS notes]]
 > [!warning] ⁂ !
 > "Total work per level is always $n^d$" holds only when $a = b^d$, as in merge sort ($a = b = 2$, $d = 1$). In general level $j$ costs $a^j (n/b^j)^d$: for Strassen ($a = 7$, $b = 2$, $d = 2$) the work grows by a factor $7/4$ per level, which is why its total is $\Theta(n^{\log_2 7})$, not $\Theta(n^2 \log n)$.
 
+![[recurrence_tree.png|600]]
+*Figure: Recursion tree for T(n) = 2T(n/2) + n (merge sort): level d has 2ᵈ subproblems of size n/2ᵈ, so every level costs n in total, and there are log₂ n levels. Summing gives T(n) = Θ(n log n).*
+
 ## Key idea
 
 ### Divide-and-conquer recurrence

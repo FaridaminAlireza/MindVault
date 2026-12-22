@@ -17,6 +17,9 @@ Index: [[Mathematics/Calculus/index|Calculus]]
 
 *The exponential function and the number e.*
 
+![[number_e.png|540]]
+*Figure: Two definitions of e: the exponential series reaches e = 2.71828 to five decimals after 9 terms, while (1 + 1/n)ⁿ creeps up slowly (n = 20 gives 2.6533). Both converge to the same number.*
+
 ## Key idea
 
 ### 1. Power series definition of exp(x)

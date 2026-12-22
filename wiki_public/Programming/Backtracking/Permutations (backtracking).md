@@ -9,6 +9,9 @@ Index: [[Programming/Backtracking/index|Backtracking]]
 > [!abstract] ⁂
 > A **permutation** is an ordering of all elements; $n$ distinct elements have $n!$ permutations (3 → 6). **Backtracking** builds them one position at a time: pick an element for the next position, recurse on the remaining elements, then undo the choice and try the next one. The tree of choices has $n!$ leaves, so generating all permutations costs at least $O(n \cdot n!)$. The code also counts the recursive calls in `counter`. Related: [[Subsets (backtracking)]].
 
+![[permutations_tree.png|640]]
+*Figure: Backtracking tree for the permutations of [1, 2, 3]: the first position has 3 choices, the second 2, the last 1, so there are 3! = 6 leaves. After each recursive call the choice is undone so the next branch can use that element.*
+
 ## Code
 
 ```python

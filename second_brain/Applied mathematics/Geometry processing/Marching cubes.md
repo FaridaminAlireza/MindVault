@@ -6,6 +6,9 @@ subject: Geometry processing
 
 Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
+![[marching_squares.png|680]]
+*Figure: Marching squares, the 2D version of marching cubes, on f(x, y) = x² + y² − 0.55: the signs of f at the corners of each cell pick one of 16 cases, and linear interpolation along the crossed edges places the line pieces. Marching cubes does the same with the 8 corners of a cube (256 cases) and outputs triangles.*
+
 ## Key idea
 
 ### Marching cubes - method

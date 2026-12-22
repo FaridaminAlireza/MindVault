@@ -59,7 +59,7 @@ EXCLUDE = {
     "Mathematics/Trigonometry/Rotation formula (code).md",
     "Applied mathematics/Geometry processing/Plane formula.md",
 }
-EXCLUDE_DIRS = {"Templates"}  # top-level folders; hidden folders (.obsidian) are always skipped
+EXCLUDE_DIRS = {"Templates", "To do"}  # top-level folders; hidden folders (.obsidian) are always skipped
 PUBLIC_ONLY = {"About.md"}
 RENAME = {"Home.md": "index.md"}  # vault path -> public path
 HOME_TITLE = "Welcome to my MindVault"  # title of the site's home page

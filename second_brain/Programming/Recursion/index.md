@@ -9,6 +9,6 @@ Up: [[Programming/index|Programming]] · [[Home]]
 4 topics.
 
 - [[Binary search]]
-- [[DFS (recursion)]]
 - [[Fibonacci]]
 - [[Flatten list]]
+- [[Tower of Hanoi]]

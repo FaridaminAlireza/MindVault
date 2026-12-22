@@ -6,6 +6,9 @@ subject: Trigonometry
 
 Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
+![[circumcircle.png|440]]
+*Figure: Circumcircle: O is the centre, ON is perpendicular to BC and bisects it, and the central angle BON equals A. In triangle BON, sin A = (a/2)/R, so a = 2R sin A; here R = 2.10.*
+
 ## Key idea
 
 The **circumcircle** of $\triangle ABC$ is a circle that passes through each vertex of $\triangle ABC$.

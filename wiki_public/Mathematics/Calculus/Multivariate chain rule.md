@@ -10,6 +10,9 @@ Index: [[Mathematics/Calculus/index|Calculus]]
 
 The multivariable chain rule is a way to differentiate a function that depends on multiple variables, each of which may also depend on other variables.
 
+![[chain_rule_tree.png|420]]
+*Figure: Dependency tree for z = f(x, y) with x = g(t), y = h(t): multiply the derivatives along each path from z down to t, then add the paths. Every extra intermediate variable adds one more path to the sum.*
+
 ## Key idea
 
 ### 1. General Form

@@ -8,6 +8,9 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
 *Understanding the conformality condition*
 
+![[conformal_map.png|640]]
+*Figure: A conformal map, w = z²: straight grid lines become curves, but wherever they cross they still meet at right angles. Locally the map is a rotation plus a uniform scaling by f′(z) = 2z, which is exactly what the Cauchy–Riemann equations require.*
+
 ## Key idea
 
 ### 1. The main idea

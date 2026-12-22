@@ -10,5 +10,5 @@ Where the mathematics is used: geometry processing, image processing, machine le
 
 - [[Applied mathematics/Fluid mechanics/index|Fluid mechanics]] (3 notes)
 - [[Applied mathematics/Geometry processing/index|Geometry processing]] (49 notes)
-- [[Applied mathematics/Image processing/index|Image processing]] (23 notes)
+- [[Applied mathematics/Image processing/index|Image processing]] (24 notes)
 - [[Applied mathematics/Machine learning/index|Machine learning]] (6 notes)

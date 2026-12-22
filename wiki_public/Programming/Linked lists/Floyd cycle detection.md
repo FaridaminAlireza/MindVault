@@ -9,6 +9,9 @@ Index: [[Programming/Linked lists/index|Linked lists]]
 > [!abstract] ⁂
 > **Floyd's cycle detection** ("tortoise and hare") checks whether a linked list loops back on itself, using only two pointers: `slow` moves one node per step, `fast` moves two. If there is no cycle, `fast` reaches the end. If there is a cycle, both pointers end up inside it, and the fast one gains one node per step, so it must catch the slow one within one lap. Time $O(n)$, memory $O(1)$. The modular arithmetic behind finding the cycle's start is in [[Modular arithmetic]].
 
+![[floyd_cycle.png|560]]
+*Figure: Floyd's tortoise and hare on a list with a 3-node tail and a 6-node cycle: slow moves one node per step and fast two. Once both are in the cycle the gap closes by one node per step, so they meet (here at node 6, after 6 steps); a list without a cycle lets fast reach None instead.*
+
 ## Code
 
 ```python

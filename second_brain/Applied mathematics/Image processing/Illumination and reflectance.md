@@ -6,6 +6,9 @@ subject: Image processing
 
 Index: [[Applied mathematics/Image processing/index|Image processing]]
 
+![[illumination_reflectance.png|540]]
+*Figure: The illumination–reflectance model in 1D: a slowly varying light field i(x) multiplied by the reflectance r(x) of the objects. The right-hand object is just as bright as the left one in r, but darker in the image because it gets less light; taking log f = log i + log r separates the two (the basis of homomorphic filtering).*
+
 ## Key idea
 
 ### Image formation model

@@ -13,6 +13,9 @@ Index: [[Programming/Probabilistic algorithms/index|Probabilistic algorithms]]
 >
 > Related: [[Greedy approach]] (a greedy nearest-city tour is the simplest alternative), [[Minimum spanning tree]] (basis of a 2-approximation for metric TSP).
 
+![[tsp_annealing.png|620]]
+*Figure: Travelling salesman on 14 random cities: a random round trip (length 71.7) and the tour found by simulated annealing with segment-reversal moves (length 37.0). Early on, while the temperature is high, worse moves are sometimes accepted, which lets the search escape local minima.*
+
 ## Code
 
 ```python

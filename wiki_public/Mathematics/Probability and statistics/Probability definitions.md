@@ -23,6 +23,9 @@ Therefore, the total number of possible permutations of $n$ distinct objects is:
 
 $$n! = n \cdot (n - 1) \cdot (n - 2) \cdots 3 \cdot 2 \cdot 1$$
 
+![[venn_events.png|440]]
+*Figure: Events are subsets of the sample space Ω. Adding P(A) and P(B) counts the overlap A ∩ B twice, hence P(A ∪ B) = P(A) + P(B) − P(A ∩ B); for disjoint events the overlap is empty and probabilities simply add.*
+
 ## Key idea
 
 ### Events

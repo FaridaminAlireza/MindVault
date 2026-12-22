@@ -6,6 +6,9 @@ subject: Trigonometry
 
 Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
+![[sine_rule.png|520]]
+*Figure: The sine rule: dropping the height h₁ from A gives h₁ = c sin B = b sin C. For this triangle (a = 4.00, b = 3.82, c = 2.86) all three ratios side / sine of opposite angle equal 4.21.*
+
 ## Key idea
 
 *The sine formula of triangles*

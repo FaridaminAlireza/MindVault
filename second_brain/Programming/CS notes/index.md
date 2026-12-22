@@ -6,12 +6,10 @@ type: index
 
 Up: [[Programming/index|Programming]] · [[Home]]
 
-7 topics.
+5 topics.
 
 - [[Complexity notations]]
 - [[CPython interpreter]]
 - [[Example of Redis RDB and S3]]
-- [[Modular arithmetic]]
 - [[Network protocols]]
 - [[Recurrence relations]]
-- [[Top-down vs bottom-up]]

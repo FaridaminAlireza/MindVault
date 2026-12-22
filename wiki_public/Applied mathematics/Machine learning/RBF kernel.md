@@ -17,6 +17,9 @@ The RBF kernel is the most commonly used because it handles nonlinear boundaries
 
 # Understanding the Gaussian (RBF) Kernel and Its Feature Space
 
+![[rbf_kernel.png|520]]
+*Figure: The RBF (Gaussian) kernel as a function of distance: similarity is 1 for identical points and falls to 0 with distance. Large γ makes it fall fast (each point influences only its close neighbours, risking overfitting); small γ makes it smooth and wide.*
+
 ## Key idea
 
 ### 1. The Gaussian Kernel

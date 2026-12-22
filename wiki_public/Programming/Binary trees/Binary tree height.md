@@ -11,6 +11,9 @@ Index: [[Programming/Binary trees/index|Binary trees]]
 >
 > The height matters because many tree operations take $O(\text{height})$: $O(\log n)$ for a balanced tree, but up to $O(n)$ for a degenerate one that looks like a [[Linked list]].
 
+![[binary_tree.png|540]]
+*Figure: A binary tree (here also a binary search tree: smaller keys go left). Its height is the number of edges on the longest root-to-leaf path, 3 here (red path 8 → 3 → 6 → 4); recursively height(node) = 1 + max(height(left), height(right)), with an empty tree at −1.*
+
 ## Code
 
 ```python

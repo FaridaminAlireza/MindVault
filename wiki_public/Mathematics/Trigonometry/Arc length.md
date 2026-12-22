@@ -6,6 +6,9 @@ subject: Trigonometry
 
 Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
+![[arc_length_circle.png|380]]
+*Figure: Arc length on a circle: an arc that subtends θ radians at the centre has length s = rθ. One radian is the angle whose arc equals the radius.*
+
 ## Key idea
 
 ### Arc length in trigonometry and polar coordinates

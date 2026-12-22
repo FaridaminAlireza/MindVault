@@ -9,6 +9,9 @@ Index: [[Programming/CS notes/index|CS notes]]
 > [!abstract] ⁂
 > Network communication is organised in **layers**: each layer offers a service to the one above and relies on the one below (e.g. HTTPS runs on TLS, which runs on TCP, which runs on IP). The OSI model names seven such layers; the table below lists them, then summarises common protocols with their layers and ports.
 
+![[network_layers.png|560]]
+*Figure: The Internet protocol stack in four layers (the OSI model splits them into seven): each layer uses the service of the one below and adds its own header on the way down. HTTPS is HTTP carried over TLS, which runs on TCP, over IP, over Ethernet or Wi-Fi.*
+
 ## Key idea
 
 ### OSI model: 7 layers

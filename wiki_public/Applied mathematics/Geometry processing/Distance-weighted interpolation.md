@@ -6,6 +6,9 @@ subject: Geometry processing
 
 Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
+![[zero_crossing.png|500]]
+*Figure: Where a linearly varying field crosses zero between p₁ (value −1) and p₂ (value 3): similar triangles give s = p₁ + d₁/(d₁ − d₂)(p₂ − p₁), here a fraction 0.25 of the way. Marching cubes uses this to place surface vertices on cube edges.*
+
 ## Key idea
 
 *Proof of the distance-weighted interpolation formula*

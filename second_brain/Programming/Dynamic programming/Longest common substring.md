@@ -11,6 +11,9 @@ Index: [[Programming/Dynamic programming/index|Dynamic programming]]
 >
 > Note: the function is named `LCS`, which usually means longest common *subsequence*, a different problem.
 
+![[lcs_substring_table.png|400]]
+*Figure: Longest common substring of "ABABC" and "BABCA": dp[i][j] is the length of the common substring ending at both characters — 1 + the diagonal value on a match, otherwise 0. The largest entry, 4, ends the answer "BABC" (its diagonal run is in bold).*
+
 ## Key idea
 
 ### Problem

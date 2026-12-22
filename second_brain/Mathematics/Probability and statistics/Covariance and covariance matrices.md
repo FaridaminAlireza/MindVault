@@ -6,6 +6,9 @@ subject: Probability and statistics
 
 Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
+![[covariance.png|680]]
+*Figure: Covariance shows how X and Y move together. Each panel has 200 samples with unit variances; the sample covariances are 0.87, 0.10 and -0.70. Points in the top-right and bottom-left quadrants add positive products (X − μ)(Y − μ).*
+
 ## Key idea
 
 ### Covariance - definition and matrices

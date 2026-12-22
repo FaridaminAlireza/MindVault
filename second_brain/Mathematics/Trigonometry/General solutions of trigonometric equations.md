@@ -6,6 +6,9 @@ subject: Trigonometry
 
 Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
+![[trig_general_solutions.png|640]]
+*Figure: General solution of sin x = sin θ, here sin x = ½ with θ = π/6: every crossing of the line y = ½ is either θ + 2kπ (circles) or π − θ + 2kπ (squares), the second family coming from the symmetry of sine about π/2.*
+
 ## Key idea
 
 ### General solutions of tan, sin and cos equations

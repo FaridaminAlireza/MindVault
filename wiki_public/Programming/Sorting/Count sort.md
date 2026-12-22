@@ -11,6 +11,9 @@ Index: [[Programming/Sorting/index|Sorting]]
 
 Uses Cumulative Sum
 
+![[count_sort.png|560]]
+*Figure: Counting sort on [4, 2, 2, 8, 3, 3, 1]: count each value (indices 0 to 8 on top), turn the counts into running totals, which give each value's last slot in the output, then place elements from right to left. O(n + k) with no comparisons; the right-to-left pass keeps it stable.*
+
 ## Code
 
 ```python

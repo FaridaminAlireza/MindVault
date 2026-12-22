@@ -8,6 +8,9 @@ Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 *Determinant in 3D and Its Geometric Meaning*
 
+![[det3_volume.png|460]]
+*Figure: The 3×3 determinant as volume: the parallelepiped spanned by A, B and C has volume |det[A B C]| = |A · (B × C)| (5.63 here). The sign of the determinant tells whether A, B, C form a right-handed set; zero means the vectors lie in one plane.*
+
 ## Key idea
 
 ### 1. Setup: Three vectors in 3D

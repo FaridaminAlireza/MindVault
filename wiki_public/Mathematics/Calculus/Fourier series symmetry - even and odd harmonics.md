@@ -8,6 +8,9 @@ Index: [[Mathematics/Calculus/index|Calculus]]
 
 *Fourier Series Symmetry: Even and Odd Harmonics*
 
+![[fourier_half_period.png|660]]
+*Figure: Half-period symmetry and harmonics (amplitudes computed by FFT). Top: a signal that repeats every T/2 has only even harmonics (2, 4, 6, …). Bottom: a half-wave antisymmetric signal, f(t + T/2) = −f(t), has only odd harmonics (1, 3, 5, …).*
+
 ## Key idea
 
 ### 1. Case 1: $f(t + T/2) = f(t)$ (Half-period repetition)

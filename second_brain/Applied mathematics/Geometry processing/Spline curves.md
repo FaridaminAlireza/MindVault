@@ -12,6 +12,9 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 > [!warning] ⁂ !
 > Section 15 says "four unknown second derivatives: $M_0, M_1, M_2$" — that lists three. A typo in section 5 ("$a_i + {} + \dots + (x - x_i)^3$", missing $d_i$) was fixed during formatting. The note ends mid-word in Step 5; the source file is cut off there.
 
+![[bspline_basis.png|560]]
+*Figure: Uniform cubic B-spline basis functions: each is non-zero over only four knot intervals (local control), all are shifted copies, and where four overlap they sum to 1 (partition of unity).*
+
 ## Key idea
 
 ### 1. What is a spline?

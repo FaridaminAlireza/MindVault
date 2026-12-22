@@ -6,6 +6,9 @@ subject: Trigonometry
 
 Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
+![[incircle.png|520]]
+*Figure: Incircle: the radii OL, OM, ON meet the sides at right angles and split the triangle into three triangles of heights r. Their areas add to rs, with s = (a+b+c)/2; here area = 5.20, s = 5.34, r = 0.97.*
+
 ## Key idea
 
 The **incircle** of $\triangle ABC$ is a circle that lies inside the triangle $ABC$ and touches each side of the triangle.

@@ -9,6 +9,9 @@ Index: [[Programming/Bit operations/index|Bit operations]]
 > [!abstract] ⁂
 > CPUs do not have separate circuits for subtraction: they compute $A - B$ as $A + (-B)$, where $-B$ is stored in **two's complement** form (invert the bits, add 1). This note explains why that works — arithmetic in $n$ bits is arithmetic modulo $2^n$ (see [[Modular arithmetic]]) — with 8-bit and 64-bit examples.
 
+![[twos_complement_wheel.png|420]]
+*Figure: Four-bit two's complement as a wheel: going around is arithmetic modulo 16, so −3 is stored as 16 − 3 = 13 = 1101 (invert 0011 and add 1). Subtracting 3 is then the same as adding 1101: 5 + 13 = 18 ≡ 2 (0010), with the overflow bit dropped.*
+
 ## Key idea
 
 ### Subtraction as addition

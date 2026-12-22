@@ -8,6 +8,9 @@ Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
 *Principal Angles in Trigonometry*
 
+![[principal_angles.png|420]]
+*Figure: Angles that differ by a multiple of 360° end on the same ray: 420° (blue spiral), −300° and 60° all give the principal angle 60°. The quadrant letters (CAST) show which functions are positive in each quadrant.*
+
 ## Key idea
 
 ### 1. Introduction

@@ -12,6 +12,9 @@ Index: [[Mathematics/Calculus/index|Calculus]]
 - Compute Taylor expansion of function $f$ around point $a$ up to $n$ terms.
 - Approximate $n$th derivative using central differences.
 
+![[taylor_exp.png|540]]
+*Figure: Taylor polynomials of eˣ around a = 0: each added term fits the curve over a wider range. At x = 1 the first 6 terms (degree 5) give 2.7167, against e = 2.7183.*
+
 ## Code
 
 ```python

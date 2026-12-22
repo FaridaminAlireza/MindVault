@@ -9,6 +9,9 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 > [!abstract] ⁂
 > Basic vocabulary for working with polygon meshes: **topology** (how vertices, edges and faces connect), **manifold** versus **non-manifold** meshes (whether every small neighbourhood looks like a disc), and **polygon soup** (faces with no connectivity at all). The second half explains angle-weighted pseudo-normals, which give a reliable inside/outside test for points near a mesh. Next: [[Half-edge structure]].
 
+![[mesh_manifold.png|660]]
+*Figure: Mesh vocabulary: vertices, edges and faces (left). In a manifold mesh every edge borders at most two faces and every vertex neighbourhood is a single fan; an edge shared by three faces (middle) or two faces touching at one vertex (right) is non-manifold.*
+
 ## Key idea
 
 ### Topology

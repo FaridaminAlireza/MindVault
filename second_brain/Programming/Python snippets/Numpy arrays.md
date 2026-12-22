@@ -8,6 +8,9 @@ Index: [[Programming/Python snippets/index|Python snippets]]
 
 *Notes on NumPy arrays, limitations, and usage*
 
+![[ndarray_axes.png|520]]
+*Figure: A 3 × 4 NumPy array: arr[i, j] picks row i (axis 0) and column j (axis 1). Reducing along an axis collapses it: arr.sum(axis=0) gives one total per column (green), arr.sum(axis=1) one per row (red).*
+
 ## Key idea
 
 ### 1. NumPy arrays

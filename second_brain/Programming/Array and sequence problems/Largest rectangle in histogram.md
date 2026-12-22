@@ -12,6 +12,9 @@ Index: [[Programming/Array and sequence problems/index|Array and sequence proble
 > [!warning] ⁂ !
 > The note names the approach "using hash map"; the standard $O(n)$ solution uses a **monotonic stack** (see the overview above). Check which one the code uses.
 
+![[largest_rectangle.png|500]]
+*Figure: Largest rectangle in the histogram [2, 1, 5, 6, 2, 3]: bars 2 to 3 share height 5, giving area 10. The monotonic-stack solution finds it by popping a bar when a lower one arrives; the popped bar's rectangle extends from the bar below it on the stack to the current index.*
+
 ## Key idea
 
 ### Problem

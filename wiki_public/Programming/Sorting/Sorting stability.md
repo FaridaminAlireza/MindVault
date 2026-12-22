@@ -9,6 +9,9 @@ Index: [[Programming/Sorting/index|Sorting]]
 > [!abstract] ⁂
 > Stability only matters when elements carry more than the sort key — records, tuples, rows of a table. It is what makes sorting by several keys in turn work: sort by the secondary key first, then **stably** by the primary key, and ties in the primary key keep their secondary order. Python's `sorted()` and `list.sort()` are stable.
 
+![[sorting_stability.png|560]]
+*Figure: Sorting stability: a stable sort keeps records with equal keys in their input order (Bob before Dee, Ann before Cid); an unstable sort may swap them. This is what makes sorting by a secondary key first and then stably by the primary key work.*
+
 ## Key idea
 
 ### What is stability in sorting?

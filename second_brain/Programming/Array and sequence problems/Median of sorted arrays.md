@@ -9,6 +9,9 @@ Index: [[Programming/Array and sequence problems/index|Array and sequence proble
 > [!abstract] ⁂
 > The **median** is the middle value of a sorted list (or the average of the two middle values when the length is even). Merging both arrays would take $O(m + n)$. The $O(\log(\min(m, n)))$ method binary-searches a cut in the shorter array so that the left parts of both arrays together contain half the elements and every left element is $\le$ every right element; the median then comes from the values on either side of the cut. Related: [[Binary search]].
 
+![[median_partition.png|600]]
+*Figure: Median of two sorted arrays by partition: cut A after 4 values and B after 2, so the left parts (blue) hold 6 of the 11 values and every left value ≤ every right value (A_left ≤ B_right and B_left ≤ A_right). With an odd total the median is max(left) = 11. Binary search on the cut in the shorter array takes O(log min(m, n)).*
+
 ## Key idea
 
 ### Problem

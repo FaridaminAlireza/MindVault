@@ -6,6 +6,9 @@ subject: Probability and statistics
 
 Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
+![[gaussian_integral.png|640]]
+*Figure: The Gaussian integral trick: square I, rename the second variable (x → y) to get a 2D integral of e^(−(x² + y²)), which is radially symmetric. In polar coordinates the area element r dr dθ makes it elementary: I² = π, so I = √π ≈ 1.7725.*
+
 ## Key idea
 
 ### Dummy variables in the Gaussian integral

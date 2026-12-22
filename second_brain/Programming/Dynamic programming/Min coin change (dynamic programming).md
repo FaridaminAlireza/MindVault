@@ -8,6 +8,9 @@ Index: [[Programming/Dynamic programming/index|Dynamic programming]]
 
 *Coin change problem (minimum coins)*
 
+![[coin_change_dp.png|540]]
+*Figure: Minimum coin change with coins [1, 3, 4] and target 6: dp[x] = 1 + min over coins of dp[x − coin], starting from dp[0] = 0. dp[6] = 2, and following the choices back (red arrows) gives 3 + 3; greedy would take 4 + 1 + 1, three coins.*
+
 ## Key idea
 
 ### Problem

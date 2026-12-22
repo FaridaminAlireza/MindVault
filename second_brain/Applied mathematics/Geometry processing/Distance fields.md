@@ -9,6 +9,9 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 > [!abstract] ⁂
 > A **distance field** stores, for every point in space, how far it is from a shape; a **signed** distance field (SDF) also says whether the point is inside (negative) or outside (positive). The surface is then the zero level set, and the gradient of the SDF gives the surface normal. SDFs are used in [[Implicit surface approximation]], [[Marching cubes]], collision detection and rendering; see also [[Octrees]].
 
+![[distance_field.png|480]]
+*Figure: Signed distance field of the union of a disc and a box (union = pointwise minimum of the two SDFs). Values are negative inside (blue), positive outside (red); thin lines are level sets 0.25 apart, and the thick line, the zero level set, is the shape's boundary.*
+
 ## Key idea
 
 ### Distance field

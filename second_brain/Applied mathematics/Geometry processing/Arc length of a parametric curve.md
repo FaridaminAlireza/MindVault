@@ -8,6 +8,9 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
 *Arc length derivation and vector analysis*
 
+![[parametric_arc_length.png|560]]
+*Figure: Arc length as the limit of polygon lengths for r(t) = (t, sin t), 0 ≤ t ≤ 2π: inscribed polygons with 4 and 8 segments are always shorter than the curve and approach its length L = ∫ |r′(t)| dt = 7.640.*
+
 ## Key idea
 
 ### 1. Introduction to arc length

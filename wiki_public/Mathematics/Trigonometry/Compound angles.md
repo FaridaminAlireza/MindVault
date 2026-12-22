@@ -6,6 +6,9 @@ subject: Trigonometry
 
 Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
+![[compound_angles.png|420]]
+*Figure: Compound angle: rotating by A and then by B lands at angle A + B on the unit circle, whose coordinates are cos(A + B) and sin(A + B). The expansion sin(A + B) = sin A cos B + cos A sin B checks numerically (0.8912 on both sides for A = 0.5, B = 0.6).*
+
 ## Key idea
 
 ### Compound angle formulas

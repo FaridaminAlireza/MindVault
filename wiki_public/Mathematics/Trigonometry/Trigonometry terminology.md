@@ -14,6 +14,9 @@ This document provides a thorough geometric and historical explanation of the si
 
 The exposition is primarily inspired by Classical Euclidean geometry, Unit circle, and right-triangle definitions.
 
+![[trig_terminology.png|640]]
+*Figure: Left: the right-triangle definitions of sine, cosine and tangent. Right: the same functions as lengths on the unit circle — sin θ and cos θ are the coordinates of P, tan θ is the tangent segment at x = 1 (the origin of the name), and sec θ is where the tangent line at P meets the x-axis.*
+
 ## Key idea
 
 ### 1. The geometric setup

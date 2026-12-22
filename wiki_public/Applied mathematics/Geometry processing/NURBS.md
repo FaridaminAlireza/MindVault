@@ -16,6 +16,9 @@ A NURBS curve is defined using five ingredients:
 - a knot vector
 - a polynomial degree
 
+![[nurbs_weights.png|440]]
+*Figure: Effect of a NURBS weight on a quadratic curve with control points P₀, P₁, P₂: a larger weight on P₁ pulls the curve towards it, a smaller one pushes it away. With w₁ = √2/2 the rational curve is an exact quarter circle, which no polynomial spline can represent.*
+
 ## Key idea
 
 ### The central equation

@@ -7,9 +7,8 @@ type: index
 
 Up: [[Mathematics/index|Mathematics]] · [[Home]]
 
-4 topics.
+3 topics.
 
-- [[Binomial and geometric distributions]]
 - [[Binomial theorem]]
 - [[Partial fraction decomposition]]
 - [[Polynomial division]]

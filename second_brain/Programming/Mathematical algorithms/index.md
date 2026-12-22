@@ -6,7 +6,9 @@ type: index
 
 Up: [[Programming/index|Programming]] · [[Home]]
 
-2 topics.
+4 topics.
 
 - [[Common series]]
+- [[Fast power]]
+- [[Modular arithmetic]]
 - [[Primality test]]

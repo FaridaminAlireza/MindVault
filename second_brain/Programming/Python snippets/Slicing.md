@@ -13,6 +13,9 @@ Index: [[Programming/Python snippets/index|Python snippets]]
 
 Reversing a string in Python using slicing.
 
+![[slicing_indices.png|540]]
+*Figure: Slicing s[start:stop:step] on "PYTHON": start is included and stop excluded, so s[1:4] is "YTH" (pink). Negative indices count from the end (−1 is the last character), and step −1 walks backwards, so s[::-1] reverses the string.*
+
 ## Code
 
 ```python

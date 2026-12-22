@@ -6,6 +6,9 @@ subject: Geometry processing
 
 Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
+![[surface_patch_area.png|660]]
+*Figure: Area of a parametric surface: a small rectangle du × dv in the parameter domain maps to a nearly flat patch spanned by xᵤ du and xᵥ dv, whose area is the cross-product length |xᵤ × xᵥ| du dv = √(EG − F²) du dv, with E, F, G from the first fundamental form.*
+
 ## Key idea
 
 ### Surface area from a parameterization

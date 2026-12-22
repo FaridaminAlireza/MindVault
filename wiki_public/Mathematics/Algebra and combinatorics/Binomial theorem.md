@@ -11,6 +11,9 @@ Index: [[Mathematics/Algebra and combinatorics/index|Algebra and combinatorics]]
 
 *Multinomial and binomial theorem*
 
+![[pascal_triangle.png|500]]
+*Figure: Pascal's triangle: row n holds the binomial coefficients C(n, k), and each entry is the sum of the two above it. Row 4 gives the coefficients of (a + b)⁴.*
+
 ## Key idea
 
 ### 1. Binomial theorem

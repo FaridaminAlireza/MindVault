@@ -6,6 +6,9 @@ subject: Linear algebra
 
 Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
+![[matrix_transform.png|640]]
+*Figure: A matrix as a transformation: the columns of A are where e₁ and e₂ land (Ae₁ = (2, 0.5), Ae₂ = (1, 1.5)); the whole grid follows, and the unit square becomes a parallelogram of area det A = 2.5.*
+
 ## Key idea
 
 ### Matrix transformations - basics

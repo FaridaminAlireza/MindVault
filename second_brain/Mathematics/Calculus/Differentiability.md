@@ -12,6 +12,9 @@ $$f(x+h) = f(x) + L(h) + r(h)$$
 
 is one of the *cleanest and most powerful* ways to define differentiability in higher dimensions (and it also works in one dimension).
 
+![[differentiability.png|520]]
+*Figure: Differentiability as linear approximation: f(x + h) = f(x) + L(h) + r(h), where L is linear (the tangent) and the remainder r(h) shrinks faster than h. The same definition works in higher dimensions with L a linear map.*
+
 ## Key idea
 
 ### The Concept

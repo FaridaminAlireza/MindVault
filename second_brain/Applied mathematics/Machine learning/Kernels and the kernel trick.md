@@ -6,6 +6,9 @@ subject: Machine learning
 
 Index: [[Applied mathematics/Machine learning/index|Machine learning]]
 
+![[kernel_trick.png|640]]
+*Figure: Why kernels help: points that no threshold separates in 1D become linearly separable after the feature map φ(x) = (x, x²). The kernel trick computes inner products φ(x)·φ(x′) = K(x, x′) without building φ explicitly, here K(x, x′) = xx′ + x²x′².*
+
 ## Key idea
 
 ### Overview

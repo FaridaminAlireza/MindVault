@@ -12,6 +12,9 @@ CSG is a modeling method for constructing 3D solids from simple primitive solids
 
 Typical primitives include cubes, spheres, cylinders, cones, tori, and half-spaces. Each primitive represents a solid region in 3D space.
 
+![[csg.png|640]]
+*Figure: Constructive solid geometry in 2D: the same two primitives, a disc A and a square B, combined by union, intersection and difference. In 3D the primitives are solids (spheres, boxes, cylinders) and a CSG tree applies these operations in sequence.*
+
 ## Key idea
 
 ### Boolean operations

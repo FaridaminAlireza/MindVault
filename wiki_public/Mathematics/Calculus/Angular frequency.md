@@ -8,6 +8,9 @@ Index: [[Mathematics/Calculus/index|Calculus]]
 
 *Frequency vs angular (circular) frequency*
 
+![[angular_frequency.png|560]]
+*Figure: sin(ωt) with frequency f = 2 Hz: one cycle takes T = 1/f = 0.5 s. The angular frequency ω = 2πf = 12.57 rad/s counts radians per second, because each cycle is a full turn of 2π radians.*
+
 ## Key idea
 
 ### 1) Frequency (f)

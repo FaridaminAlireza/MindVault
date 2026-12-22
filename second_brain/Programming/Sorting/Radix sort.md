@@ -13,6 +13,9 @@ Index: [[Programming/Sorting/index|Sorting]]
 
 It works best for integers or strings of equal length. Unlike [[Quick sort|QuickSort]] or [[Merge sort|MergeSort]], it doesn't compare elements directly; it groups them by digits.
 
+![[radix_sort.png|540]]
+*Figure: LSD radix sort on [170, 45, 75, 90, 802, 24, 2, 66]: three stable passes by the ones, tens and hundreds digit. Stability keeps the order from earlier passes among equal digits, so after the last pass the list is fully sorted in O(d·(n + 10)).*
+
 ## Key idea
 
 ### Approach (LSD version)

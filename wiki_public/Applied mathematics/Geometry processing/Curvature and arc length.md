@@ -6,6 +6,9 @@ subject: Geometry processing
 
 Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
+![[curvature_parabola.png|560]]
+*Figure: Osculating circles of y = x²: at the vertex the curve bends sharply (κ = 2, radius 0.5); at x = 1 it bends much less (κ = 2/5^1.5 ≈ 0.18, radius ≈ 5.59).*
+
 ## Key idea
 
 ### Curvature and arc-length parameterization
