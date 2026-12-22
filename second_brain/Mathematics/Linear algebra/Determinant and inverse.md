@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Determinant and inverse
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 > [!abstract] ⁂
 > A square matrix has an inverse **exactly when its determinant is non-zero**. Geometrically, $\det A = 0$ means $A$ flattens space (a nonzero volume becomes zero volume), so different inputs land on the same output and the map cannot be undone. This note gives the intuition, the definition of the inverse, 2D and 3D examples, and a proof via linear dependence of the columns. See [[Determinant - geometric interpretation]].

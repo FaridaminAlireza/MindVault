@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Gradient and the dot product
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 ![[gradient_contours.png|560]]
 *Figure: Gradient arrows of f(x, y) = x² + 2y² cross every level curve at right angles and point to the steepest increase; along a level curve the directional derivative ∇f·u is 0.*

@@ -4,7 +4,7 @@ subject: Sorting
 ---
 # Radix sort
 
-Index: [[Programming/Sorting/index|Sorting index]]
+Index: [[Programming/Sorting/index|Sorting]]
 
 > [!warning] ⁂ !
 > Radix sort is not usually called bucket sort. **Bucket sort** is a different algorithm: it spreads values into buckets by value range, sorts each bucket, and concatenates. Radix sort uses one pass per digit with a stable sort (usually counting sort).

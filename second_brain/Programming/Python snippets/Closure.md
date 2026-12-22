@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Closure
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 A **closure** in Python is a function object that remembers variables from its enclosing lexical scope, even if the outer function has finished executing. It allows you to "capture" and use data from a surrounding context without using global variables or classes.
 

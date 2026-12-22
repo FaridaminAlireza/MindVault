@@ -4,7 +4,7 @@ subject: Recursion
 ---
 # Flatten list
 
-Index: [[Programming/Recursion/index|Recursion index]]
+Index: [[Programming/Recursion/index|Recursion]]
 
 > [!abstract] ⁂
 > **Flattening** turns a nested list such as `[1, [[2, 3], 4], 5]` into a single flat list `[1, 2, 3, 4, 5]`. Because nesting can go arbitrarily deep, recursion fits naturally: if an element is itself a list, flatten it; otherwise append it. The iterative version replaces the call stack with an explicit stack, which avoids Python's recursion limit for very deep nesting.

@@ -4,7 +4,7 @@ type: index
 ---
 # Linear algebra
 
-Up: [[Mathematics/index|Mathematics index]] · [[index|Home]]
+Up: [[Mathematics/index|Mathematics]] · [[index|Home]]
 
 30 topics.
 

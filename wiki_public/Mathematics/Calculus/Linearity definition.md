@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Linearity definition
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 ## Key idea
 

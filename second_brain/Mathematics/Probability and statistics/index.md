@@ -4,7 +4,7 @@ type: index
 ---
 # Probability and statistics
 
-Up: [[Mathematics/index|Mathematics index]] · [[Home]]
+Up: [[Mathematics/index|Mathematics]] · [[Home]]
 
 14 topics.
 

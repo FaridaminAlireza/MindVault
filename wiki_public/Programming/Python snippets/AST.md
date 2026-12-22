@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # AST
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 > [!abstract] ⁂
 > Before Python runs code, it parses the text into an **abstract syntax tree**: assignments, calls, loops and functions become nested node objects. With the `ast` module you can inspect that tree from Python. This is how linters, code formatters and tools that "understand" code work (see also [[CPython interpreter]]).

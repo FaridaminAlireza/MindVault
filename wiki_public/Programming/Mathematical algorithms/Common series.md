@@ -4,7 +4,7 @@ subject: Mathematical algorithms
 ---
 # Common series
 
-Index: [[Programming/Mathematical algorithms/index|Mathematical algorithms index]]
+Index: [[Programming/Mathematical algorithms/index|Mathematical algorithms]]
 
 > [!warning] ⁂ !
 > Section 4: $1 \cdot \log 1 + 2 \cdot \log 2 + \dots + n \log n$ grows like $\Theta(n^2 \log n)$, not $O(n \log n)$. It is $\log 1 + \log 2 + \dots + \log n = \log(n!)$ that is $\Theta(n \log n)$ (by [[Stirling's approximation]]). The section numbers also skip 5.

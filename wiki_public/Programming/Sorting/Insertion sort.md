@@ -4,7 +4,7 @@ subject: Sorting
 ---
 # Insertion sort
 
-Index: [[Programming/Sorting/index|Sorting index]]
+Index: [[Programming/Sorting/index|Sorting]]
 
 > [!abstract] ⁂
 > **Insertion sort** builds a sorted prefix one element at a time: take the next element and shift the larger sorted elements one place right until its correct position appears, like sorting playing cards in your hand. Worst case $O(n^2)$, but only $O(n)$ when the list is already almost sorted. It is stable, sorts in place, and is often used for small arrays inside faster algorithms. Compare [[Bubble sort]] and [[Selection sort]].

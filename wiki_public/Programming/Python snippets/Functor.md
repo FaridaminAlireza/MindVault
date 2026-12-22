@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Functor
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 In functional programming, **"functor"** and **"monad"** are abstract patterns for working with computations and data transformations in a clean, composable way. While Python is not a purely functional language, it supports these concepts through objects, methods, and classes that behave similarly.
 

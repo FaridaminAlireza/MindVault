@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Lagrange interpolation (calculus notes)
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 ![[lagrange_interp.png|560]]
 *Figure: Lagrange interpolation through (1, 2), (2, 3), (4, 1): each basis polynomial is 1 at its own point and 0 at the others, so the weighted sum passes through all three points.*

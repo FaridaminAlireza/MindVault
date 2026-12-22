@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # 2D Fourier transform
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 > [!abstract] ⁂
 > The **2D discrete Fourier transform** writes an image as a sum of 2D waves (sinusoidal patterns with a horizontal and a vertical frequency). Because the 2D DFT is **separable**, it can be computed as 1D DFTs over every row and then every column. This note gives the formulas, the separability argument, frequency resolution and the power spectrum. Applications: [[Spatial vs frequency-domain filtering]]; properties: [[Fourier transform - separability]].

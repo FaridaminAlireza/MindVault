@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Variance and standard deviation
 
-Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
 ![[variance_spread.png|560]]
 *Figure: Two normal densities with the same mean: doubling the standard deviation spreads the values twice as far and quadruples the variance, while the peak halves so the area stays 1.*

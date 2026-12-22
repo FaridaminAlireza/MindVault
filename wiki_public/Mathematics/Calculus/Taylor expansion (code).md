@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Taylor expansion (code)
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 > [!abstract] ⁂
 > Python code that sums the first $n$ terms of a [[Taylor and Maclaurin series|Taylor series]], $\sum_{i<n} \frac{f^{(i)}(a)}{i!}(x-a)^i$, computing the derivatives numerically with [[Central finite difference|central differences]]. For $e^x$ at $x = 1$ with 6 terms it gives about 2.7167 versus $e \approx 2.7183$. Higher numerical derivatives become noisy, so this is for illustration, not production use.

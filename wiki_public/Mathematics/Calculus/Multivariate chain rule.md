@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Multivariate chain rule
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 *Multivariable Chain Rule*
 

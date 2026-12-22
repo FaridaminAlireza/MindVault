@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Orthonormal bases
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 *Mapping coordinates into an orthonormal basis*
 

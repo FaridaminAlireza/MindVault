@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Deque
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 > [!abstract] ⁂
 > A **deque** ("double-ended queue", pronounced "deck") from `collections` allows adding and removing items at **both ends in $O(1)$** time. A plain list is $O(1)$ only at the right end: `list.pop(0)` or `insert(0, x)` must shift every element, $O(n)$.

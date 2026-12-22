@@ -4,7 +4,7 @@ subject: Hash tables and prefix sums
 ---
 # Range sum
 
-Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums index]]
+Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums]]
 
 > [!abstract] ⁂
 > The **range sum** of an array between indices $L$ and $R$ is $a_L + \dots + a_R$. With a [[Prefix sum|prefix array]] $P[i] = a_0 + \dots + a_i$, it is a single subtraction: $P[R] - P[L-1]$ (or just $P[R]$ when $L = 0$). Example: for `[1, 2, 3, 4, 5]`, sum(1..3) = $P[3] - P[0] = 10 - 1 = 9$.

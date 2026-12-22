@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Taylor and Maclaurin series
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 ![[taylor_sin.png|560]]
 *Figure: Maclaurin polynomials of sin x of degree 1, 3, 5 and 7: the approximation is exact at 0 and improves away from it as terms are added.*

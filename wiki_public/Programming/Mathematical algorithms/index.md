@@ -4,7 +4,7 @@ type: index
 ---
 # Mathematical algorithms
 
-Up: [[Programming/index|Programming index]] · [[index|Home]]
+Up: [[Programming/index|Programming]] · [[index|Home]]
 
 2 topics.
 

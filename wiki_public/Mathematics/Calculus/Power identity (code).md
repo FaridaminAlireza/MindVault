@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Power identity (code)
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 > [!abstract] ⁂
 > How does a computer evaluate $a^b$ for non-integer $b$? Through $a^b = e^{b \ln a}$ (for $a > 0$), because exp and ln are inverse functions. The code explains the identity and why it is the basis of power functions in calculators and libraries. See [[How computers compute roots and powers]].

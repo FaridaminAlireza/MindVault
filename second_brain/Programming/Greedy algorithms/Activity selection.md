@@ -4,7 +4,7 @@ subject: Greedy algorithms
 ---
 # Activity selection
 
-Index: [[Programming/Greedy algorithms/index|Greedy algorithms index]]
+Index: [[Programming/Greedy algorithms/index|Greedy algorithms]]
 
 > [!abstract] ⁂
 > A classic problem where a [[Greedy approach|greedy]] choice is provably optimal: always pick the activity that **finishes earliest**, because it leaves the most time for the rest. Sorting dominates the cost: $O(n \log n)$.

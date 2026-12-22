@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Simpson's rule
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 ## Key idea
 

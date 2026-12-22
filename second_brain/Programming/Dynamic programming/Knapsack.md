@@ -4,7 +4,7 @@ subject: Dynamic programming
 ---
 # Knapsack
 
-Index: [[Programming/Dynamic programming/index|Dynamic programming index]]
+Index: [[Programming/Dynamic programming/index|Dynamic programming]]
 
 > [!abstract] ⁂
 > The 0/1 knapsack is the classic 2D dynamic-programming problem: $dp[i][w]$ is the best value using the first $i$ items with capacity $w$, and each item is either skipped or taken: $dp[i][w] = \max(dp[i-1][w],\; dp[i-1][w - w_i] + v_i)$. Time $O(nW)$. Greedy does not work here — compare [[Fractional knapsack]], where items can be split.

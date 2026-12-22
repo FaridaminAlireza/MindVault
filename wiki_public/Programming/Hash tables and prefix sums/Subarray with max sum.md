@@ -4,7 +4,7 @@ subject: Hash tables and prefix sums
 ---
 # Subarray with max sum
 
-Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums index]]
+Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums]]
 
 > [!abstract] ⁂
 > **Kadane's algorithm** finds the contiguous subarray with the largest sum in one pass, $O(n)$. At each position it decides whether to **extend** the best subarray ending at the previous position or **start fresh** at the current element — start fresh exactly when the running sum so far is negative (that is, when `running + x < x`). The overall answer is the largest running sum seen. The code also tracks the start and end indices. Example: for `[1, -2, 3, -1, 5, -3]` the best subarray is `[3, -1, 5]` with sum 7.

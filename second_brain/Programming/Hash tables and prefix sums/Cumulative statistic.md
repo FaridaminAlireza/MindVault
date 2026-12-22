@@ -4,7 +4,7 @@ subject: Hash tables and prefix sums
 ---
 # Cumulative statistic
 
-Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums index]]
+Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums]]
 
 > [!abstract] ⁂
 > A **cumulative sum** (running total) at key $k$ is the sum of all values up to and including $k$. When keys are sparse and not consecutive (years, IDs, timestamps), a dictionary over the **sorted** keys stores the running totals without allocating an array for every possible key. It is the dictionary version of [[Prefix sum]].

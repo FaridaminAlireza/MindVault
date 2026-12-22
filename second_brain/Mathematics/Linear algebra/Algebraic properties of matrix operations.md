@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Algebraic properties of matrix operations
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 Here's a list of common mathematical properties each describing how an operation behaves:
 

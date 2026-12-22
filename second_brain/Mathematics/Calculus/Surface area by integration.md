@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Surface area by integration
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 > [!abstract] ⁂
 > Despite the title, this note covers two integral applications: the **root mean square (RMS)** value of a function over an interval, $\sqrt{\frac{1}{b-a}\int_a^b f(x)^2\,dx}$, and the **surface area of revolution**, $A = 2\pi\int_a^b f(x)\sqrt{1 + f'(x)^2}\,dx$ for the surface made by spinning $y = f(x)$ around the $x$-axis.

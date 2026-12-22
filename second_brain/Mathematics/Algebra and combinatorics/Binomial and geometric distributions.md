@@ -4,7 +4,7 @@ subject: Algebra and combinatorics
 ---
 # Binomial and geometric distributions
 
-Index: [[Mathematics/Algebra and combinatorics/index|Algebra and combinatorics index]]
+Index: [[Mathematics/Algebra and combinatorics/index|Algebra and combinatorics]]
 
 ![[binomial_geometric.png|560]]
 *Figure: Left: the binomial distribution counts successes in a fixed number of trials (mean np = 3). Right: the geometric distribution counts trials until the first success, P(k) = (1 − p)^(k−1) p, mean 1/p ≈ 3.3.*

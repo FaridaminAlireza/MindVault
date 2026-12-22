@@ -4,7 +4,7 @@ subject: Graph search and path finding
 ---
 # Union-find
 
-Index: [[Programming/Graph search and path finding/index|Graph search and path finding index]]
+Index: [[Programming/Graph search and path finding/index|Graph search and path finding]]
 
 **Union-Find** — also called **Disjoint Set Union**, or **DSU** — is the key to writing an efficient [[Minimum spanning tree|Kruskal's algorithm]] and to mastering many graph and network algorithms.
 

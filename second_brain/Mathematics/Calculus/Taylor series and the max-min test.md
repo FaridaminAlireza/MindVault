@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Taylor series and the max-min test
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 *Notes on Derivatives, Taylor Series, and Min/Max Tests*
 

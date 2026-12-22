@@ -4,7 +4,7 @@ subject: Bit operations
 ---
 # Binary multiply
 
-Index: [[Programming/Bit operations/index|Bit operations index]]
+Index: [[Programming/Bit operations/index|Bit operations]]
 
 Binary multiplication works the same as decimal multiplication, but simpler because multiplying by 0 or 1 is trivial.
 

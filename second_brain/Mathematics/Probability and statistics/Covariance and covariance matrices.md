@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Covariance and covariance matrices
 
-Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
 ## Key idea
 

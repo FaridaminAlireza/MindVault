@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Lagrange interpolation
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 > [!abstract] ⁂
 > Given $n+1$ points with distinct $x$ values, there is exactly one polynomial of degree at most $n$ that passes through all of them. **Lagrange's formula** writes it directly as a weighted sum of basis polynomials $\ell_i(x)$, each equal to 1 at its own point and 0 at all the others. This note gives the formula, the linear and quadratic cases, and a proof. Related: [[Lagrange interpolation (calculus notes)]], [[Spline curves]] (piecewise instead of one high-degree polynomial).

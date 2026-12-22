@@ -4,7 +4,7 @@ subject: Binary trees
 ---
 # Binary tree
 
-Index: [[Programming/Binary trees/index|Binary trees index]]
+Index: [[Programming/Binary trees/index|Binary trees]]
 
 > [!abstract] ⁂
 > A **binary tree** is a set of nodes in which each node has at most two children, `left` and `right`, and every node except the root has exactly one parent. The code builds a small tree and walks it with an **in-order traversal** (left subtree, node, right subtree); for a binary *search* tree this visits the values in sorted order. Related: [[Binary tree height]], [[Depth-first search]].

@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # How computers compute roots and powers
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 *How Calculators and Computers Compute Roots and Powers using numerical methods, especially the Newton-Raphson method, and how they find a good initial guess.*
 

@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Horner's method and recurrence
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 *Horner's method — the recurrence computers actually use to evaluate a polynomial*
 

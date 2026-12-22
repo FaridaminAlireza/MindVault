@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Stirling's approximation
 
-Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
 ![[stirling.png|560]]
 *Figure: Ratio of n! to Stirling's approximation √(2πn)(n/e)ⁿ: already 1.084 at n = 1 and 1.004 at n = 20, approaching 1 like 1 + 1/(12n).*

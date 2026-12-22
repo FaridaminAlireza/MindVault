@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Composition
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 > [!abstract] ⁂
 > Composition is a core idea of [[Functional programming|functional programming]]: build bigger functions from small ones. In maths it is written $(g \circ f)(x) = g(f(x))$ — apply $f$ first, then $g$. Order matters: $g(f(4)) = 18$ but $f(g(4)) = 14$. The code also shows a reusable `compose(g, f)` that returns the combined function.

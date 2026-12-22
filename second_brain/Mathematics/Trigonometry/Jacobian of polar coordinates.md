@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # Jacobian of polar coordinates
 
-Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
 *Jacobian and the differential area element*
 

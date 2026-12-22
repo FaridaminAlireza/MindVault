@@ -4,7 +4,7 @@ type: index
 ---
 # Graph search and path finding
 
-Up: [[Programming/index|Programming index]] · [[index|Home]]
+Up: [[Programming/index|Programming]] · [[index|Home]]
 
 6 topics.
 

@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # Trigonometry terminology
 
-Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
 *Trigonometric terminology*
 

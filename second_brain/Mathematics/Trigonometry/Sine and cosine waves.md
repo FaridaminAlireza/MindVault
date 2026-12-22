@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # Sine and cosine waves
 
-Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
 ![[sine_wave.png|560]]
 *Figure: A sinusoid A sin(ωt + φ): A sets the height, ω the period 2π/ω, and the phase φ shifts the wave left by φ/ω (here π/3).*

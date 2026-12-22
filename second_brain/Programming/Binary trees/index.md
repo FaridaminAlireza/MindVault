@@ -4,7 +4,7 @@ type: index
 ---
 # Binary trees
 
-Up: [[Programming/index|Programming index]] · [[Home]]
+Up: [[Programming/index|Programming]] · [[Home]]
 
 2 topics.
 

@@ -5,7 +5,7 @@ type: index
 ---
 # Algebra and combinatorics
 
-Up: [[Mathematics/index|Mathematics index]] · [[Home]]
+Up: [[Mathematics/index|Mathematics]] · [[Home]]
 
 4 topics.
 

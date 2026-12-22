@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Slicing
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 > [!abstract] ⁂
 > **Slicing** `s[start:stop:step]` takes part of a sequence (string, list, tuple). Leaving out start and stop and using step `-1`, `s[::-1]`, walks the sequence backwards and so returns a reversed copy. The second method, `''.join(reversed(s))`, does the same with an iterator.

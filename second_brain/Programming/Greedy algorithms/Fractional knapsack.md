@@ -4,7 +4,7 @@ subject: Greedy algorithms
 ---
 # Fractional knapsack
 
-Index: [[Programming/Greedy algorithms/index|Greedy algorithms index]]
+Index: [[Programming/Greedy algorithms/index|Greedy algorithms]]
 
 > [!abstract] ⁂
 > Unlike the [[Knapsack|0/1 knapsack]], items can be split here, and that makes a [[Greedy approach|greedy]] rule optimal: take items in order of **value per unit weight** until the bag is full, taking a fraction of the last one. Cost $O(n \log n)$ for the sort.

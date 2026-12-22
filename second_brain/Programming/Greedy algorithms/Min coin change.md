@@ -4,7 +4,7 @@ subject: Greedy algorithms
 ---
 # Min coin change
 
-Index: [[Programming/Greedy algorithms/index|Greedy algorithms index]]
+Index: [[Programming/Greedy algorithms/index|Greedy algorithms]]
 
 > [!abstract] ⁂
 > **Coin change, greedy version:** to pay an amount with as few coins as possible, repeatedly take the largest coin that still fits. For "canonical" coin systems such as 25/10/5/1 this gives the optimal answer (63 = 2×25 + 1×10 + 3×1, six coins).

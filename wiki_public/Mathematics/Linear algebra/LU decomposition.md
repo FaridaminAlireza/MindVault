@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # LU decomposition
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 We want to decompose a given square matrix $A$ into two matrices $L$ and $U$, such that:
 

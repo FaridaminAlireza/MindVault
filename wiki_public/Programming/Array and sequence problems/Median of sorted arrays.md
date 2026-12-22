@@ -4,7 +4,7 @@ subject: Array and sequence problems
 ---
 # Median of sorted arrays
 
-Index: [[Programming/Array and sequence problems/index|Array and sequence problems index]]
+Index: [[Programming/Array and sequence problems/index|Array and sequence problems]]
 
 > [!abstract] ⁂
 > The **median** is the middle value of a sorted list (or the average of the two middle values when the length is even). Merging both arrays would take $O(m + n)$. The $O(\log(\min(m, n)))$ method binary-searches a cut in the shorter array so that the left parts of both arrays together contain half the elements and every left element is $\le$ every right element; the median then comes from the values on either side of the cut. Related: [[Binary search]].

@@ -4,7 +4,7 @@ subject: Reading maths books
 ---
 # How to read maths books (example)
 
-Index: [[Mathematics/Reading maths books/index|Reading maths books index]]
+Index: [[Mathematics/Reading maths books/index|Reading maths books]]
 
 > [!warning] ⁂ !
 > Graph exercise 5 needs the word "acyclic": a tree is a connected **acyclic** graph, and adding any edge creates exactly one cycle. The original exercise numbers 6–10 had become 1–5 (a markdown artefact).

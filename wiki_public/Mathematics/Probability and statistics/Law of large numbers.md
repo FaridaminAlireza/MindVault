@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Law of large numbers
 
-Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
 ![[lln_dice.png|560]]
 *Figure: Running means of four independent sequences of fair-die rolls: early means wander, but all settle towards the expected value 3.5 as the number of rolls grows.*

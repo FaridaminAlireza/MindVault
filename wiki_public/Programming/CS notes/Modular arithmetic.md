@@ -4,7 +4,7 @@ subject: CS notes
 ---
 # Modular arithmetic
 
-Index: [[Programming/CS notes/index|CS notes index]]
+Index: [[Programming/CS notes/index|CS notes]]
 
 *Algebraic operations in modular arithmetic (example with cycle detection)*
 

@@ -4,7 +4,7 @@ type: index
 ---
 # Python snippets
 
-Up: [[Programming/index|Programming index]] · [[Home]]
+Up: [[Programming/index|Programming]] · [[Home]]
 
 25 topics.
 

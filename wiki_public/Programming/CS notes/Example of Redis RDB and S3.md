@@ -4,7 +4,7 @@ subject: CS notes
 ---
 # Example of Redis RDB and S3
 
-Index: [[Programming/CS notes/index|CS notes index]]
+Index: [[Programming/CS notes/index|CS notes]]
 
 A simple architecture for an audio app using S3, a relational database, and Redis.
 

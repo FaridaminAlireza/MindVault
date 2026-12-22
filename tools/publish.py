@@ -3,7 +3,7 @@
 Usage (from anywhere):
     python3 tools/publish.py            # dry run: list what would change, change nothing
     python3 tools/publish.py --write    # copy the listed notes into wiki_public/
-    python3 tools/publish.py --write --force "Indexes/Calculus index.md"
+    python3 tools/publish.py --write --force "Mathematics/Calculus/index.md"
                                         # also overwrite a hand-edited public note
     python3 tools/publish.py --write --delete
                                         # also remove public notes deleted from the vault
@@ -54,10 +54,10 @@ STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs", "publis
 EXCLUDE = {
     "reading_list.md",
     "reading_list_leisure.md",
-    # source files are empty (see Indexes/Repetition review.md)
+    # source files are empty (see Repetition review.md)
     "Mathematics/Calculus/Integration by substitution (code).md",
     "Mathematics/Trigonometry/Rotation formula (code).md",
-    "Mathematics/Geometry processing/Plane formula.md",
+    "Applied mathematics/Geometry processing/Plane formula.md",
 }
 EXCLUDE_DIRS = {"Templates"}  # top-level folders; hidden folders (.obsidian) are always skipped
 PUBLIC_ONLY = {"About.md"}

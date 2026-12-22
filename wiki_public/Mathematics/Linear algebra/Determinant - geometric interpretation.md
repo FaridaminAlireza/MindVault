@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Determinant: geometric interpretation
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 ![[determinant_area.png|560]]
 *Figure: The determinant as an area scale: A maps the unit square to the parallelogram spanned by its columns, whose area is |det A| = 2.5.*

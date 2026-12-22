@@ -4,7 +4,7 @@ type: index
 ---
 # Sorting
 
-Up: [[Programming/index|Programming index]] · [[Home]]
+Up: [[Programming/index|Programming]] · [[Home]]
 
 11 topics.
 

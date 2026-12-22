@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Fourier series example with period 4
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 ![[fourier_period4.png|560]]
 *Figure: Partial sums 1/2 + Σ 2/(nπ)·sin(nπt/2) over odd n for the period-4 step function; the overshoot near the jumps (Gibbs phenomenon) stays about 9 % however many terms are added.*

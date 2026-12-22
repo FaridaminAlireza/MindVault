@@ -4,7 +4,7 @@ subject: Dynamic programming
 ---
 # House robber
 
-Index: [[Programming/Dynamic programming/index|Dynamic programming index]]
+Index: [[Programming/Dynamic programming/index|Dynamic programming]]
 
 > [!abstract] ⁂
 > A standard 1D dynamic-programming problem. For each house $i$, the best total is either the best up to house $i-1$ (skip house $i$) or the best up to house $i-2$ plus house $i$ (rob it): $\text{best}[i] = \max(\text{best}[i-1],\; \text{best}[i-2] + v_i)$. One pass, $O(n)$.

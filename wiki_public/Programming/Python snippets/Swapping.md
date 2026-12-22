@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Swapping
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 > [!abstract] ⁂
 > Swapping two variables normally needs a temporary variable (`t = a; a = b; b = t`). In Python, **tuple unpacking** does it in one line, `a, b = b, a`, as explained in the code comments. The same idea swaps list elements: `arr[i], arr[j] = arr[j], arr[i]` (used in [[Bubble sort]] and [[Selection sort]]).

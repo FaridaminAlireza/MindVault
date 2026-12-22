@@ -4,7 +4,7 @@ subject: Recursion
 ---
 # DFS (recursion)
 
-Index: [[Programming/Recursion/index|Recursion index]]
+Index: [[Programming/Recursion/index|Recursion]]
 
 > [!abstract] ⁂
 > **Depth-first search (DFS)** explores a graph by going as deep as possible along one path before backtracking. The recursive version lets the call stack remember where to come back to; the iterative version uses an explicit stack (`list.pop()`). A `visited` set prevents visiting a node twice, so DFS runs in $O(V + E)$.

@@ -4,7 +4,7 @@ type: index
 ---
 # Calculus
 
-Up: [[Mathematics/index|Mathematics index]] · [[index|Home]]
+Up: [[Mathematics/index|Mathematics]] · [[index|Home]]
 
 44 topics.
 

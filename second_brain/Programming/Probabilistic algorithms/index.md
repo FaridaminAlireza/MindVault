@@ -4,7 +4,7 @@ type: index
 ---
 # Probabilistic algorithms
 
-Up: [[Programming/index|Programming index]] · [[Home]]
+Up: [[Programming/index|Programming]] · [[Home]]
 
 1 topics.
 

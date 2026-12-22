@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # N-dimensional arrays
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 > [!abstract] ⁂
 > A 2D (or higher) array can be stored in Python in three common ways, shown below:

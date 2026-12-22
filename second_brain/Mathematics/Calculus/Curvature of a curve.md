@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Curvature of a curve
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 ## Key idea
 

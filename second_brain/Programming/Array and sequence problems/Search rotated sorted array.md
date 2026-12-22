@@ -4,7 +4,7 @@ subject: Array and sequence problems
 ---
 # Search rotated sorted array
 
-Index: [[Programming/Array and sequence problems/index|Array and sequence problems index]]
+Index: [[Programming/Array and sequence problems/index|Array and sequence problems]]
 
 > [!abstract] ⁂
 > A variation of [[Binary search]]: the array is sorted but "rotated", e.g. `[4,5,6,7,0,1,2]`. At each step, check which half (left or right of `mid`) is in sorted order, decide whether the target lies in that half, and discard the other one. Still $O(\log n)$.

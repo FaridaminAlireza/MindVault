@@ -4,7 +4,7 @@ subject: Sorting
 ---
 # Bubble sort
 
-Index: [[Programming/Sorting/index|Sorting index]]
+Index: [[Programming/Sorting/index|Sorting]]
 
 > [!abstract] ⁂
 > **Bubble sort** repeatedly walks through the list and swaps neighbouring elements that are in the wrong order. After pass $i$, the largest remaining element has "bubbled up" to its final place at the end, so each pass can stop one position earlier. It needs $n(n-1)/2$ comparisons, $O(n^2)$, and sorts in place.

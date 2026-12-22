@@ -4,7 +4,7 @@ subject: Linked lists
 ---
 # Linked list
 
-Index: [[Programming/Linked lists/index|Linked lists index]]
+Index: [[Programming/Linked lists/index|Linked lists]]
 
 > [!abstract] ⁂
 > A **linked list** stores a sequence as separate nodes, each holding a value and a pointer `next` to the following node; the list itself only remembers the `head`. Inserting or deleting at the front is $O(1)$ (no shifting, unlike a Python list), but reaching the $k$-th element means walking $k$ nodes: $O(n)$. The code implements a singly linked list with insert, delete and print. Related: [[Floyd cycle detection]].

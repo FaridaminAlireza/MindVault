@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # Cosine rule with vectors
 
-Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
 ## Key idea
 

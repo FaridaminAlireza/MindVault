@@ -4,7 +4,7 @@ type: index
 ---
 # Array and sequence problems
 
-Up: [[Programming/index|Programming index]] · [[Home]]
+Up: [[Programming/index|Programming]] · [[Home]]
 
 5 topics.
 

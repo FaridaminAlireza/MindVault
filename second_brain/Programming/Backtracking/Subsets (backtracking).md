@@ -4,7 +4,7 @@ subject: Backtracking
 ---
 # Subsets (backtracking)
 
-Index: [[Programming/Backtracking/index|Backtracking index]]
+Index: [[Programming/Backtracking/index|Backtracking]]
 
 > [!abstract] ⁂
 > The **subsets** (power set) of a set with $n$ elements number $2^n$, because each element is either included or excluded. The backtracking code makes exactly that two-way choice for each element in turn, and records the current `path` when it has decided for all elements. Copying each subset costs up to $O(n)$, so the total is $O(n \cdot 2^n)$. Related: [[Permutations (backtracking)]].

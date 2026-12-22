@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # Trigonometric identities
 
-Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
 ## Key idea
 

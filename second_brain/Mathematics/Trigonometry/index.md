@@ -4,7 +4,7 @@ type: index
 ---
 # Trigonometry
 
-Up: [[Mathematics/index|Mathematics index]] · [[Home]]
+Up: [[Mathematics/index|Mathematics]] · [[Home]]
 
 17 topics.
 

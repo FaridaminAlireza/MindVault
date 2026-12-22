@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # List initialization
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 > [!abstract] ⁂
 > Ways to create a list: literal brackets, the `list()` constructor, repetition with `*`, and list comprehensions.

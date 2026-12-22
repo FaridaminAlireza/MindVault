@@ -4,7 +4,7 @@ subject: Mathematical algorithms
 ---
 # Primality test
 
-Index: [[Programming/Mathematical algorithms/index|Mathematical algorithms index]]
+Index: [[Programming/Mathematical algorithms/index|Mathematical algorithms]]
 
 > [!abstract] ⁂
 > A number $n \ge 2$ is **prime** if its only divisors are 1 and itself. **Trial division** checks divisors from 2 up to $\sqrt{n}$: if $n = a \cdot b$ with $a \le b$, then $a \le \sqrt{n}$, so a divisor larger than $\sqrt{n}$ would always come with a smaller one already tested. The cost is $O(\sqrt{n})$ divisions, fine for small numbers; very large numbers use probabilistic tests such as Miller–Rabin.

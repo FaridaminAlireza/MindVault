@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # General solutions of trigonometric equations
 
-Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
 ## Key idea
 

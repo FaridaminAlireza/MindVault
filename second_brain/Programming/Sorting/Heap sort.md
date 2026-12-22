@@ -4,7 +4,7 @@ subject: Sorting
 ---
 # Heap sort
 
-Index: [[Programming/Sorting/index|Sorting index]]
+Index: [[Programming/Sorting/index|Sorting]]
 
 > [!warning] ⁂ !
 > "Heapify each node upwards" can mislead: building the heap walks the nodes from the last non-leaf node **back to the root**, but each heapify call moves the value **down** (sift-down) until both children are smaller.

@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Lambda
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 > [!abstract] ⁂
 > A **lambda** is a small anonymous function written in one expression: `lambda x: x + 1`. It is handy as a short argument, e.g. `sorted(items, key=lambda t: t[1])`.

@@ -4,7 +4,7 @@ subject: Hash tables and prefix sums
 ---
 # Counting with hash tables
 
-Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums index]]
+Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix sums]]
 
 > [!abstract] ⁂
 > Two ways to count how often values occur:

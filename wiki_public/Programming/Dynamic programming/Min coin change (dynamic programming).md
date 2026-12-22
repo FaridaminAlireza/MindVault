@@ -4,7 +4,7 @@ subject: Dynamic programming
 ---
 # Min coin change (dynamic programming)
 
-Index: [[Programming/Dynamic programming/index|Dynamic programming index]]
+Index: [[Programming/Dynamic programming/index|Dynamic programming]]
 
 *Coin change problem (minimum coins)*
 

@@ -4,7 +4,7 @@ subject: Reading maths books
 ---
 # How maths books are structured
 
-Index: [[Mathematics/Reading maths books/index|Reading maths books index]]
+Index: [[Mathematics/Reading maths books/index|Reading maths books]]
 
 > [!warning] ⁂ !
 > Corollary example: "every subgroup of a cyclic group is cyclic" does not follow from the theorem about finite subgroups of a field's multiplicative group; and the root-count lemma is not what proves the fundamental theorem of algebra.

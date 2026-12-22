@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Determinant of a 2x2 matrix
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 > [!abstract] ⁂
 > For $A = \begin{bmatrix} a & b \\ c & d \end{bmatrix}$, $\det A = ad - bc$. This note proves that $\lvert ad - bc \rvert$ is the **area of the parallelogram** spanned by the two column vectors, starting from area $= \lvert u \rvert \lvert v \rvert \sin\theta$. The sign tells whether the second vector is counter-clockwise (positive) or clockwise (negative) from the first. Next: [[Determinant of a 3x3 matrix]].

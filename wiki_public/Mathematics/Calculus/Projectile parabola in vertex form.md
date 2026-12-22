@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Projectile parabola in vertex form
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 *Projectile Motion in Vertex Form*
 

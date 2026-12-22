@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Ellipse perimeter and arc length
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 *Arc Length (Perimeter) of an Ellipse Using Parametric Equations*
 

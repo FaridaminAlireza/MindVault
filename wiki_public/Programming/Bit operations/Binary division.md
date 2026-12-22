@@ -4,7 +4,7 @@ subject: Bit operations
 ---
 # Binary division
 
-Index: [[Programming/Bit operations/index|Bit operations index]]
+Index: [[Programming/Bit operations/index|Bit operations]]
 
 Binary division works similarly to long division in decimal, but with only two digits: 0 and 1.
 

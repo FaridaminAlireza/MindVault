@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Eigenvalues and the spectral theorem
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 ![[eigen_ellipse.png|560]]
 *Figure: A symmetric matrix maps the unit circle to an ellipse whose axes are its orthogonal eigenvectors (1, 1)/√2 and (1, −1)/√2, stretched by the eigenvalues 3 and 1 (spectral theorem).*

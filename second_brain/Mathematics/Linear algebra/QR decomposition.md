@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # QR decomposition
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 ## Key idea
 

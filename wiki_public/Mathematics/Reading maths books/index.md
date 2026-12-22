@@ -4,7 +4,7 @@ type: index
 ---
 # Reading maths books
 
-Up: [[Mathematics/index|Mathematics index]] · [[index|Home]]
+Up: [[Mathematics/index|Mathematics]] · [[index|Home]]
 
 2 topics.
 

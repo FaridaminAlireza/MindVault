@@ -4,7 +4,7 @@ type: index
 ---
 # Linked lists
 
-Up: [[Programming/index|Programming index]] · [[index|Home]]
+Up: [[Programming/index|Programming]] · [[index|Home]]
 
 2 topics.
 

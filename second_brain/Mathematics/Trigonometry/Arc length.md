@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # Arc length
 
-Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
 ## Key idea
 

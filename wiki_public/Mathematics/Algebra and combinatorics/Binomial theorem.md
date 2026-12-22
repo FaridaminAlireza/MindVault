@@ -4,7 +4,7 @@ subject: Algebra and combinatorics
 ---
 # Binomial theorem
 
-Index: [[Mathematics/Algebra and combinatorics/index|Algebra and combinatorics index]]
+Index: [[Mathematics/Algebra and combinatorics/index|Algebra and combinatorics]]
 
 > [!warning] ⁂ !
 > Method 2: the count is $\frac{5!}{2!\,2!\,1!} = 30$ (as the enumeration shows), not $5!/2!$. Method 1's simplified result should read $\frac{n!}{k_1!\,k_2!\cdots k_m!}$.

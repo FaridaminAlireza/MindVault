@@ -4,7 +4,7 @@ subject: Trigonometry
 ---
 # Cosine rule
 
-Index: [[Mathematics/Trigonometry/index|Trigonometry index]]
+Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
 ![[cosine_rule.png|560]]
 *Figure: The cosine rule: with sides a = 3.61, b = 2.73 and included angle C = 76.8°, c² = a² + b² − 2ab cos C gives c = 4.00. For C = 90° it reduces to Pythagoras.*

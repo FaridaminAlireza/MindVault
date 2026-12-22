@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Exploratory data analysis
 
-Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
 > [!abstract] ⁂
 > Tools for looking at data before modelling it: **kernel density estimates** (a smooth histogram made by placing a small bump at every data point), empirical **quantiles**, and related summaries. Related: [[Histogram moments, uniformity and entropy]], [[Kernel functions]].

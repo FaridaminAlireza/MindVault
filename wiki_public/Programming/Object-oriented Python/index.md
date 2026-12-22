@@ -4,7 +4,7 @@ type: index
 ---
 # Object-oriented Python
 
-Up: [[Programming/index|Programming index]] · [[index|Home]]
+Up: [[Programming/index|Programming]] · [[index|Home]]
 
 4 topics.
 

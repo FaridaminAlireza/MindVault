@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Solving linear equations (code)
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 > [!abstract] ⁂
 > A code-and-comments walkthrough of solving $A\mathbf{x} = \mathbf{b}$ by **Gaussian elimination** and the **pivoting** strategies that keep it numerically stable: partial pivoting (swap rows so the largest available entry is the pivot), complete pivoting (rows and columns), and scaled pivoting. Dividing by a tiny pivot magnifies rounding errors; pivoting avoids it. Related: [[LU decomposition]], [[Linear systems of equations]].

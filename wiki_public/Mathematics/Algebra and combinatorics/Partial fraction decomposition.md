@@ -4,7 +4,7 @@ subject: Algebra and combinatorics
 ---
 # Partial fraction decomposition
 
-Index: [[Mathematics/Algebra and combinatorics/index|Algebra and combinatorics index]]
+Index: [[Mathematics/Algebra and combinatorics/index|Algebra and combinatorics]]
 
 ## Key idea
 

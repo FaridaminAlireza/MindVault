@@ -4,7 +4,7 @@ subject: Linear algebra
 ---
 # Principal component analysis (PCA)
 
-Index: [[Mathematics/Linear algebra/index|Linear algebra index]]
+Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 ![[pca.png|560]]
 *Figure: PCA on a correlated 2D cloud: the principal components are the eigenvectors of the covariance matrix (arrows of length 2√λ); PC1 points along the largest spread and the two new axes are uncorrelated.*

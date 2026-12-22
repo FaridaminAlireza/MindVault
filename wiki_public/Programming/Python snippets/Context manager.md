@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Context manager
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 In Python, a **context manager** is a way to allocate and release resources precisely when you want to. It's most commonly used with the `with` statement. The idea is:
 

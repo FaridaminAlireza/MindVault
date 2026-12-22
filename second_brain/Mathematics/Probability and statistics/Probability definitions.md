@@ -4,7 +4,7 @@ subject: Probability and statistics
 ---
 # Probability definitions
 
-Index: [[Mathematics/Probability and statistics/index|Probability and statistics index]]
+Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
 > [!abstract] ⁂
 > The formal starting point of probability: a **sample space** $\Omega$ (all possible outcomes), **events** (subsets of $\Omega$), and a **probability function** $P$ that assigns each event a number in $[0, 1]$ with $P(\Omega) = 1$ and additivity for disjoint events. The note then builds product sample spaces for repeated independent experiments, with a biased-coin example.

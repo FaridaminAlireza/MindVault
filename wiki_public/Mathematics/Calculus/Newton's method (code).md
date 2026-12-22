@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Newton's method (code)
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 > [!abstract] ⁂
 > **Newton's method** finds a root of $f(x) = 0$ by repeatedly replacing the function with its tangent line and jumping to where the tangent crosses zero: $x_{n+1} = x_n - f(x_n)/f'(x_n)$. Near a simple root it converges quadratically (the number of correct digits roughly doubles each step), but it can fail if $f'(x_n) \approx 0$ or the start is far away. Theory: [[Newton's method convergence]]; see also [[Fixed-point iteration methods]].

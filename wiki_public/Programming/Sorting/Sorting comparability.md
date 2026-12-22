@@ -4,7 +4,7 @@ subject: Sorting
 ---
 # Sorting comparability
 
-Index: [[Programming/Sorting/index|Sorting index]]
+Index: [[Programming/Sorting/index|Sorting]]
 
 > [!warning] ⁂ !
 > A lower bound is written $\Omega(n \log n)$: any comparison sort needs at least about $n \log_2 n$ comparisons in the worst case, because it must distinguish $n!$ possible orders and each comparison has only two outcomes ($\log_2 n! = \Theta(n \log n)$).

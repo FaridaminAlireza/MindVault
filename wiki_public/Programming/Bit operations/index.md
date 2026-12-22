@@ -4,7 +4,7 @@ type: index
 ---
 # Bit operations
 
-Up: [[Programming/index|Programming index]] · [[index|Home]]
+Up: [[Programming/index|Programming]] · [[index|Home]]
 
 6 topics.
 

@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Heapq module
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 > [!abstract] ⁂
 > `heapq` turns a plain list into a **binary min-heap**: the smallest item is always at index 0, `heappush` and `heappop` take $O(\log n)$, and `heapify` builds a heap in $O(n)$. `nlargest(k, ...)` and `nsmallest(k, ...)` return the top $k$ items in $O(n \log k)$, faster than sorting everything ($O(n \log n)$) when $k$ is small. Heaps also power [[Dijkstra]], [[A-star search]] and [[Heap sort]].

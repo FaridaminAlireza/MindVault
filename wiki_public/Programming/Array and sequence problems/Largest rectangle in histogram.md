@@ -4,7 +4,7 @@ subject: Array and sequence problems
 ---
 # Largest rectangle in histogram
 
-Index: [[Programming/Array and sequence problems/index|Array and sequence problems index]]
+Index: [[Programming/Array and sequence problems/index|Array and sequence problems]]
 
 > [!abstract] ⁂
 > The brute force tries every pair of bars ($O(n^2)$). The standard $O(n)$ solution keeps a **stack of bar indices with increasing heights**: when a lower bar arrives, the taller bars on the stack can no longer extend to the right, so their largest rectangle (height × width to the previous lower bar) is computed and they are popped. Related: [[Trapping rain water]].

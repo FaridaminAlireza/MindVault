@@ -4,7 +4,7 @@ type: index
 ---
 # Hash tables and prefix sums
 
-Up: [[Programming/index|Programming index]] · [[Home]]
+Up: [[Programming/index|Programming]] · [[Home]]
 
 9 topics.
 

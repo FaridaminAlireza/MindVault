@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Integration rules
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 ## Key idea
 

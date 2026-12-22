@@ -4,7 +4,7 @@ type: index
 ---
 # CS notes
 
-Up: [[Programming/index|Programming index]] · [[Home]]
+Up: [[Programming/index|Programming]] · [[Home]]
 
 7 topics.
 

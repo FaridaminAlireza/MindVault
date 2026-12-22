@@ -4,7 +4,7 @@ subject: Python snippets
 ---
 # Measure memory
 
-Index: [[Programming/Python snippets/index|Python snippets index]]
+Index: [[Programming/Python snippets/index|Python snippets]]
 
 > [!abstract] ⁂
 > This snippet logs how much **memory** (resident set size, RSS, in MB) and **CPU** (%) the current Python process uses, appending one line per measurement to a text file. It uses the third-party package `psutil` (`pip install psutil`).

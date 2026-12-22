@@ -4,7 +4,7 @@ subject: Greedy algorithms
 ---
 # Greedy approach
 
-Index: [[Programming/Greedy algorithms/index|Greedy algorithms index]]
+Index: [[Programming/Greedy algorithms/index|Greedy algorithms]]
 
 > [!abstract] ⁂
 > A greedy algorithm never reconsiders a choice, which makes it simple and fast — but it is only correct when the problem has the two properties described below. When it doesn't, [[Top-down vs bottom-up|dynamic programming]] is usually the alternative (compare the greedy and DP versions of coin change: [[Min coin change]], [[Min coin change (dynamic programming)]]).

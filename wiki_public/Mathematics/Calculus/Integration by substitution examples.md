@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Integration by substitution examples
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 ## Example
 

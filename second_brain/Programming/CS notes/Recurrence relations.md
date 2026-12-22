@@ -4,7 +4,7 @@ subject: CS notes
 ---
 # Recurrence relations
 
-Index: [[Programming/CS notes/index|CS notes index]]
+Index: [[Programming/CS notes/index|CS notes]]
 
 > [!abstract] ⁂
 > A **recurrence relation** expresses an algorithm's running time in terms of its running time on smaller inputs, e.g. merge sort's $T(n) = 2T(n/2) + n$. Solving the recurrence — by expanding it, drawing a recursion tree, or the Master Theorem — gives the closed-form complexity, here $\Theta(n \log n)$. Prerequisites: [[Complexity notations]], [[Common series]].

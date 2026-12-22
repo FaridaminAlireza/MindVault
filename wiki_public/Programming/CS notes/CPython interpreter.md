@@ -4,7 +4,7 @@ subject: CS notes
 ---
 # CPython interpreter
 
-Index: [[Programming/CS notes/index|CS notes index]]
+Index: [[Programming/CS notes/index|CS notes]]
 
 *Programming language execution models and internals*
 

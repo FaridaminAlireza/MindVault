@@ -4,7 +4,7 @@ subject: Recursion
 ---
 # Fibonacci
 
-Index: [[Programming/Recursion/index|Recursion index]]
+Index: [[Programming/Recursion/index|Recursion]]
 
 > [!abstract] ⁂
 > The **Fibonacci numbers** are $F_0 = 0$, $F_1 = 1$, $F_n = F_{n-1} + F_{n-2}$ (0, 1, 1, 2, 3, 5, 8, …). The plain recursive version recomputes the same values again and again and takes exponential time, about $O(\varphi^n)$ with $\varphi \approx 1.618$.

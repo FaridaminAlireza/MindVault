@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Central finite difference
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 > [!warning] ⁂ !
 > Section 5: the left-hand sides are missing their divisors. They should read $\frac{f(x+h) - f(x)}{h} = f'(x) + \frac{h}{2}f''(x) + O(h^2)$ and $\frac{f(x+h) - f(x-h)}{2h} = f'(x) + \frac{h^2}{6}f'''(x) + O(h^4)$.

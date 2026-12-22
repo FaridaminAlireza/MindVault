@@ -4,7 +4,7 @@ subject: CS notes
 ---
 # Network protocols
 
-Index: [[Programming/CS notes/index|CS notes index]]
+Index: [[Programming/CS notes/index|CS notes]]
 
 > [!abstract] ⁂
 > Network communication is organised in **layers**: each layer offers a service to the one above and relies on the one below (e.g. HTTPS runs on TLS, which runs on TCP, which runs on IP). The OSI model names seven such layers; the table below lists them, then summarises common protocols with their layers and ports.

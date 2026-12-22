@@ -4,7 +4,7 @@ subject: Calculus
 ---
 # Slope fields
 
-Index: [[Mathematics/Calculus/index|Calculus index]]
+Index: [[Mathematics/Calculus/index|Calculus]]
 
 ![[slope_field.png|560]]
 *Figure: Slope field of dy/dx = x − y: each dash shows the slope at that point, and the solutions y = x − 1 + C·e^(−x) follow the dashes and approach the line y = x − 1.*

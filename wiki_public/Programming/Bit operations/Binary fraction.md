@@ -4,7 +4,7 @@ subject: Bit operations
 ---
 # Binary fraction
 
-Index: [[Programming/Bit operations/index|Bit operations index]]
+Index: [[Programming/Bit operations/index|Bit operations]]
 
 > [!abstract] ⁂
 > Computers store numbers in base 2, so a decimal fraction such as 0.1 must be written as a sum of $\frac12, \frac14, \frac18, \dots$ — and most decimal fractions have no finite binary form. This note shows how to convert a fraction to binary, why 0.1 + 0.2 ≠ 0.3 in floating point, and how IEEE 754 stores a number as sign, exponent and mantissa. Prerequisites: place values in base 2 ([[Binary sum]]).
