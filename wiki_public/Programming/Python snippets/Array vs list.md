@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Python snippets
-source: programming_cookbook/handy_snippets/array_vs_list.py
-tags: [programming/handy-snippets, level/1-foundation]
 ---
 # Array vs list
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/array_vs_list.py`
+Index: [[Python snippets index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Python has two built-in sequence types for storing many values: the flexible `list`, which can hold any mix of objects, and the `array.array` from the standard library, which stores one numeric type compactly (set by a type code such as `'i'` for int or `'f'` for float).
 >
 > Use a list by default; use `array.array` when you have many numbers of one type and care about memory; use [[Numpy arrays]] when you also need fast element-wise maths.

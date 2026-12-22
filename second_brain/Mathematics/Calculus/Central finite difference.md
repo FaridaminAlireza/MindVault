@@ -1,22 +1,21 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_central_finite_difference.py
-tags: [math/calculus, level/2-core]
 ---
 # Central finite difference
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_central_finite_difference.py`
+Index: [[Calculus index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Section 5: the left-hand sides are missing their divisors. They should read $\frac{f(x+h) - f(x)}{h} = f'(x) + \frac{h}{2}f''(x) + O(h^2)$ and $\frac{f(x+h) - f(x-h)}{2h} = f'(x) + \frac{h^2}{6}f'''(x) + O(h^4)$.
 
 *Finite Differences, Central Differences, and Order of Accuracy*
 
 ---
 
-## Section 1: The second finite difference
+## Key idea
+
+### Section 1: The second finite difference
 
 The second finite difference ($\Delta^2 f_i$) is a discrete analogue of the second derivative.
 
@@ -38,44 +37,7 @@ This quantity is called the **second central finite difference** of the function
 
 ---
 
-## Section 2: Derivation of Δ² fᵢ Using Taylor Expansion
-
-**Step 1: Taylor expansion of $f(x_i + h)$**
-
-$$f(x_i + h) = f(x_i) + h f'(x_i) + \frac{h^2}{2}f''(x_i) + \frac{h^3}{6}f'''(x_i) + \frac{h^4}{24}f''''(x_i) + \text{higher order terms}$$
-
-**Step 2: Taylor expansion of $f(x_i - h)$**
-
-$$f(x_i - h) = f(x_i) - h f'(x_i) + \frac{h^2}{2}f''(x_i) - \frac{h^3}{6}f'''(x_i) + \frac{h^4}{24}f''''(x_i) - \text{higher order terms}$$
-
-**Step 3: Add the two expansions**
-
-$$f(x_i + h) + f(x_i - h) = 2f(x_i) + h^2 f''(x_i) + \frac{h^4}{12}f''''(x_i) + \text{higher order terms}$$
-
-Odd powers of $h$ cancel because of symmetry.
-
-**Step 4: Subtract $2f(x_i)$**
-
-$$f(x_i + h) - 2f(x_i) + f(x_i - h) = h^2 f''(x_i) + \frac{h^4}{12}f''''(x_i) + \text{higher order terms}$$
-
-**Step 5: Divide by $h^2$**
-
-$$\frac{f(x_i + h) - 2f(x_i) + f(x_i - h)}{h^2} = f''(x_i) + \frac{h^2}{12}f^{(4)}(x_i) + \dots$$
-
-> **Conclusion:** The finite difference approximation equals the true second derivative plus an error proportional to $h^2$. The error is $O(h^2)$, meaning that the error shrinks proportionally to $h$ squared as $h$ goes to zero.
-
-**Derivation of the error:**
-
-- The Taylor expansion contains powers of $h$
-- Because the stencil is symmetric, all odd powers of $h$ cancel
-- The first non-zero error term comes from $h^4$
-- After dividing by $h^2$, the leading error term is proportional to $h^2$
-
-This is why the method is called **second-order accurate**.
-
----
-
-## Section 4: What is the Central Difference Method
+### Section 4: What is the Central Difference Method
 
 **Definition:** The central difference method approximates derivatives using points on both sides of $x_i$.
 
@@ -96,7 +58,7 @@ This symmetry causes cancellation of odd error terms and improves accuracy.
 
 ---
 
-## Section 5: Comparison with Forward and Backward Differences
+### Section 5: Comparison with Forward and Backward Differences
 
 **Forward difference (first derivative):**
 
@@ -134,7 +96,7 @@ Error order: $O(h^2)$
 
 ---
 
-## Section 6: First Derivative representation (Δ fᵢ)
+### Section 6: First Derivative representation (Δ fᵢ)
 
 **Definition of derivative:** $f'(x)$ is defined as the limit as $h$ goes to zero of
 
@@ -156,7 +118,7 @@ $$\frac{f(x + h) - f(x)}{h}$$
 
 ---
 
-## Section 7: Relation Between First and Second Differences
+### Section 7: Relation Between First and Second Differences
 
 - First difference measures slope.
 - Second difference measures change in slope.
@@ -169,19 +131,7 @@ This mirrors calculus: Second derivative = derivative of first derivative
 
 ---
 
-## Section 8: Example
-
-Let $f(x) = x^2$. Compute:
-
-$$f(x_i + h) = (x_i + h)^2, \qquad f(x_i - h) = (x_i - h)^2$$
-
-$$\Delta^2 f_i = (x_i + h)^2 - 2x_i^2 + (x_i - h)^2 = 2h^2$$
-
-Divide by $h^2$: $= 2$, which is exactly $f''(x) = 2$.
-
-> The method is exact for quadratic polynomials.
-
-## Section 9: Final Points
+### Section 9: Final Points
 
 - Finite differences converge to derivatives as $h \to 0$
 - This framework is fundamental in numerical analysis, PDEs, and physics
@@ -193,6 +143,55 @@ Divide by $h^2$: $= 2$, which is exactly $f''(x) = 2$.
 - Stability analysis
 - Connection to PDE solvers
 
-## Topics
+## Example
 
-[[Derivative]] · [[Finite differences]] · [[Taylor series]]
+### Section 8: Example
+
+Let $f(x) = x^2$. Compute:
+
+$$f(x_i + h) = (x_i + h)^2, \qquad f(x_i - h) = (x_i - h)^2$$
+
+$$\Delta^2 f_i = (x_i + h)^2 - 2x_i^2 + (x_i - h)^2 = 2h^2$$
+
+Divide by $h^2$: $= 2$, which is exactly $f''(x) = 2$.
+
+> The method is exact for quadratic polynomials.
+
+## Proof / derivation
+
+### Section 2: Derivation of Δ² fᵢ Using Taylor Expansion
+
+**Step 1: Taylor expansion of $f(x_i + h)$**
+
+$$f(x_i + h) = f(x_i) + h f'(x_i) + \frac{h^2}{2}f''(x_i) + \frac{h^3}{6}f'''(x_i) + \frac{h^4}{24}f''''(x_i) + \text{higher order terms}$$
+
+**Step 2: Taylor expansion of $f(x_i - h)$**
+
+$$f(x_i - h) = f(x_i) - h f'(x_i) + \frac{h^2}{2}f''(x_i) - \frac{h^3}{6}f'''(x_i) + \frac{h^4}{24}f''''(x_i) - \text{higher order terms}$$
+
+**Step 3: Add the two expansions**
+
+$$f(x_i + h) + f(x_i - h) = 2f(x_i) + h^2 f''(x_i) + \frac{h^4}{12}f''''(x_i) + \text{higher order terms}$$
+
+Odd powers of $h$ cancel because of symmetry.
+
+**Step 4: Subtract $2f(x_i)$**
+
+$$f(x_i + h) - 2f(x_i) + f(x_i - h) = h^2 f''(x_i) + \frac{h^4}{12}f''''(x_i) + \text{higher order terms}$$
+
+**Step 5: Divide by $h^2$**
+
+$$\frac{f(x_i + h) - 2f(x_i) + f(x_i - h)}{h^2} = f''(x_i) + \frac{h^2}{12}f^{(4)}(x_i) + \dots$$
+
+> **Conclusion:** The finite difference approximation equals the true second derivative plus an error proportional to $h^2$. The error is $O(h^2)$, meaning that the error shrinks proportionally to $h$ squared as $h$ goes to zero.
+
+**Derivation of the error:**
+
+- The Taylor expansion contains powers of $h$
+- Because the stencil is symmetric, all odd powers of $h$ cancel
+- The first non-zero error term comes from $h^4$
+- After dividing by $h^2$, the leading error term is proportional to $h^2$
+
+This is why the method is called **second-order accurate**.
+
+---

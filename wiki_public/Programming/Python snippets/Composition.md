@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Python snippets
-source: programming_cookbook/handy_snippets/composition.py
-tags: [programming/handy-snippets, level/1-foundation]
 ---
 # Composition
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/composition.py`
+Index: [[Python snippets index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Composition is a core idea of [[Functional programming|functional programming]]: build bigger functions from small ones. In maths it is written $(g \circ f)(x) = g(f(x))$ — apply $f$ first, then $g$. Order matters: $g(f(4)) = 18$ but $f(g(4)) = 14$. The code also shows a reusable `compose(g, f)` that returns the combined function.
 
 **Function composition** means combining multiple functions into one, so that the output of one becomes the input of another: $g(f(x))$.

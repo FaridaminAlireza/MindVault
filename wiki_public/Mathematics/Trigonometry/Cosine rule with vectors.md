@@ -1,14 +1,12 @@
 ---
 type: concept
-level: 2-core
 subject: Trigonometry
-source: mathematical_concepts/trig_cosine_formula_on_vectors.py
-tags: [math/trigonometry, level/2-core]
 ---
 # Cosine rule with vectors
 
-Map: [[Trigonometry (map)]] · Source: `mathematical_concepts/trig_cosine_formula_on_vectors.py`
+Index: [[Trigonometry index]]
 
+## Key idea
 
 From the Law of Cosines, in any triangle with sides of lengths $a$, $b$, and $c$, and with angle $\theta$ between sides $a$ and $b$, the relationship is:
 

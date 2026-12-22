@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 2-core
 subject: Probability and statistics
-source: mathematical_concepts/stochastic_Normal_Distribution.ipynb
-tags: [math/probability-statistics, level/2-core]
 ---
 # Normal distribution (notebook)
 
-Map: [[Probability and statistics (map)]] · Source: `mathematical_concepts/stochastic_Normal_Distribution.ipynb`
+Index: [[Probability and statistics index]]
 
-> [!abstract] Overview *(added)*
-> Applications of the **normal (Gaussian) distribution** $N(\mu, \sigma^2)$. It appears everywhere because of the central limit theorem: sums of many small independent effects are approximately normal. Theory: [[Normal distribution]], [[Normal distribution and the Gaussian integral derivation]].
+> [!abstract] ⁂
+> Applications of the **normal (Gaussian) distribution** $N(\mu, \sigma^2)$. It appears everywhere because of the central limit theorem: sums of many small independent effects are approximately normal. Theory: [[Normal distribution]], [[Gaussian integral#Normal distribution and the Gaussian integral derivation|Normal distribution and the Gaussian integral derivation]].
 
-## Applications
+## Key idea
+
+### Applications
 
 1. Used to model observational or measurement errors.
 2. Serves as an approximation for the probability distribution of the mean of independent random variables.
@@ -67,10 +66,6 @@ y = scipy_stats.norm.cdf(x)
 plt.plot(x, y)
 ```
 
-## Topics
+## Related
 
-[[GPS noise]] · [[Integration]] · [[Normal distribution (topic)]] · [[Probability density]] · [[Variance and standard deviation (topic)]]
-
-## See also (other sources)
-
-- [[A still bird's step is GPS noise - the ~3 m mode]]
+- [[Theory 01a - Proofs for note 1#5. A still bird's step is GPS noise: the ~3 m mode|A still bird's step is GPS noise - the ~3 m mode]]

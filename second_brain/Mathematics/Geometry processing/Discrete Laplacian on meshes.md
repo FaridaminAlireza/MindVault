@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 3-advanced
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_discreet_laplacian.py
-tags: [math/geometry-processing, level/3-advanced]
 ---
 # Discrete Laplacian on meshes
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_discreet_laplacian.py`
-
+Index: [[Geometry processing index]]
 
 *Discrete Laplacian and cotangent Laplacian — personal study notes*
 
-## 1. The big picture
+## Key idea
+
+### 1. The big picture
 
 We want a discrete version of the Laplacian for a function defined on a set of points, or on the vertices of a triangle mesh. The main ideas connect in this order:
 
@@ -26,7 +24,7 @@ We want a discrete version of the Laplacian for a function defined on a set of p
 
 > The cotangent weights are not chosen just because nearby vertices should count more. They arise naturally from the geometry of triangles and the energy of a piecewise-linear function.
 
-## 2. What is the continuous Laplacian?
+### 2. What is the continuous Laplacian?
 
 Let $f(x,y)$ be a scalar-valued function on a flat 2D region. Its first derivatives are:
 
@@ -45,7 +43,7 @@ Here $f_{xx}$ = second derivative in the x direction, $f_{yy}$ = second derivati
 
 > There are two common sign conventions. Some authors define the Laplacian as $\operatorname{div}(\nabla f)$; others use its negative. Therefore, signs in discrete formulas can differ between books.
 
-## 3. The ordinary discrete Laplacian on a regular grid
+### 3. The ordinary discrete Laplacian on a regular grid
 
 Suppose $f$ is known on a regular square grid, with spacing $h$ in both the x and y directions. At a grid point $(i,j)$, its four direct neighbors are: left $f(i-1,j)$, right $f(i+1,j)$, down $f(i,j-1)$, up $f(i,j+1)$.
 
@@ -71,7 +69,7 @@ Each of the four neighbors has the same weight because the grid is regular and s
 
 This formula works naturally on a regular grid. On an irregular triangle mesh, vertices can have different numbers of neighbors and edges point in different directions, so this simple equal-weight formula is generally not appropriate.
 
-## 4. Why use a different formula on a triangle mesh?
+### 4. Why use a different formula on a triangle mesh?
 
 A triangle mesh consists of vertices connected by edges, forming triangles. Let $f_i$ be the function value at vertex $i$. The neighboring vertices of $i$ are denoted by $N(i)$. A general neighbor-based discrete Laplacian has the form:
 
@@ -87,7 +85,7 @@ The exact factor and sign depend on the convention being used. Each term contain
 
 On a regular grid, the weights and area factor can be chosen to recover the familiar finite-difference formula. On a triangle mesh, a common geometry-aware choice is the cotangent weight. To understand why, we derive it from energy.
 
-## 5. Piecewise-linear interpolation on a triangle mesh
+### 5. Piecewise-linear interpolation on a triangle mesh
 
 A triangle mesh stores function values at vertices. To define the function between vertices, we need an interpolation rule. The standard piecewise-linear rule says:
 
@@ -103,7 +101,7 @@ Different triangles can have different $p$, $q$, and $r$. The function values ag
 
 For $f(x,y) = px + qy + r$: $\nabla f = (p,q)$. This gradient is constant throughout that triangle. That fact makes the triangle's energy particularly simple to calculate.
 
-## 6. Dirichlet energy: measuring how much the function changes
+### 6. Dirichlet energy: measuring how much the function changes
 
 The Dirichlet energy of a function over a flat region is:
 
@@ -126,7 +124,7 @@ $$E_T = \frac12\,\text{Area}(T)\,|\nabla f|^2$$
 
 This follows because the integrand $|\nabla f|^2$ is constant inside $T$, so its integral is simply that constant times the triangle's area.
 
-## 7. Energy on one triangle: setup
+### 7. Energy on one triangle: setup
 
 Take one flat triangle with vertices $A$, $B$, and $C$. Let the function values at the vertices be $f_A, f_B, f_C$. Let the opposite angles be:
 
@@ -154,7 +152,7 @@ Likewise: edge AC is paired with $\cot B$; edge BC is paired with $\cot A$.
 
 This identity is exact for a flat triangle with piecewise-linear interpolation; it is not merely an approximation. The factor 1/4 belongs to this particular definition of energy, $E = \frac12\int|\nabla f|^2$, together with the edge-sum convention used here.
 
-## 8. Why do cotangents appear?
+### 8. Why do cotangents appear?
 
 The cotangent is $\cot\theta = \cos\theta/\sin\theta$.
 
@@ -177,7 +175,7 @@ Cotangent weights can also be zero or negative:
 
 Thus, individual cotangent contributions are not always positive. For an interior edge, the sum of the two opposite-angle cotangents is commonly positive for well-behaved triangulations, but it can be negative in some meshes.
 
-## 9. From one triangle to an edge weight
+### 9. From one triangle to an edge weight
 
 Consider an interior edge $AB$ shared by two triangles: triangle $ABC$, with opposite angle $C$; triangle $ABD$, with opposite angle $D$.
 
@@ -198,7 +196,7 @@ For a boundary edge, there is only one adjacent triangle, so its basic cotangent
 
 > Some references define the edge weight as $w_{AB} = \frac12[\cot C + \cot D]$. That is a different factor convention. Always check how a source defines its energy, stiffness matrix, and Laplacian before comparing formulas.
 
-## 10. Energy sum over the whole mesh
+### 10. Energy sum over the whole mesh
 
 Each triangle contributes its triangle energy. Summing all triangle energies gives the mesh energy. Equivalently, grouping contributions by mesh edges gives:
 
@@ -210,7 +208,7 @@ For an interior edge: $w_{AB}$ = cot(angle opposite AB in first triangle) + cot(
 
 This energy is a sum of weighted squared differences. It penalizes variation in $f$ across the mesh, with the geometry determining the weights.
 
-## 11. From energy to the discrete Laplacian
+### 11. From energy to the discrete Laplacian
 
 The connection between energy and Laplacian can be understood by asking: *How does the energy change if we change one vertex value $f_i$?* For the mesh energy
 
@@ -236,7 +234,7 @@ A common choice for $\text{Area}_i$ is the "barycentric" area: one third of the 
 
 > **Important:** Different books may use a factor of 1/2 in the cotangent weight, a different vertex area, or the opposite Laplacian sign. Such formulas can be equivalent after accounting for the conventions.
 
-## 12. Comparing the regular-grid and mesh formulas
+### 12. Comparing the regular-grid and mesh formulas
 
 **Regular square grid:**
 
@@ -256,7 +254,7 @@ Both formulas have the same broad structure:
 
 The mesh formula is not simply inverse-distance weighting. Cotangent weights depend on the angles opposite each edge, because they come from the triangle energy.
 
-## 13. What does the Laplacian tell us at a vertex?
+### 13. What does the Laplacian tell us at a vertex?
 
 Consider $\Delta f_i \approx \frac{1}{2\,\text{Area}_i}\sum_j w_{ij}(f_j - f_i)$. For each neighbor $j$:
 
@@ -271,7 +269,7 @@ Consider $\Delta f_i \approx \frac{1}{2\,\text{Area}_i}\sum_j w_{ij}(f_j - f_i)$
 
 This is the same general intuition as the regular-grid Laplacian, but adapted to the geometry of a triangle mesh.
 
-## 14. Short summary of the logic
+### 14. Short summary of the logic
 
 1. We want a Laplacian on an irregular triangle mesh.
 2. The mesh stores values at vertices, so we need a rule for values inside triangles.
@@ -284,7 +282,9 @@ This is the same general intuition as the regular-grid Laplacian, but adapted to
 9. One common convention is: $\Delta f_i = \frac{1}{2\,\text{Area}_i}\sum_j w_{ij}(f_j - f_i)$
 10. The exact factors and sign can vary by convention, but the core idea remains: cotangent weights arise from the geometry of the triangles and the energy of piecewise-linear interpolation.
 
-## 15. Notation and convention warning
+## Pitfalls
+
+### 15. Notation and convention warning
 
 The following choices affect the appearance of formulas:
 
@@ -304,7 +304,3 @@ $$w_{AB} = \cot C + \cot D \quad\text{for an interior edge } AB$$
 $$\Delta f_i = \frac{1}{2\,\text{Area}_i}\sum_j w_{ij}(f_j - f_i)$$
 
 > When comparing with a textbook or paper, first identify its definitions of energy, edge weights, vertex areas, and Laplacian sign.
-
-## Topics
-
-[[Derivative]] · [[Gradient]] · [[Integration]] · [[Interpolation]] · [[Laplacian]] · [[Polygon meshes]]

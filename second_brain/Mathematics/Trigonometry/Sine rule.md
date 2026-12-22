@@ -1,14 +1,12 @@
 ---
 type: concept
-level: 1-foundation
 subject: Trigonometry
-source: mathematical_concepts/trig_sine_formula.py
-tags: [math/trigonometry, level/1-foundation]
 ---
 # Sine rule
 
-Map: [[Trigonometry (map)]] · Source: `mathematical_concepts/trig_sine_formula.py`
+Index: [[Trigonometry index]]
 
+## Key idea
 
 *The sine formula of triangles*
 

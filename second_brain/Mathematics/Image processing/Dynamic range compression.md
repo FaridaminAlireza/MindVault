@@ -1,24 +1,23 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_dynamic_range_compression.py
-tags: [math/image-processing, level/2-core]
 ---
 # Dynamic range compression
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_dynamic_range_compression.py`
+Index: [[Image processing index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > The log examples use $\log_{10}$ of $r$ ($\log 1 = 0$, $\log 10 = 1$, …) while the stated transform is $c\log(1+r)$, and the "after logarithm 2.3 / 4.6 / 6.9" example uses the natural log $\ln$. The bases are mixed.
 
-## Introduction
+## Key idea
+
+### Introduction
 
 Dynamic range compression means reducing the difference between very large intensity values and very small intensity values.
 
 In image processing, it is often used when an image contains both extremely bright and extremely dark regions. The goal is to make the image easier to display and easier to analyze.
 
-## What is dynamic range?
+### What is dynamic range?
 
 Dynamic range is the ratio between the largest and smallest intensity values.
 
@@ -29,7 +28,7 @@ Dynamic range is the ratio between the largest and smallest intensity values.
 
 ---
 
-## Why is a large dynamic range a problem?
+### Why is a large dynamic range a problem?
 
 Suppose an image contains: Pixel A = 10, Pixel B = 100, Pixel C = 1000, Pixel D = 10000.
 
@@ -43,7 +42,7 @@ The display device may not be able to show the full range.
 
 ---
 
-## Idea of compression
+### Idea of compression
 
 We want to reduce large intensity differences while preserving useful visual information.
 
@@ -60,7 +59,7 @@ The largest values are "squeezed together."
 
 ---
 
-## Log transformation
+### Log transformation
 
 The most common dynamic range compression method is:
 
@@ -72,7 +71,7 @@ where:
 - $s$ = output intensity
 - $c$ = scaling constant
 
-### Example
+#### Example
 
 | Original intensity | Logarithm |
 |---|---|
@@ -88,7 +87,7 @@ Notice:
 
 A huge range became much smaller.
 
-### Why does the log do this?
+#### Why does the log do this?
 
 The logarithm grows slowly. Example:
 
@@ -103,7 +102,7 @@ Each tenfold increase produces only a small increase in the output. Therefore:
 
 ---
 
-## Relation to homomorphic filtering
+### Relation to homomorphic filtering
 
 In homomorphic filtering, the logarithm is used mainly to convert
 
@@ -122,7 +121,9 @@ The large differences become much smaller. Therefore homomorphic filtering has t
 1. Converts multiplication into addition.
 2. Compresses the dynamic range.
 
-## Real-world example
+## Example
+
+### Real-world example
 
 Imagine a scene containing:
 
@@ -134,7 +135,3 @@ Intensity values: Window = 10000, Room = 100. Ratio: $10000 / 100 = 100$
 After logarithm: $\log(10000) = 4$, $\log(100) = 2$. Ratio becomes: $4 / 2 = 2$
 
 > The brightness difference is greatly reduced. Now details inside the room become easier to see.
-
-## Topics
-
-[[Logarithm and exponential]]

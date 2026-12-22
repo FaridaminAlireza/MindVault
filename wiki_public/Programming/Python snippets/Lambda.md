@@ -1,24 +1,23 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Python snippets
-source: programming_cookbook/handy_snippets/lambda.py
-tags: [programming/handy-snippets, level/1-foundation]
 ---
 # Lambda
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/lambda.py`
+Index: [[Python snippets index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A **lambda** is a small anonymous function written in one expression: `lambda x: x + 1`. It is handy as a short argument, e.g. `sorted(items, key=lambda t: t[1])`.
 >
 > The notes and code below explain when *not* to use one: when the expression gets long, when you need several statements, or when clear stack traces matter (a lambda shows up only as `<lambda>`). Related: [[Functional programming]], [[Closure]].
 
-## Notes on lambda usage
+## Key idea
+
+### Notes on lambda usage
 
 > If your lambda gets longer than a single simple expression, it's better to define a proper function.
 
-### Hard to read
+#### Hard to read
 
 ## Code
 
@@ -60,7 +59,3 @@ def length(w):
     return len(w)
 sorted(words, key=length)
 ```
-
-## Topics
-
-[[Sorting algorithms]]

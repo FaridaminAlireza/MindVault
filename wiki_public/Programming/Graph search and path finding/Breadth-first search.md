@@ -1,18 +1,15 @@
 ---
 type: snippet
-level: 2-core
 subject: Graph search and path finding
-source: programming_cookbook/path_finding/bfs_search.py
-tags: [programming/path-finding, level/2-core]
 ---
 # Breadth-first search
 
-Map: [[Graph search and path finding (map)]] · Source: `programming_cookbook/path_finding/bfs_search.py`
+Index: [[Graph search and path finding index]]
 
 ![[bfs_dfs.png|560]]
 *Figure: Visit order (numbers) of breadth-first and depth-first search on the same tree: BFS finishes each level before going deeper, DFS follows one branch to a leaf before backtracking.*
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Breadth-first search (BFS)** explores a graph level by level: first the start node, then all its neighbours, then their neighbours, and so on. It keeps the nodes still to visit in a **queue** (first in, first out — here a [[Deque|`deque`]]) and marks nodes as visited when they are added, so each node and edge is handled once: $O(V + E)$.
 >
 > In an unweighted graph, BFS reaches every node along a path with the **fewest edges**, which is why it is the standard shortest-path method there. For weighted edges use [[Dijkstra]]; compare [[Depth-first search]].
@@ -57,7 +54,3 @@ print(bfs(graph, 'A', 'E'))  # True
 
 # Time Complexity: O(V + E)
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Graph search]]

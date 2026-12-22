@@ -1,14 +1,10 @@
 ---
 type: snippet
-level: 2-core
 subject: Graph search and path finding
-source: programming_cookbook/path_finding/union_find.py
-tags: [programming/path-finding, level/2-core]
 ---
 # Union-find
 
-Map: [[Graph search and path finding (map)]] · Source: `programming_cookbook/path_finding/union_find.py`
-
+Index: [[Graph search and path finding index]]
 
 **Union-Find** — also called **Disjoint Set Union**, or **DSU** — is the key to writing an efficient [[Minimum spanning tree|Kruskal's algorithm]] and to mastering many graph and network algorithms.
 
@@ -19,7 +15,9 @@ Union-Find is a data structure that keeps track of a collection of disjoint (non
 1. Find which set an element belongs to
 2. Union two sets
 
-## Why it is fast
+## Key idea
+
+### Why it is fast
 
 Union–Find is faster than `set` as it doesn't actually store all the elements in nested sets. Instead, it only stores:
 
@@ -31,7 +29,9 @@ That means:
 1. `find(x)` just follows parent links — often only 1–2 hops (thanks to path compression).
 2. `union(x, y)` just changes one pointer — $O(1)$ time.
 
-## Initialization
+### Initialization
+
+
 
 ## Code
 
@@ -88,10 +88,6 @@ def union(x, y, parent, rank):
     return True
 ```
 
-## Topics
-
-[[Graph search]] · [[Span and rank (topic)]] · [[Trees]]
-
-## See also (other sources)
+## Related
 
 - [[How to read maths books (example)]]

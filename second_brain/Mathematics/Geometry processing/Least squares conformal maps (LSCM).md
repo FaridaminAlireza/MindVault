@@ -1,20 +1,18 @@
 ---
 type: concept
-level: 3-advanced
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_conformal_mapping_least_square.py
-tags: [math/geometry-processing, level/3-advanced]
 ---
 # Least squares conformal maps (LSCM)
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_conformal_mapping_least_square.py`
-
+Index: [[Geometry processing index]]
 
 *Notes on: geometry, gradients, Jacobians, proofs, triangle meshes, practical example, and related questions*
 
 ---
 
-## 0. Big picture
+## Key idea
+
+### 0. Big picture
 
 LSCM is a method for flattening a 3D triangular mesh into a 2D plane. The 2D coordinates are usually called **UV coordinates**. Each 3D vertex receives two new coordinates:
 
@@ -56,7 +54,7 @@ The central chain of ideas is:
 
 ---
 
-## 1. What does it mean to preserve angles?
+### 1. What does it mean to preserve angles?
 
 Imagine two directions meeting at a point. Before mapping, their angle is 60 degrees. After mapping, we want their angle to remain 60 degrees.
 
@@ -79,7 +77,7 @@ Within one piecewise-linear triangle, the mapping has a constant Jacobian. There
 
 ---
 
-## 2. The two coordinate functions
+### 2. The two coordinate functions
 
 The flat position of a surface point is $f(X,Y) = (u(X,Y), v(X,Y))$. The functions $u$ and $v$ are scalar functions. $u$ tells us the horizontal output coordinate. $v$ tells us the vertical output coordinate.
 
@@ -99,7 +97,7 @@ An **iso-$u$ line** is a curve where $u$ stays constant. Moving along it produce
 
 ---
 
-## 3. Why does conformality use a 90-degree rotation?
+### 3. Why does conformality use a 90-degree rotation?
 
 The key LSCM condition is $\nabla v = R\,\nabla u$. The rotation matrix is:
 
@@ -126,55 +124,7 @@ These are the **Cauchy–Riemann equations** for the chosen orientation conventi
 
 ---
 
-## 4. Proof: the gradient condition preserves angles
-
-The mapping is $f(X,Y) = (u(X,Y), v(X,Y))$. Its Jacobian is:
-
-$$J = \begin{bmatrix} u_X & u_Y \\ v_X & v_Y \end{bmatrix}$$
-
-The Jacobian describes how a small input displacement is transformed. From the conformality condition $v_X = -u_Y$, $v_Y = u_X$. Therefore:
-
-$$J = \begin{bmatrix} u_X & u_Y \\ -u_Y & u_X \end{bmatrix}$$
-
-For shorter notation, let $a = u_X$, $b = u_Y$. Then:
-
-$$J = \begin{bmatrix} a & b \\ -b & a \end{bmatrix}, \qquad J^\top = \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$$
-
-Multiply:
-
-$$J^\top J = \begin{bmatrix} a & -b \\ b & a \end{bmatrix}\begin{bmatrix} a & b \\ -b & a \end{bmatrix} = \begin{bmatrix} a^2+b^2 & 0 \\ 0 & a^2+b^2 \end{bmatrix}$$
-
-Define $\lambda = \sqrt{a^2 + b^2}$. Then:
-
-$$J^\top J = \lambda^2 I$$
-
-$I$ is the identity matrix. This equation is a mathematical test for local conformality.
-
-**Equal stretching.** Now consider any input direction vector $\mathbf{d}$. After mapping, that direction becomes $J\mathbf{d}$. Its squared length is
-
-$$\lVert J\mathbf{d} \rVert^2 = (J\mathbf{d})^\top(J\mathbf{d}) = \mathbf{d}^\top J^\top J\,\mathbf{d}$$
-
-Substitute $J^\top J = \lambda^2 I$: $\lVert J\mathbf{d} \rVert^2 = \mathbf{d}^\top(\lambda^2 I)\mathbf{d}$. Therefore $\lVert J\mathbf{d} \rVert^2 = \lambda^2 \lVert \mathbf{d} \rVert^2$. Taking square roots:
-
-$$\lVert J\mathbf{d} \rVert = \lambda\,\lVert \mathbf{d} \rVert$$
-
-Every direction is stretched by the same factor $\lambda$.
-
-**Angle preservation.** Take two input directions, $\mathbf{d}_1$ and $\mathbf{d}_2$. The cosine of their original angle is
-
-$$\cos\theta = \frac{\mathbf{d}_1 \cdot \mathbf{d}_2}{\lVert \mathbf{d}_1 \rVert\,\lVert \mathbf{d}_2 \rVert}$$
-
-After mapping, their dot product is $(J\mathbf{d}_1) \cdot (J\mathbf{d}_2) = \mathbf{d}_1^\top J^\top J\,\mathbf{d}_2 = \lambda^2(\mathbf{d}_1 \cdot \mathbf{d}_2)$. Their lengths become $\lVert J\mathbf{d}_1 \rVert = \lambda\lVert \mathbf{d}_1 \rVert$ and $\lVert J\mathbf{d}_2 \rVert = \lambda\lVert \mathbf{d}_2 \rVert$. So the mapped cosine is
-
-$$\cos\theta_{\text{new}} = \frac{\lambda^2(\mathbf{d}_1 \cdot \mathbf{d}_2)}{\lambda\lVert \mathbf{d}_1 \rVert \cdot \lambda\lVert \mathbf{d}_2 \rVert} = \frac{\mathbf{d}_1 \cdot \mathbf{d}_2}{\lVert \mathbf{d}_1 \rVert\,\lVert \mathbf{d}_2 \rVert}$$
-
-Thus $\cos\theta_{\text{new}} = \cos\theta$. Therefore $\theta_{\text{new}} = \theta$. The angles are preserved. ■
-
-This proves that $\nabla v = R\,\nabla u$ implies local conformality, provided the mapping is not collapsed. A collapsed map has $\lambda = 0$. It maps every direction to zero, so it does not define meaningful angles.
-
----
-
-## 5. What does $J\mathbf{d}$ mean? Is it a dot product?
+### 5. What does $J\mathbf{d}$ mean? Is it a dot product?
 
 No. $J\mathbf{d}$ is matrix-vector multiplication. Suppose
 
@@ -201,7 +151,7 @@ $$f(P + \mathbf{d}) - f(P) \approx J(P)\,\mathbf{d}$$
 
 ---
 
-## 6. What does $J^\top J$ tell us?
+### 6. What does $J^\top J$ tell us?
 
 $J^\top J$ is called the **metric distortion matrix** or the **right Cauchy–Green deformation tensor**. For a direction $\mathbf{d}$:
 
@@ -225,7 +175,7 @@ The $X$ direction stretches by 2. The $Y$ direction stretches by 1. This is **an
 
 ---
 
-## 7. From a 3D triangle to local $(X,Y)$ coordinates
+### 7. From a 3D triangle to local $(X,Y)$ coordinates
 
 A triangle in 3D does not generally lie in the global $XY$ plane. But every non-degenerate triangle lies in its own supporting plane.
 
@@ -240,7 +190,7 @@ The original triangle geometry is fixed. The unknowns are the new UV coordinates
 
 ---
 
-## 8. Piecewise-linear functions on a triangle
+### 8. Piecewise-linear functions on a triangle
 
 LSCM assumes $u$ and $v$ are linear inside each individual triangle. For one triangle with vertices $i, j, k$:
 
@@ -260,7 +210,7 @@ Different triangles can have different gradients. At a shared edge, the function
 
 ---
 
-## 9. The triangle gradient matrix
+### 9. The triangle gradient matrix
 
 For a triangle with vertices $i, j, k$ and local coordinates $(X_i,Y_i)$, $(X_j,Y_j)$, $(X_k,Y_k)$, let $A_T$ be its positive area. The gradient matrix is:
 
@@ -288,7 +238,7 @@ $$\nabla u = u_i\,\nabla\varphi_i + u_j\,\nabla\varphi_j + u_k\,\nabla\varphi_k$
 
 Therefore, the columns of $M_T$ are the three basis-function gradients. This explains why $\nabla u = M_T\,[u_i,u_j,u_k]^\top$. The same matrix works for $v$, because the triangle geometry is unchanged.
 
-### 9.2 A simple numerical triangle
+#### 9.2 A simple numerical triangle
 
 Take a right triangle: $i = (0,0)$, $j = (1,0)$, $k = (0,1)$. Its area is $A_T = 1/2$. Substitute into the gradient matrix:
 
@@ -306,7 +256,7 @@ The two gradients are perpendicular and have equal magnitude. This triangle is m
 
 ---
 
-## 10. Apply the conformal condition to a triangle
+### 10. Apply the conformal condition to a triangle
 
 The ideal condition is $\nabla v = R\,\nabla u$. The triangle-gradient formulas give $\nabla v = M_T\,[v_i,v_j,v_k]^\top$ and $\nabla u = M_T\,[u_i,u_j,u_k]^\top$. Substitute:
 
@@ -320,7 +270,7 @@ This is the triangle's exact piecewise-linear conformality equation. It contains
 
 ---
 
-## 11. The conformality error
+### 11. The conformality error
 
 For one triangle, define:
 
@@ -338,7 +288,7 @@ Squaring has useful properties:
 
 ---
 
-## 12. Why multiply the error by triangle area?
+### 12. Why multiply the error by triangle area?
 
 The contribution from one triangle is $A_T\lVert \mathbf{e}_T \rVert^2$. The area makes the energy represent an area-weighted measure of distortion. A large triangle with a given gradient error contributes more than a tiny triangle with the same gradient error.
 
@@ -356,7 +306,7 @@ The energy is always nonnegative: $E_{\text{LSCM}} \ge 0$. If every triangle is 
 
 ---
 
-## 13. Why is it a least-squares problem?
+### 13. Why is it a least-squares problem?
 
 Every triangle contributes two residual values. (A **residual** is the error that remains after we try to satisfy a desired condition.) For a triangle $\mathbf{e}_T = (e_1,e_2)$, the energy contribution is $A_T(e_1^2 + e_2^2)$.
 
@@ -382,35 +332,7 @@ In practice, implementations use sparse linear algebra methods. **Why sparse?** 
 
 ---
 
-## 14. A practical two-triangle square example
-
-Consider a square in the 3D plane:
-
-$$P_0 = (0,0,0), \quad P_1 = (1,0,0), \quad P_2 = (1,1,0), \quad P_3 = (0,1,0)$$
-
-Split it into two triangles: $T_1 = (P_0,P_1,P_2)$ and $T_2 = (P_0,P_2,P_3)$. We want to map it to 2D.
-
-Pin two vertices: $P_0 \to (u_0,v_0) = (0,0)$ and $P_1 \to (u_1,v_1) = (1,0)$. The other UV coordinates are unknown: $P_2 \to (u_2,v_2)$, $P_3 \to (u_3,v_3)$.
-
-- For the first triangle, the original local coordinates are $P_0 = (0,0)$, $P_1 = (1,0)$, $P_2 = (1,1)$. The mapping we expect is the identity: $P_2 \to (1,1)$.
-- For the second triangle: $P_0 = (0,0)$, $P_2 = (1,1)$, $P_3 = (0,1)$. The expected result is $P_3 \to (0,1)$.
-
-The solution is therefore:
-
-| Vertex | UV |
-|---|---|
-| $P_0$ | $(0,0)$ |
-| $P_1$ | $(1,0)$ |
-| $P_2$ | $(1,1)$ |
-| $P_3$ | $(0,1)$ |
-
-Both triangles are mapped without distortion. For both triangles: $\nabla u = (1,0)$, $\nabla v = (0,1)$. Then $R\,\nabla u = (0,1) = \nabla v$. So $\mathbf{e}_T = (0,0)$. The total energy is $E_{\text{LSCM}} = 0$. This is an exact conformal solution.
-
-The example also shows why shared vertices matter. $P_2$ belongs to both triangles. It has one UV coordinate, not two separate ones. The two triangles are coupled through their shared vertices.
-
----
-
-## 15. Are UV coordinates built progressively?
+### 15. Are UV coordinates built progressively?
 
 No. This is an important distinction. We do write one equation per triangle. But we do not solve triangles sequentially. For example:
 
@@ -424,7 +346,7 @@ The system is assembled globally. Then all unknown UV coordinates are solved tog
 
 ---
 
-## 16. Why can't every surface be exactly conformally flattened with this method?
+### 16. Why can't every surface be exactly conformally flattened with this method?
 
 There are two related but different facts.
 
@@ -445,7 +367,7 @@ A sphere has positive Gaussian curvature. It cannot be flattened without distort
 
 ---
 
-## 17. Why must we fix two vertices?
+### 17. Why must we fix two vertices?
 
 The energy depends on gradients. Gradients do not change when a constant is added to a function. For example, $u_{\text{new}} = u + 5$ gives $\nabla u_{\text{new}} = \nabla u$. Likewise, $v_{\text{new}} = v - 3$ gives $\nabla v_{\text{new}} = \nabla v$.
 
@@ -474,7 +396,7 @@ The exact choice of pins can affect the distribution of distortion, especially f
 
 ---
 
-## 18. Why does rotation leave the energy unchanged?
+### 18. Why does rotation leave the energy unchanged?
 
 Let $Q$ be a 2D rotation matrix:
 
@@ -490,7 +412,7 @@ Translation does not change gradients, so it also leaves the energy unchanged.
 
 ---
 
-## 19. Conformal maps and harmonic maps
+### 19. Conformal maps and harmonic maps
 
 These concepts are related, but they are not identical.
 
@@ -516,7 +438,7 @@ This is a key distinction.
 
 ---
 
-## 20. Connection to Cauchy–Riemann equations
+### 20. Connection to Cauchy–Riemann equations
 
 Complex analysis combines two coordinates into one complex-valued function:
 
@@ -530,7 +452,7 @@ The gradient viewpoint is often easier to connect to triangle meshes, because tr
 
 ---
 
-## 21. Connection to iso-lines and directions
+### 21. Connection to iso-lines and directions
 
 An iso-$u$ line is a line or curve where $u$ remains constant. Its tangent direction $\mathbf{d}$ satisfies $\nabla u \cdot \mathbf{d} = 0$. Therefore, $\nabla u$ is perpendicular to the iso-$u$ line. Likewise, $\nabla v$ is perpendicular to iso-$v$ lines.
 
@@ -548,7 +470,7 @@ Remember the distinction:
 
 ---
 
-## 22. The role of the Jacobian in LSCM
+### 22. The role of the Jacobian in LSCM
 
 The Jacobian is
 
@@ -562,7 +484,7 @@ The conformality test can be written $J_T^\top J_T = \lambda^2 I$, or using the 
 
 ---
 
-## 23. What exactly is constant?
+### 23. What exactly is constant?
 
 For a piecewise-linear function inside one triangle, the gradient is constant everywhere inside that triangle.
 
@@ -574,7 +496,7 @@ There is no contradiction.
 
 ---
 
-## 24. What does the area-weighted energy measure?
+### 24. What does the area-weighted energy measure?
 
 The energy is $E = \sum_T A_T\lVert \mathbf{e}_T \rVert^2$. It measures the total squared conformality residual over the surface.
 
@@ -586,24 +508,7 @@ The area weighting means large triangles matter more when their gradient residua
 
 ---
 
-## 25. Practical limitations and mesh cuts
-
-A curved surface may not have a globally consistent flat parameterization without distortion. A closed surface, such as a sphere, also has a topological obstacle: it cannot be represented as one non-overlapping planar chart without cuts.
-
-To create a usable UV map, a mesh is often cut along selected edges. The cut creates a boundary. The resulting surface can be flattened into one or more 2D charts.
-
-LSCM does not automatically guarantee:
-
-- no overlap in the UV plane
-- no flipped triangles
-- no severe local distortion
-- a visually ideal seam placement
-
-It minimizes its conformal energy subject to the chosen constraints and the mesh connectivity. Practical UV workflows may therefore need: suitable cuts · pin selection · overlap checks · triangle-flip checks · distortion visualization.
-
----
-
-## 26. Common questions and short answers
+### 26. Common questions and short answers
 
 **Q: Are $u$ and $v$ both functions on the surface?**
 A: Yes. They assign two scalar coordinates to every point of the original surface.
@@ -667,7 +572,7 @@ A: It has local smooth conformal coordinates, but a single flat chart for the wh
 
 ---
 
-## 27. Final formula sheet
+### 27. Final formula sheet
 
 | Item | Formula |
 |---|---|
@@ -691,7 +596,7 @@ $$M_T = \frac{1}{2A_T}\begin{bmatrix} Y_j-Y_k & Y_k-Y_i & Y_i-Y_j \\ X_k-X_j & X
 
 ---
 
-## 28. The whole method in one paragraph
+### 28. The whole method in one paragraph
 
 LSCM maps a 3D triangular mesh to 2D by assigning each vertex UV coordinates. Inside each triangle, $u$ and $v$ are linear, so their gradients are constant. The triangle-gradient matrix computes those gradients from vertex values. Conformality requires $\nabla v$ to equal a 90-degree rotation of $\nabla u$. This makes the gradients perpendicular and equal in magnitude, which implies that the Jacobian stretches all directions by the same factor and preserves angles. For a general mesh, exact conformality is usually impossible with piecewise-linear maps. LSCM therefore sums the area-weighted squared gradient residuals over all triangles and minimizes that energy globally. Two distinct vertices are pinned to remove freedoms and prevent collapse. The result is a UV parameterization that approximately preserves angles.
 
@@ -699,6 +604,101 @@ LSCM maps a 3D triangular mesh to 2D by assigning each vertex UV coordinates. In
 
 *End of notes.*
 
-## Topics
+## Example
 
-[[Conformal maps (topic)]] · [[Curvature]] · [[Derivative]] · [[Dot product]] · [[Fourier series]] · [[Gradient]] · [[Jacobian]] · [[Laplacian]] · [[Least squares]] · [[Normal distribution (topic)]] · [[Orthogonality]] · [[Polygon meshes]] · [[Rotation]]
+### 14. A practical two-triangle square example
+
+Consider a square in the 3D plane:
+
+$$P_0 = (0,0,0), \quad P_1 = (1,0,0), \quad P_2 = (1,1,0), \quad P_3 = (0,1,0)$$
+
+Split it into two triangles: $T_1 = (P_0,P_1,P_2)$ and $T_2 = (P_0,P_2,P_3)$. We want to map it to 2D.
+
+Pin two vertices: $P_0 \to (u_0,v_0) = (0,0)$ and $P_1 \to (u_1,v_1) = (1,0)$. The other UV coordinates are unknown: $P_2 \to (u_2,v_2)$, $P_3 \to (u_3,v_3)$.
+
+- For the first triangle, the original local coordinates are $P_0 = (0,0)$, $P_1 = (1,0)$, $P_2 = (1,1)$. The mapping we expect is the identity: $P_2 \to (1,1)$.
+- For the second triangle: $P_0 = (0,0)$, $P_2 = (1,1)$, $P_3 = (0,1)$. The expected result is $P_3 \to (0,1)$.
+
+The solution is therefore:
+
+| Vertex | UV |
+|---|---|
+| $P_0$ | $(0,0)$ |
+| $P_1$ | $(1,0)$ |
+| $P_2$ | $(1,1)$ |
+| $P_3$ | $(0,1)$ |
+
+Both triangles are mapped without distortion. For both triangles: $\nabla u = (1,0)$, $\nabla v = (0,1)$. Then $R\,\nabla u = (0,1) = \nabla v$. So $\mathbf{e}_T = (0,0)$. The total energy is $E_{\text{LSCM}} = 0$. This is an exact conformal solution.
+
+The example also shows why shared vertices matter. $P_2$ belongs to both triangles. It has one UV coordinate, not two separate ones. The two triangles are coupled through their shared vertices.
+
+---
+
+## Proof / derivation
+
+### 4. Proof: the gradient condition preserves angles
+
+The mapping is $f(X,Y) = (u(X,Y), v(X,Y))$. Its Jacobian is:
+
+$$J = \begin{bmatrix} u_X & u_Y \\ v_X & v_Y \end{bmatrix}$$
+
+The Jacobian describes how a small input displacement is transformed. From the conformality condition $v_X = -u_Y$, $v_Y = u_X$. Therefore:
+
+$$J = \begin{bmatrix} u_X & u_Y \\ -u_Y & u_X \end{bmatrix}$$
+
+For shorter notation, let $a = u_X$, $b = u_Y$. Then:
+
+$$J = \begin{bmatrix} a & b \\ -b & a \end{bmatrix}, \qquad J^\top = \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$$
+
+Multiply:
+
+$$J^\top J = \begin{bmatrix} a & -b \\ b & a \end{bmatrix}\begin{bmatrix} a & b \\ -b & a \end{bmatrix} = \begin{bmatrix} a^2+b^2 & 0 \\ 0 & a^2+b^2 \end{bmatrix}$$
+
+Define $\lambda = \sqrt{a^2 + b^2}$. Then:
+
+$$J^\top J = \lambda^2 I$$
+
+$I$ is the identity matrix. This equation is a mathematical test for local conformality.
+
+**Equal stretching.** Now consider any input direction vector $\mathbf{d}$. After mapping, that direction becomes $J\mathbf{d}$. Its squared length is
+
+$$\lVert J\mathbf{d} \rVert^2 = (J\mathbf{d})^\top(J\mathbf{d}) = \mathbf{d}^\top J^\top J\,\mathbf{d}$$
+
+Substitute $J^\top J = \lambda^2 I$: $\lVert J\mathbf{d} \rVert^2 = \mathbf{d}^\top(\lambda^2 I)\mathbf{d}$. Therefore $\lVert J\mathbf{d} \rVert^2 = \lambda^2 \lVert \mathbf{d} \rVert^2$. Taking square roots:
+
+$$\lVert J\mathbf{d} \rVert = \lambda\,\lVert \mathbf{d} \rVert$$
+
+Every direction is stretched by the same factor $\lambda$.
+
+**Angle preservation.** Take two input directions, $\mathbf{d}_1$ and $\mathbf{d}_2$. The cosine of their original angle is
+
+$$\cos\theta = \frac{\mathbf{d}_1 \cdot \mathbf{d}_2}{\lVert \mathbf{d}_1 \rVert\,\lVert \mathbf{d}_2 \rVert}$$
+
+After mapping, their dot product is $(J\mathbf{d}_1) \cdot (J\mathbf{d}_2) = \mathbf{d}_1^\top J^\top J\,\mathbf{d}_2 = \lambda^2(\mathbf{d}_1 \cdot \mathbf{d}_2)$. Their lengths become $\lVert J\mathbf{d}_1 \rVert = \lambda\lVert \mathbf{d}_1 \rVert$ and $\lVert J\mathbf{d}_2 \rVert = \lambda\lVert \mathbf{d}_2 \rVert$. So the mapped cosine is
+
+$$\cos\theta_{\text{new}} = \frac{\lambda^2(\mathbf{d}_1 \cdot \mathbf{d}_2)}{\lambda\lVert \mathbf{d}_1 \rVert \cdot \lambda\lVert \mathbf{d}_2 \rVert} = \frac{\mathbf{d}_1 \cdot \mathbf{d}_2}{\lVert \mathbf{d}_1 \rVert\,\lVert \mathbf{d}_2 \rVert}$$
+
+Thus $\cos\theta_{\text{new}} = \cos\theta$. Therefore $\theta_{\text{new}} = \theta$. The angles are preserved. ■
+
+This proves that $\nabla v = R\,\nabla u$ implies local conformality, provided the mapping is not collapsed. A collapsed map has $\lambda = 0$. It maps every direction to zero, so it does not define meaningful angles.
+
+---
+
+## Pitfalls
+
+### 25. Practical limitations and mesh cuts
+
+A curved surface may not have a globally consistent flat parameterization without distortion. A closed surface, such as a sphere, also has a topological obstacle: it cannot be represented as one non-overlapping planar chart without cuts.
+
+To create a usable UV map, a mesh is often cut along selected edges. The cut creates a boundary. The resulting surface can be flattened into one or more 2D charts.
+
+LSCM does not automatically guarantee:
+
+- no overlap in the UV plane
+- no flipped triangles
+- no severe local distortion
+- a visually ideal seam placement
+
+It minimizes its conformal energy subject to the chosen constraints and the mesh connectivity. Practical UV workflows may therefore need: suitable cuts · pin selection · overlap checks · triangle-flip checks · distortion visualization.
+
+---

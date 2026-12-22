@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_integeration_surface_area.py
-tags: [math/calculus, level/2-core]
 ---
 # Surface area by integration
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_integeration_surface_area.py`
+Index: [[Calculus index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Despite the title, this note covers two integral applications: the **root mean square (RMS)** value of a function over an interval, $\sqrt{\frac{1}{b-a}\int_a^b f(x)^2\,dx}$, and the **surface area of revolution**, $A = 2\pi\int_a^b f(x)\sqrt{1 + f'(x)^2}\,dx$ for the surface made by spinning $y = f(x)$ around the $x$-axis.
 
-## 1. RMS (Root Mean Square)
+## Key idea
+
+### 1. RMS (Root Mean Square)
 
 The Root Mean Square (RMS) is a way to measure the "effective magnitude" of a signal—especially when it varies over time (like AC voltage, sound waves, etc.).
 
@@ -30,7 +29,7 @@ $$x_{\text{rms}} = \sqrt{\frac{1}{T}\int_0^T x(t)^2\,dt}$$
 
 > **Meaning:** RMS value is the effective current that would produce the same heating effect as the AC current.
 
-## 2. Surface Area of Revolution
+### 2. Surface Area of Revolution
 
 **Formula:** For $y = f(x)$ rotated about the x-axis from $x = a$ to $x = b$:
 
@@ -53,7 +52,3 @@ $$S = 2\pi\int_a^b y\sqrt{1 + \left(\frac{dy}{dx}\right)^2}\,dx$$
    $$S = \frac{\pi}{4}\int_1^5 u^{1/2}\,du = \frac{\pi}{4}\cdot\frac{2}{3}\left(5^{3/2} - 1\right) = \frac{\pi}{6}\left(5^{3/2} - 1\right)$$
 
 > **Final Answer:** $S = \dfrac{\pi}{6}\left(5^{3/2} - 1\right)$
-
-## Topics
-
-[[Integration]]

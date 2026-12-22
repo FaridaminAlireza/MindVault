@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 1-foundation
 subject: Image processing
-source: mathematical_concepts/img_electromagnetic_wave_spectrum.py
-tags: [math/image-processing, level/1-foundation]
 ---
 # Electromagnetic spectrum
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_electromagnetic_wave_spectrum.py`
-
+Index: [[Image processing index]]
 
 *Electromagnetic Waves: Frequency Ranges, Applications, and Interesting Facts*
 
-## Introduction
+## Key idea
+
+### Introduction
 
 Electromagnetic (EM) waves are oscillating electric and magnetic fields that travel through space at the speed of light:
 
@@ -38,7 +36,7 @@ The complete range of electromagnetic frequencies is called the **electromagneti
 
 ---
 
-## 1. Radio waves
+### 1. Radio waves
 
 - **Approximate frequency range:** 3 Hz to 300 MHz
 - **Approximate wavelength range:** 100,000 km to 1 m
@@ -56,7 +54,7 @@ The complete range of electromagnetic frequencies is called the **electromagneti
 
 ---
 
-## 2. Microwaves
+### 2. Microwaves
 
 - **Approximate frequency range:** 300 MHz to 300 GHz
 - **Approximate wavelength range:** 1 m to 1 mm
@@ -74,7 +72,7 @@ The complete range of electromagnetic frequencies is called the **electromagneti
 
 ---
 
-## 3. Terahertz waves
+### 3. Terahertz waves
 
 - **Approximate frequency range:** 300 GHz to 30 THz
 - **Approximate wavelength range:** 1 mm to 10 μm
@@ -90,7 +88,7 @@ The complete range of electromagnetic frequencies is called the **electromagneti
 
 ---
 
-## 4. Infrared (IR)
+### 4. Infrared (IR)
 
 - **Approximate frequency range:** 30 THz to 430 THz
 - **Approximate wavelength range:** 10 μm to 700 nm
@@ -108,7 +106,7 @@ The complete range of electromagnetic frequencies is called the **electromagneti
 
 ---
 
-## 5. Visible light
+### 5. Visible light
 
 - **Approximate frequency range:** 430 THz to 770 THz
 - **Approximate wavelength range:** 700 nm to 400 nm
@@ -136,7 +134,7 @@ The complete range of electromagnetic frequencies is called the **electromagneti
 
 ---
 
-## 6. Ultraviolet (UV)
+### 6. Ultraviolet (UV)
 
 - **Approximate frequency range:** 770 THz to 30 PHz
 - **Approximate wavelength range:** 400 nm to 10 nm
@@ -162,7 +160,7 @@ UVC is highly effective at killing microorganisms.
 
 ---
 
-## 7. X-rays
+### 7. X-rays
 
 - **Approximate frequency range:** 30 PHz to 30 EHz
 - **Approximate wavelength range:** 10 nm to 0.01 nm
@@ -178,7 +176,7 @@ UVC is highly effective at killing microorganisms.
 
 ---
 
-## 8. Gamma rays
+### 8. Gamma rays
 
 - **Approximate frequency range:** Above 30 EHz
 - **Approximate wavelength range:** Below 0.01 nm
@@ -196,7 +194,7 @@ UVC is highly effective at killing microorganisms.
 
 ---
 
-## Summary table
+### Summary table
 
 | Band | Frequency | Use |
 |---|---|---|

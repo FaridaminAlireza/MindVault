@@ -1,14 +1,10 @@
 ---
 type: concept
-level: 1-foundation
 subject: Linear algebra
-source: mathematical_concepts/linalg_logical_properties_of_operations.py
-tags: [math/linear-algebra, level/1-foundation]
 ---
 # Algebraic properties of matrix operations
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_logical_properties_of_operations.py`
-
+Index: [[Linear algebra index]]
 
 Here's a list of common mathematical properties each describing how an operation behaves:
 
@@ -34,11 +30,13 @@ These properties are used across algebra, logic, and set theory to describe how 
 
 # Comprehensive List of Mathematical Properties
 
-## 1. Properties of Binary Operations
+## Key idea
+
+### 1. Properties of Binary Operations
 
 These describe how two operands interact under an operation (like addition, multiplication, union, etc.).
 
-### Basic Algebraic Properties
+#### Basic Algebraic Properties
 
 | Property | Formula |
 |---|---|
@@ -48,7 +46,7 @@ These describe how two operands interact under an operation (like addition, mult
 | Left distributive | $a \cdot (b + c) = a \cdot b + a \cdot c$ |
 | Right distributive | $(a + b) \cdot c = a \cdot c + b \cdot c$ |
 
-### Identity and Inverses
+#### Identity and Inverses
 
 | Property | Formula |
 |---|---|
@@ -59,7 +57,7 @@ These describe how two operands interact under an operation (like addition, mult
 | Left inverse | $a^{-1} \cdot a = e$ |
 | Right inverse | $a \cdot a^{-1} = e$ |
 
-### Other Operational Properties
+#### Other Operational Properties
 
 | Property | Formula |
 |---|---|
@@ -70,7 +68,7 @@ These describe how two operands interact under an operation (like addition, mult
 | Distributive over itself | $(a + b) + c = a + (b + c)$ (when both operations are the same) |
 | Closure | $a \cdot b \in S$ for all $a, b \in S$ |
 
-### Order-Specific
+#### Order-Specific
 
 | Property | Formula |
 |---|---|
@@ -79,7 +77,7 @@ These describe how two operands interact under an operation (like addition, mult
 
 ---
 
-## 2. Properties of Relations
+### 2. Properties of Relations
 
 Describe how pairs of elements relate to one another (used for $=, <, \le, \in$, etc.).
 
@@ -100,7 +98,7 @@ Describe how pairs of elements relate to one another (used for $=, <, \le, \in$,
 
 ---
 
-## 3. Logical and Boolean Properties
+### 3. Logical and Boolean Properties
 
 Used in propositional logic and Boolean algebra.
 
@@ -122,7 +120,7 @@ Used in propositional logic and Boolean algebra.
 
 ---
 
-## 4. Set-Theoretic Properties
+### 4. Set-Theoretic Properties
 
 Used for union ($\cup$), intersection ($\cap$), and complement ($'$).
 
@@ -142,7 +140,7 @@ Used for union ($\cup$), intersection ($\cap$), and complement ($'$).
 
 ---
 
-## 5. Function Properties
+### 5. Function Properties
 
 Used in calculus, linear algebra, and abstract algebra.
 
@@ -162,7 +160,7 @@ Used in calculus, linear algebra, and abstract algebra.
 
 ---
 
-## 6. Structural (Algebraic) Properties
+### 6. Structural (Algebraic) Properties
 
 Used in abstract algebra to define structures.
 
@@ -173,7 +171,7 @@ Used in abstract algebra to define structures.
 - Existence of inverses
 - Distributivity
 
-### Based on these, we define:
+#### Based on these, we define:
 
 | Structure | Definition |
 |---|---|
@@ -186,7 +184,7 @@ Used in abstract algebra to define structures.
 | Vector space | field + vector addition + scalar multiplication |
 | Module / Algebra | generalizations of vector spaces |
 
-### The properties in detail
+#### The properties in detail
 
 **1. Closure**
 
@@ -224,7 +222,7 @@ Used in abstract algebra to define structures.
 - **Example:** Multiplication distributes over addition: $2 \times (3 + 4) = 2 \times 3 + 2 \times 4$.
 - **Used in:** Ring, field.
 
-### Structures with examples
+#### Structures with examples
 
 | Structure | Definition | Example |
 |---|---|---|
@@ -237,7 +235,7 @@ Used in abstract algebra to define structures.
 
 ---
 
-## 7. Miscellaneous and Specialized Properties
+### 7. Miscellaneous and Specialized Properties
 
 | Property | Formula |
 |---|---|
@@ -251,7 +249,3 @@ Used in abstract algebra to define structures.
 | Nilpotent | $A^n = 0$ for some $n$ |
 | Diagonalizable | $A = PDP^{-1}$ |
 | Normal matrix | $A^\dagger A = AA^\dagger$ |
-
-## Topics
-
-[[Orthogonality]]

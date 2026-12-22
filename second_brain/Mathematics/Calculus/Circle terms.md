@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 1-foundation
 subject: Calculus
-source: mathematical_concepts/calc_geometry_circle_terms.py
-tags: [math/calculus, level/1-foundation]
 ---
 # Circle terms
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_geometry_circle_terms.py`
-
+Index: [[Calculus index]]
 
 *Circle geometry*
 
-## Definitions
+## Key idea
+
+### Definitions
 
 | Term | Definition |
 |---|---|
@@ -44,7 +42,7 @@ Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_geometry_circle_t
 
 ---
 
-## Formulas
+### Formulas
 
 | Quantity | Formula |
 |---|---|
@@ -64,7 +62,7 @@ $$(\text{Tangent length})^2 = (\text{External secant part} \times \text{Entire s
 
 ---
 
-## Angle relationships
+### Angle relationships
 
 **Inscribed Angle Theorem:** Inscribed angle = ½ × intercepted arc. The measure of an angle inscribed in a circle is exactly half the measure of its intercepted arc. This means if an angle's vertex lies on the circle and its sides are chords, the angle is ½ the degree measure of the arc in its interior
 
@@ -76,19 +74,21 @@ $$(\text{Tangent length})^2 = (\text{External secant part} \times \text{Entire s
 
 **Exterior Angle (formed by secants):** Exterior angle = ½ × (difference of intercepted arcs).
 
-## Cyclic quadrilaterals
+### Cyclic quadrilaterals
 
 - Opposite angles sum to 180°.
 - Exterior angle equals interior opposite angle.
 
-## Tangents
+### Tangents
 
 - Tangent forms a 90° angle with the radius at point of contact.
 - Two tangents from the same external point are equal in length. This is a fundamental circle theorem. If a point $P$ outside a circle connects to tangent points $A$ and $B$ on the circumference, the lengths $PA$ and $PB$ are identical
 
 ---
 
-## Proof of area of a circle using integration
+## Proof / derivation
+
+### Proof of area of a circle using integration
 
 We want to find the area of a circle of radius $r$.
 
@@ -130,7 +130,3 @@ A &= \frac12 r^2 \int_{\theta=0}^{2\pi} d\theta \\
 &= \pi r^2
 \end{aligned}
 $$
-
-## Topics
-
-[[Arc length (topic)]] · [[Integration]] · [[Numerical integration]] · [[Polar coordinates (topic)]]

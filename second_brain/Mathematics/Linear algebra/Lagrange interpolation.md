@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 2-core
 subject: Linear algebra
-source: mathematical_concepts/linalg_alg_lagrange_interpolation.py
-tags: [math/linear-algebra, level/2-core]
 ---
 # Lagrange interpolation
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_alg_lagrange_interpolation.py`
+Index: [[Linear algebra index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Given $n+1$ points with distinct $x$ values, there is exactly one polynomial of degree at most $n$ that passes through all of them. **Lagrange's formula** writes it directly as a weighted sum of basis polynomials $\ell_i(x)$, each equal to 1 at its own point and 0 at all the others. This note gives the formula, the linear and quadratic cases, and a proof. Related: [[Lagrange interpolation (calculus notes)]], [[Spline curves]] (piecewise instead of one high-degree polynomial).
 
-## General Lagrange formula
+## Key idea
+
+### General Lagrange formula
 
 Given points $(x_0, y_0), (x_1, y_1), \dots, (x_n, y_n)$, the Lagrange interpolation polynomial is:
 
@@ -26,7 +25,7 @@ This general formula is used to construct the interpolating polynomial of degree
 
 ---
 
-## Linear case (degree 1)
+### Linear case (degree 1)
 
 $$f(x) = ax + b$$
 
@@ -48,7 +47,7 @@ This is the Lagrange form of any linear polynomial.
 
 ---
 
-## Quadratic case (degree 2)
+### Quadratic case (degree 2)
 
 $$f(x) = ax^2 + bx + c$$
 
@@ -76,11 +75,25 @@ This is the Lagrange form of any quadratic polynomial.
 
 ---
 
-## Proof of the Lagrange interpolation formula
+### Conclusion
+
+- $L(x)$ matches all data points → **existence**
+- $L(x)$ has degree $\le n$ → **valid construction**
+- No other polynomial can do this → **uniqueness**
+
+### Remarks
+
+- **Intuition for $l_i(x)$:** $l_i(x)$ is built to be 1 at $x_i$ and 0 at the other interpolation nodes; multiplying $l_i(x)$ by $y_i$ places the correct value at $x_i$ and contributes nothing at other nodes. Summing over $i$ stitches all values together.
+- **Practical note:** the Lagrange form is explicit and conceptually simple, but for numerical work with many nodes it can be inefficient; alternatives include Newton form (divided differences) or barycentric Lagrange for stable evaluation.
+- The Lagrange formula gives a polynomial of degree $\le n$ that matches all values. Because the matching polynomial is unique, the Lagrange one must be the polynomial. Therefore the Lagrange polynomial is guaranteed to represent the original polynomial exactly.
+
+## Proof / derivation
+
+### Proof of the Lagrange interpolation formula
 
 **Setup:** Let $(x_0, y_0), (x_1, y_1), \dots, (x_n, y_n)$ be $n+1$ distinct points (all $x_i$ are distinct). We want a polynomial $L(x)$ of degree at most $n$ such that $L(x_i) = y_i$ for each $i = 0,\dots,n$.
 
-### 1. Define the Lagrange basis polynomials
+#### 1. Define the Lagrange basis polynomials
 
 For each $i = 0,\dots,n$ define
 
@@ -92,7 +105,7 @@ $$l_i(x) = \prod_{j = 0,\ j \ne i}^{n} \frac{x - x_j}{x_i - x_j}.$$
 - Each $l_i(x)$ is a polynomial of degree $n$ (product of $n$ linear factors).
 - $l_i(x)$ is well-defined for all $x$ (it is a genuine polynomial).
 
-### 2. Key property of l_i(x) (Kronecker-delta property)
+#### 2. Key property of l_i(x) (Kronecker-delta property)
 
 For any indices $i$ and $k$ in $\{0,\dots,n\}$:
 
@@ -100,7 +113,7 @@ $$l_i(x_k) = 1 \text{ when } k = i, \qquad l_i(x_k) = 0 \text{ when } k \ne i.$$
 
 In short, $l_i(x_k) = \delta_{ik}$ (the Kronecker delta).
 
-### 3. Show L(x) interpolates the data (existence)
+#### 3. Show L(x) interpolates the data (existence)
 
 We evaluate $L(x)$ at a data point $x_k$:
 
@@ -117,7 +130,7 @@ $$L(x_k) = y_k \cdot 1 + \text{all other terms} \cdot 0 = y_k$$
 
 > **Conclusion:** For every $k$, $L(x_k) = y_k$. So $L(x)$ passes through all given points → it interpolates the data
 
-### 4. Show degree of L(x) is at most n
+#### 4. Show degree of L(x) is at most n
 
 - Each $l_i(x)$ is a polynomial of degree $n$
 - $L(x)$ is a sum of these polynomials multiplied by constants $y_i$
@@ -135,7 +148,7 @@ Since each term has degree $n$, the total also has degree at most $n$.
 
 > **Conclusion:** $L(x)$ is a polynomial with degree $\le n$
 
-### 5. Show uniqueness of the interpolating polynomial
+#### 5. Show uniqueness of the interpolating polynomial
 
 Assume there are two polynomials:
 
@@ -163,19 +176,3 @@ So $R(x)$ has zeros at $x_0, x_1, \dots, x_n$. That is $n+1$ distinct roots.
 > - Therefore $P(x) = Q(x)$
 
 ---
-
-## Conclusion
-
-- $L(x)$ matches all data points → **existence**
-- $L(x)$ has degree $\le n$ → **valid construction**
-- No other polynomial can do this → **uniqueness**
-
-## Remarks
-
-- **Intuition for $l_i(x)$:** $l_i(x)$ is built to be 1 at $x_i$ and 0 at the other interpolation nodes; multiplying $l_i(x)$ by $y_i$ places the correct value at $x_i$ and contributes nothing at other nodes. Summing over $i$ stitches all values together.
-- **Practical note:** the Lagrange form is explicit and conceptually simple, but for numerical work with many nodes it can be inefficient; alternatives include Newton form (divided differences) or barycentric Lagrange for stable evaluation.
-- The Lagrange formula gives a polynomial of degree $\le n$ that matches all values. Because the matching polynomial is unique, the Lagrange one must be the polynomial. Therefore the Lagrange polynomial is guaranteed to represent the original polynomial exactly.
-
-## Topics
-
-[[Interpolation]] · [[Lagrange]]

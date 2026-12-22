@@ -1,20 +1,19 @@
 ---
 type: concept
-level: 3-advanced
 subject: Image processing
-source: mathematical_concepts/img_corelation_theoriem.py
-tags: [math/image-processing, level/3-advanced]
 ---
 # Correlation theorem
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_corelation_theoriem.py`
+Index: [[Image processing index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > With the stated definition $(f \star h)(x) = \int f(t)\,h(t+x)\,dt$, the transform is $F^*(u)H(u)$, not $F(u)H^*(u)$; $F H^*$ belongs to $\int f(t+x)h(t)\,dt$. It is a convention mismatch (Gonzalez & Woods use $f^*(t)h(t+x)$, which gives $F^*H$).
 
 *Correlation, convolution, and their Fourier-domain theorems — based on Gonzalez & Woods, Digital Image Processing*
 
-## 1. Correlation
+## Key idea
+
+### 1. Correlation
 
 **Basic idea:** Correlation measures how similar one function/image is to another as one is shifted across it.
 
@@ -40,7 +39,7 @@ At each position, calculate a similarity score
 
 If the pattern matches the signal strongly at a particular location, the correlation value is large.
 
-## 2. Correlation in image processing
+### 2. Correlation in image processing
 
 Suppose we have an image $f(x,y)$ and a small template/kernel $h(x,y)$. Correlation slides $h$ across the image and calculates a similarity value at every position. Conceptually:
 
@@ -63,7 +62,7 @@ Correlation value
 
 Then move the template to another location and repeat.
 
-## 3. Application: template matching
+### 3. Application: template matching
 
 One of the main applications of correlation is template matching. Suppose we want to find a particular object/pattern in an image.
 
@@ -103,7 +102,7 @@ Other applications include:
 
 > The central question in correlation is: "Where does this pattern look most like the target?"
 
-## 4. Correlation vs filtering
+### 4. Correlation vs filtering
 
 These operations can look mathematically similar, but their interpretation is different.
 
@@ -122,7 +121,7 @@ These operations can look mathematically similar, but their interpretation is di
 
 So correlation is especially associated with MATCHING, while convolution is especially associated with FILTERING.
 
-## 5. Convolution
+### 5. Convolution
 
 Convolution is closely related to correlation. For continuous 1-D signals:
 
@@ -139,7 +138,7 @@ The important difference is:
 
 The "$-k$" in convolution means that the kernel is effectively FLIPPED before it is shifted across the signal.
 
-## 6. "Flip and slide"
+### 6. "Flip and slide"
 
 This is the most useful mental model for convolution. Suppose $h = [1\ \ 2\ \ 3]$. First flip it:
 
@@ -166,31 +165,7 @@ Therefore:
 | 3. Multiply overlapping values | 3. Multiply overlapping values |
 | 4. Add them | 4. Add them |
 
-## 7. Simple numerical difference
-
-Suppose $f = [1\ \ 2\ \ 3\ \ 4]$ and $h = [1\ \ 2]$.
-
-**For convolution**, flip $h$: $[1\ \ 2] \to h_{\text{flipped}} = [2\ \ 1]$. At one position:
-
-```
-[1  2]       image
-[2  1]       flipped kernel
-```
-
-$$1\cdot2 + 2\cdot1 = 2 + 2 = 4$$
-
-**For correlation**, do not flip $h$:
-
-```
-[1  2]       image
-[1  2]       kernel
-```
-
-$$1\cdot1 + 2\cdot2 = 1 + 4 = 5$$
-
-Therefore: convolution → 4, correlation → 5. The operations can therefore produce different results.
-
-## 8. Why the flip matters
+### 8. Why the flip matters
 
 The fundamental mathematical difference is the reversal.
 
@@ -203,7 +178,7 @@ $$f * h = f \star h_{\text{flipped}}$$
 
 So convolution and correlation are very closely related.
 
-## 9. Why correlation and convolution sometimes give the same result
+### 9. Why correlation and convolution sometimes give the same result
 
 Many image-processing kernels are symmetric. Example: $h = [1\ \ 2\ \ 1]$. Flip it: $[1\ \ 2\ \ 1]$. It does not change. Therefore: correlation = convolution for this particular kernel.
 
@@ -215,7 +190,7 @@ Flipping it produces the same kernel. Therefore correlation and convolution give
 
 This is why the distinction can sometimes seem unimportant when working with common image filters. But mathematically, the distinction is important.
 
-## 10. Applications of convolution
+### 10. Applications of convolution
 
 Convolution is fundamental to image filtering. General form:
 
@@ -244,7 +219,7 @@ Therefore convolution is used for:
 - Detail enhancement
 - Other spatial filtering operations
 
-## 11. Correlation vs convolution: main idea
+### 11. Correlation vs convolution: main idea
 
 Think of them this way:
 
@@ -254,7 +229,7 @@ Think of them this way:
 | Main idea | matching | filtering |
 | Mathematically | no kernel flip | kernel flip |
 
-## 12. Convolution theorem
+### 12. Convolution theorem
 
 The convolution theorem connects spatial-domain convolution with multiplication in the Fourier domain. If $f(x) \Leftrightarrow F(u)$ and $h(x) \Leftrightarrow H(u)$, then:
 
@@ -272,7 +247,7 @@ F H                    f * h
 
 This is the CONVOLUTION THEOREM.
 
-## 13. Correlation theorem
+### 13. Correlation theorem
 
 Correlation has a very similar Fourier-domain relationship. If $f(x) \Leftrightarrow F(u)$ and $h(x) \Leftrightarrow H(u)$, then:
 
@@ -287,7 +262,7 @@ where $H^*(u)$ means the COMPLEX CONJUGATE of $H(u)$. Therefore: Correlation in 
 
 The complex conjugate is the key difference.
 
-## 14. Why does the complex conjugate appear?
+### 14. Why does the complex conjugate appear?
 
 Suppose $F(u) = |F(u)|\,e^{j\varphi_f}$ and $H(u) = |H(u)|\,e^{j\varphi_h}$. The complex conjugate of $H$ is:
 
@@ -301,7 +276,7 @@ Notice the phase difference $\varphi_f - \varphi_h$. This is consistent with the
 
 The complex conjugate appears mathematically because correlation contains a reversal/sign change that leads to conjugation in the Fourier domain.
 
-## 15. Convolution theorem vs correlation theorem
+### 15. Convolution theorem vs correlation theorem
 
 The most important comparison:
 
@@ -327,7 +302,7 @@ The difference is:
 - convolution → multiply $F$ and $H$
 - correlation → multiply $F$ and complex conjugate of $H$
 
-## 16. Why use the Fourier domain?
+### 16. Why use the Fourier domain?
 
 Spatial convolution can require many multiplications and additions, especially for large images and large kernels. Instead, we can use:
 
@@ -351,7 +326,7 @@ Image          Kernel                Image          Template
 
 So spatial convolution can be performed as FFT → multiplication → inverse FFT. This can be computationally advantageous for large images/kernels.
 
-## 17. Connection with the DFT
+### 17. Connection with the DFT
 
 There is an important issue when using the DFT. The DFT treats a finite sequence/image as PERIODIC. Therefore:
 
@@ -369,7 +344,7 @@ naturally gives CIRCULAR convolution/correlation. This can create unwanted wrap-
 
 For example, something that leaves the right side of the image can effectively reappear on the left because the DFT considers the image periodic.
 
-## 18. Zero padding for linear convolution
+### 18. Zero padding for linear convolution
 
 To obtain linear convolution using the DFT, sufficient zero-padding is needed. For two 1-D sequences of lengths $M$ and $N$, use a DFT length satisfying:
 
@@ -381,7 +356,7 @@ $$(M + P - 1) \times (N + Q - 1)$$
 
 The purpose is to prevent the unwanted circular wrap-around from contaminating the desired linear convolution result.
 
-## 20. Six key things to remember
+### 20. Six key things to remember
 
 1. **Correlation.** Correlation measures similarity while shifting one function or template across another.
 2. **Convolution.** Convolution flips one function/kernel and then slides it across the other.
@@ -390,10 +365,32 @@ The purpose is to prevent the unwanted circular wrap-around from contaminating t
 5. **Fourier theorems.** Convolution: $f * h \Leftrightarrow F\,H$. Correlation: $f \star h \Leftrightarrow F\,H^*$.
 6. **DFT warning.** DFT-based multiplication gives circular convolution/correlation because the DFT treats signals/images as periodic. To obtain the desired linear result, use sufficient zero-padding.
 
-## Topics
+## Example
 
-[[Circular statistics]] · [[Convolution]] · [[Cross-correlation]] · [[Fourier transform]] · [[Laplacian]] · [[Normal distribution (topic)]]
+### 7. Simple numerical difference
 
-## See also (other sources)
+Suppose $f = [1\ \ 2\ \ 3\ \ 4]$ and $h = [1\ \ 2]$.
 
-- [[Cross-correlation is a convolution (used in note 12)]]
+**For convolution**, flip $h$: $[1\ \ 2] \to h_{\text{flipped}} = [2\ \ 1]$. At one position:
+
+```
+[1  2]       image
+[2  1]       flipped kernel
+```
+
+$$1\cdot2 + 2\cdot1 = 2 + 2 = 4$$
+
+**For correlation**, do not flip $h$:
+
+```
+[1  2]       image
+[1  2]       kernel
+```
+
+$$1\cdot1 + 2\cdot2 = 1 + 4 = 5$$
+
+Therefore: convolution → 4, correlation → 5. The operations can therefore produce different results.
+
+## Related
+
+- [[Theory 03a - Proofs for note 3#9. Cross-correlation is a convolution (used in note 12)|Cross-correlation is a convolution (used in note 12)]]

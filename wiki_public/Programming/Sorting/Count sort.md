@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 2-core
 subject: Sorting
-source: programming_cookbook/sort/count_sort.py
-tags: [programming/sort, level/2-core]
 ---
 # Count sort
 
-Map: [[Sorting (map)]] · Source: `programming_cookbook/sort/count_sort.py`
+Index: [[Sorting index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Counting sort** sorts non-negative integers without comparing them. It counts how often each value occurs, turns the counts into running totals (a [[Prefix sum|cumulative sum]]) that give each value's last position in the output, then places the elements from right to left so equal values keep their order (it is stable). Time $O(n + k)$, where $k$ is the largest value, so it is fast when $k$ is small. It is the per-digit step inside [[Radix sort]].
 
 Uses Cumulative Sum
@@ -60,7 +57,3 @@ print("Sorted array:", sorted_arr)
 # into exact positions in the output array, which is why Counting Sort
 # can sort elements efficiently and stably.
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Sorting algorithms]]

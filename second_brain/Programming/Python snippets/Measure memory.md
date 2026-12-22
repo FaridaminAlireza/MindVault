@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Python snippets
-source: programming_cookbook/handy_snippets/measure_memory.py
-tags: [programming/handy-snippets, level/1-foundation]
 ---
 # Measure memory
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/measure_memory.py`
+Index: [[Python snippets index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > This snippet logs how much **memory** (resident set size, RSS, in MB) and **CPU** (%) the current Python process uses, appending one line per measurement to a text file. It uses the third-party package `psutil` (`pip install psutil`).
 >
 > RSS is the physical memory the process currently holds. CPU percent is measured over a short interval (0.1 s here), so a single reading is noisy; log several readings, as the example loop does.

@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 1-foundation
 subject: Trigonometry
-source: mathematical_concepts/trig_principle_angles.py
-tags: [math/trigonometry, level/1-foundation]
 ---
 # Principal angles
 
-Map: [[Trigonometry (map)]] · Source: `mathematical_concepts/trig_principle_angles.py`
-
+Index: [[Trigonometry index]]
 
 *Principal Angles in Trigonometry*
 
-## 1. Introduction
+## Key idea
+
+### 1. Introduction
 
 A **principal angle** is the smallest positive angle measured from the positive x-axis to a given ray in standard position.
 
@@ -29,7 +27,7 @@ In standard trigonometry, angles can have infinitely many equivalent rotations b
 - The angle −45° has a principal angle: $-45° + 360° = 315°$
 - The angle $17\pi/6$ (≈510°) has a principal angle: $17\pi/6 - 2\pi = 17\pi/6 - 12\pi/6 = 5\pi/6$
 
-## 2. Coterminal Angles
+### 2. Coterminal Angles
 
 Angles with the same terminal side but different rotations are called **coterminal angles**. General rule:
 
@@ -43,15 +41,15 @@ $$\cos(\theta + 2\pi) = \cos\theta, \qquad \sin(\theta + 2\pi) = \sin\theta \qua
 
 Thus, adding multiples of a full rotation does not change the position of the terminal side.
 
-## 3. Periodicity Rules
+### 3. Periodicity Rules
 
-### 3.1 Sine and Cosine
+#### 3.1 Sine and Cosine
 
 $$\sin(\theta + 2\pi) = \sin\theta, \qquad \cos(\theta + 2\pi) = \cos\theta$$
 
 **Proof:** Using unit circle definition: coordinates of a point on unit circle at $\theta$ are $(\cos\theta, \sin\theta)$. A full rotation ($2\pi$) returns the point to the same location → coordinates unchanged.
 
-### 3.2 Tangent
+#### 3.2 Tangent
 
 $$\tan(\theta + \pi) = \tan\theta$$
 
@@ -61,7 +59,7 @@ $$\tan(\theta + \pi) = \frac{\sin(\theta + \pi)}{\cos(\theta + \pi)} = \frac{-\s
 
 So tangent repeats every $\pi$ radians (180°).
 
-### 3.3 Even-Odd Identities
+#### 3.3 Even-Odd Identities
 
 | | |
 |---|---|
@@ -71,7 +69,7 @@ So tangent repeats every $\pi$ radians (180°).
 
 **Proof:** Using symmetry of unit circle: Cosine is x-coordinate (symmetric about y-axis). Sine is y-coordinate (symmetric about x-axis).
 
-## 4. Quadrant Rules for Signs
+### 4. Quadrant Rules for Signs
 
 | Quadrant | Range | sin | cos | tan |
 |---|---|---|---|---|
@@ -80,7 +78,7 @@ So tangent repeats every $\pi$ radians (180°).
 | III | 180° to 270° | − | − | + |
 | IV | 270° to 360° | − | + | − |
 
-### Right Angle, Acute Angle, and Obtuse Angle
+#### Right Angle, Acute Angle, and Obtuse Angle
 
 **Right Angle:** A right angle is an angle that measures exactly 90°, which is equal to $\pi/2$ radians. It represents a perfect quarter turn and is formed when two lines are perpendicular to each other. A small square symbol is often used to mark a right angle in diagrams.
 
@@ -88,7 +86,7 @@ So tangent repeats every $\pi$ radians (180°).
 
 **Obtuse Angle:** An obtuse angle is any angle that measures greater than 90° and less than 180° ($90° < \theta < 180°$). In radians, this means $\pi/2 < \theta < \pi$. Obtuse angles are wider than a right angle but less than a straight line. Example: 120°, 135° are obtuse angles.
 
-## 5. Reference Angle
+### 5. Reference Angle
 
 Reference angle is the acute angle formed by the terminal side of $\theta$ and the x-axis. It helps to compute trigonometric values using the nearest first-quadrant angle.
 
@@ -112,11 +110,11 @@ Answer: 240°
 
 Answer: $\pi/4$
 
-## 6. Sine and Cosine Symmetry Rules (Based on Unit Circle Geometry)
+### 6. Sine and Cosine Symmetry Rules (Based on Unit Circle Geometry)
 
 We use the unit circle to analyze how coordinates change when angles move around the quadrants. Recall: on the unit circle, any angle $\theta$ has coordinates $(\cos\theta, \sin\theta)$.
 
-### A. Rules Involving π/2 (90°)
+#### A. Rules Involving π/2 (90°)
 
 **Rule 1: $\sin(\pi/2 - \theta) = \cos\theta$**
 
@@ -142,7 +140,7 @@ But note sign check: In Quadrant II, cosine is negative and sine positive. Thus,
 
 ---
 
-### B. Rules Involving π (180°)
+#### B. Rules Involving π (180°)
 
 **Rule 5: $\sin(\pi - \theta) = \sin\theta$**
 
@@ -162,7 +160,7 @@ But note sign check: In Quadrant II, cosine is negative and sine positive. Thus,
 
 ---
 
-## Summary of the Symmetry Rules
+### Summary of the Symmetry Rules
 
 | Sine | Cosine |
 |---|---|
@@ -181,7 +179,3 @@ But note sign check: In Quadrant II, cosine is negative and sine positive. Thus,
 - So $\sin(\pi/2 + \theta)$ gives a **negative value** when $\theta > 90°$
 
 This still follows the identity $\sin(\pi/2 + \theta) = \cos\theta$. But since $\theta > 90°$ often puts $\cos\theta$ in a negative region, the result becomes negative.
-
-## Topics
-
-[[Rotation]]

@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 1-foundation
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_basic_definitions.py
-tags: [math/geometry-processing, level/1-foundation]
 ---
 # Polygon mesh basic definitions
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_basic_definitions.py`
+Index: [[Geometry processing index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Basic vocabulary for working with polygon meshes: **topology** (how vertices, edges and faces connect), **manifold** versus **non-manifold** meshes (whether every small neighbourhood looks like a disc), and **polygon soup** (faces with no connectivity at all). The second half explains angle-weighted pseudo-normals, which give a reliable inside/outside test for points near a mesh. Next: [[Half-edge structure]].
 
-## Topology
+## Key idea
+
+### Topology
 
 Topology describes how the parts of a shape are connected, independently of exact geometric measurements such as lengths, angles, or coordinates. For a mesh, topology describes things such as:
 
@@ -27,7 +26,7 @@ For example, a cube and a deformed cube have different vertex coordinates but th
 
 In mesh processing, topology is therefore mainly about connectivity and neighborhood relationships.
 
-## Manifold mesh
+### Manifold mesh
 
 A manifold surface is a surface whose local neighborhood behaves like an ordinary 2D surface.
 
@@ -55,7 +54,7 @@ Example of a manifold vertex:
 
 The triangles form one continuous neighborhood around the vertex.
 
-## Non-manifold mesh
+### Non-manifold mesh
 
 A non-manifold mesh violates the local surface condition. A common example is two surfaces touching only along an edge:
 
@@ -90,7 +89,7 @@ The neighborhood around O consists of separate surface pieces that meet only at 
 
 > **Important:** A mesh can have multiple disconnected components and still be manifold. "Disconnected" and "non-manifold" are different concepts.
 
-## Polygon soup
+### Polygon soup
 
 A polygon soup is a collection of polygons that does not necessarily have consistent connectivity information. For example, imagine storing:
 
@@ -118,7 +117,7 @@ Therefore:
 | **Mesh** | polygons plus explicit, consistent connectivity information. |
 | **Manifold mesh** | a mesh whose local connectivity satisfies the manifold surface conditions. |
 
-## Relationship
+### Relationship
 
 The concepts can be viewed like this:
 
@@ -148,11 +147,11 @@ For example:
 
 Thus geometry describes the shape numerically, while topology describes its connectivity.
 
-## Angle-weighted pseudo-normals
+### Angle-weighted pseudo-normals
 
 A triangle has a well-defined face normal. But an edge or vertex usually belongs to several faces, so it does not have one obvious geometric normal. An angle-weighted pseudo-normal provides a consistent normal for faces, edges, and vertices.
 
-### 1. Face pseudo-normal
+#### 1. Face pseudo-normal
 
 For a face $c$, simply use its unit normal: $n(c)$ = normalized face normal. For a triangle with vertices $a, b, c$:
 
@@ -160,7 +159,7 @@ $$n(c) = \text{normalize}\big((b-a) \times (c-a)\big)$$
 
 This points to the chosen "outside" side of the triangle.
 
-### 2. Edge pseudo-normal
+#### 2. Edge pseudo-normal
 
 Suppose an edge belongs to two faces:
 
@@ -184,7 +183,7 @@ $$n(e) = \text{normalize}(\alpha_1n_1 + \alpha_2n_2)$$
 
 The resulting vector lies between the normals of the neighboring faces. It represents the normal of the surface near the edge.
 
-### 3. Vertex pseudo-normal
+#### 3. Vertex pseudo-normal
 
 A vertex can belong to many faces. For example:
 
@@ -209,13 +208,13 @@ This is the angle-weighted vertex pseudo-normal. The important idea is:
 
 Therefore the pseudo-normal reflects the geometry surrounding the vertex more accurately than simply averaging all face normals equally.
 
-### Why angle weighting?
+#### Why angle weighting?
 
 Consider two faces meeting at a vertex. Face A occupies a very small angular region. Face B occupies a large angular region. Giving them equal weights would imply that they contribute equally to the local surface geometry.
 
 Angle weighting instead gives: contribution proportional to the amount of surface angle represented by the face. This makes the vertex pseudo-normal behave more naturally.
 
-### Inside / outside sign test
+#### Inside / outside sign test
 
 Suppose $c$ = a point on the mesh, $g$ = a query point near $c$, $n(c)$ = pseudo-normal at $c$. Consider:
 
@@ -230,7 +229,7 @@ If the normal is defined to point OUTWARD:
 
 So $(g-c)^Tn(c) < 0$ indicates that $g$ is on the inside side of the surface.
 
-### Geometric interpretation
+#### Geometric interpretation
 
 Imagine a surface point $c$:
 
@@ -251,7 +250,7 @@ Imagine a surface point $c$:
 - If $g-c$ points opposite to $n(c)$: angle > 90 degrees. Therefore $(g-c)\cdot n(c) < 0$ and $g$ is classified as being on the inside side.
 - If $g-c$ points in the same direction as $n(c)$: angle < 90 degrees. Therefore $(g-c)\cdot n(c) > 0$ and $g$ is classified as being on the outside side.
 
-### Why "pseudo"-normal?
+#### Why "pseudo"-normal?
 
 At a face, the normal is a true geometric normal. At a sharp edge or vertex, however, there may not be one unique mathematical surface normal. For example, at a sharp edge:
 
@@ -273,7 +272,7 @@ The two faces have different normals. There is no unique normal exactly at the e
 - collision detection
 - point-to-mesh classification
 
-## One-ring neighbourhood
+### One-ring neighbourhood
 
 In a triangular mesh, the one-ring neighbourhood of a vertex is the set of vertices, edges, and faces directly connected to that vertex.
 
@@ -282,7 +281,3 @@ The one-ring is important because it describes the local neighbourhood around a 
 For a manifold interior vertex, the one-ring faces form a closed cycle around the vertex. If the vertex has valence $n$, it normally has $n$ neighbouring vertices and $n$ incident triangular faces. (The word interior means that the vertex is not on the boundary of the mesh.)
 
 For a boundary vertex, the one-ring is not closed: the incident faces form a chain rather than a complete cycle.
-
-## Topics
-
-[[Behaviour classification]] · [[Polygon meshes]]

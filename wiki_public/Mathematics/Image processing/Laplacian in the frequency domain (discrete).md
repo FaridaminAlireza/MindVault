@@ -1,16 +1,14 @@
 ---
 type: concept
-level: 3-advanced
 subject: Image processing
-source: mathematical_concepts/img_laplacian_frequency_domain_discrete.py
-tags: [math/image-processing, level/3-advanced]
 ---
 # Laplacian in the frequency domain (discrete)
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_laplacian_frequency_domain_discrete.py`
+Index: [[Image processing index]]
 
+## Key idea
 
-## 1. Introduction
+### 1. Introduction
 
 The Laplacian is a second-order derivative operator. Its purpose is to measure how rapidly image intensity changes in space.
 
@@ -27,7 +25,7 @@ For the standard 4-neighbor Laplacian, the result is isotropic with respect to t
 
 ---
 
-## 2. The discrete spatial-domain Laplacian
+### 2. The discrete spatial-domain Laplacian
 
 For a continuous image $f(x,y)$:
 
@@ -44,7 +42,7 @@ $$\nabla^2 f[m,n] = f[m+1,n] + f[m-1,n] + f[m,n+1] + f[m,n-1] - 4f[m,n]$$
 
 ---
 
-## 3. Discrete Laplacian mask
+### 3. Discrete Laplacian mask
 
 The previous equation corresponds to:
 
@@ -56,7 +54,7 @@ Therefore $\nabla^2 f = f * h$, where $h$ is the discrete Laplacian mask. This i
 
 ---
 
-## 4. Why study the Laplacian in the frequency domain?
+### 4. Why study the Laplacian in the frequency domain?
 
 The advantage is that spatial operations such as convolution and discrete differences become multiplication in the frequency domain.
 
@@ -68,7 +66,7 @@ The advantage is that spatial operations such as convolution and discrete differ
 
 ---
 
-## 5. Discrete Fourier transform
+### 5. Discrete Fourier transform
 
 For an $M \times N$ image, the 2D DFT is:
 
@@ -82,7 +80,7 @@ The important point is that the DFT represents the image as a collection of disc
 
 ---
 
-## 6. Discrete differentiation
+### 6. Discrete differentiation
 
 In the continuous case: $\dfrac{d}{dx} \Leftrightarrow j2\pi u$. But in the discrete case, we approximate the derivative using a difference. For example, use the forward difference:
 
@@ -92,7 +90,7 @@ We now derive what this operation becomes in the frequency domain.
 
 ---
 
-## 7. DFT of the discrete first difference
+### 7. DFT of the discrete first difference
 
 Take the 2D DFT:
 
@@ -122,7 +120,7 @@ This is the discrete equivalent of $d/dx \Leftrightarrow j2\pi u$ and $d/dy \Lef
 
 ---
 
-## 8. Discrete second difference
+### 8. Discrete second difference
 
 The discrete second derivative in x is $f[m+1,n] - 2f[m,n] + f[m-1,n]$. We can obtain its frequency-domain multiplier by applying the first-difference idea twice. For the second difference:
 
@@ -152,7 +150,7 @@ This is the key difference from the continuous case.
 
 ---
 
-## 9. Deriving the discrete Laplacian
+### 9. Deriving the discrete Laplacian
 
 The discrete Laplacian is $\nabla^2 f = D_{xx} + D_{yy}$, where:
 
@@ -172,7 +170,7 @@ $$= -4\left[\sin^2(\pi u/M) + \sin^2(\pi v/N)\right]\,F[u,v]$$
 
 Therefore:
 
-### Discrete frequency-domain Laplacian
+#### Discrete frequency-domain Laplacian
 
 $$L[u,v] = -4\left[\sin^2(\pi u/M) + \sin^2(\pi v/N)\right]$$
 
@@ -184,7 +182,7 @@ This is the discrete counterpart of the continuous result: $-4\pi^2(u^2+v^2)\,F(
 
 ---
 
-## 10. Why does the discrete formula look different?
+### 10. Why does the discrete formula look different?
 
 | Continuous Laplacian | Discrete Laplacian |
 |---|---|
@@ -207,7 +205,7 @@ This is why the discrete result resembles the continuous Laplacian at low freque
 
 ---
 
-## 11. Why does the discrete Laplacian emphasize high frequencies?
+### 11. Why does the discrete Laplacian emphasize high frequencies?
 
 The discrete multiplier is:
 
@@ -224,7 +222,7 @@ This is why the discrete Laplacian behaves as a highpass operator.
 
 ---
 
-## 12. Radial interpretation
+### 12. Radial interpretation
 
 For the continuous Laplacian we could write $D^2 = u^2 + v^2$ and $H(u,v) = -4\pi^2D^2$. For the discrete Laplacian, the corresponding quantity is:
 
@@ -238,7 +236,7 @@ This shows that the response depends on the discrete frequency coordinates throu
 
 ---
 
-## 13. Laplacian filter shape
+### 13. Laplacian filter shape
 
 At the frequency origin, $u = 0$, $v = 0$. Therefore $H_L[0,0] = 0$.
 
@@ -248,7 +246,7 @@ Unlike a lowpass filter, the Laplacian is weakest at the center and strongly res
 
 ---
 
-## 14. Sharpening using the Laplacian
+### 14. Sharpening using the Laplacian
 
 The Laplacian highlights rapid intensity changes. To sharpen an image, we combine the original image with a Laplacian-derived image. Suppose we use:
 
@@ -276,7 +274,7 @@ $$\boxed{H_{\text{sharp}}[u,v] = 1 + 4\left[\sin^2(\pi u/M) + \sin^2(\pi v/N)\ri
 
 ---
 
-## 15. Interpreting the discrete sharpening filter
+### 15. Interpreting the discrete sharpening filter
 
 The multiplier is $H_{\text{sharp}}[u,v] = 1 + 4\left[\sin^2(\pi u/M) + \sin^2(\pi v/N)\right]$.
 
@@ -286,7 +284,7 @@ The multiplier is $H_{\text{sharp}}[u,v] = 1 + 4\left[\sin^2(\pi u/M) + \sin^2(\
 
 ---
 
-## 16. Connection between continuous and discrete forms
+### 16. Connection between continuous and discrete forms
 
 | | Continuous | Discrete |
 |---|---|---|
@@ -302,7 +300,7 @@ but the exact multiplier changes because we are working with discrete samples.
 
 ---
 
-## 17. Why the discrete Laplacian is useful
+### 17. Why the discrete Laplacian is useful
 
 The discrete Laplacian provides a direct connection between spatial filtering and frequency filtering.
 
@@ -313,7 +311,7 @@ The two operations produce the same result under the corresponding DFT/circular-
 
 ---
 
-## Key properties of the discrete Laplacian filter
+### Key properties of the discrete Laplacian filter
 
 - It is a second-order difference operator.
 - It measures local curvature/change.
@@ -329,10 +327,6 @@ The two operations produce the same result under the corresponding DFT/circular-
 - The corresponding sharpening filter is: $H_{\text{sharp}}[u,v] = 1 + 4\left[\sin^2(\pi u/M) + \sin^2(\pi v/N)\right]$
 - At low frequencies, the discrete formula approaches the continuous behavior because $\sin(x) \approx x$ for small $x$.
 
-## Topics
+## Related
 
-[[Convolution]] · [[Derivative]] · [[Fourier transform]] · [[Frequency-domain filtering]] · [[Laplacian]] · [[Rotation]]
-
-## See also (other sources)
-
-- [[Signals and systems - main terms]]
+- [[Theory 03 - Convolution and LTI systems#2. Main terms|Signals and systems - main terms]]

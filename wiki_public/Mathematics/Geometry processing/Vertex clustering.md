@@ -1,15 +1,12 @@
 ---
 type: concept
-level: 3-advanced
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_vertext_clustering.py
-tags: [math/geometry-processing, level/3-advanced]
 ---
 # Vertex clustering
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_vertext_clustering.py`
+Index: [[Geometry processing index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Section 6 says the PSD quadric is "guaranteed" a single minimum; that holds only when $A$ is positive **definite** — section 8 itself describes the singular case with infinitely many minima. Section 2 calls $d_i$ an "absolute" distance, though it is signed (as the note then explains).
 
 *Mathematical foundations of the Quadric Error Metric (QEM) — a comprehensive guide to surface simplification, geometric error formulation, and linear matrix optimization*
@@ -29,7 +26,9 @@ This document synthesizes the geometric intuition, mathematical derivation, alge
 
 ---
 
-## 1. Geometric background & the surface assumption
+## Key idea
+
+### 1. Geometric background & the surface assumption
 
 When reducing the complexity of a 3D mesh (vertex clustering or edge collapse), an algorithm groups several adjacent triangles inside a local spatial cell (an epsilon-cell) and merges them into a single representative vertex. To prevent sharp structural features (like crisp edges or sharp corners) from melting or blunting during this process, mesh processing frameworks rely on a crucial topological assumption:
 
@@ -47,7 +46,7 @@ By analyzing these configurations, the algorithm can calculate exactly where fla
 
 ---
 
-## 2. The supporting plane: geometry and the offset scalar (dᵢ)
+### 2. The supporting plane: geometry and the offset scalar (dᵢ)
 
 Let a single triangle inside a cell be denoted by $t_i$. Every triangle sits on an infinite, flat, invisible geometric sheet known as its **supporting plane** ($P_i$). To mathematically define this infinite plane, we use two parameters:
 
@@ -58,7 +57,7 @@ The text defines a scalar parameter $d_i$ as:
 
 $$d_i = n_i^Tx_i \quad (\text{which is the vector dot product } n_i\cdot x_i)$$
 
-### Proof / geometric explanation: why dᵢ is the origin offset distance
+#### Proof / geometric explanation: why dᵢ is the origin offset distance
 
 The shortest, most direct distance from the absolute origin of our world (0,0,0) to any infinite plane is always a straight line that strikes the plane at a perfect 90-degree right angle. Because the unit normal vector $n_i$ is already defined as perpendicular to the plane, this path of shortest distance runs perfectly parallel to the direction of $n_i$.
 
@@ -88,7 +87,7 @@ Therefore, $d_i = n_i^Tx_i$ represents the absolute perpendicular distance from 
 
 ---
 
-## 3. Measuring distance to a supporting plane
+### 3. Measuring distance to a supporting plane
 
 Now, let us introduce a completely random test point $x$ floating anywhere in 3D space. We want to measure the perpendicular distance from this point $x$ to our infinite plane $P_i$. We can think of this by breaking down coordinates into a shared directional axis ($n_i$):
 
@@ -105,48 +104,7 @@ $$\text{dist}^2(x, P_i) = (n_i^Tx - d_i)^2$$
 
 ---
 
-## 4. The homogeneous coordinate trick & matrix derivation
-
-Evaluating the expression $(n_i^Tx - d_i)^2$ directly across millions of triangles is highly inefficient because it requires separate vector multiplication, scalar subtraction, and squaring operations for every point evaluated.
-
-To compress this into a single, highly optimized matrix operation, the QEM algorithm deploys homogeneous coordinates, transforming standard 3D spatial problems into 4D projective space vector math. We define two 4-dimensional vectors (indicated by the bars over the variables):
-
-- $\bar x = (x, 1)$ → The 3D point vector with a trailing 1 appended: $(x, y, z, 1)$
-- $\bar n_i = (n_i, -d_i)$ → The 3D unit normal with the negative plane offset appended: $(n_x, n_y, n_z, -d_i)$
-
-Let us compute the 4D vector dot product $\bar n_i^T\bar x$:
-
-$$\bar n_i^T\bar x = n_xx + n_yy + n_zz + (-d_i\cdot1) = n_i^Tx - d_i$$
-
-The subtraction is automatically handled inside the dot product structure. Consequently, the squared distance can be elegantly rewritten as:
-
-$$\text{dist}^2(x, P_i) = (\bar n_i^T\bar x)^2$$
-
-### Proof: converting the squared vector to a quadratic matrix sandwich
-
-By linear algebra matrix distribution laws, squaring a scalar dot product vector is identical to multiplying the vector transpose sequence. We can re-associate the terms as follows:
-
-$$(\bar n_i^T\bar x)^2 = (\bar n_i^T\bar x)(\bar n_i^T\bar x)$$
-
-Since the dot product of two vectors commutes and can be re-ordered via transpose manipulation (knowing that a scalar transposed is just itself, so $\bar n_i^T\bar x$ is equal to $\bar x^T\bar n_i$):
-
-$$(\bar n_i^T\bar x)(\bar n_i^T\bar x) = (\bar x^T\bar n_i)(\bar n_i^T\bar x)$$
-
-By applying associative groupings, we pull the $\bar x$ vectors to the outer boundaries:
-
-$$= \bar x^T(\bar n_i\bar n_i^T)\bar x$$
-
-Look closely at the inner term: $\bar n_i\bar n_i^T$. Multiplying a 4×1 column vector by a 1×4 row vector results in a symmetric, 4×4 matrix grid. We define this matrix as $Q_i$:
-
-$$Q_i = \bar n_i\bar n_i^T$$
-
-This 4×4 matrix $Q_i$ represents the complete, immutable geometric signature of that specific triangle plane. The final squared distance formula becomes:
-
-$$\text{dist}^2(x, P_i) = \bar x^TQ_i\bar x$$
-
----
-
-## 5. Grouping geometry: the distributive property and matrix factoring
+### 5. Grouping geometry: the distributive property and matrix factoring
 
 When collapsing a local mesh region containing several triangles, our goal is to find a singular vertex location $x$ that minimizes the total squared distance to ALL triangles within that cluster simultaneously. Let a cluster contain $k$ triangles. The Total Error is the sum of squared distances:
 
@@ -168,7 +126,7 @@ $$\text{Total Error} = \bar x^TQ_{\text{total}}\bar x$$
 
 ---
 
-## 6. Understanding the quadratic form
+### 6. Understanding the quadratic form
 
 An equation structured as $x^TAx$ is called a **Quadratic Form**. It dictates an algebraic expression where every term has a combined degree of exactly two (e.g., $x^2$, $y^2$, or $xy$), containing no isolated linear variables or independent constants.
 
@@ -178,7 +136,7 @@ The height of this bowl at any given coordinate represents the total geometric d
 
 ---
 
-## 7. The optimization algorithm: solving for the minimum error vertex
+### 7. The optimization algorithm: solving for the minimum error vertex
 
 To find the absolute best coordinate $x^* = (x, y, z)$ that minimizes the Total Error, we use calculus: take the derivative (gradient), set it to zero, and isolate $x$.
 
@@ -214,7 +172,52 @@ By running a fast matrix inversion or using Cramer's Rule / Gaussian Elimination
 
 ---
 
-## 8. Edge cases and fallback strategies
+## Proof / derivation
+
+### 4. The homogeneous coordinate trick & matrix derivation
+
+Evaluating the expression $(n_i^Tx - d_i)^2$ directly across millions of triangles is highly inefficient because it requires separate vector multiplication, scalar subtraction, and squaring operations for every point evaluated.
+
+To compress this into a single, highly optimized matrix operation, the QEM algorithm deploys homogeneous coordinates, transforming standard 3D spatial problems into 4D projective space vector math. We define two 4-dimensional vectors (indicated by the bars over the variables):
+
+- $\bar x = (x, 1)$ → The 3D point vector with a trailing 1 appended: $(x, y, z, 1)$
+- $\bar n_i = (n_i, -d_i)$ → The 3D unit normal with the negative plane offset appended: $(n_x, n_y, n_z, -d_i)$
+
+Let us compute the 4D vector dot product $\bar n_i^T\bar x$:
+
+$$\bar n_i^T\bar x = n_xx + n_yy + n_zz + (-d_i\cdot1) = n_i^Tx - d_i$$
+
+The subtraction is automatically handled inside the dot product structure. Consequently, the squared distance can be elegantly rewritten as:
+
+$$\text{dist}^2(x, P_i) = (\bar n_i^T\bar x)^2$$
+
+#### Proof: converting the squared vector to a quadratic matrix sandwich
+
+By linear algebra matrix distribution laws, squaring a scalar dot product vector is identical to multiplying the vector transpose sequence. We can re-associate the terms as follows:
+
+$$(\bar n_i^T\bar x)^2 = (\bar n_i^T\bar x)(\bar n_i^T\bar x)$$
+
+Since the dot product of two vectors commutes and can be re-ordered via transpose manipulation (knowing that a scalar transposed is just itself, so $\bar n_i^T\bar x$ is equal to $\bar x^T\bar n_i$):
+
+$$(\bar n_i^T\bar x)(\bar n_i^T\bar x) = (\bar x^T\bar n_i)(\bar n_i^T\bar x)$$
+
+By applying associative groupings, we pull the $\bar x$ vectors to the outer boundaries:
+
+$$= \bar x^T(\bar n_i\bar n_i^T)\bar x$$
+
+Look closely at the inner term: $\bar n_i\bar n_i^T$. Multiplying a 4×1 column vector by a 1×4 row vector results in a symmetric, 4×4 matrix grid. We define this matrix as $Q_i$:
+
+$$Q_i = \bar n_i\bar n_i^T$$
+
+This 4×4 matrix $Q_i$ represents the complete, immutable geometric signature of that specific triangle plane. The final squared distance formula becomes:
+
+$$\text{dist}^2(x, P_i) = \bar x^TQ_i\bar x$$
+
+---
+
+## Pitfalls
+
+### 8. Edge cases and fallback strategies
 
 In practical mesh processing, the matrix $A$ is not always invertible. The 3×3 matrix $A$ lacks a valid inverse if its determinant equals zero ($\det(A) = 0$), indicating a singular matrix.
 
@@ -226,7 +229,3 @@ In practical mesh processing, the matrix $A$ is not always invertible. The 3×3 
 2. **Optimal Selection:** It explicitly compares these three discrete error values and snaps the final vertex position to whichever coordinate yields the lowest geometric distortion.
 
 > This dual-path optimization architecture ensures that QEM remains perfectly robust, reconstructing crisp, sharp corners when tangent surfaces intersect, while falling back safely to midpoint snapping across uniform flat regions.
-
-## Topics
-
-[[Derivative]] · [[Determinant]] · [[Dot product]] · [[Gradient]] · [[Polygon meshes]] · [[Quadratic form]]

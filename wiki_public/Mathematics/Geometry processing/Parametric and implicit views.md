@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 1-foundation
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_parameteric_and_implicit_views.py
-tags: [math/geometry-processing, level/1-foundation]
 ---
 # Parametric and implicit views
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_parameteric_and_implicit_views.py`
-
+Index: [[Geometry processing index]]
 
 *Parametric vs implicit surfaces*
 
-## 1. Parametric surface
+## Key idea
+
+### 1. Parametric surface
 
 A parametric surface represents a surface by directly generating its points. General form:
 
@@ -32,7 +30,7 @@ $$p(u,v) = p_0 + u\,a + v\,b$$
 
 where $p_0$ is a point and $a,b$ are two direction vectors. The parameters describe how we move across the surface.
 
-## 2. Implicit surface
+### 2. Implicit surface
 
 An implicit surface is defined by an equation that its points satisfy. General form:
 
@@ -54,12 +52,12 @@ An implicit function can also describe inside and outside:
 
 This is useful for distance fields and isosurfaces.
 
-## 3. Main difference
+### 3. Main difference
 
 - **Parametric:** $(u,v) \to (x,y,z)$. We start with parameters and generate surface points.
 - **Implicit:** $(x,y,z) \to F(x,y,z)$. We start with a spatial point and determine its function value.
 
-## 4. Parametric strengths
+### 4. Parametric strengths
 
 A major advantage is direct control. $p(u,v)$ immediately gives a surface point. We can sample $u_0, u_1, u_2, \dots$ and $v_0, v_1, v_2, \dots$ and connect neighboring samples to create triangles.
 
@@ -71,7 +69,7 @@ $$p_u = \frac{\partial p}{\partial u}, \qquad p_v = \frac{\partial p}{\partial v
 
 Then $n = p_u \times p_v$ gives a surface-normal direction, assuming the derivatives are independent.
 
-## 5. Parametric weaknesses
+### 5. Parametric weaknesses
 
 A single parameterization may not describe complicated topology easily. For example, a sphere cannot be covered smoothly by one ordinary rectangular parameter domain without singularities. Complex surfaces may require:
 
@@ -81,7 +79,7 @@ A single parameterization may not describe complicated topology easily. For exam
 
 Parameterization can also introduce distortion. A uniform change in $u$ or $v$ does not necessarily correspond to the same physical distance everywhere. Therefore, a uniform parameter grid does not necessarily produce a uniform mesh on the actual surface.
 
-## 6. Implicit strengths
+### 6. Implicit strengths
 
 Implicit surfaces handle complicated shapes and topology naturally. For example, $F(x,y,z) = 0$ can represent surfaces containing holes, disconnected components, merging regions, splitting regions — without explicitly creating separate surface patches.
 
@@ -97,7 +95,7 @@ $$n = \frac{\nabla F}{|\nabla F|}$$
 
 gives the unit normal.
 
-## 7. Implicit weaknesses
+### 7. Implicit weaknesses
 
 An implicit equation does not directly give us a surface point. Given $F(x,y,z) = 0$, we need to find points satisfying the equation. For complicated functions this can require numerical methods.
 
@@ -105,7 +103,7 @@ For example, to visualize an implicit surface on a grid, we can evaluate $F$ at 
 
 Another weakness is that parameter coordinates are not automatically available. For example, $F(x,y,z) = x^2 + y^2 + z^2 - R^2$ tells us whether a point is on the sphere, but $F$ itself does not provide a natural 2D coordinate pair $(u,v)$ for that point.
 
-## 8. Simple comparison
+### 8. Simple comparison
 
 | | Parametric | Implicit |
 |---|---|---|
@@ -114,7 +112,7 @@ Another weakness is that parameter coordinates are not automatically available. 
 | Strengths | Direct point generation; natural mesh sampling; convenient surface patches; natural parameter-based operations | Handles complex topology; natural inside/outside information; convenient for volumetric data; natural for level sets; gradient gives surface normals |
 | Weaknesses | Parameterization can be difficult; parameter distortion can occur; complex topology may need patches; singularities can appear | Surface extraction may be required; sampling can be computationally expensive; no natural 2D parameterization; direct mesh generation is less immediate |
 
-## 9. Connection to mesh processing
+### 9. Connection to mesh processing
 
 For a parametric surface $p(u,v)$, we sample the 2D parameter domain and directly obtain surface points. Then we connect neighboring points to construct a mesh.
 
@@ -144,7 +142,7 @@ The key conceptual difference is:
 
 ---
 
-## Where does a triangle mesh fit?
+### Where does a triangle mesh fit?
 
 A triangular mesh is an explicit surface representation, classified as explicit polygonal representation. The distinction is:
 
@@ -153,7 +151,3 @@ A triangular mesh is an explicit surface representation, classified as explicit 
 - **Parametric representation:** defines the surface using parameters.
 
 For a triangular mesh, the surface is explicitly described by: vertices + edges + triangles.
-
-## Topics
-
-[[Gradient]] · [[Parametric curves and surfaces]] · [[Polygon meshes]]

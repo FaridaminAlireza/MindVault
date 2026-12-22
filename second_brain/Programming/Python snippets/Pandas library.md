@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Python snippets
-source: programming_cookbook/handy_snippets/pandas_library.txt
-tags: [programming/handy-snippets, level/2-core]
 ---
 # Pandas library
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/pandas_library.txt`
-
+Index: [[Python snippets index]]
 
 *Notes on the Pandas library*
 
-## 1. What is pandas?
+## Key idea
+
+### 1. What is pandas?
 
 Pandas is a powerful open-source Python library for data analysis and manipulation. It provides high-level data structures and tools designed to make working with structured data fast, easy, and expressive.
 
@@ -24,7 +22,7 @@ Pandas is a powerful open-source Python library for data analysis and manipulati
 | `DataFrame` | 2D labeled table of columns with potentially different types |
 | `Index` | Labels for Series or DataFrame rows and columns |
 
-## 2. Importing pandas
+### 2. Importing pandas
 
 To use pandas, import it as:
 
@@ -34,7 +32,7 @@ import pandas as pd
 
 Pandas depends heavily on NumPy for numerical operations (see [[Numpy arrays]]).
 
-## 3. Pandas core structures
+### 3. Pandas core structures
 
 A **Series** is a one-dimensional labeled array that can hold any data type.
 
@@ -68,7 +66,7 @@ print(df)
 # 2  Charlie   35  Berlin
 ```
 
-## 4. Basic DataFrame operations
+### 4. Basic DataFrame operations
 
 ```python
 # Accessing data
@@ -90,7 +88,7 @@ df.loc[3] = ['David', 40, 'Rome', 'Italy']
 df.drop(0, axis=0, inplace=True)
 ```
 
-## 5. Reading and writing data
+### 5. Reading and writing data
 
 ```python
 # From CSV
@@ -106,7 +104,7 @@ df = pd.read_excel('data.xlsx')
 df = pd.DataFrame({'col1': [1, 2], 'col2': [3, 4]})
 ```
 
-## 6. Data cleaning and handling missing values
+### 6. Data cleaning and handling missing values
 
 ```python
 import numpy as np
@@ -126,7 +124,7 @@ df.dropna()
 df.fillna({'A': 0, 'B': df['B'].mean(), 'C': 'missing'})
 ```
 
-## 7. Data filtering and conditional selection
+### 7. Data filtering and conditional selection
 
 ```python
 df = pd.DataFrame({
@@ -145,7 +143,7 @@ df[(df['Age'] > 25) & (df['Salary'] < 80000)]
 df.query('Age > 25 and Salary < 80000')
 ```
 
-## 8. Grouping and aggregation
+### 8. Grouping and aggregation
 
 ```python
 # Group by column
@@ -158,7 +156,7 @@ df.groupby('Age').agg({'Salary': ['mean', 'max', 'min']})
 grouped.reset_index(inplace=True)
 ```
 
-## 9. Sorting and ranking
+### 9. Sorting and ranking
 
 ```python
 # Sort by column
@@ -171,7 +169,7 @@ df.sort_values(by=['Age', 'Salary'], ascending=[True, False])
 df['Rank'] = df['Salary'].rank(ascending=False)
 ```
 
-## 10. Merging, joining, and concatenation
+### 10. Merging, joining, and concatenation
 
 ```python
 # Merge (SQL-style join)
@@ -187,7 +185,7 @@ df1.set_index('ID').join(df2.set_index('ID'), how='outer')
 pd.concat([df1, df2], axis=0)
 ```
 
-## 11. Applying functions
+### 11. Applying functions
 
 ```python
 # Element-wise operation
@@ -201,7 +199,7 @@ df.apply(sum, axis=0)  # Sum by column
 df.apply(sum, axis=1)  # Sum by row
 ```
 
-## 12. Working with dates and times
+### 12. Working with dates and times
 
 ```python
 df = pd.DataFrame({
@@ -218,7 +216,7 @@ df['Day'] = df['Date'].dt.day
 df[df['Date'] > '2024-01-03']
 ```
 
-## 13. Descriptive statistics and summary
+### 13. Descriptive statistics and summary
 
 ```python
 # Basic statistics
@@ -235,7 +233,7 @@ df['City'].value_counts()
 df['City'].unique()
 ```
 
-## 14. Pandas and NumPy integration
+### 14. Pandas and NumPy integration
 
 Pandas integrates closely with NumPy — many operations delegate to NumPy under the hood. Examples:
 
@@ -250,22 +248,7 @@ np_arr = df.to_numpy()
 df_from_np = pd.DataFrame(np_arr, columns=['Col1', 'Col2'])
 ```
 
-## 15. Limitations of pandas
-
-1. **Memory usage**
-   - Pandas loads all data into memory, which can be expensive for very large datasets.
-   - For big data, consider using Dask, Vaex, or Polars.
-2. **Performance**
-   - Slower than NumPy for purely numerical computation.
-   - Operations on object dtype (strings) are slower.
-3. **Not thread-safe**
-   - Pandas operations don't natively support multithreading for performance gains.
-4. **Type inference**
-   - Pandas may infer dtypes incorrectly; explicit casting is often needed.
-5. **Missing value handling**
-   - `NaN` can behave inconsistently across dtypes.
-
-## 16. Performance: pandas `apply()` vs Python for loop
+### 16. Performance: pandas `apply()` vs Python for loop
 
 When performing operations on data in pandas, you have several choices:
 
@@ -304,7 +287,7 @@ df['score'] = df.apply(lambda row: row['x'] + row['y']*2, axis=1)
 - Data size is small (< 10,000 rows).
 - You must rely on external logic or complex state tracking.
 
-### Data transfer considerations
+#### Data transfer considerations
 
 If your data is originally in Python lists or dictionaries, it's not always faster to move it into a DataFrame just to use `apply()`. Example:
 
@@ -323,7 +306,7 @@ In most cases:
 - Small data → difference negligible.
 - Large data (>100k rows) → Method 1 (pure Python) might be faster because `apply` adds pandas overhead.
 
-## 17. Best practices
+### 17. Best practices
 
 - Prefer vectorized operations over loops.
 - Avoid using `apply()` or `for` for numeric-heavy workloads — use NumPy.
@@ -332,13 +315,26 @@ In most cases:
 - Use `.query()` or boolean indexing for filtering instead of `.loc[]` chains.
 - When working with huge datasets, use chunked reads (`pd.read_csv(..., chunksize=n)`).
 
-## 18. Key takeaways
+### 18. Key takeaways
 
 - Pandas is the go-to library for data manipulation and analysis.
 - Combines spreadsheet-like flexibility with NumPy's performance.
 - Ideal for structured (tabular) data.
 - For extremely large or parallel workloads, consider Numba, Polars, or Dask.
 
-## Topics
+## Pitfalls
 
-[[Sorting algorithms]] · [[Span and rank (topic)]]
+### 15. Limitations of pandas
+
+1. **Memory usage**
+   - Pandas loads all data into memory, which can be expensive for very large datasets.
+   - For big data, consider using Dask, Vaex, or Polars.
+2. **Performance**
+   - Slower than NumPy for purely numerical computation.
+   - Operations on object dtype (strings) are slower.
+3. **Not thread-safe**
+   - Pandas operations don't natively support multithreading for performance gains.
+4. **Type inference**
+   - Pandas may infer dtypes incorrectly; explicit casting is often needed.
+5. **Missing value handling**
+   - `NaN` can behave inconsistently across dtypes.

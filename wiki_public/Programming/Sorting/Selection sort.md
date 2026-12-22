@@ -1,18 +1,16 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Sorting
-source: programming_cookbook/sort/select_sort.py
-tags: [programming/sort, level/1-foundation]
 ---
 # Selection sort
 
-Map: [[Sorting (map)]] · Source: `programming_cookbook/sort/select_sort.py`
-
+Index: [[Sorting index]]
 
 **Selection sort** is a simple comparison-based sorting algorithm. It works by repeatedly selecting the smallest (or largest, depending on the order you want) element from the unsorted portion of the list and moving it to its correct position in the sorted portion.
 
-## Step-by-step explanation
+## Key idea
+
+### Step-by-step explanation
 
 1. Start with the whole list as unsorted.
 2. Find the smallest element in the unsorted part.
@@ -63,7 +61,3 @@ print("Sorted array:", sorted_arr)
 # Usage: Mostly educational; 
 # rarely used for large datasets because of inefficiency
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Sorting algorithms]]

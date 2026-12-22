@@ -1,17 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_fourier_series_symmetry.py
-tags: [math/calculus, level/2-core]
 ---
 # Fourier series symmetry: even and odd harmonics
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_fourier_series_symmetry.py`
+Index: [[Calculus index]]
 
 *Fourier Series Symmetry: Even and Odd Harmonics*
 
-## 1. Case 1: $f(t + T/2) = f(t)$ (Half-period repetition)
+## Key idea
+
+### 1. Case 1: $f(t + T/2) = f(t)$ (Half-period repetition)
 
 This condition means the function repeats every $T/2$ even though the Fourier series is written with period $T$.
 
@@ -61,7 +60,7 @@ $$a_n = \frac{2}{T}\left[ \int_0^{T/2} f(t)\cos(n\omega t)\,dt + (-1)^n \int_0^{
 
 $$a_n = \frac{2}{T}\big(1 + (-1)^n\big) \int_0^{T/2} f(t)\cos(n\omega t)\,dt$$
 
-### Result
+#### Result
 
 - **If $n$ is odd:** $(-1)^n = -1$, $1 + (-1) = 0$. Therefore $a_n = 0$.
 - **If $n$ is even:** $(-1)^n = 1$, $1 + 1 = 2$. Therefore
@@ -73,7 +72,7 @@ The same reasoning applies to the sine coefficients $b_n$.
 
 ---
 
-## 2. Mirror Case: $f(t + T/2) = -f(t)$
+### 2. Mirror Case: $f(t + T/2) = -f(t)$
 
 This symmetry means the function flips sign every half period.
 
@@ -113,7 +112,7 @@ $$a_n = \frac{2}{T}\left[ \int_0^{T/2} f(t)\cos(n\omega t)\,dt + (-1)^{n+1} \int
 
 $$a_n = \frac{2}{T}\big(1 + (-1)^{n+1}\big) \int_0^{T/2} f(t)\cos(n\omega t)\,dt$$
 
-### Result
+#### Result
 
 - **If $n$ is even:** $(-1)^{n+1} = -1$, $1 + (-1) = 0$. Therefore $a_n = 0$.
 - **If $n$ is odd:** $(-1)^{n+1} = 1$, $1 + 1 = 2$. Therefore
@@ -123,17 +122,13 @@ $$a_n = \frac{2}{T}\big(1 + (-1)^{n+1}\big) \int_0^{T/2} f(t)\cos(n\omega t)\,dt
 
 ---
 
-## Summary
+### Summary
 
 | Symmetry condition | Harmonics present |
 |---|---|
 | $f(t + T/2) = f(t)$ | Even harmonics only |
 | $f(t + T/2) = -f(t)$ | Odd harmonics only |
 
-## Topics
+## Related
 
-[[Fourier series]] · [[Integration]]
-
-## See also (other sources)
-
-- [[Harmonics]]
+- [[Theory 06 - Spectral analysis#6. Harmonics|Harmonics]]

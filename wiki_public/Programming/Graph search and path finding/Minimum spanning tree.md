@@ -1,18 +1,17 @@
 ---
 type: snippet
-level: 2-core
 subject: Graph search and path finding
-source: programming_cookbook/path_finding/spanning_tree.py
-tags: [programming/path-finding, level/2-core]
 ---
 # Minimum spanning tree
 
-Map: [[Graph search and path finding (map)]] · Source: `programming_cookbook/path_finding/spanning_tree.py`
+Index: [[Graph search and path finding index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Given a connected, weighted, undirected graph, a **minimum spanning tree (MST)** connects all vertices with the smallest possible total edge weight. This note defines spanning trees, lists applications, and explains **Kruskal's algorithm**, which uses [[Union-find]] to detect cycles. (Prim's algorithm, which grows one tree from a start vertex with a priority queue, is the other standard method.)
 
-## Spanning tree
+## Key idea
+
+### Spanning tree
 
 A **spanning tree** of a connected undirected graph is a subgraph that:
 
@@ -22,7 +21,7 @@ A **spanning tree** of a connected undirected graph is a subgraph that:
 
 Essentially, it's a tree that spans all vertices of the graph. A spanning tree connects all nodes with the minimum number of edges, which is $V - 1$ for $V$ vertices.
 
-## Applications of spanning trees
+### Applications of spanning trees
 
 | Area | Use |
 |---|---|
@@ -34,7 +33,7 @@ Essentially, it's a tree that spans all vertices of the graph. A spanning tree c
 
 > Every connected graph has at least one spanning tree, and if weights are unique, the MST is unique. Spanning trees are foundational in networks, optimization, and algorithm design.
 
-## Kruskal's algorithm
+### Kruskal's algorithm
 
 Add edges in increasing weight order while avoiding cycles.
 
@@ -52,7 +51,7 @@ Add edges in increasing weight order while avoiding cycles.
 
 **Complexity:** $O(E \log E)$
 
-### Why it is greedy
+#### Why it is greedy
 
 This is a greedy algorithm as it makes a locally optimal choice at each step, hoping that these choices lead to a globally optimal solution. In Kruskal's Algorithm, the greedy choice is:
 
@@ -60,7 +59,7 @@ This is a greedy algorithm as it makes a locally optimal choice at each step, ho
 
 This local decision — picking the lightest available edge — leads to a Minimum Spanning Tree (MST) because it keeps costs as low as possible at each step and avoids cycles to maintain a valid tree.
 
-### Without using the Union-Find method
+#### Without using the Union-Find method
 
 ## Code
 
@@ -302,10 +301,6 @@ mst = prim_mst(adj)
 print("Edges in MST:", mst)
 ```
 
-## Topics
-
-[[Graph search]] · [[Greedy algorithms]] · [[Sorting algorithms]] · [[Span and rank (topic)]] · [[Trees]]
-
-## See also (other sources)
+## Related
 
 - [[How to read maths books (example)]]

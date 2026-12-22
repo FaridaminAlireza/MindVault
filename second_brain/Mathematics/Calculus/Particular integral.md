@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_particular_integral.py
-tags: [math/calculus, level/2-core]
 ---
 # Particular integral
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_particular_integral.py`
-
+Index: [[Calculus index]]
 
 *Particular integral: intuitive numerical example*
 
-## 1. The equation
+## Key idea
+
+### 1. The equation
 
 Consider a simple spring-mass system under a constant force:
 
@@ -26,7 +24,7 @@ This is a second-order linear differential equation with constant coefficients.
 
 ---
 
-## 2. Complementary function (free motion)
+### 2. Complementary function (free motion)
 
 Solve the homogeneous equation first (ignore the RHS):
 
@@ -51,7 +49,7 @@ Does NOT equal 5, so we need the particular integral.
 
 ---
 
-## 3. Particular integral (forced response)
+### 3. Particular integral (forced response)
 
 - RHS is constant 5, so try constant guess: $x_p = A$
 - Substitute into LHS: $x_p'' - 3x_p' + 2x_p = 0 - 0 + 2A = 5$
@@ -66,7 +64,7 @@ $$x_p = 2.5$$
 
 ---
 
-## 4. General solution
+### 4. General solution
 
 $$x(t) = x_c + x_p = C_1e^t + C_2e^{2t} + 2.5$$
 
@@ -75,7 +73,7 @@ $$x(t) = x_c + x_p = C_1e^t + C_2e^{2t} + 2.5$$
 
 ---
 
-## 5. Apply initial conditions
+### 5. Apply initial conditions
 
 Suppose: $x(0) = 0$, $x'(0) = 0$
 
@@ -88,7 +86,7 @@ $$x(t) = -5e^t + 2.5e^{2t} + 2.5$$
 
 ---
 
-## 6. Behavior as t → ∞
+### 6. Behavior as t → ∞
 
 - In a **damped system**, roots would be negative (e.g., $m = -1, -2$), so complementary function decays:
   $$x_c = C_1e^{-t} + C_2e^{-2t} \to 0$$
@@ -102,7 +100,7 @@ The system eventually settles at the steady-state position determined by the con
 
 ---
 
-## 7. Intuition
+### 7. Intuition
 
 | | |
 |---|---|
@@ -113,7 +111,7 @@ Ignoring $x_p$ would give the wrong long-term solution; only the complementary f
 
 ---
 
-## 8. Summary
+### 8. Summary
 
 1. Solve homogeneous equation → get $x_c$ (transients)
 2. Guess $x_p$ based on RHS → forced response
@@ -122,7 +120,3 @@ Ignoring $x_p$ would give the wrong long-term solution; only the complementary f
 5. Long-term behavior = particular integral
 
 > This shows clearly why the **particular integral is essential** even though the number of independent constants equals the order of the equation.
-
-## Topics
-
-[[Integration]]

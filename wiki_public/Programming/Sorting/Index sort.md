@@ -1,25 +1,24 @@
 ---
 type: snippet
-level: 2-core
 subject: Sorting
-source: programming_cookbook/sort/index_sort.py
-tags: [programming/sort, level/2-core]
 ---
 # Index sort
 
-Map: [[Sorting (map)]] · Source: `programming_cookbook/sort/index_sort.py`
+Index: [[Sorting index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A non-comparison sort for small non-negative integers: each value is used directly as an index into a counting array. This is the idea behind [[Count sort|counting sort]], and it runs in $O(n + k)$ where $k$ is the largest value.
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > The algorithm steps describe counting sort (count occurrences, then rebuild the array), not "an index array that stores the positions of the elements in sorted order" as the first paragraph says. It works only for non-negative integers.
 
-## Approach
+## Key idea
+
+### Approach
 
 **Index sort** is a technique where instead of moving the actual elements of an array, we create an index array that stores the positions of the elements in sorted order.
 
-## Algorithm steps
+### Algorithm steps
 
 1. Find the maximum value `max_val` in the input array.
 2. Create an index array of size `max_val + 1`, initialized with 0.
@@ -77,7 +76,3 @@ print("Sorted array:", sorted_arr)
 
 # Not stable (stability requires using cumulative sums, like in counting sort)
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Sorting algorithms]]

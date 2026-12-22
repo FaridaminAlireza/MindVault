@@ -1,14 +1,10 @@
 ---
 type: concept
-level: 2-core
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_spline.py
-tags: [math/geometry-processing, level/2-core]
 ---
 # Splines
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_spline.py`
-
+Index: [[Geometry processing index]]
 
 *Tensor-product spline surfaces*
 
@@ -30,7 +26,9 @@ These points are called **control points**. The surface is generated mathematica
 
 This is why spline surfaces are useful in CAD.
 
-## What is a spline?
+## Key idea
+
+### What is a spline?
 
 A spline is essentially a smooth function constructed from several simpler polynomial pieces. For a curve, imagine:
 
@@ -44,7 +42,7 @@ $$f(u) = \begin{cases} p_1(u), & u \in [u_0,u_1] \\ p_2(u), & u \in [u_1,u_2] \\
 
 where each $p_i(u)$ is a polynomial. The pieces are joined smoothly. This is the basic idea behind splines.
 
-## From spline curves to spline surfaces
+### From spline curves to spline surfaces
 
 A spline surface does essentially the same thing in two dimensions. Instead of one parameter $u$, we have two parameters $(u,v)$. So instead of $f(u)$, we have $f(u,v)$. The surface is therefore represented as
 
@@ -65,7 +63,7 @@ v
 
 The surface in 3D is generated from this rectangle.
 
-## What does "tensor-product spline" mean?
+### What does "tensor-product spline" mean?
 
 "Tensor product" sounds complicated, but the basic idea is simple. A tensor-product spline surface is constructed by combining one spline basis in the $u$ direction with another spline basis in the $v$ direction. Imagine a rectangular grid:
 
@@ -84,7 +82,7 @@ The surface in 3D is generated from this rectangle.
 
 There are basis functions in the $u$ direction and basis functions in the $v$ direction. Their product creates a 2D basis function. This is the meaning of "tensor product" in this context.
 
-## B-spline basis functions
+### B-spline basis functions
 
 The book writes $N_i^n(u)$. This is a B-spline basis function. For now, think of it as a function that tells us: *How strongly does control point $i$ influence the surface at parameter $u$?*
 
@@ -94,7 +92,7 @@ For a surface, we need basis functions in both directions: $N_i^n(u)$ and $N_j^n
 
 > influence in $u$ × influence in $v$ = influence over a surface region.
 
-## The control points
+### The control points
 
 The book writes $c_{ij} \in \mathbb{R}^3$. Each $c_{ij}$ is a 3D control point. For example, $c_{ij} = (2,4,1)$. The control points form the control mesh. For example:
 
@@ -112,7 +110,7 @@ This is called the **control mesh**.
 
 > **Important:** The control mesh is generally NOT the actual surface. Instead, it controls the surface.
 
-## Equation (1.2)
+### Equation (1.2)
 
 The book gives
 
@@ -131,21 +129,7 @@ Therefore:
 
 This is the key idea behind the equation.
 
-## Numerical example
-
-Suppose at a particular location $(u,v)$, only four control points matter. Suppose their weights are 0.1, 0.2, 0.3, 0.4. Then
-
-$$f(u,v) = 0.1c_{00} + 0.2c_{10} + 0.3c_{01} + 0.4c_{11}$$
-
-Suppose $c_{00} = (0,0,0)$, $c_{10} = (1,0,0)$, $c_{01} = (0,1,0)$, $c_{11} = (1,1,0)$. Then
-
-$$f(u,v) = 0.1(0,0,0) + 0.2(1,0,0) + 0.3(0,1,0) + 0.4(1,1,0) = (0.6, 0.7, 0).$$
-
-So the surface point is literally constructed from the control points.
-
----
-
-## Why does the book say "convex combination"?
+### Why does the book say "convex combination"?
 
 The book states that $N_i^n(u) \ge 0$ and $\sum_i N_i^n(u) = 1$. The same idea applies in the $v$ direction. Therefore the weights $w_{ij} = N_i^n(u)N_j^n(v)$ are nonnegative and satisfy $w_{ij} \ge 0$ and $\sum_i\sum_j w_{ij} = 1$. Thus,
 
@@ -153,7 +137,7 @@ $$f(u,v) = \sum_i\sum_j w_{ij}\,c_{ij}$$
 
 is a convex combination of the control points.
 
-## What is a convex combination?
+### What is a convex combination?
 
 Suppose we have three points:
 
@@ -167,7 +151,7 @@ A point such as $p = 0.2c_1 + 0.3c_2 + 0.5c_3$ is inside the triangle formed by 
 
 For a spline surface, the same principle works in 3D. Therefore: $f(u,v)$ lies inside the convex hull of the control mesh. This explains the book's statement: *"the surface lies within the convex hull of the control mesh."*
 
-## What is the convex hull?
+### What is the convex hull?
 
 The convex hull is essentially the smallest convex "container" around the control points. In 2D:
 
@@ -182,13 +166,13 @@ The triangle is the convex hull. In 3D, the same idea gives a volume surrounding
 
 The important consequence is: The spline surface cannot suddenly jump outside the convex hull of its control points. This makes editing predictable.
 
-## Local influence
+### Local influence
 
 The book next says: *"Due to the minimal support of the basis functions, each control point has local influence only."* This means that a basis function is nonzero only over a limited parameter interval. Outside that region, $N_i^n(u) = 0$. Therefore, the corresponding control point has no influence there.
 
 For a surface, the same thing happens in both $u$ and $v$. Thus, a control point affects only a local region of the surface.
 
-### Example of local influence
+#### Example of local influence
 
 Imagine:
 
@@ -202,7 +186,7 @@ Imagine:
 
 Suppose we move X. Because its basis function has local support, only the nearby surface region changes significantly. The far-away surface remains essentially unchanged. This is very useful for CAD modeling. You can move one control point without completely changing the entire surface.
 
-## Why does the surface follow the control mesh?
+### Why does the surface follow the control mesh?
 
 Two important properties work together:
 
@@ -215,13 +199,13 @@ Therefore, moving the control mesh causes predictable local changes in the surfa
 
 You don't directly manipulate every surface point. Instead, you manipulate the control points.
 
-## Bi-degree n
+### Bi-degree n
 
 The book says: *"A tensor-product spline surface f of bi-degree n..."* "Bi-degree" means that there is a polynomial degree associated with each parameter direction. For example, $(n,n)$. If $n = 3$, then the surface has degree 3 in $u$ and degree 3 in $v$. This is called a **bicubic** surface.
 
 More generally, one could have different degrees: $(n_u,n_v)$. But the book uses the same $n$ for both directions.
 
-## Polynomial patches
+### Polynomial patches
 
 The spline surface is divided into rectangular regions in parameter space. For example:
 
@@ -241,7 +225,7 @@ Each rectangle corresponds to a polynomial patch. Therefore:
 
 > spline surface = many polynomial patches joined together smoothly.
 
-## Cⁿ⁻¹ smoothness
+### Cⁿ⁻¹ smoothness
 
 The book says the polynomial patches are connected in a smooth $C^{n-1}$ manner. This is a smoothness condition. Roughly:
 
@@ -254,7 +238,7 @@ Therefore: $C^{n-1}$ means derivatives up to order $n-1$ are continuous across t
 
 ---
 
-## Knot vectors
+### Knot vectors
 
 The book introduces two knot vectors:
 
@@ -276,11 +260,11 @@ v₀   v₁   v₂   v₃
 
 divide the $v$ parameter axis. Together, the two knot vectors determine the rectangular patch structure in parameter space.
 
-### Why are there two knot vectors?
+#### Why are there two knot vectors?
 
 Because the surface has two parameters: $u$ and $v$. The $u$ knot vector controls the subdivision in the $u$ direction. The $v$ knot vector controls the subdivision in the $v$ direction. Together they define the rectangular regions of the parameter domain.
 
-## The parameter domain
+### The parameter domain
 
 The book writes
 
@@ -292,7 +276,7 @@ Don't let the notation make this look more complicated than it is. It is simply 
 
 ---
 
-## NURBS
+### NURBS
 
 The book says: *"Tensor-product spline surfaces—often called NURBS—are the standard surface representation in today's CAD systems."*
 
@@ -304,7 +288,7 @@ NURBS stands for **Non-Uniform Rational B-Splines**. The important idea is that 
 
 For your current understanding, the most important point is: NURBS are powerful spline-based surface representations used heavily in CAD.
 
-## Why CAD uses spline surfaces
+### Why CAD uses spline surfaces
 
 Imagine designing a car body. You want a surface like `__/          \__` rather than a rough surface such as `//////////`.
 
@@ -312,7 +296,7 @@ Spline surfaces are designed to provide very smooth, controllable geometry. This
 
 ---
 
-## The topology problem
+### The topology problem
 
 Now connect this section to the previous section. A tensor-product surface has a rectangular parameter domain: $\Omega = [u_n,u_m] \times [v_n,v_k]$. Therefore, one tensor-product patch represents essentially one rectangular surface patch.
 
@@ -320,7 +304,7 @@ This is a limitation. A complicated object may have a topology that cannot be re
 
 ---
 
-## Multiple patches
+### Multiple patches
 
 Instead of having one parameterization $f : \Omega \to S$, we may have
 
@@ -330,7 +314,7 @@ Then $S = S_1 \cup S_2 \cup S_3 \cup \dots$ So a complicated CAD model can consi
 
 ---
 
-## Why many patches are a problem
+### Why many patches are a problem
 
 Suppose $S = S_1 \cup S_2$. The two patches share a boundary. We don't want:
 
@@ -343,7 +327,7 @@ patch 1        patch 2
 
 We want them to meet smoothly. Therefore, neighboring patches must satisfy continuity conditions along their shared boundaries. For example, we might require $C^0$ continuity (the patches meet), or $C^1$ continuity (the tangent directions match), or higher-order continuity for even smoother behavior.
 
-## Why this complicates CAD models
+### Why this complicates CAD models
 
 Suppose a CAD model contains hundreds or thousands of patches. Then many patch boundaries must satisfy geometric constraints. We have to ensure:
 
@@ -360,7 +344,7 @@ This is what the book means when it says that the large number of surface patche
 
 ---
 
-## Refinement
+### Refinement
 
 The final problem concerns refinement. Suppose we have a control mesh:
 
@@ -388,7 +372,7 @@ The book says refinement is possible by splitting parameter intervals $[u_i,u_{i
 
 > local refinement request → whole row or column affected.
 
-### Why is this a problem?
+#### Why is this a problem?
 
 Suppose we only need extra detail here:
 
@@ -406,7 +390,7 @@ We want more control points only around X. But classical tensor-product refineme
 
 ---
 
-## T-splines
+### T-splines
 
 The book finally introduces T-splines. The important advantage is: **local refinement**.
 
@@ -417,7 +401,7 @@ Therefore, T-splines can provide a more flexible control mesh when different reg
 
 ---
 
-## The whole section as one logical chain
+### The whole section as one logical chain
 
 The entire section can be understood as:
 
@@ -443,12 +427,26 @@ Therefore: surface point = weighted combination of control points.
 
 These two properties make spline surfaces intuitive to edit.
 
-## The three main limitations
+## Example
+
+### Numerical example
+
+Suppose at a particular location $(u,v)$, only four control points matter. Suppose their weights are 0.1, 0.2, 0.3, 0.4. Then
+
+$$f(u,v) = 0.1c_{00} + 0.2c_{10} + 0.3c_{01} + 0.4c_{11}$$
+
+Suppose $c_{00} = (0,0,0)$, $c_{10} = (1,0,0)$, $c_{01} = (0,1,0)$, $c_{11} = (1,1,0)$. Then
+
+$$f(u,v) = 0.1(0,0,0) + 0.2(1,0,0) + 0.3(0,1,0) + 0.4(1,1,0) = (0.6, 0.7, 0).$$
+
+So the surface point is literally constructed from the control points.
+
+---
+
+## Pitfalls
+
+### The three main limitations
 
 1. **Topological limitation.** One tensor-product patch comes from a rectangular parameter domain. Therefore: one patch ≈ rectangular surface region. Complex topology requires multiple patches.
 2. **Patch-continuity problem.** Multiple patches must connect smoothly. Therefore: many patches → many continuity constraints → more complicated modeling.
 3. **Refinement problem.** Classical tensor-product splines do not provide completely local refinement. Adding refinement in one parameter direction can affect an entire row or column. T-splines improve this by allowing more local refinement.
-
-## Topics
-
-[[Derivative]] · [[Polygon meshes]] · [[Splines and Bézier curves]]

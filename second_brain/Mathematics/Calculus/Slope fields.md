@@ -1,23 +1,22 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_slope_field.py
-tags: [math/calculus, level/2-core]
 ---
 # Slope fields
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_slope_field.py`
+Index: [[Calculus index]]
 
 ![[slope_field.png|560]]
 *Figure: Slope field of dy/dx = x − y: each dash shows the slope at that point, and the solutions y = x − 1 + C·e^(−x) follow the dashes and approach the line y = x − 1.*
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Example 3: the surface $z = y$ is a tilted plane (it rises with $y$), not a vertical sheet.
 
 *Slope fields, ODEs, multivariate functions*
 
-## 1. What is an ODE?
+## Key idea
+
+### 1. What is an ODE?
 
 An ordinary differential equation (ODE) involves derivatives with respect to one independent variable only. The function can depend on that one variable. You can have many dependent variables, but still only one independent variable.
 
@@ -31,7 +30,7 @@ This means: at each point $(x, y)$, the slope of the solution curve is given by 
 
 ---
 
-## 2. What is a slope function?
+### 2. What is a slope function?
 
 A "slope function" is simply the function on the right-hand side of the ODE:
 
@@ -50,7 +49,7 @@ meaning the solution passing through $(1, 2)$ is rising steeply.
 
 ---
 
-## 3. How to draw a slope field
+### 3. How to draw a slope field
 
 To draw the slope field for the ODE $dy/dx = f(x, y)$ you do the following:
 
@@ -67,7 +66,7 @@ Doing this for many points produces a "direction field" — a visualization of h
 
 ---
 
-## 4. Multivariate function vs ODE slope function
+### 4. Multivariate function vs ODE slope function
 
 The SAME function $f(x, y)$ can have TWO completely different interpretations.
 
@@ -104,19 +103,7 @@ The formula is identical, but the geometry and meaning are entirely different.
 
 ---
 
-## 6. Examples to show the difference
-
-| f(x, y) | As a surface | As an ODE |
-|---|---|---|
-| **Example 1** — $x + y$ | $z = x + y$ → a tilted plane in 3D | $dy/dx = x + y$ → slope increases as $x$ or $y$ increases |
-| **Example 2** — $\sin(xy)$ | $z$ varies sinusoidally based on $xy$ | $dy/dx = \sin(xy)$, meaning the slope oscillates depending on the product $xy$. |
-| **Example 3** — $y$ | $z = y$ → flat vertical sheet | $dy/dx = y$, which has exponential solutions: $y = Ce^x$ |
-
-These two interpretations are unrelated.
-
----
-
-## 7. Slope field lives in 2D, not 3D
+### 7. Slope field lives in 2D, not 3D
 
 Even though $f(x, y)$ *could* be plotted as a 3D surface, when used in an ODE $dy/dx = f(x, y)$, $f(x, y)$ is NOT used as a height. It is used as a number that controls the direction of a tangent vector.
 
@@ -129,7 +116,7 @@ These are independent descriptions.
 
 ---
 
-## 8. Applying all this to f(x, y) = x y²
+### 8. Applying all this to f(x, y) = x y²
 
 Given the formula
 
@@ -148,7 +135,7 @@ you can interpret it in two different ways:
 
 ---
 
-## The direction field
+### The direction field
 
 In many differential-equation and dynamical-system problems, the direction field (or vector field) comes from an ODE of the form
 
@@ -177,6 +164,16 @@ The field vectors in a direction field are often normalized so that each vector 
 
 > **Key point:** Normalization does not change direction, only length. The vector $(1, f(x, y))$ shows the slope direction, and normalization makes the field easier to visualize.
 
-## Topics
+## Example
 
-[[Derivative]]
+### 6. Examples to show the difference
+
+| f(x, y) | As a surface | As an ODE |
+|---|---|---|
+| **Example 1** — $x + y$ | $z = x + y$ → a tilted plane in 3D | $dy/dx = x + y$ → slope increases as $x$ or $y$ increases |
+| **Example 2** — $\sin(xy)$ | $z$ varies sinusoidally based on $xy$ | $dy/dx = \sin(xy)$, meaning the slope oscillates depending on the product $xy$. |
+| **Example 3** — $y$ | $z = y$ → flat vertical sheet | $dy/dx = y$, which has exponential solutions: $y = Ce^x$ |
+
+These two interpretations are unrelated.
+
+---

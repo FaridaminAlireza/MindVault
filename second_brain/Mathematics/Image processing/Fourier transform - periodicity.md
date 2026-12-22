@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_fourier_transform_periodicity_property.py
-tags: [math/image-processing, level/2-core]
 ---
 # Fourier transform: periodicity
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_fourier_transform_periodicity_property.py`
-
+Index: [[Image processing index]]
 
 *2-D DFT: periodicity and conjugate symmetry*
 
-## 1. The 2-D DFT
+## Key idea
+
+### 1. The 2-D DFT
 
 For an $M\times N$ image $f(x,y)$, the 2-D DFT is:
 
@@ -26,7 +24,7 @@ $$f(x,y) = \frac{1}{MN}\sum_u\sum_v F(u,v)\,e^{j2\pi(ux/M + vy/N)}$$
 
 ---
 
-## 2. Periodicity of the 2-D DFT
+### 2. Periodicity of the 2-D DFT
 
 We wish to prove:
 
@@ -52,7 +50,7 @@ Therefore: $F(u+M,v) = F(u,v)$ ■
 
 **Proof for the v direction** is done similarly.
 
-### Result
+#### Result
 
 The frequency domain repeats every $M$ samples horizontally and $N$ samples vertically. Thus:
 
@@ -60,7 +58,7 @@ $$F(u+kM,v+lN) = F(u,v) \quad\text{for any integers } k \text{ and } l.$$
 
 ---
 
-## 3. Periodicity of the image
+### 3. Periodicity of the image
 
 The inverse DFT implies:
 
@@ -78,7 +76,7 @@ in both directions.
 
 ---
 
-## 4. Conjugate symmetry
+### 4. Conjugate symmetry
 
 > **Complex conjugate of a number.** Complex conjugation changes the sign of the imaginary part of a complex number while keeping the real part unchanged. Example: $z = 3 + 4j \to z^* = 3 - 4j$. Geometrically, $z^*$ is the mirror image of $z$ across the real axis in the complex plane.
 
@@ -94,7 +92,7 @@ $$F(M-u,N-v) = F^*(u,v)$$
 
 This is the 2-D conjugate symmetry property.
 
-### Step 1: Write F(M−u, N−v)
+#### Step 1: Write F(M−u, N−v)
 
 Substitute $(M-u,N-v)$ into the DFT:
 
@@ -108,7 +106,7 @@ Since $e^{-j2\pi x} = 1$ and $e^{-j2\pi y} = 1$ we obtain:
 
 $$F(M-u,N-v) = \sum\sum f(x,y)\,e^{j2\pi(ux/M + vy/N)}$$
 
-### Step 2: Compute F*(u, v)
+#### Step 2: Compute F*(u, v)
 
 Start with:
 
@@ -130,7 +128,7 @@ which proves conjugate symmetry. ■
 
 ---
 
-## 5. Magnitude symmetry
+### 5. Magnitude symmetry
 
 Since conjugate numbers have identical magnitude:
 
@@ -140,7 +138,7 @@ Thus the magnitude spectrum is symmetric about the origin.
 
 ---
 
-## 6. Phase symmetry
+### 6. Phase symmetry
 
 Let $F(u,v) = A\,e^{j\varphi}$. Then $F(M-u,N-v) = A\,e^{-j\varphi}$. Therefore:
 
@@ -151,12 +149,8 @@ Hence: $\varphi(M-u,N-v) = -\varphi(u,v)$
 
 ---
 
-## 7. Centered spectrum view
+### 7. Centered spectrum view
 
 In image processing we often shift the origin to the center using $(-1)^{x+y}$ or `fftshift`. Then the origin moves from $(0,0)$ to $(M/2,N/2)$.
 
 The conjugate symmetry becomes visually: mirror symmetry about the center point. Every bright point at one side of the spectrum has a matching point on the opposite side.
-
-## Topics
-
-[[Fourier transform]]

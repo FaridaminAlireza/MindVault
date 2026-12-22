@@ -1,22 +1,21 @@
 ---
 type: snippet
-level: 2-core
 subject: Greedy algorithms
-source: programming_cookbook/greedy/activity_selection.py
-tags: [programming/greedy, level/2-core]
 ---
 # Activity selection
 
-Map: [[Greedy algorithms (map)]] · Source: `programming_cookbook/greedy/activity_selection.py`
+Index: [[Greedy algorithms index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A classic problem where a [[Greedy approach|greedy]] choice is provably optimal: always pick the activity that **finishes earliest**, because it leaves the most time for the rest. Sorting dominates the cost: $O(n \log n)$.
 
-## Problem
+## Key idea
+
+### Problem
 
 Given activities with start and end times, select the maximum number of non-overlapping activities.
 
-## Greedy strategy
+### Greedy strategy
 
 1. Sort activities by finish time.
 2. Select first activity (earliest finish).
@@ -53,7 +52,3 @@ print("Selected activities:", selected_activities)
 # Time complexity: O(n)
 # Space complexity: O(n)
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Greedy algorithms]] · [[Sorting algorithms]]

@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Object-oriented Python
-source: programming_cookbook/oop_class/dunder.py
-tags: [programming/oop-class, level/1-foundation]
 ---
 # Dunder methods
 
-Map: [[Object-oriented Python (map)]] · Source: `programming_cookbook/oop_class/dunder.py`
+Index: [[Object-oriented Python index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Dunder methods** ("double underscore", also called *magic* or *special* methods) are hooks that Python calls for built-in operations: `print(b)` calls `b.__repr__()` (or `__str__`), `len(p)` calls `p.__len__()`, `a + b` calls `a.__add__(b)`, `a == b` calls `__eq__`, and so on. Defining them makes your class behave like a built-in type. More examples: [[Dunder method examples]].
 
 __repr__(self)

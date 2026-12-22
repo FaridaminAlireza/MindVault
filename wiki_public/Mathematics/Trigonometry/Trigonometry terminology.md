@@ -1,14 +1,10 @@
 ---
 type: concept
-level: 1-foundation
 subject: Trigonometry
-source: mathematical_concepts/trig_terminology.py
-tags: [math/trigonometry, level/1-foundation]
 ---
 # Trigonometry terminology
 
-Map: [[Trigonometry (map)]] · Source: `mathematical_concepts/trig_terminology.py`
-
+Index: [[Trigonometry index]]
 
 *Trigonometric terminology*
 
@@ -18,7 +14,9 @@ This document provides a thorough geometric and historical explanation of the si
 
 The exposition is primarily inspired by Classical Euclidean geometry, Unit circle, and right-triangle definitions.
 
-## 1. The geometric setup
+## Key idea
+
+### 1. The geometric setup
 
 We begin with a unit circle centered at the origin $(0, 0)$. Let:
 
@@ -32,7 +30,7 @@ This single construction contains all six trigonometric functions. Alternatively
 
 The unit circle and right triangle viewpoints are equivalent.
 
-## 2. Sine
+### 2. Sine
 
 **Historical origin:**
 
@@ -54,7 +52,7 @@ The unit circle and right triangle viewpoints are equivalent.
 - The y-coordinate of point $P$ is the vertical projection.
 - Thus $\sin^2\theta + \cos^2\theta = 1$ (Pythagorean theorem).
 
-## 3. Cosine (complementary sine)
+### 3. Cosine (complementary sine)
 
 **Name logic:**
 
@@ -75,7 +73,7 @@ The unit circle and right triangle viewpoints are equivalent.
 - In a right triangle, the adjacent side of $\theta$ is the opposite side of its complement.
 - Thus cosine is a co-function of sine.
 
-## 4. Tangent (the touching line)
+### 4. Tangent (the touching line)
 
 **Etymology:** From Latin "tangere" = to touch.
 
@@ -91,7 +89,7 @@ The unit circle and right triangle viewpoints are equivalent.
 
 **Proof:** Similar triangles formed between the unit circle and tangent line yield $\tan\theta = y/x = \sin\theta/\cos\theta$.
 
-## 5. Secant (the cutting line)
+### 5. Secant (the cutting line)
 
 **Etymology:** From Latin "secare" = to cut.
 
@@ -108,7 +106,7 @@ The unit circle and right triangle viewpoints are equivalent.
 
 **Proof:** By similar triangles, the hypotenuse-like segment equals $1/\cos\theta$.
 
-## 6. Cosecant (complementary secant)
+### 6. Cosecant (complementary secant)
 
 **Name logic:** Cosecant means "secant of the complementary angle". That is: $\operatorname{cosec}\theta = \sec(90° - \theta)$
 
@@ -133,7 +131,7 @@ But $1/\sin(\theta) = \operatorname{cosec}(\theta)$. Therefore: $\operatorname{c
 
 **Example:** If $\theta = 30°$, $\sin 30° = 1/2$, $\operatorname{cosec} 30° = 2$
 
-## 7. Cotangent (complementary tangent)
+### 7. Cotangent (complementary tangent)
 
 **Name logic:** Cotangent means "tangent of the complementary angle". That is: $\cot\theta = \tan(90° - \theta)$
 
@@ -161,7 +159,7 @@ But $\cos(\theta)/\sin(\theta) = \cot(\theta)$. Therefore: $\cot(\theta) = \tan(
 
 **Proof:** From $\tan\theta$ = opposite / adjacent, $\cot\theta$ is its complementary ratio.
 
-## 8. Fundamental identities
+### 8. Fundamental identities
 
 **Pythagorean identity:**
 
@@ -173,7 +171,7 @@ $$1 + \tan^2\theta = \sec^2\theta, \qquad 1 + \cot^2\theta = \operatorname{cosec
 
 **Proof:** These follow directly from the Pythagorean theorem applied to the geometric constructions.
 
-## 9. Derivatives (Calculus Applications)
+### 9. Derivatives (Calculus Applications)
 
 | | |
 |---|---|
@@ -184,7 +182,7 @@ $$1 + \tan^2\theta = \sec^2\theta, \qquad 1 + \cot^2\theta = \operatorname{cosec
 | $\frac{d}{dx}(\sec x)$ | $\sec x\tan x$ |
 | $\frac{d}{dx}(\csc x)$ | $-\csc x\cot x$ |
 
-## 10. Summary
+### 10. Summary
 
 | Function | Meaning of the name |
 |---|---|

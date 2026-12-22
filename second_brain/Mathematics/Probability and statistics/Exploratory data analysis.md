@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 1-foundation
 subject: Probability and statistics
-source: mathematical_concepts/stochastic_exploratorry_data_analysis.ipynb
-tags: [math/probability-statistics, level/1-foundation]
 ---
 # Exploratory data analysis
 
-Map: [[Probability and statistics (map)]] · Source: `mathematical_concepts/stochastic_exploratorry_data_analysis.ipynb`
+Index: [[Probability and statistics index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Tools for looking at data before modelling it: **kernel density estimates** (a smooth histogram made by placing a small bump at every data point), empirical **quantiles**, and related summaries. Related: [[Histogram moments, uniformity and entropy]], [[Kernel functions]].
 
-## Kernel Density Estimates
+## Key idea
+
+### Kernel Density Estimates
 
 Kernel Density Estimation (KDE) is a non-parametric method for estimating the probability density function (PDF) of a random variable. It provides a smooth approximation of the underlying data distribution without assuming a specific parametric form.
 
@@ -26,14 +25,14 @@ Where:
 - $x_i$ are the observed data points.
 - $x$ is the location at which the density is being estimated.
 
-### Properties of the Kernel Function
+#### Properties of the Kernel Function
 
 A kernel $K: \mathbb{R} \to \mathbb{R}$ must satisfy the following conditions:
 1. $K(u) \geq 0$ and $\int_{-\infty}^{\infty} K(u) \, du = 1$ (i.e., $K$ is a probability density).
 2. $K$ is symmetric about zero: $K(u) = K(-u)$.
 3. $K(u) = 0$ for $|u| > 1$ (compact support).
 
-### Common Kernels
+#### Common Kernels
 
 - **Epanechnikov Kernel**:
   $$K(u) = \frac{3}{4}(1 - u^2), \quad \text{for } -1 \leq u \leq 1$$
@@ -41,7 +40,7 @@ A kernel $K: \mathbb{R} \to \mathbb{R}$ must satisfy the following conditions:
 - **Triweight Kernel**:
   $$K(u) = \frac{35}{32}(1 - u^2)^3, \quad \text{for } -1 \leq u \leq 1$$
 
-### Construction of the Kernel Density Estimate
+#### Construction of the Kernel Density Estimate
 
 Given a sample $x_1, x_2, \ldots, x_n$, the kernel density estimate at a point $t$ is:
 
@@ -57,7 +56,7 @@ Because the kernel $K$ is a probability density function, the KDE  $f_{n,h}$ als
 - $f_{n,h}(t) \geq 0$
 - $\int_{-\infty}^{\infty} f_{n,h}(t) \, dt = 1$
 
-## Calculating the Pth Empirical Quantile 
+### Calculating the Pth Empirical Quantile
 
 1. Sort the dataset $X$ in ascending order.
 
@@ -65,10 +64,11 @@ Because the kernel $K$ is a probability density function, the KDE  $f_{n,h}$ als
 
 3. Retrieve the Quantile Value: If $k$ is an integer, then the $p$-th quantile is simply the $k$-th value in the sorted dataset. If $k$ is not an integer, you can interpolate between the values at positions $\lfloor k \rfloor$ and $\lceil k \rceil$ using linear interpolation or other interpolation methods.
 
-## Interquartile Range (IQR)
+### Interquartile Range (IQR)
+
 The Interquartile Range (IQR) is a measure of statistical dispersion and is defined as the range between the 25th percentile (Q1) and the 75th percentile (Q3) of a dataset.
 
-## The Box-and-Whisker Plot
+### The Box-and-Whisker Plot
 
 A **box-and-whisker plot** (commonly known as a **boxplot**) is a graphical representation of the five-number summary of a dataset: minimum, lower quartile (Q1), median, upper quartile (Q3), and maximum.
 
@@ -172,7 +172,3 @@ plt.boxplot(dataSet)
 plt.grid()
 plt.show()
 ```
-
-## Topics
-
-[[Histogram]] · [[Interpolation]] · [[Parametric curves and surfaces]] · [[Probability density]] · [[Sorting algorithms]]

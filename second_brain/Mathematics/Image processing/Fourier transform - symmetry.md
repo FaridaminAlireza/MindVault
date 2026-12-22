@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_fourier_transform_symmetry_property.py
-tags: [math/image-processing, level/2-core]
 ---
 # Fourier transform: symmetry
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_fourier_transform_symmetry_property.py`
+Index: [[Image processing index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > For a **real** image, the Fourier transform is conjugate-symmetric, $F(-u, -v) = F^*(u, v)$: the magnitude spectrum is symmetric about the origin, so half of it carries all the information. The note explains why, and what the **phase** encodes.
 
-## Why is there symmetry around the origin?
+## Key idea
+
+### Why is there symmetry around the origin?
 
 The important point is:
 
@@ -40,7 +39,7 @@ $$(u,v) \;\longleftrightarrow\; (-u,-v)$$
 
 have equal brightness/intensity. The complex values themselves are not equal. They are conjugates: $F(-u,-v) = F^*(u,v)$
 
-## Phase
+### Phase
 
 If $F(u,v) = A\,e^{j\varphi}$ then $F(-u,-v) = A\,e^{-j\varphi}$.
 
@@ -57,7 +56,3 @@ Therefore:
 | Magnitude spectrum | $\lvert F(-u,-v)\rvert = \lvert F(u,v)\rvert$ | symmetry around the origin |
 
 > So when we say that the Fourier spectrum of a real image is symmetric around the origin, we usually mean that its MAGNITUDE spectrum is symmetric.
-
-## Topics
-
-[[Euler's formula and complex numbers]] · [[Fourier transform]]

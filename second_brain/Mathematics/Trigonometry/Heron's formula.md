@@ -1,16 +1,15 @@
 ---
 type: concept
-level: 1-foundation
 subject: Trigonometry
-source: mathematical_concepts/trig_herons_formula.py
-tags: [math/trigonometry, level/1-foundation]
 ---
 # Heron's formula
 
-Map: [[Trigonometry (map)]] · Source: `mathematical_concepts/trig_herons_formula.py`
+Index: [[Trigonometry index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Step 3, second line: the second factor should be $(2bc - b^2 - c^2 + a^2)$; it is written $(2bc + b^2 - c^2 + a^2)$. The next line uses the correct form.
+
+## Key idea
 
 In triangle $\triangle ABC$ with sides $a$, $b$, and $c$, let's call
 

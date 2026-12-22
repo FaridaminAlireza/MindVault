@@ -1,14 +1,10 @@
 ---
 type: concept
-level: 3-advanced
 subject: Machine learning
-source: mathematical_concepts/ML_kernel_RBF.py
-tags: [math/machine-learning, level/3-advanced]
 ---
 # RBF kernel
 
-Map: [[Machine learning (map)]] · Source: `mathematical_concepts/ML_kernel_RBF.py`
-
+Index: [[Machine learning index]]
 
 Support Vector Machines can use different kernels depending on the dataset and the problem:
 
@@ -21,7 +17,9 @@ The RBF kernel is the most commonly used because it handles nonlinear boundaries
 
 # Understanding the Gaussian (RBF) Kernel and Its Feature Space
 
-## 1. The Gaussian Kernel
+## Key idea
+
+### 1. The Gaussian Kernel
 
 We start with the Gaussian (RBF) kernel:
 
@@ -31,7 +29,7 @@ This kernel measures similarity between two vectors based on their distance.
 
 ---
 
-## 2. Expanding the Squared Distance
+### 2. Expanding the Squared Distance
 
 We use a basic identity from vector algebra (based on the definition of second norm of a vector $v$, where $v = x - x'$):
 
@@ -49,7 +47,7 @@ This is just the vector version of $(a - b)^2 = a^2 + b^2 - 2ab$.
 
 ---
 
-## 3. Decomposing the Kernel
+### 3. Decomposing the Kernel
 
 Substitute the expansion into the kernel:
 
@@ -67,7 +65,7 @@ This separates the kernel into:
 
 ---
 
-## 4. Expanding the Exponential
+### 4. Expanding the Exponential
 
 Use the Taylor series:
 
@@ -77,7 +75,7 @@ So the kernel becomes an infinite sum of terms involving powers of $(x \cdot x')
 
 ---
 
-## 5. Why (x·x')^k is a Kernel
+### 5. Why (x·x')^k is a Kernel
 
 A function is a valid kernel if it can be written as:
 
@@ -87,7 +85,107 @@ So we must show that $(x \cdot x')^k$ has this form.
 
 ---
 
-## 6. Concrete Examples (d = 2)
+### 7. What Are Monomials?
+
+A monomial is a product of variables raised to powers. Examples: $x_1$, $x_1x_2$, $x_1^2$, $x_1^2x_2$
+
+For degree $k$, monomials look like $x_1^ax_2^b$ where $a + b = k$. Examples:
+
+- $k = 2$ → $x_1^2,\ x_1x_2,\ x_2^2$
+- $k = 3$ → $x_1^3,\ x_1^2x_2,\ x_1x_2^2,\ x_2^3$
+
+These form the coordinates of the feature map.
+
+---
+
+### 8. Why the Square Roots Appear
+
+When expanding $(x \cdot x')^k$, some terms appear multiple times (due to combinatorics). We rewrite coefficients like:
+
+$$c\,f(x)\,f(x') = (\sqrt{c}\,f(x))(\sqrt{c}\,f(x'))$$
+
+This ensures the expression matches an inner product exactly.
+
+---
+
+### 9. General Pattern
+
+$$(x \cdot x')^k = \sum_{\text{all monomials of degree } k} c_\alpha\,m_\alpha(x)\,m_\alpha(x')$$
+
+Define:
+
+$$\varphi(x)_\alpha = \sqrt{c_\alpha}\,m_\alpha(x)$$
+
+Then:
+
+$$(x \cdot x')^k = \langle\varphi(x), \varphi(x')\rangle$$
+
+So it is a valid kernel.
+
+---
+
+### 10. Why the Gaussian Kernel is Infinite-Dimensional
+
+Recall:
+
+$$\exp(2\gamma\,x \cdot x') = \sum_{k=0}^{\infty} \frac{(2\gamma)^k}{k!}(x \cdot x')^k$$
+
+Each $k$ introduces all monomials of degree $k$. So the feature map includes:
+
+- degree 0: 1
+- degree 1: $x_1, x_2, \dots$
+- degree 2: $x_1^2, x_1x_2, \dots$
+- degree 3: $x_1^3, x_1^2x_2, \dots$
+- and so on forever
+
+> This never stops → infinitely many features.
+
+---
+
+### 11. Final Intuition
+
+The Gaussian kernel is equivalent to:
+
+- mapping input data into a space with all polynomial features of all degrees
+- computing a linear dot product in that space
+
+But:
+
+- we never explicitly compute the feature map
+- the kernel trick lets us compute everything efficiently
+
+---
+
+### Summary
+
+- The distance identity comes from expanding dot products
+- $(x \cdot x')^k$ is a kernel because it equals an inner product over monomials
+- Monomials are products of variables like $x_1^ax_2^b$
+- The Gaussian kernel is an infinite weighted sum of polynomial kernels
+- Therefore, it corresponds to an infinite-dimensional feature space
+
+---
+
+### Expanding powers of a dot product
+
+Using the multinomial theorem:
+
+$$(x \cdot x')^n = \sum_{|\alpha| = n} \frac{n!}{\alpha_1!\,\alpha_2!\cdots\alpha_d!}\,x^\alpha\,x'^\alpha$$
+
+where:
+
+- $x^\alpha = x_1^{\alpha_1}x_2^{\alpha_2}\cdots x_d^{\alpha_d}$
+- $|\alpha| = \alpha_1 + \alpha_2 + \dots + \alpha_d$
+
+**Example in 2D, $n = 3$:**
+
+$$(x_1x_1' + x_2x_2')^3 = 1 \cdot x_1^3x_1'^3 + 3 \cdot x_1^2x_2 \cdot x_1'^2x_2' + 3 \cdot x_1x_2^2 \cdot x_1'x_2'^2 + 1 \cdot x_2^3x_2'^3$$
+
+This produces all monomials of total degree 3.
+
+## Example
+
+### 6. Concrete Examples (d = 2)
 
 Let $x = (x_1, x_2)$, $x' = (x_1', x_2')$. Then $x \cdot x' = x_1x_1' + x_2x_2'$.
 
@@ -124,105 +222,3 @@ $$= x_1^3x_1'^3 + 3x_1^2x_2x_1'^2x_2' + 3x_1x_2^2x_1'x_2'^2 + x_2^3x_2'^3$$
 Feature map: $\varphi(x) = (x_1^3,\ \sqrt3\,x_1^2x_2,\ \sqrt3\,x_1x_2^2,\ x_2^3)$
 
 ---
-
-## 7. What Are Monomials?
-
-A monomial is a product of variables raised to powers. Examples: $x_1$, $x_1x_2$, $x_1^2$, $x_1^2x_2$
-
-For degree $k$, monomials look like $x_1^ax_2^b$ where $a + b = k$. Examples:
-
-- $k = 2$ → $x_1^2,\ x_1x_2,\ x_2^2$
-- $k = 3$ → $x_1^3,\ x_1^2x_2,\ x_1x_2^2,\ x_2^3$
-
-These form the coordinates of the feature map.
-
----
-
-## 8. Why the Square Roots Appear
-
-When expanding $(x \cdot x')^k$, some terms appear multiple times (due to combinatorics). We rewrite coefficients like:
-
-$$c\,f(x)\,f(x') = (\sqrt{c}\,f(x))(\sqrt{c}\,f(x'))$$
-
-This ensures the expression matches an inner product exactly.
-
----
-
-## 9. General Pattern
-
-$$(x \cdot x')^k = \sum_{\text{all monomials of degree } k} c_\alpha\,m_\alpha(x)\,m_\alpha(x')$$
-
-Define:
-
-$$\varphi(x)_\alpha = \sqrt{c_\alpha}\,m_\alpha(x)$$
-
-Then:
-
-$$(x \cdot x')^k = \langle\varphi(x), \varphi(x')\rangle$$
-
-So it is a valid kernel.
-
----
-
-## 10. Why the Gaussian Kernel is Infinite-Dimensional
-
-Recall:
-
-$$\exp(2\gamma\,x \cdot x') = \sum_{k=0}^{\infty} \frac{(2\gamma)^k}{k!}(x \cdot x')^k$$
-
-Each $k$ introduces all monomials of degree $k$. So the feature map includes:
-
-- degree 0: 1
-- degree 1: $x_1, x_2, \dots$
-- degree 2: $x_1^2, x_1x_2, \dots$
-- degree 3: $x_1^3, x_1^2x_2, \dots$
-- and so on forever
-
-> This never stops → infinitely many features.
-
----
-
-## 11. Final Intuition
-
-The Gaussian kernel is equivalent to:
-
-- mapping input data into a space with all polynomial features of all degrees
-- computing a linear dot product in that space
-
-But:
-
-- we never explicitly compute the feature map
-- the kernel trick lets us compute everything efficiently
-
----
-
-## Summary
-
-- The distance identity comes from expanding dot products
-- $(x \cdot x')^k$ is a kernel because it equals an inner product over monomials
-- Monomials are products of variables like $x_1^ax_2^b$
-- The Gaussian kernel is an infinite weighted sum of polynomial kernels
-- Therefore, it corresponds to an infinite-dimensional feature space
-
----
-
-## Expanding powers of a dot product
-
-Using the multinomial theorem:
-
-$$(x \cdot x')^n = \sum_{|\alpha| = n} \frac{n!}{\alpha_1!\,\alpha_2!\cdots\alpha_d!}\,x^\alpha\,x'^\alpha$$
-
-where:
-
-- $x^\alpha = x_1^{\alpha_1}x_2^{\alpha_2}\cdots x_d^{\alpha_d}$
-- $|\alpha| = \alpha_1 + \alpha_2 + \dots + \alpha_d$
-
-**Example in 2D, $n = 3$:**
-
-$$(x_1x_1' + x_2x_2')^3 = 1 \cdot x_1^3x_1'^3 + 3 \cdot x_1^2x_2 \cdot x_1'^2x_2' + 3 \cdot x_1x_2^2 \cdot x_1'x_2'^2 + 1 \cdot x_2^3x_2'^3$$
-
-This produces all monomials of total degree 3.
-
-## Topics
-
-[[Dot product]] · [[Kernels and SVM]] · [[Normal distribution (topic)]]

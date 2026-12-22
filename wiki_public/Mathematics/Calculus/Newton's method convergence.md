@@ -1,17 +1,15 @@
 ---
 type: concept
-level: 3-advanced
 subject: Calculus
-source: mathematical_concepts/calc_newton_method_convergence.py
-tags: [math/calculus, level/3-advanced]
 ---
 # Newton's method convergence
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_newton_method_convergence.py`
+Index: [[Calculus index]]
 
 ![[newton_method.png|560]]
 *Figure: Newton's method on f(x) = x² − 2 from x₀ = 3: each tangent meets the axis closer to √2 (3 → 1.8333 → 1.4621 → 1.4150), the number of correct digits roughly doubling per step.*
 
+## Key idea
 
 *Newton-Raphson Method and Convergence Analysis*
 
@@ -65,7 +63,3 @@ For Newton-Raphson, $e_{n+1} \sim \frac{g''(\alpha)}{2}e_n^2$ (quadratic)
 **11. Summary:**
 
 > Newton-Raphson is very fast near the root due to quadratic convergence. Evaluating $g', g'', g'''$ at the root explains convergence speed and error behavior. Choosing a good initial guess ensures convergence.
-
-## Topics
-
-[[Derivative]] · [[Newton's method]]

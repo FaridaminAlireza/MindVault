@@ -1,16 +1,13 @@
 ---
 type: concept
-level: 2-core
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_half_edge_structure.py
-tags: [math/geometry-processing, level/2-core]
 ---
 # Half-edge structure
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_half_edge_structure.py`
+Index: [[Geometry processing index]]
 
-> [!abstract] Overview *(added)*
-> The **half-edge data structure** stores a polygon mesh so that neighbourhood questions (which faces surround this vertex? what is across this edge?) are answered in constant time per step. Each edge is split into two directed half-edges, one for each adjacent face, and each half-edge points to its twin, the next half-edge around its face, its face and its start vertex. See also [[Half-edge data structure - concept]], [[Half-edge example]], [[Polygon mesh basic definitions]].
+> [!abstract] ⁂
+> The **half-edge data structure** stores a polygon mesh so that neighbourhood questions (which faces surround this vertex? what is across this edge?) are answered in constant time per step. Each edge is split into two directed half-edges, one for each adjacent face, and each half-edge points to its twin, the next half-edge around its face, its face and its start vertex. See also [[Half-edge data structure#Half-edge data structure - concept|Half-edge data structure - concept]], [[Half-edge data structure#Half-edge example|Half-edge example]], [[Polygon mesh basic definitions]].
 
 ## Half-edge structure
 
@@ -172,6 +169,3 @@ Therefore a geometric vertex can have multiple corners, and consequently texture
 
 > This is especially important at texture seams or sharp edges, where the same geometric vertex may need different attributes for different faces.
 
-## Topics
-
-[[Polygon meshes]]

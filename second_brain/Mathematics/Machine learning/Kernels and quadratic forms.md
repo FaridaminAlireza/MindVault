@@ -1,15 +1,12 @@
 ---
 type: concept
-level: 3-advanced
 subject: Machine learning
-source: mathematical_concepts/ML_kernel_quadratic_form.py
-tags: [math/machine-learning, level/3-advanced]
 ---
 # Kernels and quadratic forms
 
-Map: [[Machine learning (map)]] · Source: `mathematical_concepts/ML_kernel_quadratic_form.py`
+Index: [[Machine learning index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Section 7: every symmetric matrix can be diagonalized by an orthogonal matrix, not only PSD ones. And $\alpha^\top A \alpha = 1$ is an ellipse only when $A$ is positive **definite**; a PSD matrix with a zero eigenvalue gives a pair of parallel lines.
 
 *Dot product kernels, kernel matrix coefficients, quadratic forms, and PSD*
@@ -25,7 +22,9 @@ This document covers:
 
 ---
 
-## 1. What is a dot-product kernel?
+## Key idea
+
+### 1. What is a dot-product kernel?
 
 A **dot-product kernel** is any kernel of the form:
 
@@ -41,35 +40,7 @@ Such kernels implicitly map data into (possibly higher) feature spaces in which 
 
 ---
 
-## 2. Example: Kernel (Gram) matrix for a tiny dataset
-
-Take a 2-point dataset: $x_1 = [1, 2]$, $x_2 = [3, 4]$, and use the **quadratic dot-product kernel**:
-
-$$K(x, y) = (x \cdot y)^2$$
-
-| Dot product | Value | Squared |
-|---|---|---|
-| $x_1 \cdot x_1 = 1\cdot1 + 2\cdot2$ | 5 | $5^2 = 25$ |
-| $x_1 \cdot x_2 = 1\cdot3 + 2\cdot4$ | 11 | $11^2 = 121$ |
-| $x_2 \cdot x_2 = 3\cdot3 + 4\cdot4$ | 25 | $25^2 = 625$ |
-
-Thus the Gram matrix is:
-
-$$K = \begin{bmatrix} 25 & 121 \\ 121 & 625 \end{bmatrix}$$
-
-### What are "the coefficients" inside the kernel matrix?
-
-Just the **inner-product results** after applying the kernel function. For quadratic kernel, the entries look like:
-
-$$K_{ij} = (x_i \cdot x_j)^2$$
-
-The cross term $K_{12} = 121$, for instance, comes from $(1\cdot3 + 2\cdot4)^2 = 11^2 = 121$.
-
-> These numbers are **not** arbitrary; they are enforced by the kernel function and must yield a **positive semidefinite** matrix. This automatically guarantees the kernel is valid.
-
----
-
-## 3. How the coefficients "group" into terms
+### 3. How the coefficients "group" into terms
 
 When you expand $(x \cdot y)^2$:
 
@@ -85,7 +56,7 @@ This grouping structure is why dot-product kernels correspond to polynomial feat
 
 ---
 
-## 4. Why αᵀKα appears and why it matters
+### 4. Why αᵀKα appears and why it matters
 
 $\alpha^TK\alpha$ appears in SVMs, Gaussian processes, kernel ridge regression, and all dual formulations. It comes from rewriting an optimization objective in dual form.
 
@@ -106,7 +77,7 @@ This explains why kernels must be PSD:
 
 ---
 
-## 5. Why α₁α₂K₁₂ is still quadratic, even without squares
+### 5. Why α₁α₂K₁₂ is still quadratic, even without squares
 
 Quadratic form:
 
@@ -121,7 +92,7 @@ You do **not** need a square like $\alpha_1^2$ to be quadratic. Mixed terms are 
 
 ---
 
-## 6. Why quadratic forms relate to geometry
+### 6. Why quadratic forms relate to geometry
 
 A symmetric matrix $A$ defines a quadratic form:
 
@@ -144,7 +115,7 @@ This describes conic sections (ellipse, hyperbola, parabola).
 
 ---
 
-## 7. Diagonalization removes cross terms
+### 7. Diagonalization removes cross terms
 
 Any symmetric PSD matrix $A$ can be diagonalized:
 
@@ -163,7 +134,7 @@ All the cross-terms vanish. The ellipse becomes axis-aligned in the eigenvector 
 
 ---
 
-## 8. PSD condition in terms of eigenvalues
+### 8. PSD condition in terms of eigenvalues
 
 A matrix $A$ is PSD exactly when its eigenvalues satisfy $\lambda_i \ge 0$. This ensures the quadratic form is always non-negative:
 
@@ -179,7 +150,7 @@ Thus PSD = valid kernel.
 
 ---
 
-## 9. Summary
+### 9. Summary
 
 - Dot-product kernels generate Gram matrices via $K(x_i, x_j)$.
 - These matrices must be PSD to represent legitimate inner products.
@@ -194,9 +165,39 @@ Thus PSD = valid kernel.
 
 ---
 
-## 2D illustration showing the Gaussian PDF and RBF kernel intuitively
+## Example
 
-### 1D Gaussian PDF (centered at 0)
+### 2. Example: Kernel (Gram) matrix for a tiny dataset
+
+Take a 2-point dataset: $x_1 = [1, 2]$, $x_2 = [3, 4]$, and use the **quadratic dot-product kernel**:
+
+$$K(x, y) = (x \cdot y)^2$$
+
+| Dot product | Value | Squared |
+|---|---|---|
+| $x_1 \cdot x_1 = 1\cdot1 + 2\cdot2$ | 5 | $5^2 = 25$ |
+| $x_1 \cdot x_2 = 1\cdot3 + 2\cdot4$ | 11 | $11^2 = 121$ |
+| $x_2 \cdot x_2 = 3\cdot3 + 4\cdot4$ | 25 | $25^2 = 625$ |
+
+Thus the Gram matrix is:
+
+$$K = \begin{bmatrix} 25 & 121 \\ 121 & 625 \end{bmatrix}$$
+
+#### What are "the coefficients" inside the kernel matrix?
+
+Just the **inner-product results** after applying the kernel function. For quadratic kernel, the entries look like:
+
+$$K_{ij} = (x_i \cdot x_j)^2$$
+
+The cross term $K_{12} = 121$, for instance, comes from $(1\cdot3 + 2\cdot4)^2 = 11^2 = 121$.
+
+> These numbers are **not** arbitrary; they are enforced by the kernel function and must yield a **positive semidefinite** matrix. This automatically guarantees the kernel is valid.
+
+---
+
+### 2D illustration showing the Gaussian PDF and RBF kernel intuitively
+
+#### 1D Gaussian PDF (centered at 0)
 
 ```
 f(x)
@@ -216,7 +217,7 @@ f(x)
 - Decays smoothly as $x$ moves away
 - Represents **probability density** of a random variable
 
-### RBF Kernel (similarity to a point at 0)
+#### RBF Kernel (similarity to a point at 0)
 
 ```
 K(x, 0)
@@ -236,14 +237,10 @@ K(x, 0)
 - Decays with distance $\|x - 0\|$
 - Represents **similarity**: closer points → higher value
 
-### Observation
+#### Observation
 
 - Shape is **identical**: bell curve
 - Difference is **meaning**:
   - Gaussian PDF → probability density
   - RBF kernel → similarity measure
 - Both use `exp(-distance^2 / scaling)` form
-
-## Topics
-
-[[Dot product]] · [[Eigenvalues and eigenvectors]] · [[Kernels and SVM]] · [[Normal distribution (topic)]] · [[Probability density]] · [[Quadratic form]]

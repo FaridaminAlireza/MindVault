@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Fluid mechanics
-source: mathematical_concepts/project_newtons_law.py
-tags: [math/fluid-mechanics, level/2-core]
 ---
 # Newton's second law for fluids
 
-Map: [[Fluid mechanics (map)]] · Source: `mathematical_concepts/project_newtons_law.py`
-
+Index: [[Fluid mechanics index]]
 
 *Newton's laws — study style notes: Fluid Mechanics and Navier–Stokes Preparation*
 
-## Big picture
+## Key idea
+
+### Big picture
 
 Newton's laws connect motion with forces. They explain why objects accelerate. They also explain how fluids move.
 
@@ -25,16 +23,16 @@ For fluid mechanics, focus especially on:
 
 > **Important distinction:** Newton's three motion laws describe mechanics. Newton's viscosity law describes fluid behavior. They are different physical principles.
 
-## 1. Basic concepts before Newton's laws
+### 1. Basic concepts before Newton's laws
 
-### 1.1 Position
+#### 1.1 Position
 
 Position tells us where an object is. We often represent position by vector $\mathbf{x}$.
 
 - In one dimension: $x$ = position along the horizontal direction.
 - In three dimensions: $\mathbf{x} = (x, y, z)$.
 
-### 1.2 Displacement
+#### 1.2 Displacement
 
 Displacement is the change in position.
 
@@ -42,7 +40,7 @@ $$\text{displacement} = \text{final position} - \text{initial position}$$
 
 It has both magnitude and direction.
 
-### 1.3 Velocity
+#### 1.3 Velocity
 
 Velocity describes position change over time.
 
@@ -57,7 +55,7 @@ For fluid mechanics, velocity can vary:
 
 We write the fluid velocity as $\mathbf{u}(\mathbf{x},t)$. This is a **velocity field**.
 
-### 1.4 Acceleration
+#### 1.4 Acceleration
 
 Acceleration describes velocity change over time.
 
@@ -71,11 +69,11 @@ Acceleration can change:
 
 Its unit is m/s².
 
-### 1.5 Mass
+#### 1.5 Mass
 
 Mass measures an object's inertia. Inertia means resistance to changing motion. Its unit is kilogram (kg).
 
-### 1.6 Force
+#### 1.6 Force
 
 A force is an interaction affecting motion. Forces have magnitude and direction. The unit is the newton (N).
 
@@ -83,11 +81,11 @@ $$1\ \text{N} = 1\ \text{kg m/s}^2$$
 
 **Examples:** Gravity. Pressure forces. Viscous forces. Contact forces.
 
-## 2. Newton's first law
+### 2. Newton's first law
 
 > **Statement:** An object remains at rest, or moves with constant velocity, unless a net external force acts. This is the law of inertia.
 
-### Key idea
+#### Key idea
 
 Zero net force means zero acceleration. It does not necessarily mean zero velocity. An object can move without accelerating.
 
@@ -100,19 +98,19 @@ These forces balance. The net force is zero. Therefore, the book does not accele
 
 **Example 2: A moving object.** Imagine an object moving at constant velocity. If its net force is zero, its velocity remains constant. It does not need a forward force to maintain constant velocity in ideal conditions. In everyday life, friction usually acts. A force may be needed to overcome friction.
 
-### Mathematical form
+#### Mathematical form
 
 If net force equals zero:
 
 $$\sum \mathbf{F} = 0 \;\Rightarrow\; \text{acceleration} = 0 \;\Rightarrow\; \text{velocity} = \text{constant}$$
 
-### Application to fluid mechanics
+#### Application to fluid mechanics
 
 Consider fluid flowing steadily through a straight pipe. A fluid element may move at constant velocity. Its acceleration can be zero. This means its net force is zero. Pressure forces and viscous forces may balance.
 
 > **Important:** Steady flow does not always mean zero acceleration. Steady means velocity does not change with time at a fixed location. Velocity can still vary across space. This distinction becomes important later.
 
-## 3. Newton's second law
+### 3. Newton's second law
 
 > **Statement:** The net force equals momentum change per unit time.
 
@@ -131,20 +129,20 @@ $$\text{net force} = \text{mass} \times \text{acceleration}, \qquad F = ma$$
 
 This is the central law for fluid motion.
 
-### 3.1 What does it mean physically?
+#### 3.1 What does it mean physically?
 
 A net force changes momentum. For a fixed mass, it changes velocity.
 
 - A larger force produces greater acceleration.
 - A larger mass needs more force for the same acceleration.
 
-### 3.2 Direction matters
+#### 3.2 Direction matters
 
 Force and acceleration are vectors. Acceleration points in the net-force direction.
 
 **For example:** A force acts to the right. The object accelerates to the right. Its velocity may initially point left. It will first slow down, then possibly reverse direction.
 
-### 3.3 Multiple forces
+#### 3.3 Multiple forces
 
 Usually, several forces act simultaneously. The net force is their vector sum.
 
@@ -160,7 +158,7 @@ If mass equals 2 kg:
 
 $$a = \frac{F}{m} = \frac{5}{2} = 2.5\ \text{m/s}^2 \text{ right.}$$
 
-### 3.4 Why momentum form matters
+#### 3.4 Why momentum form matters
 
 The more general form is:
 
@@ -172,7 +170,7 @@ $$F = m\,\frac{du}{dt}$$
 
 For changing mass, the full momentum balance requires additional care. This matters in systems with inflow and outflow, such as fluid control volumes.
 
-## 4. Applying Newton's second law to fluids
+### 4. Applying Newton's second law to fluids
 
 A fluid is continuously deforming. We therefore study a small fluid element. Imagine a tiny moving volume of water. It has:
 
@@ -196,7 +194,7 @@ $$\text{net force per unit volume} = \rho\,\mathbf{a}$$
 
 This is a key starting point for the Navier–Stokes equations.
 
-### 4.1 Which forces act on the element?
+#### 4.1 Which forces act on the element?
 
 There are two broad categories.
 
@@ -215,7 +213,7 @@ $$\text{gravity force density} = \rho\,\mathbf{g}$$
 
 Pressure pushes on a surface. Viscosity creates tangential resistance between neighboring fluid layers.
 
-### 4.2 Momentum balance
+#### 4.2 Momentum balance
 
 The general idea is:
 
@@ -223,7 +221,7 @@ $$\text{pressure forces} + \text{viscous forces} + \text{body forces} = \text{ma
 
 This becomes the momentum equation. For a Newtonian fluid, it leads to the Navier–Stokes equations.
 
-## 5. Newton's third law
+### 5. Newton's third law
 
 > **Statement:** For every action, there is an equal and opposite reaction.
 
@@ -237,7 +235,7 @@ If object A exerts force on B, then B exerts an opposite force on A. These force
 
 **Example 2: Swimming.** A swimmer pushes water backward. The water pushes the swimmer forward. This reaction helps produce movement.
 
-### Application to fluid mechanics
+#### Application to fluid mechanics
 
 Third-law interactions help explain:
 
@@ -248,21 +246,21 @@ Third-law interactions help explain:
 
 **Example: Flow inside a pipe.** The fluid exerts force on the pipe wall. The pipe wall exerts an opposite force on the fluid. These are an action-reaction pair.
 
-### Important distinction
+#### Important distinction
 
 Pressure and viscous forces act on the fluid element's surfaces. Newton's third law helps ensure consistent force interactions across interfaces.
 
 > Do not confuse this with force balance. Force balance sums forces acting on the same chosen object.
 
-## 6. Newton's law of viscosity
+### 6. Newton's law of viscosity
 
 This is not one of Newton's three laws of motion. It is a **constitutive law** for fluids. It describes how shear stress relates to velocity variation across layers.
 
-### 6.1 Imagine two water layers
+#### 6.1 Imagine two water layers
 
 Imagine two neighboring fluid layers. The upper layer moves faster. The lower layer moves slower. Their relative motion creates shear deformation. Viscosity measures resistance to this deformation.
 
-### 6.2 Shear stress
+#### 6.2 Shear stress
 
 Shear stress is tangential force divided by the area.
 
@@ -270,7 +268,7 @@ $$\tau = \frac{\text{tangential force}}{\text{area}}$$
 
 Its unit is pascal (Pa): $1\ \text{Pa} = 1\ \text{N/m}^2$
 
-### 6.3 Newton's law of viscosity
+#### 6.3 Newton's law of viscosity
 
 For simple shear flow:
 
@@ -288,19 +286,19 @@ Here:
 
 The velocity gradient measures how quickly velocity changes with $y$.
 
-### 6.4 Physical interpretation
+#### 6.4 Physical interpretation
 
 - A larger velocity gradient gives a larger shear stress.
 - A larger viscosity gives a larger shear stress.
 
 For the same velocity gradient, honey has greater shear stress than water.
 
-### 6.5 Units
+#### 6.5 Units
 
 - **Dynamic viscosity:** $\mu$ = Pa s. Equivalently: $\mu$ = kg/(m s)
 - **Kinematic viscosity:** $\nu = \mu/\rho$. Its unit is $\nu$ = m²/s
 
-### 6.6 Direction of viscous force
+#### 6.6 Direction of viscous force
 
 Viscous forces resist relative motion. If the upper layer moves right faster than the lower layer, the layers exert opposing tangential forces.
 
@@ -309,7 +307,7 @@ Viscous forces resist relative motion. If the upper layer moves right faster tha
 
 The forces are opposite. This is consistent with Newton's third law.
 
-## 7. How Newton's laws lead to Navier–Stokes
+### 7. How Newton's laws lead to Navier–Stokes
 
 The Navier–Stokes equations express Newton's second law for fluid motion. They combine:
 
@@ -332,7 +330,7 @@ This is the vector form. Meaning of each term:
 | $\mu\,\nabla^2\mathbf{u}$ | viscous force per unit volume, under these assumptions |
 | $\rho\,\mathbf{g}$ | gravitational force per unit volume |
 
-### 7.1 Material acceleration
+#### 7.1 Material acceleration
 
 A fluid element can accelerate for two different reasons.
 
@@ -345,11 +343,11 @@ $$\frac{D\mathbf{u}}{Dt} = \frac{\partial\mathbf{u}}{\partial t} + (\mathbf{u}\c
 
 This is the acceleration used in Newton's second law for fluids.
 
-### 7.2 Why density appears
+#### 7.2 Why density appears
 
 Newton's law uses mass times acceleration. For a fluid, mass per volume is density. Therefore, acceleration multiplied by density gives force per unit volume: $\rho \times \text{acceleration}$. This is why density appears in the Navier–Stokes equation.
 
-## 8. Steady flow and Newton's first law
+### 8. Steady flow and Newton's first law
 
 Steady flow means:
 
@@ -361,7 +359,7 @@ At a fixed location, velocity does not change with time. But velocity may vary s
 
 > So: steady flow does not necessarily mean zero acceleration. This is an important distinction when applying Newton's second law.
 
-## 9. Gravity and Newton's law of gravitation
+### 9. Gravity and Newton's law of gravitation
 
 Newton's law of universal gravitation describes attraction between masses. For two point masses:
 
@@ -391,7 +389,7 @@ $$\frac{dp}{dz} = -\rho g$$
 
 This assumes $z$ points upward and the fluid is at rest.
 
-## 10. Which laws should you master?
+### 10. Which laws should you master?
 
 For your Navier–Stokes project:
 
@@ -416,7 +414,7 @@ For your Navier–Stokes project:
 
 **For later textile or material-flow projects:** The same mechanics can describe forces in deforming materials and fluids. However, textile fibers and fabrics may require more complex material models. They are not always Newtonian fluids.
 
-## 11. Common confusions
+### 11. Common confusions
 
 | Confusion | Correction |
 |---|---|
@@ -426,7 +424,7 @@ For your Navier–Stokes project:
 | 4. Viscosity is the same as shear stress. | Viscosity is a material property. Shear stress is force per area. |
 | 5. Newton's law of viscosity is Newton's second law. | They are separate physical laws. One relates stress to deformation rate. The other relates force to momentum change. |
 
-## 12. Quick summary
+### 12. Quick summary
 
 - **Newton's first law:** No net force means no acceleration.
 - **Newton's second law:** Net force changes momentum. For constant mass: $F = ma$
@@ -435,7 +433,7 @@ For your Navier–Stokes project:
 - **Newton's law of viscosity:** $\tau = \mu\,du/dy$
 - **Navier–Stokes:** Newton's second law applied to fluids. Pressure, viscosity, and gravity contribute to fluid motion.
 
-## 13. Check your understanding
+### 13. Check your understanding
 
 **Question 1:** A water element moves at constant velocity. What is its acceleration?
 
@@ -465,7 +463,7 @@ For your Navier–Stokes project:
 
 > **Answer:** It converts acceleration into force per unit volume.
 
-## Suggested learning order
+### Suggested learning order
 
 1. Review velocity and acceleration.
 2. Understand force and momentum.
@@ -477,7 +475,3 @@ For your Navier–Stokes project:
 8. Continue with Navier–Stokes.
 
 *End of notes*
-
-## Topics
-
-[[Gradient]] · [[Laplacian]]

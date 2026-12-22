@@ -1,23 +1,21 @@
 ---
 type: snippet
-level: 2-core
 subject: Dynamic programming
-source: programming_cookbook/dynamic_pr/min_coin_change.py
-tags: [programming/dynamic-pr, level/2-core]
 ---
 # Min coin change (dynamic programming)
 
-Map: [[Dynamic programming (map)]] · Source: `programming_cookbook/dynamic_pr/min_coin_change.py`
-
+Index: [[Dynamic programming index]]
 
 *Coin change problem (minimum coins)*
 
-## Problem
+## Key idea
+
+### Problem
 
 - Given `coins = [1,3,4]` and target sum = 6
 - Find minimum number of coins to make the sum
 
-## Solution
+### Solution
 
 $$dp[x] = \min\big(dp[x],\; 1 + dp[x - \text{coin}]\big) \quad \text{for all coins where coin} \le x$$
 
@@ -152,7 +150,3 @@ print(coinChange(sorted([9, 6, 5, 1]), 11))  # 2 (6 + 5)
 print(coinChange(sorted([1,3,4]), 6))  # 2
 print(coinChange(sorted([1,7,10]), 14))  # 2
 ```
-
-## Topics
-
-[[Dynamic programming]] · [[Sorting algorithms]]

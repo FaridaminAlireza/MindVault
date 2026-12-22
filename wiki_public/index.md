@@ -5,20 +5,20 @@ title: Welcome to my MindVault
 
 Personal study notes on calculus, linear algebra, probability, signal and image processing, geometry processing and algorithms, linked to the theory behind a white stork GPS project. See [[About]]. Use the graph view to see how the notes connect.
 
-## Maps
+## Key idea
 
-- [[Mathematics (map)]]: notes from books on calculus, linear algebra, probability, signals and images, geometry processing, …)
-- [[Programming (map)]]: algorithms, data structures and Python snippets
-- [[Stork project theory (map)]]: theory behind the white stork GPS project
-- [[Topics (map)]]: topic indexes that link the three sources together
-- [[Notes by level]]: every note sorted into 1-foundation, 2-core and 3-advanced
+### Indexes
+
+- [[Mathematics index]]: notes from books on calculus, linear algebra, probability, signals and images, geometry processing, …)
+- [[Programming index]]: algorithms, data structures and Python snippets
+- [[Stork project theory index]]: theory behind the white stork GPS project
 - [[Repetition review]]: notes that repeat each other (candidates to merge; nothing removed)
 
-## Projects
+### Projects
 
 - [[White stork GPS project]]
 
-## How these notes are organised
+### How these notes are organised
 
 - One note per topic. Where a source file covered several topics, it became a topic note that lists its parts in order.
 - The notes were written while working through textbooks on these subjects (see [[About]]).

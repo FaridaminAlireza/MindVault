@@ -1,21 +1,20 @@
 ---
 type: snippet
-level: 2-core
 subject: Array and sequence problems
-source: programming_cookbook/sequence/container_with_most_water.py
-tags: [programming/sequence, level/2-core]
 ---
 # Container with most water
 
-Map: [[Array and sequence problems (map)]] · Source: `programming_cookbook/sequence/container_with_most_water.py`
+Index: [[Array and sequence problems index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A classic array problem that shows the **two-pointer** technique: start with the widest container and move inwards, always discarding the shorter line, because it can never be part of a larger container. This reduces $O(n^2)$ pairs to one $O(n)$ pass with $O(1)$ memory.
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Step 4 says "Repeat until left < right"; it should be "repeat **while** left < right" (stop when the pointers meet). The two-pointer version runs in $O(n)$ time and $O(1)$ space.
 
-## Problem
+## Key idea
+
+### Problem
 
 You are given an array of non-negative integers `height[]`, where each element represents the height of a vertical line drawn at that index. You want to find two lines that together with the x-axis form a container, such that the container holds the maximum water.
 
@@ -26,14 +25,14 @@ $$\text{max area} = \max_{i<j}\; \min(\text{height}[i], \text{height}[j]) \cdot 
 - $\min(\text{height}[i], \text{height}[j])$ → because water cannot exceed the shorter line.
 - $(j - i)$ → the width of the container.
 
-## Approaches
+### Approaches
 
 | Approach | Time complexity | Space complexity |
 |---|---|---|
 | First approach: brute force | $O(n^2)$ | $O(1)$ |
 | Second approach: two pointers | | |
 
-### Two pointers — steps
+#### Two pointers — steps
 
 1. Start with two pointers, `left` at index 0, `right` at last index.
 2. Compute area with `height[left]` and `height[right]`.
@@ -97,7 +96,3 @@ def max_area(height):
 # Time complexity O(n)
 # Space complexity O(1)
 ```
-
-## Topics
-
-[[Algorithm complexity]]

@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_fourier_transform_rotation_property.py
-tags: [math/image-processing, level/2-core]
 ---
 # Fourier transform: rotation
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_fourier_transform_rotation_property.py`
+Index: [[Image processing index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Rotation property:** rotating an image by an angle $\theta_0$ rotates its Fourier spectrum by the same angle. The note proves it by writing both the image and its transform in polar coordinates. Related: [[Fourier transform - translation]], [[Fourier transform - scaling]].
 
-## Rotation
+## Key idea
+
+### Rotation
 
 Suppose we use polar coordinates.
 
@@ -33,7 +32,7 @@ $$f(r, \theta + \theta_0) \;\Leftrightarrow\; F(w, \varphi + \theta_0)$$
 
 ---
 
-## 1. Start with the 2-D Fourier transform
+### 1. Start with the 2-D Fourier transform
 
 The continuous 2-D Fourier transform is:
 
@@ -47,7 +46,7 @@ This means that the original image has been rotated by $\theta_0$. We want to fi
 
 ---
 
-## 2. Write the Fourier transform in polar coordinates
+### 2. Write the Fourier transform in polar coordinates
 
 The 2-D Fourier transform can be written in polar coordinates. Recall $x = r\cos\theta$, $y = r\sin\theta$ and $u = w\cos\varphi$, $v = w\sin\varphi$. The area element changes as:
 
@@ -77,7 +76,7 @@ This form is very useful because the Fourier transform depends on the DIFFERENCE
 
 ---
 
-## 3. Now rotate the image
+### 3. Now rotate the image
 
 Start with the 2-D Fourier transform in polar coordinates:
 
@@ -115,7 +114,7 @@ Equivalently, $g(r,\theta) = f(r,\theta - \theta_0)$ gives $G(w,\varphi) = F(w,\
 
 ---
 
-## 5. What does this mean?
+### 5. What does this mean?
 
 We defined the rotated image as $g(r,\theta) = f(r,\theta-\theta_0)$. This represents rotating the image counterclockwise by $\theta_0$. The Fourier transform becomes:
 
@@ -125,7 +124,7 @@ Therefore the Fourier transform is rotated by the SAME angle.
 
 ---
 
-## 6. Why does the same angle appear?
+### 6. Why does the same angle appear?
 
 The important expression in the Fourier transform is $\cos(\theta - \varphi)$. Notice that it depends only on the ANGULAR DIFFERENCE: $\theta - \varphi$.
 
@@ -135,7 +134,7 @@ $$f(r,\theta+\theta_0) \;\Leftrightarrow\; F(w,\varphi+\theta_0)$$
 
 ---
 
-## 7. Matching the book's form
+### 7. Matching the book's form
 
 Some books write the property approximately as:
 
@@ -147,12 +146,8 @@ The difference is simply the sign convention used to describe the rotation. The 
 
 ---
 
-## Summary
+### Summary
 
 Rotate the image, $f(r,\theta) \to f(r,\theta-\theta_0)$, and the Fourier transform rotates by the same angle:
 
 $$F(w,\varphi) \to F(w,\varphi-\theta_0)$$
-
-## Topics
-
-[[Fourier transform]] · [[Integration]] · [[Polar coordinates (topic)]] · [[Rotation]]

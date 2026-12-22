@@ -11,8 +11,14 @@ They find the vault as the folder above `tools/`. To point them elsewhere, set `
 | `remaining.py "Mathematics/Calculus"` | Lists notes in a folder not yet in `logs/done.json`, with word counts. |
 | `fixmd.py` | Helpers for notes that were already markdown. |
 | `flag.py` | `flag(note, issue)`: appends a possible slip to `logs/flags.json` (nothing in the note is changed). |
-| `add.py` | `add(rel, overview=None, warn=None)`: puts an **Overview *(added)*** and/or **Check *(added)*** box at the top of a note's body, never removing text. Re-running replaces only earlier *(added)* boxes (an argument left as `None` keeps the existing box). Mirrors to `wiki_public/`; logs to `logs/added.json`. |
-| `levels.py` | Assigns `level: 1-foundation / 2-core / 3-advanced` to concept, snippet and theory notes. Edit the `L1` / `L3` title lists (everything else is level 2), then run `WRITE=1 python3 levels.py` to write the `level` property and a matching `level/...` tag in both `second_brain/` and `wiki_public/`. Without `WRITE=1` it only prints counts. Also writes `logs/levels.json`. |
+| `add.py` | `add(rel, overview=None, warn=None)`: puts an **⁂** (overview) and/or **⁂ !** (check) box at the top of a note's body, never removing text. Re-running replaces only earlier ⁂ boxes (an argument left as `None` keeps the existing box). Mirrors to `wiki_public/`; logs to `logs/added.json`. |
+| `merge_hubs.py <root> [--write]` | One-off (already run on 22 Dec 2026): merged each hub note and its parts into one note; parts became `##` sections and links to them became `[[Hub#Part|Part]]`. A full backup from before the merge is in `logs/backup_before_merge_*.tgz`. |
+| `format_theory.py <file.md> [--write]` | Formats a `docs/theory` file without changing a word: joins hard-wrapped lines, puts blank lines around headings, lists, code, math and tables. Prints whether the text (ignoring whitespace) is unchanged. |
+| `theory_sync.py <docs/theory> <MindVault> [--write]` | Copies `animal_tracking/docs/theory` into the vault's `Stork project/Theory` notes (both `second_brain` and `wiki_public`). Keeps each note's title, top line and See-also section; images become `![[file|width]]`; links to sections are re-pointed using `logs/theory_section_map.json`. Run this after editing `docs/theory`. |
+| `public_strip.py` | `strip(text)`: removes personal/career content (interview questions, notes about your thesis or earlier work) before a note goes to `wiki_public`. Used by `theory_sync.py`. |
+| `check_links.py <root>` | Lists broken wiki links and broken `#heading` anchors in a folder. |
+| `restructure.py <root> [--write] [--only "Note" ...]` | Re-orders a note into opening → Key idea → Example → Code → Proof / derivation → Pitfalls → Related, by the words in each `##` heading, without changing any text. Run on 22 Dec 2026 for all maths and programming notes (stork notes excluded; they come from `docs/theory`). |
+| `levels.py` (levels removed for now; not in use) | Assigns `level: 1-foundation / 2-core / 3-advanced` to concept, snippet and theory notes. Edit the `L1` / `L3` title lists (everything else is level 2), then run `WRITE=1 python3 levels.py` to write the `level` property and a matching `level/...` tag in both `second_brain/` and `wiki_public/`. Without `WRITE=1` it only prints counts. Also writes `logs/levels.json`. |
 
 Typical use:
 

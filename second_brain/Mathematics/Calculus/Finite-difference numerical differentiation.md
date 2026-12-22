@@ -1,15 +1,12 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_appliedM_finite_numerical_diff.py
-tags: [math/calculus, level/2-core]
 ---
 # Finite-difference numerical differentiation
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_appliedM_finite_numerical_diff.py`
+Index: [[Calculus index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > The three-point formula is written $f''(x) = \frac{f(x-h) - 2f(x) + f(x-h)}{h^2}$; the first term should be $f(x+h)$ (the code and a later line have it right). The Mean Value Theorem line has its order flipped: it should be $\frac{f(b) - f(a)}{b - a} = f'(c)$.
 
 Numerical differentiation is the process of estimating the derivative of a function using discrete data points rather than an explicit function.
@@ -28,11 +25,13 @@ The primary approach involves using finite differences, which approximate the de
 
 ---
 
-## Finite difference methods
+## Key idea
+
+### Finite difference methods
 
 These are derived from Taylor series expansions and form the basis of many numerical techniques for solving differential equations.
 
-### Forward Difference
+#### Forward Difference
 
 - **Method:** This is a first-order, one-sided approximation. It uses the function's value at the current point and a point one step forward.
 - **Formula:** $f'(x) = \dfrac{f(x+h) - f(x)}{h}$
@@ -43,7 +42,7 @@ def forward_diff(f, x, h=1e-5):
     return (f(x + h) - f(x)) / h
 ```
 
-### Backward Difference
+#### Backward Difference
 
 - **Method:** A first-order, one-sided approximation that uses the current point and a point one step backward.
 - **Formula:** $f'(x) = \dfrac{f(x) - f(x-h)}{h}$
@@ -57,7 +56,7 @@ $$f'(x) = \frac{f(x) - f(x-h)}{h} + \frac{h^2}{2}\frac{f''(x)}{h} + \dots$$
 
 $$f'(x) = \frac{f(x) - f(x-h)}{h} + \frac{h}{2}f''(\xi)$$
 
-#### Example: Finding the mystery point ξ for f(x) = x³
+##### Example: Finding the mystery point ξ for f(x) = x³
 
 1. **Setup**
    - Function: $f(x) = x^3$
@@ -91,7 +90,7 @@ def backward_diff(f, x, h=1e-5):
     return (f(x) - f(x - h)) / h
 ```
 
-### Central Difference
+#### Central Difference
 
 - **Method:** This is a more accurate, second-order approximation that uses points on both sides of the target point.
 - **Formula:** $f'(x) = \dfrac{f(x+h) - f(x-h)}{2h}$
@@ -102,7 +101,7 @@ def central_diff(f, x, h=1e-5):
     return (f(x + h) - f(x - h)) / (2 * h)
 ```
 
-### Higher-order finite difference methods
+#### Higher-order finite difference methods
 
 For higher accuracy, more data points can be incorporated. For instance, the second derivative can be approximated using a three-point central difference formula.
 
@@ -137,7 +136,7 @@ def second_diff(f, x, h=1e-5):
 
 ---
 
-## What ξ Means Exactly
+### What ξ Means Exactly
 
 **An Intermediate Value:** When you approximate a function with a Taylor polynomial, the "remainder" (error) term is exactly equal to the next derivative evaluated at some point that lies strictly between your base point and the point.
 
@@ -150,7 +149,3 @@ $$f(x) = f(a) + f'(\xi)(x - a)$$
 **The "Perfect" Correction:** The Mean Value Theorem guarantees that there is at least one value in the interval that makes the error formula exact. If you knew the exact value of, your "approximation" would actually be the perfect, true value of the function.
 
 **A Tool for Bounds:** Since we rarely know the exact value of, we use it to find the worst-case scenario. By finding the maximum possible value of the derivative across the entire interval, we can calculate the "upper bound" of the error.
-
-## Topics
-
-[[Curvature]] · [[Derivative]] · [[Finite differences]] · [[Integration]] · [[Taylor series]]

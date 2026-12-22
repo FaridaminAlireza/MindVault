@@ -1,17 +1,13 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_hyperbolic_functions.ipynb
-tags: [math/calculus, level/2-core]
 ---
 # Hyperbolic functions
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_hyperbolic_functions.ipynb`
+Index: [[Calculus index]]
 
 ![[hyperbolic.png|560]]
 *Figure: The hyperbolic functions: cosh is even with minimum 1, sinh is odd, both approach eˣ/2 for large x, and tanh rises from −1 to 1.*
-
 
 Hyperbolic functions are counterparts to trigonometric functions, but instead of being derived from circles, they are based on hyperbolas. These functions play a significant role in mathematics, physics, and engineering.
 
@@ -19,7 +15,9 @@ The hyperbolic sine ($y = \sinh(x)$) and hyperbolic cosine ($y = \cosh(x)$) shar
 
 > In the fields of machine learning and artificial intelligence, the hyperbolic tangent function $\tanh(x)$ is commonly used as an activation function in neural networks due to its smooth and bounded output.
 
-## Hyperbolic Functions
+## Key idea
+
+### Hyperbolic Functions
 
 $$\cosh(x) = \frac{1}{2}\left(e^{x} + e^{-x}\right)$$
 
@@ -33,7 +31,7 @@ $$\tanh(x) = \frac{\sinh(x)}{\cosh(x)} = \frac{e^{x} - e^{-x}}{e^x + e^{-x}}$$
 
 $$\cosh^2x - \sinh^2x = 1$$
 
-## cosh²x + sinh²x
+### cosh²x + sinh²x
 
 $$
 \begin{aligned}
@@ -44,7 +42,7 @@ $$
 \end{aligned}
 $$
 
-## Derivatives
+### Derivatives
 
 **Derivative of $\sinh x$:** Let $y = \sinh x = \dfrac{e^x - e^{-x}}{2}$. Then
 
@@ -58,7 +56,7 @@ $$\frac{dy}{dx} = \frac{e^x - e^{-x}}{2} = \sinh x$$
 
 $$\frac{dy}{dx} = \frac{1}{\cosh y} = \frac{1}{\sqrt{1 + \sinh^2 y}} = \frac{1}{\sqrt{1 + x^2}}$$
 
-### Derivative of sinh⁻¹ in Details
+#### Derivative of sinh⁻¹ in Details
 
 **1: Let $y = \sinh^{-1}(x)$.** By definition of inverse hyperbolic sine:
 
@@ -142,7 +140,3 @@ tanh_x = np.array([tanh(x) for x in n])
 plt.plot(xpoints, tanh_x,label='tanh')
 display_plot(plt)
 ```
-
-## Topics
-
-[[Derivative]]

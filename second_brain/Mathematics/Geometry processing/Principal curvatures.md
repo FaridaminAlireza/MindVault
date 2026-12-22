@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 3-advanced
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_principal_curvatures.py
-tags: [math/geometry-processing, level/3-advanced]
 ---
 # Principal curvatures
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_principal_curvatures.py`
-
+Index: [[Geometry processing index]]
 
 *Principal curvatures, principal directions, umbilic points, locally spherical surfaces, and Euler's theorem*
 
-## 1. Principal curvatures
+## Key idea
+
+### 1. Principal curvatures
 
 At a point $p$ on a surface, we can choose different tangent directions. Each tangent direction defines a normal plane containing:
 
@@ -39,7 +37,7 @@ The principal curvatures describe the two extreme ways the surface bends at that
 
 > **Note:** Some textbooks use different sign conventions or order the principal curvatures differently. Always check the definitions being used.
 
-## 2. Principal directions
+### 2. Principal directions
 
 The principal directions are the tangent directions in which the principal curvatures occur.
 
@@ -59,7 +57,7 @@ An important detail: a direction and its opposite count as the same geometric di
 
 At an umbilic point, where the two principal curvatures are equal, every tangent direction is a principal direction. There is no unique pair of principal directions.
 
-## 3. Umbilic points
+### 3. Umbilic points
 
 An umbilic point is a point where the two principal curvatures are equal:
 
@@ -71,7 +69,7 @@ This means that the maximum and minimum normal curvatures are identical. Consequ
 - **Example: A cylinder.** $k_1 = 0$, $k_2 = -1/R$. Since the two principal curvatures differ, an ordinary point on the cylinder is not an umbilic point. The cylinder bends around its circumference but not along its axis.
 - **Another example:** An ellipsoid can have isolated umbilic points, even though the entire ellipsoid is not a sphere.
 
-## 4. Locally spherical surfaces
+### 4. Locally spherical surfaces
 
 We need to distinguish two ideas. An umbilic point is a property of one point. A locally spherical surface is a stronger property: a surface patch that lies on a sphere.
 
@@ -82,7 +80,7 @@ For a smooth, connected surface patch in ordinary three-dimensional Euclidean sp
 
 A plane is the special case in which both principal curvatures are zero everywhere. A plane is not literally a sphere of finite radius, although it can be viewed as a limiting case of a sphere whose radius tends to infinity.
 
-## 5. Euler's theorem for normal curvature
+### 5. Euler's theorem for normal curvature
 
 Euler's theorem tells us how to calculate the normal curvature in any tangent direction using the two principal curvatures. The formula is:
 
@@ -97,7 +95,9 @@ Where:
 | $k_2$ | second principal curvature |
 | $\theta$ | angle between the chosen unit tangent direction and the first principal direction |
 
-## 6. Example: Euler's theorem for a cylinder
+## Example
+
+### 6. Example: Euler's theorem for a cylinder
 
 Consider a cylinder of radius $R = 2$. Using the outward normal and our sign convention: $k_1 = 0$, $k_2 = -1/2$.
 
@@ -119,11 +119,7 @@ The curvature lies between the two principal curvatures, 0 and $-1/2$. The chose
 
 *The Proof of Euler Formula*
 
-## Topics
-
-[[Circular statistics]] · [[Curvature]] · [[Distance on a sphere]]
-
-## See also (other sources)
+## Related
 
 - [[Theory 01 - Signals and variables]]
 - [[Theory 01a - Proofs for note 1]]

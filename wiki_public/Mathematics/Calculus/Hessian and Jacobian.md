@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_hessian_and_jacobian.py
-tags: [math/calculus, level/2-core]
 ---
 # Hessian and Jacobian
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_hessian_and_jacobian.py`
-
+Index: [[Calculus index]]
 
 *Hessian matrix and a Jacobian matrix*
 
-## Jacobian Matrix
+## Key idea
+
+### Jacobian Matrix
 
 - The Jacobian is the matrix of **first-order** partial derivatives.
 - It describes how a vector-valued function changes with respect to its inputs.
@@ -25,7 +23,7 @@ Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_hessian_and_jacob
 
 ---
 
-## Hessian Matrix
+### Hessian Matrix
 
 - The Hessian is the matrix of **second-order** partial derivatives.
 - It describes how the gradient itself changes.
@@ -39,7 +37,7 @@ Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_hessian_and_jacob
 
 ---
 
-## "Mixed partials" in Hessian
+### "Mixed partials" in Hessian
 
 A mixed partial derivative $\dfrac{\partial^2 f}{\partial x\,\partial y}$ means:
 
@@ -48,7 +46,7 @@ A mixed partial derivative $\dfrac{\partial^2 f}{\partial x\,\partial y}$ means:
 
 > **Another viewpoint:** mixed partials measure interaction or coupling between variables. If $\partial^2 f/\partial x\partial y \ne 0$, then changing $x$ changes how $f$ will respond to changes in $y$ (and vice versa).
 
-### Example A — mixed partials = 0 (independent variables)
+#### Example A — mixed partials = 0 (independent variables)
 
 Let $f(x,y) = g(x) + h(y)$. Example: $f(x,y) = x^2 + 3y$.
 
@@ -65,7 +63,7 @@ $$\frac{\partial^2 f}{\partial x\partial y} = \frac{\partial}{\partial x}\left(\
 - The slope in $y$ (which is constant 3) does not depend on $x$, so changing $x$ does not change the y-slope.
 - There is no coupling — $x$ and $y$ affect $f$ independently.
 
-### Example B — mixed partials ≠ 0 (variables interact)
+#### Example B — mixed partials ≠ 0 (variables interact)
 
 Let $f(x,y) = xy$ (simple product). Another, slightly richer example: $f(x,y) = x^2y + 3xy$.
 
@@ -88,7 +86,7 @@ Both mixed partials are the same ($2x + 3$) — they depend on $x$ and are not z
 
 ---
 
-## Step-by-step geometric intuition (2D surface)
+### Step-by-step geometric intuition (2D surface)
 
 Imagine the surface $z = f(x,y)$ above the $(x,y)$ plane.
 
@@ -99,7 +97,7 @@ Imagine the surface $z = f(x,y)$ above the $(x,y)$ plane.
 
 ---
 
-## Mixed partials in the 2nd-order Taylor expansion (why cross-terms appear)
+### Mixed partials in the 2nd-order Taylor expansion (why cross-terms appear)
 
 **Taylor expansion of two variables:**
 
@@ -117,7 +115,7 @@ Note the cross-term: $2f_{xy}\,dx\,dy$.
 
 ---
 
-## Symmetry (Clairaut / Young)
+### Symmetry (Clairaut / Young)
 
 Under mild conditions (continuous second partials in a neighborhood), mixed partials are equal:
 
@@ -132,7 +130,16 @@ If equality fails, the function's second derivatives are not "nice" (discontinuo
 
 ---
 
-## Numeric illustration (small numbers)
+### Summary
+
+- Mixed partials $\partial^2 f/\partial x\partial y$ measure how the slope in one variable changes when you vary the other variable.
+- They appear as cross-terms ($dx\,dy$) in the second-order Taylor expansion and are essential for understanding curvature in mixed directions.
+- Mixed terms capture coupling: they tell you how joint small changes ($dx$ and $dy$ together) influence the function differently than separate changes.
+- If second partials are continuous, $\partial^2 f/\partial x\partial y = \partial^2 f/\partial y\partial x$ and the Hessian is symmetric.
+
+## Example
+
+### Numeric illustration (small numbers)
 
 Take $f(x,y) = x^2y$. Evaluate near $(x_0,y_0) = (1,2)$. Let $dx = 0.1$, $dy = -0.05$.
 
@@ -164,14 +171,3 @@ Notice how the mixed term $2f_{xy}\,dx\,dy = 4(-0.005) = -0.02$ reduces the pure
 - This is exactly why mixed partials matter in approximations and optimization.
 
 ---
-
-## Summary
-
-- Mixed partials $\partial^2 f/\partial x\partial y$ measure how the slope in one variable changes when you vary the other variable.
-- They appear as cross-terms ($dx\,dy$) in the second-order Taylor expansion and are essential for understanding curvature in mixed directions.
-- Mixed terms capture coupling: they tell you how joint small changes ($dx$ and $dy$ together) influence the function differently than separate changes.
-- If second partials are continuous, $\partial^2 f/\partial x\partial y = \partial^2 f/\partial y\partial x$ and the Hessian is symmetric.
-
-## Topics
-
-[[Curvature]] · [[Derivative]] · [[Hessian]] · [[Jacobian]] · [[Quadratic form]] · [[Taylor series]]

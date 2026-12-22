@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Fluid mechanics
-source: mathematical_concepts/project_material_derivative.py
-tags: [math/fluid-mechanics, level/2-core]
 ---
 # Material derivative
 
-Map: [[Fluid mechanics (map)]] · Source: `mathematical_concepts/project_material_derivative.py`
-
+Index: [[Fluid mechanics index]]
 
 *Material derivative — study notes*
 
-## 1. Big picture
+## Key idea
+
+### 1. Big picture
 
 The material derivative measures how a property changes while following a moving fluid particle.
 
@@ -23,7 +21,7 @@ Imagine following one tiny water particle as it travels through a pipe. Its temp
 
 We must add both contributions to calculate the total change.
 
-## 2. First contribution: local time change
+### 2. First contribution: local time change
 
 Temperature may change with time even at a fixed location. This is called **local time change**. Mathematically:
 
@@ -31,7 +29,7 @@ $$\frac{\partial T}{\partial t}$$
 
 **For example:** Imagine a pipe with water at rest. At one location, temperature increases from 20 to 22 degrees over time. The temperature changes even though the water particle does not move. This is the local contribution.
 
-## 3. Second contribution: change due to movement
+### 3. Second contribution: change due to movement
 
 Now imagine temperature varies from one location to another. A moving particle travels through these different temperature regions. Its temperature changes because it moves through space. This contribution is:
 
@@ -48,7 +46,7 @@ $$\frac{\text{temperature}}{\text{metre}} \times \frac{\text{metre}}{\text{secon
 
 Velocity converts spatial change into change per unit time.
 
-## 4. Putting both contributions together
+### 4. Putting both contributions together
 
 The total temperature change experienced by the moving particle is:
 
@@ -61,7 +59,55 @@ This follows from the chain rule.
 
 Both contribute to the total change.
 
-## 5. Example: why do we need both terms?
+### 6. Material derivative in three dimensions
+
+A fluid particle can move in three spatial directions. Its velocity components are:
+
+- $u$ = velocity in $x$
+- $v$ = velocity in $y$
+- $w$ = velocity in $z$
+
+Therefore:
+
+$$\frac{DT}{Dt} = \frac{\partial T}{\partial t} + u\,\frac{\partial T}{\partial x} + v\,\frac{\partial T}{\partial y} + w\,\frac{\partial T}{\partial z}$$
+
+The first term is local time change. The remaining terms describe change due to movement in space.
+
+### 7. Connection to Navier–Stokes
+
+The same principle applies to velocity. A moving fluid particle can experience changes in velocity for two reasons:
+
+1. Velocity changes with time at a fixed location.
+2. The particle moves into regions where velocity is different.
+
+This gives material acceleration:
+
+$$\frac{D\mathbf{u}}{Dt} = \frac{\partial\mathbf{u}}{\partial t} + (\mathbf{u}\cdot\nabla)\mathbf{u}$$
+
+This is the acceleration used in Newton's second law for fluids.
+
+> **Remember:**
+> - Material acceleration = total acceleration
+> - Local acceleration = time contribution
+> - Convective acceleration = movement contribution
+
+### 8. Final summary
+
+The material derivative answers: *How does a property change while following a moving fluid particle?*
+
+It combines:
+
+| | |
+|---|---|
+| **Local change** | Change with time at a fixed location. |
+| **Movement contribution** | Change due to travelling through space. |
+| **Total change** | The sum of both contributions. |
+
+> **The key idea:** A fluid particle experiences both changes simultaneously. That is why we must add both terms.
+
+## Example
+
+### 5. Example: why do we need both terms?
 
 Imagine water flowing through a pipe. At a particular moment, temperature varies along the pipe. Suppose:
 
@@ -89,59 +135,9 @@ $$\frac{dT}{dt} = 2 + 6 = 8 \text{ degrees/second}$$
 
 The particle experiences an increase of 8 degrees per second.
 
-### Why would one term be insufficient?
+#### Why would one term be insufficient?
 
 - If we considered only local change: $dT/dt = 2$ degrees/second. We would miss the temperature increase caused by the particle moving.
 - If we considered only movement: $dT/dt = 6$ degrees/second. We would miss the temperature increase occurring with time at fixed locations.
 
 Therefore, we need both terms.
-
-## 6. Material derivative in three dimensions
-
-A fluid particle can move in three spatial directions. Its velocity components are:
-
-- $u$ = velocity in $x$
-- $v$ = velocity in $y$
-- $w$ = velocity in $z$
-
-Therefore:
-
-$$\frac{DT}{Dt} = \frac{\partial T}{\partial t} + u\,\frac{\partial T}{\partial x} + v\,\frac{\partial T}{\partial y} + w\,\frac{\partial T}{\partial z}$$
-
-The first term is local time change. The remaining terms describe change due to movement in space.
-
-## 7. Connection to Navier–Stokes
-
-The same principle applies to velocity. A moving fluid particle can experience changes in velocity for two reasons:
-
-1. Velocity changes with time at a fixed location.
-2. The particle moves into regions where velocity is different.
-
-This gives material acceleration:
-
-$$\frac{D\mathbf{u}}{Dt} = \frac{\partial\mathbf{u}}{\partial t} + (\mathbf{u}\cdot\nabla)\mathbf{u}$$
-
-This is the acceleration used in Newton's second law for fluids.
-
-> **Remember:**
-> - Material acceleration = total acceleration
-> - Local acceleration = time contribution
-> - Convective acceleration = movement contribution
-
-## 8. Final summary
-
-The material derivative answers: *How does a property change while following a moving fluid particle?*
-
-It combines:
-
-| | |
-|---|---|
-| **Local change** | Change with time at a fixed location. |
-| **Movement contribution** | Change due to travelling through space. |
-| **Total change** | The sum of both contributions. |
-
-> **The key idea:** A fluid particle experiences both changes simultaneously. That is why we must add both terms.
-
-## Topics
-
-[[Derivative]]

@@ -1,24 +1,22 @@
 ---
 type: concept
-level: 2-core
 subject: Python snippets
-source: programming_cookbook/handy_snippets/numpy_arrays.txt
-tags: [programming/handy-snippets, level/2-core]
 ---
 # Numpy arrays
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/numpy_arrays.txt`
-
+Index: [[Python snippets index]]
 
 *Notes on NumPy arrays, limitations, and usage*
 
-## 1. NumPy arrays
+## Key idea
+
+### 1. NumPy arrays
 
 NumPy arrays (`ndarray`s) are the core data structure of the NumPy library. They provide efficient, typed, contiguous memory storage for numerical or binary data, allowing for **vectorized operations** and **broadcasting**.
 
 NumPy is primarily designed for numerical computations, but it can also store strings, binary data, and even Python objects when required.
 
-## 2. Creating NumPy arrays
+### 2. Creating NumPy arrays
 
 ```python
 import numpy as np
@@ -37,7 +35,7 @@ np.arange(0, 10, 2)     # [0, 2, 4, 6, 8]
 np.linspace(0, 1, 5)    # [0. , 0.25, 0.5 , 0.75, 1.]
 ```
 
-## 3. NumPy array data types (dtype)
+### 3. NumPy array data types (dtype)
 
 Each NumPy array has a fixed data type (`dtype`), defining how much memory each element takes and how it's interpreted. Examples:
 
@@ -54,7 +52,7 @@ Each NumPy array has a fixed data type (`dtype`), defining how much memory each 
 
 ---
 
-## 4. Strings in NumPy arrays
+### 4. Strings in NumPy arrays
 
 NumPy can store strings, but with key limitations. Example:
 
@@ -85,7 +83,7 @@ arr_obj[1] = "watermelon"  # Works fine, not truncated
 
 > However, `dtype=object` arrays lose performance and vectorization benefits.
 
-## 5. Binary data and byte strings
+### 5. Binary data and byte strings
 
 NumPy can efficiently handle raw binary data.
 
@@ -106,7 +104,7 @@ Dtypes for binary data:
 - `S<n>`: Fixed-size byte strings.
 - `V<n>`: Raw binary "void" data, used for low-level operations.
 
-## 6. Arithmetic operations and vectorization
+### 6. Arithmetic operations and vectorization
 
 NumPy arrays support element-wise arithmetic and broadcasting:
 
@@ -118,7 +116,7 @@ print(arr + 10)     # [11 12 13 14]
 
 **Vectorization** means operations are applied to entire arrays at once, without explicit Python loops, leading to major performance gains.
 
-## 7. Common array methods and attributes
+### 7. Common array methods and attributes
 
 | Attribute / method | Meaning |
 |---|---|
@@ -130,7 +128,35 @@ print(arr + 10)     # [11 12 13 14]
 | `arr.T` | transpose (for 2D arrays) |
 | `arr.flatten()` | flatten to 1D |
 
-## 8. Major limitations of NumPy arrays
+### 9. Working with mixed data
+
+You can use `dtype=object` to store mixed types, but with trade-offs:
+
+```python
+arr_mixed = np.array([1, "text", 3.5], dtype=object)
+print(arr_mixed)  # [1 'text' 3.5]
+```
+
+This array loses vectorization — arithmetic operations will fail or fall back to Python's slower dynamic dispatch.
+
+### 10. Practical recommendations
+
+| Use lists when | Use NumPy arrays when |
+|---|---|
+| You need heterogeneous data. | You work with large, homogeneous numeric or binary data. |
+| You frequently append or remove elements. | You need high-performance mathematical operations. |
+| You work with strings or non-numeric types. | You require linear algebra, matrix operations, or broadcasting. |
+
+### 11. Key takeaways
+
+- NumPy arrays are designed for speed and numerical stability, not general data storage.
+- Strings and binary data are supported, but fixed-length and not dynamically resizable.
+- Prefer lists or pandas for text-heavy or heterogeneous data.
+- For performance-sensitive numeric work, NumPy arrays are the standard.
+
+## Pitfalls
+
+### 8. Major limitations of NumPy arrays
 
 1. **Fixed data type**
    - All elements in a NumPy array share one dtype.
@@ -148,29 +174,3 @@ print(arr + 10)     # [11 12 13 14]
 6. **Less flexible than lists**
    - Cannot easily append elements dynamically.
    - Arrays have fixed shape and size once created (use `np.resize` or recreate).
-
-## 9. Working with mixed data
-
-You can use `dtype=object` to store mixed types, but with trade-offs:
-
-```python
-arr_mixed = np.array([1, "text", 3.5], dtype=object)
-print(arr_mixed)  # [1 'text' 3.5]
-```
-
-This array loses vectorization — arithmetic operations will fail or fall back to Python's slower dynamic dispatch.
-
-## 10. Practical recommendations
-
-| Use lists when | Use NumPy arrays when |
-|---|---|
-| You need heterogeneous data. | You work with large, homogeneous numeric or binary data. |
-| You frequently append or remove elements. | You need high-performance mathematical operations. |
-| You work with strings or non-numeric types. | You require linear algebra, matrix operations, or broadcasting. |
-
-## 11. Key takeaways
-
-- NumPy arrays are designed for speed and numerical stability, not general data storage.
-- Strings and binary data are supported, but fixed-length and not dynamically resizable.
-- Prefer lists or pandas for text-heavy or heterogeneous data.
-- For performance-sensitive numeric work, NumPy arrays are the standard.

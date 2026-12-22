@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_spatial_and_frequency_filtering.py
-tags: [math/image-processing, level/2-core]
 ---
 # Spatial vs frequency-domain filtering
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_spatial_and_frequency_filtering.py`
-
+Index: [[Image processing index]]
 
 *Part: spatial and frequency domain filtering*
 
-## Introduction
+## Key idea
+
+### Introduction
 
 A filter can be described in two equivalent ways:
 
@@ -25,7 +23,7 @@ $$h(x,y) \;\Leftrightarrow\; H(u,v)$$
 
 This means that a spatial filter and its frequency-domain representation are two descriptions of the same filter.
 
-## 1. Spatial filtering as convolution
+### 1. Spatial filtering as convolution
 
 If $f(x,y)$ is an image and $h(x,y)$ is a spatial filter, the filtered image is:
 
@@ -46,7 +44,7 @@ This is the usual sliding-window interpretation of convolution.
 
 ---
 
-## 2. Viewing an image as a collection of impulses
+### 2. Viewing an image as a collection of impulses
 
 An image can also be viewed as a collection of impulses. Each pixel is treated as an impulse whose strength is equal to its gray-level value. For an image containing several nonzero pixels:
 
@@ -60,7 +58,7 @@ $$f(x,y) = 2\,\delta(x-1,y) + \delta(x-2,y-2)$$
 
 ---
 
-## 3. Convolution of an image with a filter
+### 3. Convolution of an image with a filter
 
 Start with the normal convolution, $g(x,y) = f(x,y) * h(x,y)$. Substitute the impulse representation of the image:
 
@@ -78,7 +76,7 @@ Therefore:
 
 $$g(x,y) = \sum_k a_k\,h(x-x_k,y-y_k)$$
 
-### What this formula means
+#### What this formula means
 
 The formula $g(x,y) = \sum_k a_k\,h(x-x_k,y-y_k)$ can be understood in four steps:
 
@@ -89,7 +87,7 @@ The formula $g(x,y) = \sum_k a_k\,h(x-x_k,y-y_k)$ can be understood in four step
 
 Then repeat this for every pixel and add all the copies together.
 
-### This produces blurring
+#### This produces blurring
 
 Suppose $h(x,y)$ is a blurring filter. A single impulse is a very sharp point: $\delta(x,y)$. After convolution:
 
@@ -101,7 +99,7 @@ For an entire image, every pixel produces a shifted copy of $h$: $g(x,y) = \sum_
 
 ---
 
-## 4. The impulse response
+### 4. The impulse response
 
 The response of a filter to an impulse is particularly important. If the input is $f(x,y) = \delta(x,y)$, then $g(x,y) = \delta(x,y) * h(x,y)$ and therefore $g(x,y) = h(x,y)$.
 
@@ -109,7 +107,7 @@ So $h(x,y)$ is called the **impulse response** of the system. This is why examin
 
 ---
 
-## 5. Connection between spatial and frequency domain filters
+### 5. Connection between spatial and frequency domain filters
 
 Suppose $f(x,y) \Leftrightarrow F(u,v)$ and $h(x,y) \Leftrightarrow H(u,v)$. The convolution theorem states:
 
@@ -130,7 +128,7 @@ Conversely: $H(u,v) = \mathcal{F}\{h(x,y)\}$.
 
 ---
 
-## 6. Why frequency-domain filtering can be faster
+### 6. Why frequency-domain filtering can be faster
 
 Direct spatial convolution can require many multiplications and additions. For a 1D signal with $N$ points and a filter with $M$ points, the direct approach is roughly proportional to $N \times M$. For large filters, this can become expensive.
 
@@ -142,7 +140,7 @@ FFT of image -> FFT of filter -> multiply the two spectra -> inverse FFT
 
 The FFT has approximately $N\log N$ computational complexity rather than $N^2$ for a direct Fourier transform.
 
-### When spatial filtering may still be better
+#### When spatial filtering may still be better
 
 Frequency-domain filtering is not automatically faster for every filter. For very small spatial kernels, such as 3×3, 5×5, 7×7, direct spatial filtering can be very efficient. For very large filters, frequency-domain filtering becomes increasingly attractive.
 
@@ -150,7 +148,7 @@ Therefore, the choice depends on the image size, filter size, implementation, an
 
 ---
 
-## 7. The frequency domain as a laboratory
+### 7. The frequency domain as a laboratory
 
 The frequency domain is useful not only because of computational efficiency. It also provides a way to understand the structure of an image.
 
@@ -174,7 +172,7 @@ Therefore, frequency-domain filtering allows us to ask:
 
 ---
 
-## 8. The ideal low-pass filter
+### 8. The ideal low-pass filter
 
 An ideal low-pass filter makes an abrupt decision: $H(u,v) = 1$ inside the cutoff, $H(u,v) = 0$ outside the cutoff. The cutoff is usually described using the distance from the center of the frequency domain:
 
@@ -186,7 +184,7 @@ $$H(u,v) = \begin{cases} 1 & \text{if } D \le D_0 \\ 0 & \text{if } D > D_0 \end
 
 Here $D_0$ = cutoff frequency. The filter therefore keeps frequencies inside a circle and removes frequencies outside it.
 
-### Why an ideal low-pass filter produces ringing
+#### Why an ideal low-pass filter produces ringing
 
 The problem with the ideal low-pass filter is its abrupt transition from 1 inside the cutoff to 0 outside the cutoff. An abrupt cutoff in the frequency domain produces an oscillating spatial-domain impulse response. In the 1D case, the impulse response has the form:
 
@@ -196,7 +194,7 @@ This is a sinc-like function. Instead of smoothly decreasing to zero, it oscilla
 
 ---
 
-## 9. Ringing in an image
+### 9. Ringing in an image
 
 Consider a sharp edge.
 
@@ -209,7 +207,7 @@ The oscillations appear around the sharp transition. In a 2D image, these oscill
 
 A smoother frequency-domain transition generally produces less ringing.
 
-### A five-impulse example produces ringing
+#### A five-impulse example produces ringing
 
 Suppose the image consists of five bright pixels on a black background. Each pixel is treated as an impulse:
 
@@ -225,7 +223,7 @@ When these copies overlap, their oscillations can interfere with one another. If
 
 ---
 
-## 10. Power spectrum
+### 10. Power spectrum
 
 The Fourier transform of an image is generally complex: $F(u,v)$ = real part + imaginary part.
 
@@ -240,7 +238,7 @@ The power spectrum tells us how strongly different spatial frequencies are prese
 
 ---
 
-## 11. Why the Fourier image is usually black and white
+### 11. Why the Fourier image is usually black and white
 
 The actual Fourier transform $F(u,v)$ is generally complex-valued. However, when we display the magnitude or power spectrum as an image, we map numerical values to grayscale. For example: low value → dark, high value → bright.
 
@@ -248,7 +246,7 @@ Therefore, a black-and-white Fourier spectrum does not mean that its values are 
 
 ---
 
-## 12. Power in a region of the frequency domain
+### 12. Power in a region of the frequency domain
 
 A particular region of the frequency domain contains a range of frequencies. For example, a circular ring can represent a range of distances from the center. The total power in that region can be calculated as:
 
@@ -266,12 +264,8 @@ This tells us how much image energy is contained in that range of spatial freque
 
 and measure the power in each ring. This produces a radial description of how the image's energy is distributed across spatial frequencies.
 
-## Topics
+## Related
 
-[[Convolution]] · [[Fourier transform]] · [[Frequency-domain filtering]] · [[Periodogram and spectrum]]
-
-## See also (other sources)
-
-- [[DFT inversion and Parseval]]
-- [[Spectral leakage]]
-- [[Signals and systems - main terms]]
+- [[Theory 06a - Proofs for note 6#1. DFT inversion and Parseval|DFT inversion and Parseval]]
+- [[Theory 06a - Proofs for note 6#3. Leakage|Spectral leakage]]
+- [[Theory 03 - Convolution and LTI systems#2. Main terms|Signals and systems - main terms]]

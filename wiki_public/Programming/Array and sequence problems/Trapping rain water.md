@@ -1,25 +1,24 @@
 ---
 type: snippet
-level: 2-core
 subject: Array and sequence problems
-source: programming_cookbook/sequence/trapping_rain_water.py
-tags: [programming/sequence, level/2-core]
 ---
 # Trapping rain water
 
-Map: [[Array and sequence problems (map)]] · Source: `programming_cookbook/sequence/trapping_rain_water.py`
+Index: [[Array and sequence problems index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The water above bar $i$ is limited by the **lower of the tallest bars to its left and right**, minus its own height. Precomputing left and right maxima gives an $O(n)$ solution with $O(n)$ memory; a two-pointer version needs only $O(1)$ memory. Related: [[Container with most water]].
 
-## Problem
+## Key idea
+
+### Problem
 
 Given an array `height[]` representing the height of bars, compute how much water can be trapped after raining.
 
 - Each bar has width 1.
 - Water is trapped between bars.
 
-## Intuition for the solution
+### Intuition for the solution
 
 > At any point: the amount of trapped water depends on the smaller of the two maxes seen from left and right.
 
@@ -62,7 +61,3 @@ print(trap_rain_water(heights))
 # Time complexity: O(n)
 # Space complexity: O(n)
 ```
-
-## Topics
-
-[[Algorithm complexity]]

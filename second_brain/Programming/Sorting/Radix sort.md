@@ -1,28 +1,27 @@
 ---
 type: snippet
-level: 2-core
 subject: Sorting
-source: programming_cookbook/sort/radix_sort.py
-tags: [programming/sort, level/2-core]
 ---
 # Radix sort
 
-Map: [[Sorting (map)]] · Source: `programming_cookbook/sort/radix_sort.py`
+Index: [[Sorting index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Radix sort is not usually called bucket sort. **Bucket sort** is a different algorithm: it spreads values into buckets by value range, sorts each bucket, and concatenates. Radix sort uses one pass per digit with a stable sort (usually counting sort).
 
 **Radix sort** (also called bucket sort) is a non-comparison-based sorting algorithm that sorts numbers (or strings) digit by digit (or character by character), starting either from the **least significant digit (LSD)** or the **most significant digit (MSD)**. It's especially efficient when sorting large lists of numbers with the same number of digits.
 
 It works best for integers or strings of equal length. Unlike [[Quick sort|QuickSort]] or [[Merge sort|MergeSort]], it doesn't compare elements directly; it groups them by digits.
 
-## Approach (LSD version)
+## Key idea
+
+### Approach (LSD version)
 
 1. Find the maximum number in the list to determine the number of digits, $d$.
 2. Starting from the least significant digit (rightmost), sort the numbers based on that digit using a **stable** sort (usually [[Count sort|Counting Sort]]).
 3. Move to the next significant digit (one place to the left) and repeat step 2. Continue until the most significant digit is sorted.
 
-## The key range $k$
+### The key range $k$
 
 In counting sort:
 
@@ -159,7 +158,3 @@ print(sorted_arr)
 # Time Complexity O(n . k) per pass O(d.(n . k))  (here k=10 → O(n))
 # Space Complexity O(n . k)
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Sorting algorithms]]

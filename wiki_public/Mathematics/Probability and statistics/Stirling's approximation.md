@@ -1,19 +1,17 @@
 ---
 type: concept
-level: 3-advanced
 subject: Probability and statistics
-source: mathematical_concepts/stats_stirlinng_approximation.py
-tags: [math/probability-statistics, level/3-advanced]
 ---
 # Stirling's approximation
 
-Map: [[Probability and statistics (map)]] · Source: `mathematical_concepts/stats_stirlinng_approximation.py`
+Index: [[Probability and statistics index]]
 
 ![[stirling.png|560]]
 *Figure: Ratio of n! to Stirling's approximation √(2πn)(n/e)ⁿ: already 1.084 at n = 1 and 1.004 at n = 20, approaching 1 like 1 + 1/(12n).*
 
+## Key idea
 
-## 1. What problem Stirling's approximation solves
+### 1. What problem Stirling's approximation solves
 
 The factorial function is defined as:
 
@@ -25,7 +23,7 @@ Stirling's approximation provides a simple formula that closely approximates $n!
 
 ---
 
-## 2. Basic Stirling's approximation formula
+### 2. Basic Stirling's approximation formula
 
 The standard approximation is:
 
@@ -35,7 +33,7 @@ The accuracy improves as $n$ becomes larger.
 
 ---
 
-## 3. Logarithmic form
+### 3. Logarithmic form
 
 In many applications, we work with logarithms of factorials instead of factorials themselves. The logarithmic form of Stirling's approximation is:
 
@@ -49,9 +47,9 @@ This form is widely used because:
 
 ---
 
-## 4. Intuition behind the approximation
+### 4. Intuition behind the approximation
 
-### 4.1 Approximating factorial using sums and integrals
+#### 4.1 Approximating factorial using sums and integrals
 
 Take the logarithm of the factorial:
 
@@ -67,7 +65,7 @@ $$n\log(n) - n$$
 
 This explains the dominant growth terms in Stirling's approximation.
 
-### 4.2 Origin of the √(2πn) factor
+#### 4.2 Origin of the √(2πn) factor
 
 The missing correction factor comes from:
 
@@ -79,7 +77,7 @@ This correction contributes the $0.5\log(2\pi n)$ term in the logarithmic form, 
 
 ---
 
-## 5. More accurate versions (Stirling series)
+### 5. More accurate versions (Stirling series)
 
 Stirling's approximation can be refined into an asymptotic expansion:
 
@@ -93,7 +91,7 @@ $$n! \approx \sqrt{2\pi n}\left(\frac{n}{e}\right)^n\left(1 + \frac{1}{12n} + \f
 
 ---
 
-## 6. Error bounds
+### 6. Error bounds
 
 There are rigorous bounds for Stirling's approximation:
 
@@ -103,19 +101,7 @@ This shows the approximation is mathematically well controlled and very tight.
 
 ---
 
-## 7. Accuracy examples
-
-| | |
-|---|---|
-| Small $n$ | $n = 5$, exact value = 120, approximation ≈ 118 (about 1.6% error) |
-| Moderate $n$ | $n = 10$, error is under 1% |
-| Large $n$ | $n = 50$ or 100, the approximation is extremely accurate, with negligible relative error |
-
-Even for modest values of $n$, Stirling's approximation works very well.
-
----
-
-## 8. Relation to the Gamma function
+### 8. Relation to the Gamma function
 
 The factorial function can be extended to non-integer values using the Gamma function:
 
@@ -129,7 +115,7 @@ for large $z$. This form is widely used in physics, statistics, and complex anal
 
 ---
 
-## 9. Applications
+### 9. Applications
 
 **9.1 Probability and statistics**
 
@@ -156,7 +142,7 @@ for large $z$. This form is widely used in physics, statistics, and complex anal
 
 ---
 
-## 10. Probabilistic and geometric interpretation
+### 10. Probabilistic and geometric interpretation
 
 Stirling's approximation reflects behavior similar to:
 
@@ -167,7 +153,7 @@ The dominant exponential term captures growth, while the square root term reflec
 
 ---
 
-## 11. When not to use Stirling's approximation
+### 11. When not to use Stirling's approximation
 
 - For very small $n$ (below about 5), exact factorials are better
 - When exact combinatorial values are required
@@ -175,7 +161,7 @@ The dominant exponential term captures growth, while the square root term reflec
 
 ---
 
-## 12. Summary
+### 12. Summary
 
 Stirling's approximation provides a simple and powerful estimate:
 
@@ -187,10 +173,20 @@ $$n! \approx \sqrt{2\pi n}\left(\frac{n}{e}\right)^n$$
 - Central to asymptotic analysis
 - Fundamental in probability, statistics, physics, and computing
 
-## Topics
+## Example
 
-[[Entropy]] · [[Integration]] · [[Logarithm and exponential]] · [[Maximum likelihood]]
+### 7. Accuracy examples
 
-## See also (other sources)
+| | |
+|---|---|
+| Small $n$ | $n = 5$, exact value = 120, approximation ≈ 118 (about 1.6% error) |
+| Moderate $n$ | $n = 10$, error is under 1% |
+| Large $n$ | $n = 50$ or 100, the approximation is extremely accurate, with negligible relative error |
 
-- [[Prerequisites for proofs 7a]]
+Even for modest values of $n$, Stirling's approximation works very well.
+
+---
+
+## Related
+
+- [[Theory 07a - Proofs for note 7#0. Prerequisites (review)|Prerequisites for proofs 7a]]

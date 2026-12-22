@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Sorting
-source: programming_cookbook/sort/insert_sort.py
-tags: [programming/sort, level/1-foundation]
 ---
 # Insertion sort
 
-Map: [[Sorting (map)]] · Source: `programming_cookbook/sort/insert_sort.py`
+Index: [[Sorting index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Insertion sort** builds a sorted prefix one element at a time: take the next element and shift the larger sorted elements one place right until its correct position appears, like sorting playing cards in your hand. Worst case $O(n^2)$, but only $O(n)$ when the list is already almost sorted. It is stable, sorts in place, and is often used for small arrays inside faster algorithms. Compare [[Bubble sort]] and [[Selection sort]].
 
 ## Code
@@ -48,7 +45,3 @@ print(numbers)  # Output: [1, 3, 4, 5, 9]
 # Space Complexity: 
 # It is using only a few variables (elm, j) → O(1)
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Sorting algorithms]]

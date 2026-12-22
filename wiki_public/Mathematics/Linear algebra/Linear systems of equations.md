@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 1-foundation
 subject: Linear algebra
-source: mathematical_concepts/linalg_linear_systems_of_equations.py
-tags: [math/linear-algebra, level/1-foundation]
 ---
 # Linear systems of equations
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_linear_systems_of_equations.py`
+Index: [[Linear algebra index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A **linear system** $A\mathbf{x} = \mathbf{b}$ is a set of equations in which every unknown appears only to the first power, multiplied by a constant. This note explains what "linear" means — the unknowns must enter linearly, though the data may be non-linear functions (which is why polynomial fitting is a linear problem) — then solves an example with LU factorization. Related: [[LU decomposition]], [[Solving linear equations (code)]].
 
-## 1. What makes a system "linear"?
+## Key idea
+
+### 1. What makes a system "linear"?
 
 A system is linear if each equation is linear in the unknowns — meaning every unknown (variable we are solving for) appears only to the first power, with no products or nonlinear combinations of them.
 
@@ -24,7 +23,7 @@ No $a^2$, $ab$, $a/c$, etc. — just linear combinations.
 
 ---
 
-## 2. What if x₁ = x⁵, x₂ = x², etc.?
+### 2. What if x₁ = x⁵, x₂ = x², etc.?
 
 That's totally fine — because $x_1, x_2, x_3, x_4$ are not unknowns in that context; they are known coefficients (numbers derived from $x$).
 
@@ -54,7 +53,7 @@ where:
 
 ---
 
-## 3. Application
+### 3. Application
 
 That's exactly how polynomial fitting and interpolation work. You collect equations like:
 
@@ -66,97 +65,7 @@ Libraries like NumPy or SciPy just build that coefficient matrix $A$ from powers
 
 ---
 
-## 4. Example
-
-*4x4 Example where coefficients are powers of x ($x_1 = x^5$, $x_2 = x^3$, $x_3 = x^2$, $x_4 = x$)*
-
-We take the model:
-
-$$y = a x^5 + b x^3 + c x^2 + d x$$
-
-Choose true coefficients (for this example): $a = 1$, $b = 2$, $c = 3$, $d = 4$
-
-Evaluate at $x = 1, 2, 3, 4$ to build the linear system $A\,[a\ b\ c\ d]^T = b$. For each $x_i$, the row is $[x_i^5, x_i^3, x_i^2, x_i]$.
-
-**Constructed matrix A** (rows = $[x^5, x^3, x^2, x]$):
-
-```
-[[1.000e+00, 1.000e+00, 1.000e+00, 1.000e+00],
- [3.200e+01, 8.000e+00, 4.000e+00, 2.000e+00],
- [2.430e+02, 2.700e+01, 9.000e+00, 3.000e+00],
- [1.024e+03, 6.400e+01, 1.600e+01, 4.000e+00]]
-```
-
-**Right-hand side vector b** (computed from $a=1, b=2, c=3, d=4$):
-
-```
-[  10.,   68.,  336., 1216.]
-```
-
-### LU factorization (no pivoting), step by step
-
-**Step 1, pivot U[0,0] = 1.0**
-
-| Eliminate | Multiplier m | Row before | Row after |
-|---|---|---|---|
-| row 1 using row 0 | 32.0 | [32.0, 8.0, 4.0, 2.0] | [0.0, -24.0, -28.0, -30.0] |
-| row 2 using row 0 | 243.0 | [243.0, 27.0, 9.0, 3.0] | [0.0, -216.0, -234.0, -240.0] |
-| row 3 using row 0 | 1024.0 | [1024.0, 64.0, 16.0, 4.0] | [0.0, -960.0, -1008.0, -1020.0] |
-
-**Step 2, pivot U[1,1] = -24.0**
-
-| Eliminate | Multiplier m | Row before | Row after |
-|---|---|---|---|
-| row 2 using row 1 | 9.0 | [0.0, -216.0, -234.0, -240.0] | [0.0, 0.0, 18.0, 30.0] |
-| row 3 using row 1 | 40.0 | [0.0, -960.0, -1008.0, -1020.0] | [0.0, 0.0, 112.0, 180.0] |
-
-**Step 3, pivot U[2,2] = 18.0**
-
-| Eliminate | Multiplier m | Row before | Row after |
-|---|---|---|---|
-| row 3 using row 2 | 6.222222222222222 | [0.0, 0.0, 112.0, 180.0] | [0.0, 0.0, 0.0, -6.666666666666657] |
-
-**Resulting L:**
-
-```
-[[1.00000000e+00, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00],
- [3.20000000e+01, 1.00000000e+00, 0.00000000e+00, 0.00000000e+00],
- [2.43000000e+02, 9.00000000e+00, 1.00000000e+00, 0.00000000e+00],
- [1.02400000e+03, 4.00000000e+01, 6.22222222e+00, 1.00000000e+00]]
-```
-
-**Resulting U:**
-
-```
-[[  1.        ,   1.        ,   1.        ,   1.        ],
- [  0.        , -24.        , -28.        , -30.        ],
- [  0.        ,   0.        ,  18.        ,  30.        ],
- [  0.        ,   0.        ,   0.        ,  -6.66666667]]
-```
-
-**Forward substitution** ($Ly = b$) gives $y$:
-
-```
-[  10.        , -252.        ,  174.        ,  -26.66666667]
-```
-
-**Backward substitution** ($Ux = y$) gives solution $x$ (coefficients $[a,b,c,d]$):
-
-```
-[1., 2., 3., 4.]
-```
-
-**Check:** $A @ x = b$ ? →
-
-```
-[  10.,   68.,  336., 1216.]
-```
-
-> **Conclusion:** The solved coefficients are $a=1$, $b=2$, $c=3$, $d=4$ as expected.
-
----
-
-## 5. Extra information on LU Decomposition and Role of y, L, U, and b
+### 5. Extra information on LU Decomposition and Role of y, L, U, and b
 
 We start with a system of linear equations:
 
@@ -174,7 +83,7 @@ $$\begin{bmatrix} 1 & 1 & 1 & 1 \\ 32 & 8 & 4 & 2 \\ 243 & 27 & 9 & 3 \\ 1024 & 
 
 Here $A$ comes from powers of $x$, $b$ is the target y-values, and $x = [a, b, c, d]^T$ are the coefficients we want.
 
-### LU Factorization
+#### LU Factorization
 
 We decompose $A$ into two simpler matrices:
 
@@ -241,6 +150,94 @@ So:
 - $U$ is the upper-triangular matrix from Gaussian elimination.
 - $y$ is an intermediate variable that links $b$ and $x$.
 
-## Topics
+## Example
 
-[[LU and Cholesky decomposition]] · [[Linear systems]]
+### 4. Example
+
+*4x4 Example where coefficients are powers of x ($x_1 = x^5$, $x_2 = x^3$, $x_3 = x^2$, $x_4 = x$)*
+
+We take the model:
+
+$$y = a x^5 + b x^3 + c x^2 + d x$$
+
+Choose true coefficients (for this example): $a = 1$, $b = 2$, $c = 3$, $d = 4$
+
+Evaluate at $x = 1, 2, 3, 4$ to build the linear system $A\,[a\ b\ c\ d]^T = b$. For each $x_i$, the row is $[x_i^5, x_i^3, x_i^2, x_i]$.
+
+**Constructed matrix A** (rows = $[x^5, x^3, x^2, x]$):
+
+```
+[[1.000e+00, 1.000e+00, 1.000e+00, 1.000e+00],
+ [3.200e+01, 8.000e+00, 4.000e+00, 2.000e+00],
+ [2.430e+02, 2.700e+01, 9.000e+00, 3.000e+00],
+ [1.024e+03, 6.400e+01, 1.600e+01, 4.000e+00]]
+```
+
+**Right-hand side vector b** (computed from $a=1, b=2, c=3, d=4$):
+
+```
+[  10.,   68.,  336., 1216.]
+```
+
+#### LU factorization (no pivoting), step by step
+
+**Step 1, pivot U[0,0] = 1.0**
+
+| Eliminate | Multiplier m | Row before | Row after |
+|---|---|---|---|
+| row 1 using row 0 | 32.0 | [32.0, 8.0, 4.0, 2.0] | [0.0, -24.0, -28.0, -30.0] |
+| row 2 using row 0 | 243.0 | [243.0, 27.0, 9.0, 3.0] | [0.0, -216.0, -234.0, -240.0] |
+| row 3 using row 0 | 1024.0 | [1024.0, 64.0, 16.0, 4.0] | [0.0, -960.0, -1008.0, -1020.0] |
+
+**Step 2, pivot U[1,1] = -24.0**
+
+| Eliminate | Multiplier m | Row before | Row after |
+|---|---|---|---|
+| row 2 using row 1 | 9.0 | [0.0, -216.0, -234.0, -240.0] | [0.0, 0.0, 18.0, 30.0] |
+| row 3 using row 1 | 40.0 | [0.0, -960.0, -1008.0, -1020.0] | [0.0, 0.0, 112.0, 180.0] |
+
+**Step 3, pivot U[2,2] = 18.0**
+
+| Eliminate | Multiplier m | Row before | Row after |
+|---|---|---|---|
+| row 3 using row 2 | 6.222222222222222 | [0.0, 0.0, 112.0, 180.0] | [0.0, 0.0, 0.0, -6.666666666666657] |
+
+**Resulting L:**
+
+```
+[[1.00000000e+00, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00],
+ [3.20000000e+01, 1.00000000e+00, 0.00000000e+00, 0.00000000e+00],
+ [2.43000000e+02, 9.00000000e+00, 1.00000000e+00, 0.00000000e+00],
+ [1.02400000e+03, 4.00000000e+01, 6.22222222e+00, 1.00000000e+00]]
+```
+
+**Resulting U:**
+
+```
+[[  1.        ,   1.        ,   1.        ,   1.        ],
+ [  0.        , -24.        , -28.        , -30.        ],
+ [  0.        ,   0.        ,  18.        ,  30.        ],
+ [  0.        ,   0.        ,   0.        ,  -6.66666667]]
+```
+
+**Forward substitution** ($Ly = b$) gives $y$:
+
+```
+[  10.        , -252.        ,  174.        ,  -26.66666667]
+```
+
+**Backward substitution** ($Ux = y$) gives solution $x$ (coefficients $[a,b,c,d]$):
+
+```
+[1., 2., 3., 4.]
+```
+
+**Check:** $A @ x = b$ ? →
+
+```
+[  10.,   68.,  336., 1216.]
+```
+
+> **Conclusion:** The solved coefficients are $a=1$, $b=2$, $c=3$, $d=4$ as expected.
+
+---

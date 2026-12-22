@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Python snippets
-source: programming_cookbook/handy_snippets/dqueue.py
-tags: [programming/handy-snippets, level/1-foundation]
 ---
 # Deque
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/dqueue.py`
+Index: [[Python snippets index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A **deque** ("double-ended queue", pronounced "deck") from `collections` allows adding and removing items at **both ends in $O(1)$** time. A plain list is $O(1)$ only at the right end: `list.pop(0)` or `insert(0, x)` must shift every element, $O(n)$.
 >
 > Use a deque for queues (breadth-first search, see [[Breadth-first search]]), stacks and sliding windows. For passing items between threads, use [[Queue|`queue.Queue`]] instead.

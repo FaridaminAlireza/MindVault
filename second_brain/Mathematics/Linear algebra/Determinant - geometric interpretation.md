@@ -1,21 +1,20 @@
 ---
 type: concept
-level: 1-foundation
 subject: Linear algebra
-source: mathematical_concepts/linalg_determinant_geometric_interpretaion.py
-tags: [math/linear-algebra, level/1-foundation]
 ---
 # Determinant: geometric interpretation
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_determinant_geometric_interpretaion.py`
+Index: [[Linear algebra index]]
 
 ![[determinant_area.png|560]]
 *Figure: The determinant as an area scale: A maps the unit square to the parallelogram spanned by its columns, whose area is |det A| = 2.5.*
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The determinant of a square matrix is the factor by which the matrix scales **areas** (2D) or **volumes** (3D) — with a negative sign when it also flips orientation. This single picture explains the main facts: $\det(AB) = \det A \det B$, and $\det A = 0$ exactly when the matrix squashes space into a lower dimension, so it cannot be inverted. Related: [[Determinant of a 2x2 matrix]], [[Determinant and inverse]], [[Determinant properties]].
 
-## 1. Only square matrices have a determinant
+## Key idea
+
+### 1. Only square matrices have a determinant
 
 A determinant is only defined for square matrices ($n \times n$). **Why?** The determinant has a geometric meaning:
 
@@ -50,7 +49,7 @@ The determinant also tells us whether a transformation has collapsed a dimension
 
 ---
 
-## 2. Determinant as a geometric scaling factor
+### 2. Determinant as a geometric scaling factor
 
 Imagine starting with a square having area 1. If a transformation changes it into a shape with area 6: $|\det(A)| = 6$. The transformation has multiplied the area by 6.
 
@@ -63,33 +62,7 @@ Therefore: **determinant = overall area/volume scaling**
 
 ---
 
-## 3. Example: scaling in 3D
-
-Consider the transformation:
-
-$$A = \begin{bmatrix} 2 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 2 \end{bmatrix}$$
-
-This transformation does:
-
-- $x$ direction: multiplied by 2
-- $y$ direction: unchanged
-- $z$ direction: multiplied by 2
-
-Its determinant is:
-
-$$\det(A) = 2 \cdot 1 \cdot 2 = 4$$
-
-Therefore: new volume $= 4 \times$ original volume.
-
-**Example:** Suppose an object initially has dimensions $3 \times 5 \times 2$. Its volume is $3 \cdot 5 \cdot 2 = 30$.
-
-After the transformation: $3 \to 6$, $5 \to 5$, $2 \to 4$. The new volume is $6 \cdot 5 \cdot 4 = 120$.
-
-Therefore $120 / 30 = 4$, which agrees with $\det(A) = 4$.
-
----
-
-## 4. Why can the determinant be negative?
+### 4. Why can the determinant be negative?
 
 The determinant is actually a **signed** scaling factor.
 
@@ -107,7 +80,7 @@ Therefore: **sign of $\det(A)$ = orientation information**
 
 ---
 
-## 5. The most important case: det(A) = 0
+### 5. The most important case: det(A) = 0
 
 Now consider:
 
@@ -143,7 +116,7 @@ After:
 
 Everything has been compressed onto one line.
 
-### Why is this called "flattening"?
+#### Why is this called "flattening"?
 
 Originally the object occupied 2 dimensions. After the transformation, it occupies only 1 dimension. Therefore: 2D → 1D.
 
@@ -153,7 +126,7 @@ In 3D, the same idea can happen: 3D → 2D. For example: a solid object → flat
 
 > → The important idea is: $\det(A) = 0$ means that the transformation has collapsed at least one dimension.
 
-### Why does flattening mean information loss?
+#### Why does flattening mean information loss?
 
 Consider two different points:
 
@@ -171,7 +144,7 @@ Therefore: **dimension collapse → information loss**
 
 ---
 
-## 6. Determinant and invertibility
+### 6. Determinant and invertibility
 
 An inverse transformation is supposed to undo the original transformation. For matrix $A$:
 
@@ -189,7 +162,7 @@ Conversely:
 
 ---
 
-## 7. Determinant and eigenvalues
+### 7. Determinant and eigenvalues
 
 There is an important connection between the determinant and eigenvalues. For an $n \times n$ matrix:
 
@@ -207,7 +180,7 @@ Therefore, the eigenvalues can be thought of as directional scaling factors alon
 
 > **determinant = product of directional scaling factors**
 
-### Example: eigenvalues and volume
+#### Example: eigenvalues and volume
 
 Suppose a 3D transformation has eigenvalues $\lambda_1 = 2$, $\lambda_2 = 1$, $\lambda_3 = 2$. The transformation therefore scales its three eigenvector directions by 2, 1, 2. The total volume scaling is $2 \cdot 1 \cdot 2 = 4$. Therefore $\det(A) = 4$.
 
@@ -219,7 +192,7 @@ This gives a useful geometric interpretation:
 
 ---
 
-## 8. Zero eigenvalue and flattening
+### 8. Zero eigenvalue and flattening
 
 Suppose instead $\lambda_1 = 2$, $\lambda_2 = 1$, $\lambda_3 = 0$. For the third eigenvector: $Aq_3 = 0\,q_3$. Therefore $Aq_3 = 0$.
 
@@ -235,7 +208,7 @@ This is one of the clearest connections between eigenvalues and determinants.
 
 ---
 
-## 9. How different transformations affect the determinant
+### 9. How different transformations affect the determinant
 
 | Transformation | Determinant | Effect |
 |---|---|---|
@@ -247,7 +220,7 @@ This is one of the clearest connections between eigenvalues and determinants.
 
 ---
 
-## 10. Main applications of the determinant
+### 10. Main applications of the determinant
 
 The determinant is useful for several reasons.
 
@@ -272,7 +245,7 @@ The determinant is useful for several reasons.
 
 ---
 
-## 11. Connection to PCA
+### 11. Connection to PCA
 
 The determinant is not the main operation used to perform PCA, but it helps connect several important ideas.
 
@@ -291,7 +264,7 @@ Geometrically, the covariance matrix can be associated with an ellipsoid describ
 
 ---
 
-## 12. The key conceptual chain
+### 12. The key conceptual chain
 
 ```
 MATRIX
@@ -342,11 +315,35 @@ INFORMATION IS LOST
 MATRIX IS NOT INVERTIBLE
 ```
 
-## Topics
+## Example
 
-[[Covariance]] · [[Determinant]] · [[Eigenvalues and eigenvectors]] · [[Linear systems]] · [[Principal component analysis]] · [[Rotation]] · [[Variance and standard deviation (topic)]]
+### 3. Example: scaling in 3D
 
-## See also (other sources)
+Consider the transformation:
 
-- [[PCA = eigen-decomposition of the covariance]]
-- [[PCA (principal component analysis)]]
+$$A = \begin{bmatrix} 2 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 2 \end{bmatrix}$$
+
+This transformation does:
+
+- $x$ direction: multiplied by 2
+- $y$ direction: unchanged
+- $z$ direction: multiplied by 2
+
+Its determinant is:
+
+$$\det(A) = 2 \cdot 1 \cdot 2 = 4$$
+
+Therefore: new volume $= 4 \times$ original volume.
+
+**Example:** Suppose an object initially has dimensions $3 \times 5 \times 2$. Its volume is $3 \cdot 5 \cdot 2 = 30$.
+
+After the transformation: $3 \to 6$, $5 \to 5$, $2 \to 4$. The new volume is $6 \cdot 5 \cdot 4 = 120$.
+
+Therefore $120 / 30 = 4$, which agrees with $\det(A) = 4$.
+
+---
+
+## Related
+
+- [[Theory 07a - Proofs for note 7#10. PCA = eigen-decomposition of the covariance|PCA = eigen-decomposition of the covariance]]
+- [[Theory 07 - Statistical classification#6. PCA (principal component analysis)|PCA (principal component analysis)]]

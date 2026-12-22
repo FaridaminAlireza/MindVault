@@ -1,23 +1,21 @@
 ---
 type: concept
-level: 1-foundation
 subject: Trigonometry
-source: mathematical_concepts/trig_cosine_formula.py
-tags: [math/trigonometry, level/1-foundation]
 ---
 # Cosine rule
 
-Map: [[Trigonometry (map)]] · Source: `mathematical_concepts/trig_cosine_formula.py`
+Index: [[Trigonometry index]]
 
 ![[cosine_rule.png|560]]
 *Figure: The cosine rule: with sides a = 3.61, b = 2.73 and included angle C = 76.8°, c² = a² + b² − 2ab cos C gives c = 4.00. For C = 90° it reduces to Pythagoras.*
-
 
 *The cosine formula for a triangle*
 
 We consider the two cases of an acute-angled triangle and an obtuse-angled triangle.
 
-## Case 1: acute-angled triangle
+## Key idea
+
+### Case 1: acute-angled triangle
 
 Let's take $\triangle ABC$, angles $A, B, C$ and opposite sides of angles $a, b, c$.
 
@@ -41,7 +39,7 @@ $$\cos C = x/b \quad\Rightarrow\quad x = b\cos C$$
 
 $$\Rightarrow c^2 = a^2 + b^2 - 2ab\cos C$$
 
-## Case 2: obtuse-angled triangle
+### Case 2: obtuse-angled triangle
 
 Let's take $\triangle ABC$, angles $A, B, C$ (where $C > 90°$) and opposite sides of angles $a, b, c$.
 

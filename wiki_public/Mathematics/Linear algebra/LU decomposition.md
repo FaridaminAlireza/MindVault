@@ -1,14 +1,10 @@
 ---
 type: concept
-level: 2-core
 subject: Linear algebra
-source: mathematical_concepts/linalg_LU_decomposition.py
-tags: [math/linear-algebra, level/2-core]
 ---
 # LU decomposition
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_LU_decomposition.py`
-
+Index: [[Linear algebra index]]
 
 We want to decompose a given square matrix $A$ into two matrices $L$ and $U$, such that:
 
@@ -19,7 +15,19 @@ where
 - $L$ = lower-triangular (1's on diagonal, values below diagonal = elimination multipliers)
 - $U$ = upper-triangular (values above and on diagonal after elimination)
 
-## Example: 3×3 System
+## Key idea
+
+### Intuitive Analogy
+
+Think of LU decomposition like recording your Gaussian elimination process:
+
+- Each time you eliminate a number → you store how much of one row was subtracted from another in $L$.
+- The matrix you get at the end of elimination is $U$.
+- Together, they reconstruct the exact operations that turned $A$ into $U$.
+
+## Example
+
+### Example: 3×3 System
 
 Let's use a simple matrix:
 
@@ -27,11 +35,11 @@ $$A = \begin{bmatrix} 2 & 3 & 1 \\ 4 & 7 & 7 \\ -2 & 4 & 5 \end{bmatrix}$$
 
 We'll find $L$ and $U$ manually, by mimicking Gaussian elimination.
 
-### Step 1 — Initialization
+#### Step 1 — Initialization
 
 $L = I$ (identity matrix), $\ U = A$
 
-### Step 2 — Eliminate below first pivot (row 1)
+#### Step 2 — Eliminate below first pivot (row 1)
 
 Pivot: $U[1,1] = 2$. Eliminate below it (row 2 and row 3).
 
@@ -45,7 +53,7 @@ $U$ becomes / $L$ stores multipliers:
 
 $$U = \begin{bmatrix} 2 & 3 & 1 \\ 0 & 1 & 5 \\ 0 & 7 & 6 \end{bmatrix}, \qquad L = \begin{bmatrix} 1 & 0 & 0 \\ 2 & 1 & 0 \\ -1 & 0 & 1 \end{bmatrix}$$
 
-### Step 3 — Eliminate below pivot (row 2)
+#### Step 3 — Eliminate below pivot (row 2)
 
 Pivot: $U[2,2] = 1$. Eliminate below it (row 3).
 
@@ -56,19 +64,19 @@ $U$ becomes / $L$ becomes:
 
 $$U = \begin{bmatrix} 2 & 3 & 1 \\ 0 & 1 & 5 \\ 0 & 0 & -29 \end{bmatrix}, \qquad L = \begin{bmatrix} 1 & 0 & 0 \\ 2 & 1 & 0 \\ -1 & 7 & 1 \end{bmatrix}$$
 
-### Step 4 — Final $L$ and $U$
+#### Step 4 — Final $L$ and $U$
 
 $$L = \begin{bmatrix} 1 & 0 & 0 \\ 2 & 1 & 0 \\ -1 & 7 & 1 \end{bmatrix}, \qquad U = \begin{bmatrix} 2 & 3 & 1 \\ 0 & 1 & 5 \\ 0 & 0 & -29 \end{bmatrix}$$
 
 **Check:** $L \cdot U = A$
 
-### Step 5 — Interpretation
+#### Step 5 — Interpretation
 
 - Pivot division ($m = a_{ij} / a_{jj}$), stored in $L$
 - Result of elimination is upper-triangular matrix stored in $U$
 - Identity diagonal in $L$: because we don't eliminate the pivot row
 
-### Step 6 — Algorithm (no pivoting)
+#### Step 6 — Algorithm (no pivoting)
 
 Given $A$ ($n \times n$):
 
@@ -81,11 +89,11 @@ for k = 0..n-2:
         U[i,:] = U[i,:] - m * U[k,:]
 ```
 
-### Step 7 — Python Implementation
+#### Step 7 — Python Implementation
 
 (see the Code section below)
 
-### Step 8 — With Pivoting (for Stability)
+#### Step 8 — With Pivoting (for Stability)
 
 When the pivot element ($U[k,k]$) is small or zero, we swap rows to keep the system stable. That's called **LU decomposition with partial pivoting**: $PA = LU$
 
@@ -101,14 +109,6 @@ print("Check PA=LU:", np.allclose(P @ A, L @ U))
 ```
 
 ---
-
-## Intuitive Analogy
-
-Think of LU decomposition like recording your Gaussian elimination process:
-
-- Each time you eliminate a number → you store how much of one row was subtracted from another in $L$.
-- The matrix you get at the end of elimination is $U$.
-- Together, they reconstruct the exact operations that turned $A$ into $U$.
 
 ## Code
 
@@ -137,7 +137,3 @@ print("L =\n", L)
 print("U =\n", U)
 print("Check L@U = A:", np.allclose(L @ U, A))
 ```
-
-## Topics
-
-[[LU and Cholesky decomposition]] · [[Normal distribution (topic)]]

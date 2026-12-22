@@ -1,14 +1,10 @@
 ---
 type: snippet
-level: 2-core
 subject: Python snippets
-source: programming_cookbook/handy_snippets/context_manager.py
-tags: [programming/handy-snippets, level/2-core]
 ---
 # Context manager
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/context_manager.py`
-
+Index: [[Python snippets index]]
 
 In Python, a **context manager** is a way to allocate and release resources precisely when you want to. It's most commonly used with the `with` statement. The idea is:
 
@@ -17,7 +13,9 @@ In Python, a **context manager** is a way to allocate and release resources prec
 | **Enter** | Do something when the block starts (e.g., open a file, acquire a lock). |
 | **Exit** | Clean up when the block ends, even if an exception happens (e.g., close the file, release the lock). |
 
-## Example 1
+## Example
+
+### Example 1
 
 ```python
 with open("file.txt", "r") as f:
@@ -25,7 +23,9 @@ with open("file.txt", "r") as f:
 # file is automatically closed here
 ```
 
-## Example 2
+### Example 2
+
+
 
 ## Code
 

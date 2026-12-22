@@ -1,24 +1,23 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_fourier_transform_translation_property.py
-tags: [math/image-processing, level/2-core]
 ---
 # Fourier transform: translation
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_fourier_transform_translation_property.py`
+Index: [[Image processing index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Translation property:** shifting an image in space only changes the **phase** of its Fourier transform (multiplication by $e^{-j2\pi(ux_0/M + vy_0/N)}$), not its magnitude; and multiplying an image by such a complex exponential shifts its spectrum. The second fact is used to move the zero frequency to the centre of the displayed spectrum.
 
-## Fourier transform translation properties
+## Key idea
+
+### Fourier transform translation properties
 
 This note proves the two translation properties of the 2-D DFT and explains why $(-1)^{x+y}$ appears when the frequency shift is $M/2$, $N/2$.
 
 ---
 
-## 1. The 2-D DFT
+### 1. The 2-D DFT
 
 For an $M \times N$ image $f(x,y)$, the 2-D DFT is:
 
@@ -28,7 +27,7 @@ We use $f(x,y) \Leftrightarrow F(u,v)$ to denote a Fourier transform pair.
 
 ---
 
-## 2. Spatial-domain translation property
+### 2. Spatial-domain translation property
 
 Suppose we shift the image by $(x_0,y_0)$:
 
@@ -62,13 +61,13 @@ But the remaining summation is exactly $F(u,v)$. Therefore:
 
 $$G(u,v) = F(u,v)\,e^{-j2\pi(ux_0/M + vy_0/N)}$$
 
-### Final result
+#### Final result
 
 $$\boxed{f(x-x_0, y-y_0) \;\Leftrightarrow\; F(u,v)\,e^{-j2\pi(ux_0/M + vy_0/N)}}$$
 
 This is the SPATIAL-DOMAIN TRANSLATION PROPERTY.
 
-### Important consequence
+#### Important consequence
 
 The extra factor is $e^{-j2\pi(ux_0/M + vy_0/N)}$. This factor has magnitude 1. Therefore:
 
@@ -78,7 +77,7 @@ $$|G(u,v)| = |F(u,v)|$$
 
 ---
 
-## 3. Frequency-domain translation property
+### 3. Frequency-domain translation property
 
 The second property works in the opposite direction. Suppose we multiply the image by a complex exponential:
 
@@ -118,7 +117,7 @@ This is the FREQUENCY-DOMAIN TRANSLATION PROPERTY.
 
 ---
 
-## 4. What does "frequency-domain translation" mean?
+### 4. What does "frequency-domain translation" mean?
 
 The original spectrum is $F(u,v)$. After multiplying the image by $e^{j2\pi(u_0x/M + v_0y/N)}$, the new spectrum is $F(u-u_0, v-v_0)$. So the entire Fourier spectrum is shifted by $(u_0,v_0)$. Therefore:
 
@@ -126,7 +125,7 @@ The original spectrum is $F(u,v)$. After multiplying the image by $e^{j2\pi(u_0x
 
 ---
 
-## 5. The special case u₀ = M/2, v₀ = N/2
+### 5. The special case u₀ = M/2, v₀ = N/2
 
 Now consider $u_0 = M/2$, $v_0 = N/2$. The spatial-domain multiplication factor is $e^{j2\pi(u_0x/M + v_0y/N)}$. Substitute $u_0$ and $v_0$:
 
@@ -152,7 +151,7 @@ This is the mathematical reason for the commonly used $(-1)^{x+y}$ factor in ima
 
 ---
 
-## 6. Why does (−1)^(x+y) center the Fourier spectrum?
+### 6. Why does (−1)^(x+y) center the Fourier spectrum?
 
 The ordinary DFT places the zero-frequency component at $(u,v) = (0,0)$. If we multiply the image by $(-1)^{x+y}$ we are multiplying it by the complex exponential corresponding to $u_0 = M/2$, $v_0 = N/2$.
 
@@ -160,38 +159,15 @@ The frequency-domain translation property tells us that the spectrum is shifted 
 
 ---
 
-## 7. A small example of (−1)^(x+y)
+### 8. The two translation properties together
 
-Because $x$ and $y$ are integers, $(-1)^{x+y}$ alternates between +1 and −1. For example:
-
-| $x$ | $y$ | $x+y$ | $(-1)^{x+y}$ |
-|---|---|---|---|
-| 0 | 0 | 0 | +1 |
-| 0 | 1 | 1 | −1 |
-| 0 | 2 | 2 | +1 |
-| 0 | 3 | 3 | −1 |
-| 1 | 0 | 1 | −1 |
-| 1 | 1 | 2 | +1 |
-| 1 | 2 | 3 | −1 |
-| 1 | 3 | 4 | +1 |
-
-So the image is multiplied by a checkerboard pattern:
-
-$$\begin{bmatrix} +1 & -1 & +1 & -1 \\ -1 & +1 & -1 & +1 \\ +1 & -1 & +1 & -1 \\ -1 & +1 & -1 & +1 \end{bmatrix}$$
-
-This checkerboard multiplication shifts the Fourier spectrum to the center.
-
----
-
-## 8. The two translation properties together
-
-### Property 1: Shift the image
+#### Property 1: Shift the image
 
 $$f(x-x_0,y-y_0) \;\Leftrightarrow\; F(u,v)\,e^{-j2\pi(ux_0/M + vy_0/N)}$$
 
 **Meaning:** SHIFT in spatial domain → PHASE CHANGE in frequency domain. The magnitude does not change: $|G(u,v)| = |F(u,v)|$
 
-### Property 2: Shift the spectrum
+#### Property 2: Shift the spectrum
 
 $$f(x,y)\,e^{j2\pi(u_0x/M + v_0y/N)} \;\Leftrightarrow\; F(u-u_0,v-v_0)$$
 
@@ -227,6 +203,27 @@ Shift to the right:
 
 $g(x,y) = f(x-x_0, y-y_0)$: the object's shape and intensity values stay the same, but its $(x,y)$ coordinates change.
 
-## Topics
+## Example
 
-[[Euler's formula and complex numbers]] · [[Fourier transform]]
+### 7. A small example of (−1)^(x+y)
+
+Because $x$ and $y$ are integers, $(-1)^{x+y}$ alternates between +1 and −1. For example:
+
+| $x$ | $y$ | $x+y$ | $(-1)^{x+y}$ |
+|---|---|---|---|
+| 0 | 0 | 0 | +1 |
+| 0 | 1 | 1 | −1 |
+| 0 | 2 | 2 | +1 |
+| 0 | 3 | 3 | −1 |
+| 1 | 0 | 1 | −1 |
+| 1 | 1 | 2 | +1 |
+| 1 | 2 | 3 | −1 |
+| 1 | 3 | 4 | +1 |
+
+So the image is multiplied by a checkerboard pattern:
+
+$$\begin{bmatrix} +1 & -1 & +1 & -1 \\ -1 & +1 & -1 & +1 \\ +1 & -1 & +1 & -1 \\ -1 & +1 & -1 & +1 \end{bmatrix}$$
+
+This checkerboard multiplication shifts the Fourier spectrum to the center.
+
+---

@@ -1,22 +1,20 @@
 ---
 type: concept
-level: 2-core
 subject: Linear algebra
-source: mathematical_concepts/linalg_geometry_elipse.py
-tags: [math/linear-algebra, level/2-core]
 ---
 # Ellipse geometry
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_geometry_elipse.py`
-
+Index: [[Linear algebra index]]
 
 *Ellipses and ellipsoids — definitions, formulas, and proofs*
 
-## 1. What is an ellipsoid?
+## Key idea
+
+### 1. What is an ellipsoid?
 
 An ellipsoid is the 3-dimensional analogue of an ellipse. It is a "stretched sphere" whose semi-axes lengths may differ in three perpendicular directions.
 
-### Standard Equation (Axis-Aligned Ellipsoid)
+#### Standard Equation (Axis-Aligned Ellipsoid)
 
 $$\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1$$
 
@@ -28,19 +26,19 @@ Where:
 
 If $a = b = c$, the ellipsoid becomes a sphere.
 
-### Example (Ellipsoid)
+#### Example (Ellipsoid)
 
 $$\frac{x^2}{4} + \frac{y^2}{9} + \frac{z^2}{16} = 1$$
 
 Here $a = 2$, $b = 3$, $c = 4$.
 
-### General Quadratic Form (General Ellipsoid)
+#### General Quadratic Form (General Ellipsoid)
 
 $$Ax^2 + By^2 + Cz^2 + Dxy + Eyz + Fzx + Gx + Hy + Iz + J = 0$$
 
 When the quadratic part is positive definite, this describes an ellipsoid.
 
-### Proof: Ellipsoid = Linear Transformation of a Sphere
+#### Proof: Ellipsoid = Linear Transformation of a Sphere
 
 Start from the unit sphere:
 
@@ -60,7 +58,7 @@ $$\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1$$
 
 > Thus: every axis-aligned ellipsoid is a stretched sphere.
 
-### Volume of an Ellipsoid (Proof)
+#### Volume of an Ellipsoid (Proof)
 
 Unit sphere volume: $V = \frac{4}{3}\pi$
 
@@ -93,7 +91,7 @@ Therefore:
 
 $$V = \frac{4}{3}\pi abc$$
 
-### Cross-Sections Are Ellipses (Proof)
+#### Cross-Sections Are Ellipses (Proof)
 
 At fixed $z = z_0$:
 
@@ -103,22 +101,22 @@ Right-hand side positive for $|z_0| < c$. Thus each horizontal slice is an ellip
 
 ---
 
-## 2. What is an ellipse?
+### 2. What is an ellipse?
 
 An ellipse is the set of all points in the plane whose sum of distances to two fixed points (the foci) is constant.
 
-### Standard Equation
+#### Standard Equation
 
 $$\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1, \quad \text{with } a \ge b > 0.$$
 
 If $a = b$, we get a circle.
 
-### Major and Minor Axes
+#### Major and Minor Axes
 
 - Major axis $= 2a$
 - Minor axis $= 2b$
 
-### Foci of an Ellipse
+#### Foci of an Ellipse
 
 Located on the major axis at:
 
@@ -132,9 +130,37 @@ Thus $0 \le c < a$.
 
 ---
 
-## 3. Proof: why the foci satisfy the constant-sum property
+### 7. Center and foci — clarification
 
-### Definition of an ellipse
+#### Center of the ellipse
+
+Only one center: $(0, 0)$ in standard position. More generally: $(h, k)$.
+
+#### The two "centers" some people refer to
+
+These are the two foci: $(h - c, k)$ and $(h + c, k)$, or vertical equivalents.
+
+---
+
+### 8. Parametric form of an ellipse
+
+$$x = a\cos t, \quad y = b\sin t, \quad \text{with } 0 \le t < 2\pi.$$
+
+Useful in geometry, physics, and computer graphics.
+
+---
+
+### 10. Relation between ellipse and ellipsoid
+
+- Slice an ellipsoid by any plane parallel to coordinate axes → ellipse.
+- Ellipsoid is the 3D extension of ellipse.
+- Both arise from linear transformations of sphere / circle.
+
+## Proof / derivation
+
+### 3. Proof: why the foci satisfy the constant-sum property
+
+#### Definition of an ellipse
 
 For any point $P = (x, y)$ on the ellipse:
 
@@ -142,9 +168,9 @@ $$\operatorname{distance}(P, F_1) + \operatorname{distance}(P, F_2) = 2a = \text
 
 ---
 
-## 4. Proof that the Cartesian equation implies the focal property
+### 4. Proof that the Cartesian equation implies the focal property
 
-### Parametric form (clean proof)
+#### Parametric form (clean proof)
 
 Ellipse parametric equations:
 
@@ -172,7 +198,7 @@ A constant. Thus the ellipse satisfies the focal definition.
 
 ---
 
-## 5. Proof that the focal definition implies the Cartesian equation
+### 5. Proof that the focal definition implies the Cartesian equation
 
 Start with foci $\pm c$ and the defining property:
 
@@ -202,7 +228,7 @@ This proves the equivalence.
 
 ---
 
-## 6. Proof of the relation c² = a² − b²
+### 6. Proof of the relation c² = a² − b²
 
 Use the top point of the ellipse $Q = (0, b)$. Distances to foci:
 
@@ -223,27 +249,7 @@ $$
 
 ---
 
-## 7. Center and foci — clarification
-
-### Center of the ellipse
-
-Only one center: $(0, 0)$ in standard position. More generally: $(h, k)$.
-
-### The two "centers" some people refer to
-
-These are the two foci: $(h - c, k)$ and $(h + c, k)$, or vertical equivalents.
-
----
-
-## 8. Parametric form of an ellipse
-
-$$x = a\cos t, \quad y = b\sin t, \quad \text{with } 0 \le t < 2\pi.$$
-
-Useful in geometry, physics, and computer graphics.
-
----
-
-## 9. Area of an ellipse (proof)
+### 9. Area of an ellipse (proof)
 
 Area of circle $r = 1$: $A = \pi$
 
@@ -252,13 +258,3 @@ Ellipse is circle stretched by factors $a$ horizontally, $b$ vertically. Area sc
 $$A = \pi ab$$
 
 ---
-
-## 10. Relation between ellipse and ellipsoid
-
-- Slice an ellipsoid by any plane parallel to coordinate axes → ellipse.
-- Ellipsoid is the 3D extension of ellipse.
-- Both arise from linear transformations of sphere / circle.
-
-## Topics
-
-[[Determinant]] · [[Parametric curves and surfaces]]

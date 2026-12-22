@@ -1,24 +1,21 @@
 ---
 type: concept
-level: 2-core
 subject: Probability and statistics
-source: mathematical_concepts/stats_normal_dist.py
-tags: [math/probability-statistics, level/2-core]
 ---
 # Normal distribution
 
-Map: [[Probability and statistics (map)]] · Source: `mathematical_concepts/stats_normal_dist.py`
+Index: [[Probability and statistics index]]
 
 ![[normal_rule.png|560]]
 *Figure: The normal density with its central areas: about 68.3 % of values lie within one standard deviation of the mean, 95.4 % within two and 99.7 % within three.*
-
-
 
 *From Bernoulli to Binomial, Poisson, and Normal Distributions*
 
 ---
 
-## 1. Binomial distribution
+## Key idea
+
+### 1. Binomial distribution
 
 **Definition:** A Binomial random variable $X$ counts the number of successes in $n$ independent Bernoulli trials, each with success probability $p$.
 
@@ -42,7 +39,7 @@ $$P(X = k) = \frac{n!}{k!(n-k)!}\,p^k(1-p)^{n-k}$$
 
 ---
 
-## 2. Poisson distribution
+### 2. Poisson distribution
 
 **Motivation:** Used to model the number of rare events occurring in a fixed time or space interval.
 
@@ -67,7 +64,7 @@ $$P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}$$
 
 ---
 
-## 3. Normal distribution
+### 3. Normal distribution
 
 **Definition:** A continuous distribution describing symmetric, bell-shaped behavior.
 
@@ -77,7 +74,7 @@ $$P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}$$
 
 ---
 
-## 4. Deriving Normal from Binomial (De Moivre–Laplace)
+### 4. Deriving Normal from Binomial (De Moivre–Laplace)
 
 **Goal:** Approximate Binomial$(n, p)$ for large $n$ using a Normal distribution.
 
@@ -99,7 +96,7 @@ $$P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}$$
 
 ---
 
-## 5. Using logarithms
+### 5. Using logarithms
 
 We start from:
 
@@ -117,7 +114,7 @@ $$\log P(X = k) = \log n! - \log k! - \log(n-k)! + k\log p + (n-k)\log(1-p)$$
 
 ---
 
-## 6. Stirling approximation
+### 6. Stirling approximation
 
 For large $m$:
 
@@ -127,7 +124,7 @@ Apply this to $n!$, $k!$, $(n-k)!$. After simplification, many linear terms canc
 
 ---
 
-## 7. Taylor expansion around the mean
+### 7. Taylor expansion around the mean
 
 Define $f(k) = \log P(X = k)$. Expand around $k = np$: $k = np + h$.
 
@@ -143,7 +140,7 @@ $$f(k) \approx f(np) - \frac{(k - np)^2}{2np(1-p)}$$
 
 ---
 
-## 8. Returning from log-probability to probability
+### 8. Returning from log-probability to probability
 
 Since $P(X = k) = \exp(f(k))$, we get:
 
@@ -159,7 +156,7 @@ The constant is fixed by normalization.
 
 ---
 
-## 9. Where π comes from
+### 9. Where π comes from
 
 To ensure probabilities sum to 1: Sum over $k$ is approximated by an integral for large $n$. This leads to the Gaussian integral:
 
@@ -169,21 +166,7 @@ $$\int \exp\left(-\frac{x^2}{2\sigma^2}\right)dx = \sqrt{2\pi\sigma^2}$$
 
 ---
 
-## 10. Gaussian integral proof
-
-Define:
-
-$$I = \int_{-\infty}^{\infty} \exp(-x^2)\,dx$$
-
-Square it:
-
-$$I^2 = \iint \exp(-(x^2 + y^2))\,dx\,dy$$
-
-Switch to polar coordinates: $x = r\cos\theta$, $y = r\sin\theta$
-
----
-
-## 11. Jacobian explanation
+### 11. Jacobian explanation
 
 **Why Jacobian appears:**
 
@@ -208,7 +191,7 @@ $$\int_0^{2\pi} d\theta \times \int_0^{\infty} r\exp(-r^2)\,dr$$
 
 ---
 
-## 12. Final Binomial → Normal approximation
+### 12. Final Binomial → Normal approximation
 
 For large $n$:
 
@@ -220,7 +203,7 @@ $$P(X = k) \approx \frac{1}{\sqrt{2\pi np(1-p)}}\exp\left(-\frac{(k - np)^2}{2np
 
 ---
 
-## 13. How to use Normal with Binomial parameters
+### 13. How to use Normal with Binomial parameters
 
 **Given:** $n$ trials, success probability $p$
 
@@ -239,7 +222,7 @@ $$P(X = k) \approx \frac{1}{\sqrt{2\pi np(1-p)}}\exp\left(-\frac{(k - np)^2}{2np
 
 ---
 
-## 14. Big picture relationship
+### 14. Big picture relationship
 
 | Distribution | Description |
 |---|---|
@@ -252,7 +235,7 @@ $$P(X = k) \approx \frac{1}{\sqrt{2\pi np(1-p)}}\exp\left(-\frac{(k - np)^2}{2np
 
 ---
 
-## Binomial to Normal – intuition
+### Binomial to Normal – intuition
 
 **1) Why Normal appears**
 
@@ -283,7 +266,23 @@ $$P(X = k) \approx \frac{1}{\sqrt{2\pi np(1-p)}}\exp\left(-\frac{(k - np)^2}{2np
 
 ---
 
-## Binomial to Normal – formal proof outline
+## Proof / derivation
+
+### 10. Gaussian integral proof
+
+Define:
+
+$$I = \int_{-\infty}^{\infty} \exp(-x^2)\,dx$$
+
+Square it:
+
+$$I^2 = \iint \exp(-(x^2 + y^2))\,dx\,dy$$
+
+Switch to polar coordinates: $x = r\cos\theta$, $y = r\sin\theta$
+
+---
+
+### Binomial to Normal – formal proof outline
 
 1. **Start with Binomial PMF**
    $$P(X = k) = \frac{n!}{k!(n-k)!}\,p^k(1-p)^{n-k}$$
@@ -303,10 +302,6 @@ $$P(X = k) \approx \frac{1}{\sqrt{2\pi np(1-p)}}\exp\left(-\frac{(k - np)^2}{2np
 9. **Final result**
    $$\text{Binomial}(n,p) \approx \text{Normal}(\text{mean}=np,\ \text{variance}=np(1-p))$$
 
-## Topics
+## Related
 
-[[Binomial distribution]] · [[Integration]] · [[Jacobian]] · [[Logarithm and exponential]] · [[Normal distribution (topic)]] · [[Poisson distribution (topic)]] · [[Polar coordinates (topic)]] · [[Taylor series]] · [[Variance and standard deviation (topic)]]
-
-## See also (other sources)
-
-- [[A still bird's step is GPS noise - the ~3 m mode]]
+- [[Theory 01a - Proofs for note 1#5. A still bird's step is GPS noise: the ~3 m mode|A still bird's step is GPS noise - the ~3 m mode]]

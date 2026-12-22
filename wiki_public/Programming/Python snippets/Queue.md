@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Python snippets
-source: programming_cookbook/handy_snippets/queue.py
-tags: [programming/handy-snippets, level/1-foundation]
 ---
 # Queue
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/queue.py`
+Index: [[Python snippets index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > `queue.Queue` is a **thread-safe** first-in, first-out (FIFO) queue: several threads can `put` and `get` items without corrupting it, because it locks internally. This makes it the standard way to pass work from a **producer** thread to a **consumer** thread, as in the example.
 >
 > `q.task_done()` tells the queue one item is finished, and `q.join()` waits until every item put on the queue has been marked done. Without threads, use the faster [[Deque|`collections.deque`]].

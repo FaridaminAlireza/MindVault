@@ -1,20 +1,19 @@
 ---
 type: concept
-level: 1-foundation
 subject: Probability and statistics
-source: mathematical_concepts/stochastic_variance.py
-tags: [math/probability-statistics, level/1-foundation]
 ---
 # Variance and standard deviation
 
-Map: [[Probability and statistics (map)]] · Source: `mathematical_concepts/stochastic_variance.py`
+Index: [[Probability and statistics index]]
 
 ![[variance_spread.png|560]]
 *Figure: Two normal densities with the same mean: doubling the standard deviation spreads the values twice as far and quadruples the variance, while the peak halves so the area stays 1.*
 
 *Variance, Standard Deviation, and the Gaussian Exponent Term*
 
-## 1. What does variance show?
+## Key idea
+
+### 1. What does variance show?
 
 Given a dataset, we compute the mean ($\mu$) and the variance ($\sigma^2$).
 
@@ -47,7 +46,7 @@ This is a more intuitive measure: standard deviation tells us roughly how far po
 | Standard deviation | typical distance from mean |
 | Variance | same idea but squared (mathematically convenient) |
 
-## 2. Why variance instead of standard deviation in formulas?
+### 2. Why variance instead of standard deviation in formulas?
 
 Variance is used more commonly in probability theory and statistics because squared distances:
 
@@ -58,7 +57,7 @@ Variance is used more commonly in probability theory and statistics because squa
 
 So variance is a mathematically powerful measure of spread.
 
-## 3. The Gaussian exponent term
+### 3. The Gaussian exponent term
 
 The normal distribution probability density function includes:
 
@@ -82,7 +81,7 @@ This exponent term is also known as:
 - the negative quadratic form in 1D
 - a simple version of the Mahalanobis distance
 
-## 4. Standard deviation ranges and probability rules
+### 4. Standard deviation ranges and probability rules
 
 In a normal distribution, standard deviation defines probability regions:
 
@@ -104,7 +103,7 @@ This is known as the **68–95–99.7 rule**.
 
 So standard deviation gives a very intuitive "probability ruler" for the distribution.
 
-## 5. Why is this important?
+### 5. Why is this important?
 
 Variance and the exponent term are fundamental in:
 
@@ -115,7 +114,7 @@ Variance and the exponent term are fundamental in:
 - Mahalanobis distance in anomaly/outlier detection
 - Multivariate normal distributions (covariance matrices)
 
-## 6. Key Takeaways
+### 6. Key Takeaways
 
 - Variance is the average squared distance from the mean.
 - Standard deviation is the typical (practical) distance from the mean.
@@ -123,7 +122,7 @@ Variance and the exponent term are fundamental in:
 - The exponent $-(x - \mu)^2 / (2\sigma^2)$ controls likelihood based on how far $x$ is from $\mu$.
 - The 68–95–99.7 rule helps us interpret the spread of a normal distribution.
 
-## 7. Suggestions for further learning
+### 7. Suggestions for further learning
 
 - Covariance matrices (multivariate distributions)
 - Mahalanobis distance (generalization of the exponent term to higher dimensions)
@@ -133,11 +132,7 @@ Variance and the exponent term are fundamental in:
 
 These topics show why variance and the Gaussian formula are so important in real-world data science and AI.
 
-## Topics
+## Related
 
-[[Covariance]] · [[Entropy]] · [[Mahalanobis distance (topic)]] · [[Maximum likelihood]] · [[Mixture models and EM]] · [[Normal distribution (topic)]] · [[Thresholds and outliers]] · [[Variance and standard deviation (topic)]]
-
-## See also (other sources)
-
-- [[EM for a Gaussian mixture never decreases the likelihood]]
-- [[Gaussian mixture model (GMM) on log step length]]
+- [[Theory 07a - Proofs for note 7#5. EM for a Gaussian mixture never decreases the likelihood|EM for a Gaussian mixture never decreases the likelihood]]
+- [[Theory 07 - Statistical classification#4. Gaussian mixture model (GMM) on log step length|Gaussian mixture model (GMM) on log step length]]

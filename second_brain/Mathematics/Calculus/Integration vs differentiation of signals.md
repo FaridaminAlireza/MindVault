@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_signals_integration_vs_differentiation.py
-tags: [math/calculus, level/2-core]
 ---
 # Integration vs differentiation of signals
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_signals_integration_vs_differentiation.py`
-
+Index: [[Calculus index]]
 
 *Integration vs Differentiation: Smoothing vs Sharpening (and Noise Amplification)*
 
-## Introduction
+## Key idea
+
+### Introduction
 
 In mathematics, differentiation and integration are often introduced as inverse operations. However, beyond their formal definitions, they have a powerful and practical interpretation:
 
@@ -23,7 +21,7 @@ This perspective is fundamental in signal processing, physics, finance, control 
 
 This document explores the intuition, mathematical reasoning, applications, and practical insights behind this idea.
 
-## 1. Intuition
+### 1. Intuition
 
 **Differentiation answers:** *"How fast is something changing?"*
 
@@ -39,7 +37,7 @@ This document explores the intuition, mathematical reasoning, applications, and 
 
 **Result:** Integration smooths irregularities and reduces noise.
 
-## 2. Frequency Perspective (Key Insight)
+### 2. Frequency Perspective (Key Insight)
 
 Any signal can be decomposed into frequencies:
 
@@ -53,7 +51,7 @@ Any signal can be decomposed into frequencies:
 | Low frequencies | less affected | preserved |
 | Result | Noise and sharp features become stronger. | Signal becomes smoother. |
 
-## 3. Signal Processing Interpretation
+### 3. Signal Processing Interpretation
 
 **Differentiation acts like a HIGH-PASS FILTER:**
 
@@ -65,7 +63,44 @@ Any signal can be decomposed into frequencies:
 - Keeps slow trends
 - Removes rapid fluctuations
 
-## 4. Concrete Examples
+### 6. Why Noise is Amplified
+
+Noise typically contains high-frequency components.
+
+- **Differentiation:** Multiplies by frequency → boosts noise
+- **Integration:** Divides by frequency → suppresses noise
+
+### 7. Trade-offs
+
+| | + | − |
+|---|---|---|
+| Differentiation | Enhances detail | Amplifies noise |
+| Integration | Smooths signal | Removes detail |
+
+### 8. Deep Insight
+
+This principle explains:
+
+- Why edge detection is noisy
+- Why smoothing removes fine detail
+- Why higher-order derivatives are unstable
+- Why filtering and regularization are necessary
+
+### 9. Mental Model
+
+> **Differentiation = Microscope** — Reveals fine detail. Also reveals imperfections (noise)
+>
+> **Integration = Blur Filter** — Removes imperfections. Also removes detail
+
+### 10. Practical Takeaways
+
+- **When differentiating real-world data:** Always apply smoothing or filtering
+- **When integrating:** Watch for drift and loss of detail
+- **In system design:** Balance responsiveness (derivative) and stability (integral)
+
+## Example
+
+### 4. Concrete Examples
 
 **Example 1: Noisy Signal** — Signal = smooth trend + small noise
 
@@ -87,7 +122,7 @@ Any signal can be decomposed into frequencies:
 - **Differentiation:** Position → Velocity → Acceleration. Each step increases noise sensitivity
 - **Integration:** Acceleration → Velocity → Position. Smooths measurement noise
 
-## 5. Numerical and Practical Insight
+### 5. Numerical and Practical Insight
 
 | Differentiation | Integration |
 |---|---|
@@ -100,45 +135,6 @@ Any signal can be decomposed into frequencies:
 - D-term (derivative): fast but noisy
 - I-term (integral): smooth but slow
 
-## 6. Why Noise is Amplified
+## Related
 
-Noise typically contains high-frequency components.
-
-- **Differentiation:** Multiplies by frequency → boosts noise
-- **Integration:** Divides by frequency → suppresses noise
-
-## 7. Trade-offs
-
-| | + | − |
-|---|---|---|
-| Differentiation | Enhances detail | Amplifies noise |
-| Integration | Smooths signal | Removes detail |
-
-## 8. Deep Insight
-
-This principle explains:
-
-- Why edge detection is noisy
-- Why smoothing removes fine detail
-- Why higher-order derivatives are unstable
-- Why filtering and regularization are necessary
-
-## 9. Mental Model
-
-> **Differentiation = Microscope** — Reveals fine detail. Also reveals imperfections (noise)
->
-> **Integration = Blur Filter** — Removes imperfections. Also removes detail
-
-## 10. Practical Takeaways
-
-- **When differentiating real-world data:** Always apply smoothing or filtering
-- **When integrating:** Watch for drift and loss of detail
-- **In system design:** Balance responsiveness (derivative) and stability (integral)
-
-## Topics
-
-[[Derivative]] · [[Frequency-domain filtering]] · [[Integration]]
-
-## See also (other sources)
-
-- [[Prerequisites for proofs 7a]]
+- [[Theory 07a - Proofs for note 7#0. Prerequisites (review)|Prerequisites for proofs 7a]]

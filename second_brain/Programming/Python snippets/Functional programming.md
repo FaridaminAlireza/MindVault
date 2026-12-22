@@ -1,20 +1,19 @@
 ---
 type: snippet
-level: 2-core
 subject: Python snippets
-source: programming_cookbook/handy_snippets/functional_pr.py
-tags: [programming/handy-snippets, level/2-core]
 ---
 # Functional programming
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/functional_pr.py`
+Index: [[Python snippets index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Functional programming** is a style that builds programs from functions that behave like mathematical functions: same input, same output, no hidden changes to anything else. Python is not a purely functional language, but it supports the style well.
 >
 > The code walks through the main characteristics: pure functions, immutability, recursion, and higher-order functions such as `map`, `filter` and `reduce`. Related: [[Lambda]], [[Closure]], [[Composition]], [[Lazy evaluation]], [[Functor]].
 
-## Functional programming characteristics
+## Key idea
+
+### Functional programming characteristics
 
 1. **Pure functions:** no side effects, deterministic.
    - Always return the same output for the same input.
@@ -316,10 +315,6 @@ print(eval_expr(expr))     # 5
 print(eval_expr(new_expr)) # 6
 ```
 
-## Topics
-
-[[Recursion]] · [[Sorting algorithms]] · [[Trees]]
-
-## See also (other sources)
+## Related
 
 - [[Octrees]]

@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_root_finding.py
-tags: [math/calculus, level/2-core]
 ---
 # How computers compute roots and powers
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_root_finding.py`
-
+Index: [[Calculus index]]
 
 *How Calculators and Computers Compute Roots and Powers using numerical methods, especially the Newton-Raphson method, and how they find a good initial guess.*
 
-## 1) The Root-Finding Problem
+## Key idea
+
+### 1) The Root-Finding Problem
 
 We want to compute the real $n$-th root of a number $a$, that is:
 
@@ -24,7 +22,7 @@ $$f(x) = x^n - a = 0$$
 
 We can find $x$ by solving this equation iteratively using a root-finding method.
 
-## 2) Newton-Raphson Method
+### 2) Newton-Raphson Method
 
 Newton's method improves an approximate root $x_k$ by using the formula:
 
@@ -62,17 +60,11 @@ $$x_{k+1} = \frac{x_k + a/x_k}{2}$$
 
 This specific case is also known as the **Babylonian method** for square roots.
 
-## 3) Why Newton's Method Works Well
-
-- It converges quadratically near the root, meaning the number of correct digits roughly doubles at each iteration.
-- Usually, only a few iterations (3 to 6) are needed for double precision.
-- It's purely arithmetic, so it can run efficiently on binary floating-point hardware.
-
-## 4) Choosing a Good Initial Guess
+### 4) Choosing a Good Initial Guess
 
 Newton's method converges fast only if the initial guess ($x_0$) is reasonably close to the actual root. A bad initial guess may lead to slow convergence or overflow/underflow.
 
-### 4.1) Simple Heuristic Guess
+#### 4.1) Simple Heuristic Guess
 
 ```
 if a >= 1:  x_0 = a
@@ -81,7 +73,7 @@ else:       x_0 = 1
 
 This works but may take several iterations to converge.
 
-### 4.2) Exponent and Mantissa-Based Guess
+#### 4.2) Exponent and Mantissa-Based Guess
 
 Floating-point numbers are stored as:
 
@@ -121,7 +113,7 @@ This is the approach used in high-quality implementations.
 
 ---
 
-## Algorithm Overview
+### Algorithm Overview
 
 We want to find $x$ such that $f(x) = x^n - a = 0$. Newton's method iterates:
 
@@ -133,7 +125,7 @@ $$x_{k+1} = \frac{(n - 1)\,x_k + a/x_k^{n-1}}{n}$$
 
 This is the iterative formula for $n$th roots.
 
-## Implementation Details
+### Implementation Details
 
 1. **Step 1:** Handle sign and trivial cases (zero, negative numbers).
 2. **Step 2:** Extract mantissa and exponent using `math.frexp()`.
@@ -206,6 +198,10 @@ if __name__ == "__main__":
         print(f"a={a:>10}, n={n:>2} | newton={result:.17g} | reference={ref:.17g} | diff={result - ref:+.3e}")
 ```
 
-## Topics
+## Proof / derivation
 
-[[Newton's method]]
+### 3) Why Newton's Method Works Well
+
+- It converges quadratically near the root, meaning the number of correct digits roughly doubles at each iteration.
+- Usually, only a few iterations (3 to 6) are needed for double precision.
+- It's purely arithmetic, so it can run efficiently on binary floating-point hardware.

@@ -1,16 +1,14 @@
 ---
 type: concept
-level: 2-core
 subject: Probability and statistics
-source: mathematical_concepts/stochastic_histogram_moments_uniformity_entropy.py
-tags: [math/probability-statistics, level/2-core]
 ---
 # Histogram moments, uniformity and entropy
 
-Map: [[Probability and statistics (map)]] · Source: `mathematical_concepts/stochastic_histogram_moments_uniformity_entropy.py`
+Index: [[Probability and statistics index]]
 
+## Key idea
 
-## Introduction
+### Introduction
 
 A normalized image histogram can be treated as a probability distribution.
 
@@ -30,7 +28,7 @@ Once we interpret the histogram as a probability distribution, we can calculate 
 
 ---
 
-## 1. First moment: mean
+### 1. First moment: mean
 
 The mean gray level is:
 
@@ -40,7 +38,7 @@ The mean tells us where the histogram is centered. For example, if most pixels a
 
 ---
 
-## 2. Second moment: variance
+### 2. Second moment: variance
 
 Variance measures how far the gray levels are spread around the mean.
 
@@ -58,7 +56,7 @@ Therefore both contribute positively to the variance.
 
 ---
 
-## 3. Third central moment: skewness
+### 3. Third central moment: skewness
 
 The third central moment is:
 
@@ -73,7 +71,7 @@ For example: $(+2)^3 = +8$, $(-2)^3 = -8$
 
 Therefore the third moment preserves information about which side of the mean contains more of the tail of the distribution.
 
-### Positive skewness
+#### Positive skewness
 
 If the histogram has a longer tail toward higher gray levels, then the third moment tends to be positive.
 
@@ -81,7 +79,7 @@ If the histogram has a longer tail toward higher gray levels, then the third mom
 
 > Positive skewness means a longer/right-side positive tail.
 
-### Negative skewness
+#### Negative skewness
 
 If the histogram has a longer tail toward lower gray levels, then the third moment tends to be negative.
 
@@ -89,7 +87,7 @@ If the histogram has a longer tail toward lower gray levels, then the third mome
 
 > Negative skewness means a longer/left-side negative tail.
 
-### Symmetric histogram
+#### Symmetric histogram
 
 For a symmetric histogram, positive and negative contributions cancel. Therefore $\mu_3 = 0$.
 
@@ -105,7 +103,7 @@ Conceptually: negative contribution + positive contribution = 0
 
 ---
 
-## 4. Uniformity
+### 4. Uniformity
 
 A common histogram measure called uniformity is:
 
@@ -121,7 +119,7 @@ For example: $0.8^2 = 0.64$, $0.1^2 = 0.01$, $0.05^2 = 0.0025$
 
 Therefore a histogram with one dominant gray level produces a large uniformity value.
 
-### Extreme case 1: all pixels have one gray level
+#### Extreme case 1: all pixels have one gray level
 
 Suppose $p(z_1) = 1$ and every other probability is zero. Then:
 
@@ -129,7 +127,7 @@ $$U = 1^2 + 0^2 + 0^2 + \dots = 1$$
 
 This is maximum concentration.
 
-### Extreme case 2: perfectly uniform histogram
+#### Extreme case 2: perfectly uniform histogram
 
 Suppose there are $L$ gray levels and every gray level is equally likely. Then $p(z_i) = 1/L$. Therefore:
 
@@ -146,7 +144,7 @@ For example, if there are 8 equally likely gray levels: $p(z_i) = 1/8$, $U = 8 \
 
 ---
 
-## 5. Entropy
+### 5. Entropy
 
 Entropy is:
 
@@ -156,7 +154,7 @@ Entropy measures the average information or uncertainty associated with the rand
 
 To understand this formula, first understand the information contained in one outcome.
 
-### Information content of one outcome
+#### Information content of one outcome
 
 The information associated with an outcome having probability $p$ is:
 
@@ -175,7 +173,7 @@ The rarer an event is, the more information its occurrence gives us.
 
 The reason is: $1/2 = 1/2^1$, $1/4 = 1/2^2$, $1/8 = 1/2^3$, $1/16 = 1/2^4$. Therefore $p = 1/2^k$ gives $I(p) = k$ bits.
 
-### Why does a bit correspond to dividing possibilities by two
+#### Why does a bit correspond to dividing possibilities by two
 
 A bit corresponds to a binary decision. A binary question has two possible answers: YES, NO. Therefore one question can distinguish between 2 possibilities.
 
@@ -184,7 +182,7 @@ A bit corresponds to a binary decision. A binary question has two possible answe
 
 In general: number of possibilities $= 2^n$, where $n$ is the number of binary questions/bits.
 
-### What if the probability is not a power of two?
+#### What if the probability is not a power of two?
 
 The logarithm still works. For example, $p = 1/10$. Then:
 
@@ -202,7 +200,7 @@ $$I(p) = -\log_2(p) \qquad \text{or equivalently} \qquad I(p) = \log_2(1/p)$$
 
 The second form makes the interpretation especially clear.
 
-### From information to entropy
+#### From information to entropy
 
 Information tells us how much information ONE particular outcome carries: $I(p_i) = -\log_2(p_i)$
 
@@ -220,7 +218,7 @@ $$H = \sum p_i\left(-\log_2 p_i\right) \quad\Rightarrow\quad H = -\sum p_i\log_2
 
 > This is the entropy formula.
 
-### Example of entropy
+#### Example of entropy
 
 Suppose a random variable has four outcomes:
 
@@ -239,7 +237,7 @@ $$H = (1/2)(1) + (1/4)(2) + (1/8)(3) + (1/8)(3) = 0.5 + 0.5 + 0.375 + 0.375 = 1.
 
 Therefore $H = 1.75$ bits per observation. This means that although individual outcomes contain 1, 2, or 3 bits of information, the average information is 1.75 bits.
 
-### Entropy and a uniform distribution
+#### Entropy and a uniform distribution
 
 Suppose there are $L$ equally likely outcomes. Then $p_i = 1/L$. Entropy becomes:
 
@@ -268,7 +266,7 @@ $$H_{\max} = \log_2(L)$$
 
 ---
 
-## Entropy vs uniformity
+### Entropy vs uniformity
 
 - **Uniformity:** $U = \sum p_i^2$
 - **Entropy:** $H = -\sum p_i\log_2 p_i$
@@ -288,7 +286,3 @@ For example, with two gray levels:
 > **Therefore:**
 > - more concentration → higher uniformity, lower entropy
 > - more spread → lower uniformity, higher entropy
-
-## Topics
-
-[[Bit manipulation]] · [[Entropy]] · [[Histogram]] · [[Variance and standard deviation (topic)]]

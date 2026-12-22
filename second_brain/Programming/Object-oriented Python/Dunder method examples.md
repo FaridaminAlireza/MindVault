@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 3-advanced
 subject: Object-oriented Python
-source: programming_cookbook/oop_class/dunder_examples.py
-tags: [programming/oop-class, level/3-advanced]
 ---
 # Dunder method examples
 
-Map: [[Object-oriented Python (map)]] · Source: `programming_cookbook/oop_class/dunder_examples.py`
+Index: [[Object-oriented Python index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > "Dunder" (double-underscore) methods such as `__iter__`, `__next__`, `__enter__` and `__exit__` let your own classes work with Python's built-in syntax. These examples show an **iterator** (`Countdown` works in a `for` loop because it defines `__iter__` and `__next__`, and stops by raising `StopIteration`) and a **context manager** (`FileOpener` works with `with` because it defines `__enter__`/`__exit__`; see [[Context manager]]). The basic dunder methods are in [[Dunder methods]].
 
 ## Code
@@ -221,7 +218,3 @@ next(c)             # Prime the coroutine
 c.send("Hello")     # Output: Received: Hello
 c.send("World")     # Output: Received: World
 ```
-
-## Topics
-
-[[Hash tables]]

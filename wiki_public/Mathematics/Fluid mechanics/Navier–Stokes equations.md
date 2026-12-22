@@ -1,14 +1,10 @@
 ---
 type: concept
-level: 3-advanced
 subject: Fluid mechanics
-source: mathematical_concepts/project_navier_stokes.py
-tags: [math/fluid-mechanics, level/3-advanced]
 ---
 # Navier–Stokes equations
 
-Map: [[Fluid mechanics (map)]] · Source: `mathematical_concepts/project_navier_stokes.py`
-
+Index: [[Fluid mechanics index]]
 
 *Navier–Stokes and fluid-mechanics prerequisites*
 
@@ -16,7 +12,9 @@ Study notes based on our discussions, 5 November 2026
 
 ---
 
-## 1. The big picture
+## Key idea
+
+### 1. The big picture
 
 Fluid mechanics studies liquids and gases in motion. A fluid can flow and continuously deform. Examples include water, air, and oil.
 
@@ -42,7 +40,7 @@ Before deriving the equations, understand:
 
 ---
 
-## 2. What is a fluid element?
+### 2. What is a fluid element?
 
 A fluid element is a tiny fluid portion. Imagine marking a tiny blob of water. It contains a fixed amount of fluid. We follow this same blob through time. It may move, stretch, rotate, or deform.
 
@@ -59,7 +57,7 @@ Navier–Stokes can be expressed using fields defined at fixed spatial locations
 
 ---
 
-## 3. Density
+### 3. Density
 
 Density measures mass per unit volume.
 
@@ -78,7 +76,7 @@ A dense fluid is not necessarily viscous. A viscous fluid is not necessarily den
 
 ---
 
-## 4. Viscosity
+### 4. Viscosity
 
 Viscosity measures internal resistance to flow.
 
@@ -128,7 +126,7 @@ Units: m²/s. Dynamic viscosity measures viscous resistance. Kinematic viscosity
 
 ---
 
-## 5. Velocity field
+### 5. Velocity field
 
 A flowing fluid has velocity throughout space. Velocity can vary with position and time. For a three-dimensional flow:
 
@@ -152,7 +150,7 @@ A velocity field is not one velocity for the entire fluid. Different locations c
 
 ---
 
-## 6. Material derivative
+### 6. Material derivative
 
 The material derivative measures change experienced by a moving fluid particle. It answers this question: *How does a property change while I travel with the fluid?*
 
@@ -187,7 +185,7 @@ The velocity converts spatial change into change experienced per unit time.
 
 ---
 
-## 7. Convective acceleration
+### 7. Convective acceleration
 
 Acceleration is the rate of velocity change. For a moving particle: acceleration = material derivative of velocity. The material acceleration is:
 
@@ -195,13 +193,13 @@ $$\frac{D\mathbf{u}}{Dt} = \frac{\partial\mathbf{u}}{\partial t} + (\mathbf{u}\c
 
 It has two contributions.
 
-### A. Local acceleration
+#### A. Local acceleration
 
 This is change at a fixed location: $\partial\mathbf{u}/\partial t$
 
 **Example:** A pump starts increasing the flow speed. Velocity changes with time at fixed points.
 
-### B. Convective acceleration
+#### B. Convective acceleration
 
 This is change caused by moving through space: $(\mathbf{u}\cdot\nabla)\mathbf{u}$
 
@@ -220,7 +218,7 @@ The second term is convective acceleration.
 
 ---
 
-## 8. Why convective acceleration contains u
+### 8. Why convective acceleration contains u
 
 Consider velocity $u(x,t)$. A particle moves along $x$. Its position is $x(t)$. The particle experiences velocity $u(x(t), t)$. Differentiate with respect to time. Using the chain rule:
 
@@ -234,17 +232,7 @@ $$\frac{du}{dt} = \frac{\partial u}{\partial t} + u\,\frac{\partial u}{\partial 
 
 ---
 
-## 9. Practical convective-acceleration examples
-
-**Example A: Flow through a narrowing pipe.** The pipe becomes narrower downstream. For incompressible steady flow, the same volume passes each cross-section. The average speed must increase when cross-sectional area decreases. A particle moving downstream encounters higher velocity. Its velocity changes with position. Therefore, convective acceleration exists.
-
-**Example B: Flow through a constant-width pipe.** If velocity is uniform and steady, then $\partial u/\partial x = 0$. Also $\partial u/\partial t = 0$. Acceleration is zero in this simplified case.
-
-**Example C: Flow around a bend.** Speed may remain constant, but velocity direction changes. Velocity is a vector. Changing direction means changing velocity. A particle can therefore accelerate even when its speed remains constant.
-
----
-
-## 10. Divergence
+### 10. Divergence
 
 Divergence measures local net expansion or contraction of a velocity field. For velocity $\mathbf{u} = (u, v, w)$:
 
@@ -262,7 +250,7 @@ This concerns the local volume of a moving fluid element. It does not mean the w
 
 ---
 
-## 11. Why du/dx relates to expansion
+### 11. Why du/dx relates to expansion
 
 Imagine a tiny one-dimensional fluid element. Its left face is at $x$. Its right face is at $x + dx$. The left face moves at velocity $u(x)$. The right face moves at velocity $u(x + dx)$.
 
@@ -286,7 +274,7 @@ Positive divergence means net expansion. Negative divergence means net contracti
 
 ---
 
-## 12. Volume change and divergence
+### 12. Volume change and divergence
 
 For a tiny moving fluid element:
 
@@ -308,7 +296,7 @@ The element itself is not fixed in space. It moves and may deform. The formula f
 
 ---
 
-## 13. Incompressibility
+### 13. Incompressibility
 
 An incompressible fluid has constant density for each moving fluid particle. For constant-density flow:
 
@@ -332,7 +320,7 @@ For variable-density flow, the general mass-conservation equation applies.
 
 ---
 
-## 14. Continuity equation: conservation of mass
+### 14. Continuity equation: conservation of mass
 
 Mass cannot spontaneously disappear or appear. For a moving fluid element:
 
@@ -360,7 +348,7 @@ This is the incompressible continuity equation.
 
 ---
 
-## 15. Pressure
+### 15. Pressure
 
 Pressure is normal force per unit area.
 
@@ -380,7 +368,7 @@ The negative sign indicates the force points toward decreasing pressure.
 
 ---
 
-## 16. Body forces
+### 16. Body forces
 
 Body forces act throughout the fluid volume. Gravity is the standard example.
 
@@ -391,7 +379,7 @@ Here $\rho$ is density. Other body forces can exist, such as electromagnetic for
 
 ---
 
-## 17. Newton's second law for a fluid
+### 17. Newton's second law for a fluid
 
 For a solid particle:
 
@@ -423,7 +411,7 @@ This is the incompressible Navier–Stokes equation.
 
 ---
 
-## 18. Navier–Stokes equation
+### 18. Navier–Stokes equation
 
 The incompressible Newtonian equation is:
 
@@ -450,7 +438,7 @@ Read it as:
 
 ---
 
-## 19. What each Navier–Stokes term does
+### 19. What each Navier–Stokes term does
 
 | Term | What it does |
 |---|---|
@@ -464,7 +452,7 @@ The equation balances all these effects.
 
 ---
 
-## 20. Why the Laplacian appears
+### 20. Why the Laplacian appears
 
 The Laplacian is the sum of second spatial derivatives. For a scalar function:
 
@@ -476,7 +464,7 @@ Viscosity responds to velocity differences between neighbouring fluid regions. S
 
 ---
 
-## 21. Navier–Stokes in one dimension
+### 21. Navier–Stokes in one dimension
 
 For a simplified one-dimensional flow:
 
@@ -491,11 +479,11 @@ This simplified equation is useful for understanding the physical meaning. Real 
 
 ---
 
-## 22. Boundary conditions
+### 22. Boundary conditions
 
 Navier–Stokes needs boundary conditions. The equations alone are not enough to determine a unique flow solution. Boundary conditions describe what happens at the domain's boundaries.
 
-### A. No-slip condition
+#### A. No-slip condition
 
 At a stationary solid wall, fluid velocity equals wall velocity. For a stationary wall:
 
@@ -503,7 +491,7 @@ $$\mathbf{u} = 0$$
 
 This means fluid velocity at the wall is zero relative to the wall. It does not mean all nearby fluid is stationary. Velocity usually changes away from the wall.
 
-### B. No-penetration condition
+#### B. No-penetration condition
 
 Fluid cannot flow through an impermeable wall. Its normal velocity equals wall-normal velocity. For a stationary wall:
 
@@ -511,7 +499,7 @@ $$\mathbf{u}\cdot\mathbf{n} = 0$$
 
 Here $\mathbf{n}$ is the wall's normal direction. For a stationary solid wall, no-slip includes no-penetration.
 
-### C. Inlet condition
+#### C. Inlet condition
 
 At an inlet, specify incoming flow. Possible data include:
 
@@ -520,35 +508,17 @@ At an inlet, specify incoming flow. Possible data include:
 - Pressure, when appropriate.
 - Temperature for thermal problems.
 
-### D. Outlet condition
+#### D. Outlet condition
 
 At an outlet, specify suitable outflow data. A common simplified condition is a specified reference pressure. Other outlet conditions depend on the physical problem and numerical method.
 
-### E. Initial condition
+#### E. Initial condition
 
 For time-dependent flow, the initial velocity field must be specified. Initial pressure or density data may also be required.
 
 ---
 
-## 23. Example: flow through a pipe
-
-Imagine water flowing through a straight pipe. The pipe wall is stationary.
-
-| Location | Fluid velocity |
-|---|---|
-| At the wall | zero |
-| Near the wall | relatively small |
-| Toward the centre | generally larger |
-
-Viscosity transfers momentum between neighbouring fluid layers. Pressure decreases along the pipe. This pressure difference drives the flow.
-
-For fully developed laminar pipe flow, the velocity profile is parabolic. It is zero at the wall. It is largest at the centre.
-
-This is a useful example for connecting pressure, viscosity, and boundary conditions.
-
----
-
-## 24. Prerequisite physics concepts
+### 24. Prerequisite physics concepts
 
 You should be comfortable with these ideas.
 
@@ -568,7 +538,7 @@ You should be comfortable with these ideas.
 
 ---
 
-## 25. Mathematical prerequisites
+### 25. Mathematical prerequisites
 
 You have already encountered several of these mathematical tools.
 
@@ -583,7 +553,7 @@ You have already encountered several of these mathematical tools.
 
 ---
 
-## 26. Concepts you have already encountered
+### 26. Concepts you have already encountered
 
 From your recent study:
 
@@ -617,7 +587,7 @@ Some topics need further practice, especially physical interpretation and deriva
 
 ---
 
-## 27. Important distinctions
+### 27. Important distinctions
 
 | Pair | Distinction |
 |---|---|
@@ -631,7 +601,7 @@ Some topics need further practice, especially physical interpretation and deriva
 
 ---
 
-## 28. Suggested study order
+### 28. Suggested study order
 
 Study these topics in this order:
 
@@ -654,7 +624,7 @@ Study these topics in this order:
 
 ---
 
-## 29. Quick self-check questions
+### 29. Quick self-check questions
 
 1. What is a fluid element?
 2. Does it remain fixed in space?
@@ -681,7 +651,7 @@ Study these topics in this order:
 
 ---
 
-## 30. Core equations to remember
+### 30. Core equations to remember
 
 | Name | Equation |
 |---|---|
@@ -699,6 +669,32 @@ Study these topics in this order:
 
 *End of notes*
 
-## Topics
+## Example
 
-[[Chain rule]] · [[Derivative]] · [[Dot product]] · [[Gradient]] · [[Laplacian]]
+### 9. Practical convective-acceleration examples
+
+**Example A: Flow through a narrowing pipe.** The pipe becomes narrower downstream. For incompressible steady flow, the same volume passes each cross-section. The average speed must increase when cross-sectional area decreases. A particle moving downstream encounters higher velocity. Its velocity changes with position. Therefore, convective acceleration exists.
+
+**Example B: Flow through a constant-width pipe.** If velocity is uniform and steady, then $\partial u/\partial x = 0$. Also $\partial u/\partial t = 0$. Acceleration is zero in this simplified case.
+
+**Example C: Flow around a bend.** Speed may remain constant, but velocity direction changes. Velocity is a vector. Changing direction means changing velocity. A particle can therefore accelerate even when its speed remains constant.
+
+---
+
+### 23. Example: flow through a pipe
+
+Imagine water flowing through a straight pipe. The pipe wall is stationary.
+
+| Location | Fluid velocity |
+|---|---|
+| At the wall | zero |
+| Near the wall | relatively small |
+| Toward the centre | generally larger |
+
+Viscosity transfers momentum between neighbouring fluid layers. Pressure decreases along the pipe. This pressure difference drives the flow.
+
+For fully developed laminar pipe flow, the velocity profile is parabolic. It is zero at the wall. It is largest at the centre.
+
+This is a useful example for connecting pressure, viscosity, and boundary conditions.
+
+---

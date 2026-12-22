@@ -1,25 +1,24 @@
 ---
 type: concept
-level: 1-foundation
 subject: Calculus
-source: mathematical_concepts/calc_trapezoidal_rule.ipynb
-tags: [math/calculus, level/1-foundation]
 ---
 # Trapezoidal rule
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_trapezoidal_rule.ipynb`
+Index: [[Calculus index]]
 
 ![[trapezoidal_rule.png|560]]
 *Figure: The trapezoidal rule replaces the curve between neighbouring samples by straight lines and adds the trapezoid areas.*
 
-> [!abstract] Overview *(added)*
-> Two classic ways to approximate a definite integral from samples: the **trapezoidal rule** (join the points with straight lines; error $O(h^2)$) and **Simpson's rule** (join each three points with a parabola; error $O(h^4)$), with examples and a proof of Simpson's rule. It overlaps with [[Simpson's rule]] and [[Numerical integration and Simpson's rule]] (see [[Repetition review]]).
+> [!abstract] ⁂
+> Two classic ways to approximate a definite integral from samples: the **trapezoidal rule** (join the points with straight lines; error $O(h^2)$) and **Simpson's rule** (join each three points with a parabola; error $O(h^4)$), with examples and a proof of Simpson's rule. It overlaps with [[Simpson's rule]] and [[Simpson's rule#Numerical integration and Simpson's rule|Numerical integration and Simpson's rule]] (see [[Repetition review]]).
 
-## Trapezoidal Rule
+## Key idea
+
+### Trapezoidal Rule
 
 The Trapezoidal Rule is a method for approximating the definite integral of a function. It is based on approximating the region under the curve as a series of trapezoids, and summing up the areas of these trapezoids.
 
-### Formula
+#### Formula
 For a given interval $[a, b]$ and a function $f(x)$, the trapezoidal rule formula is:
 
 $$\int_a^b f(x) \, dx \approx \frac{b - a}{2} \left( f(a) + f(b) \right)$$
@@ -33,7 +32,7 @@ where:
 - $x_0 = a , x_n = b$,
 - $x_1, x_2, ..., x_{n-1}$ are the intermediate points.
 
-### Example
+#### Example
 Let's approximate the integral of $f(x) = \sin(x)$ over the interval $[0, \pi]$ using the Trapezoidal Rule.
 
 **Step 1**: Define the function.
@@ -43,11 +42,11 @@ $$f(x) = \sin(x)$$
 
 Let's use $n = 4$ subdivisions.
 
-## Simpson's Rule
+### Simpson's Rule
 
 Simpson's Rule provides a more accurate approximation than the Trapezoidal Rule by fitting a quadratic polynomial through the points instead of a linear one.
 
-### Formula
+#### Formula
 For a given interval $[a, b]$ and a function $f(x)$, Simpson's Rule is based on approximating the integral using parabolic segments. The formula for Simpson's Rule when using **two subdivisions** is:
 
 $$\int_a^b f(x) \, dx \approx \frac{b - a}{6} \left( f(a) + 4f\left(\frac{a + b}{2}\right) + f(b) \right)$$
@@ -61,7 +60,7 @@ where:
 - $x_0 = a, x_n = b$,
 - $x_1, x_2, ..., x_{n-1}$ are the intermediate points.
 
-### Example
+#### Example
 Let's approximate the integral of $f(x) = sin(x)$ over the interval $[0, \pi]$ using Simpson's Rule.
 
 **Step 1**: Define the function.
@@ -70,58 +69,6 @@ $$f(x) = \sin(x)$$
 **Step 2**: Apply Simpson's Rule.
 
 Let's use $n = 4$ subdivisions (since $n$ must be even).
-
-## Proof of Simpson's Rule
-
-Simpson's Rule is derived using polynomial interpolation. Specifically, it approximates the integral of a function by fitting a quadratic polynomial to three points. The proof involves the following steps:
-
-### Step 1: Quadratic Interpolation
-
-Consider a function $f(x)$ over an interval $[a, b]$. The idea is to approximate $f(x)$ by a quadratic polynomial that passes through three points: $f(a)$, $f\left(\frac{a+b}{2}\right)$, and $f(b)$. Let the quadratic polynomial be of the form:
-
-$$p(x) = A x^2 + B x + C$$
-
-We can determine the coefficients $A$, $B$, and $C$ by solving the following system of equations, which ensure that the polynomial passes through the points $(a, f(a))$, $\left(\frac{a + b}{2}, f\left(\frac{a + b}{2}\right)\right)$, and $(b, f(b))$:
-
-1. $p(a) = f(a)$
-2. $p\left(\frac{a + b}{2}\right) = f\left(\frac{a + b}{2}\right)$
-3. $p(b) = f(b)$
-
-These three conditions allow us to uniquely determine the coefficients $A$, $B$, and $C$.
-
-### Step 2: Integral of the Quadratic Polynomial
-
-Once we have the quadratic polynomial $p(x)$, we integrate it over the interval $[a, b]$ to approximate the integral of $f(x)$. The integral of a quadratic polynomial is straightforward:
-
-$$\int_a^b p(x) \, dx = \int_a^b \left(A x^2 + B x + C\right) \, dx$$
-
-The result of this integration is:
-
-$$\int_a^b p(x) \, dx = \frac{A}{3} (b^3 - a^3) + \frac{B}{2} (b^2 - a^2) + C(b - a)$$
-
-### Step 3: Relating the Coefficients
-
-Using the system of equations, we can express the coefficients $A$, $B$, and $C$ in terms of the function values at the points $a$, $\frac{a + b}{2}$, and $b$. After substituting the expressions for $A$, $B$, and $C$, the integral simplifies to the formula for Simpson's Rule:
-$$\int_a^b f(x) \, dx \approx \frac{b - a}{6} \left( f(a) + 4 f\left(\frac{a + b}{2}\right) + f(b) \right)$$
-
-This formula gives the approximation of the integral using a quadratic polynomial fitted through the points $f(a)$, $f\left(\frac{a + b}{2}\right)$, and $f(b)$.
-
-### Step 4: Generalization for $n$ Subdivisions
-
-For a more general case with $n$ subdivisions (where $n$ is even), we apply Simpson's Rule to each pair of adjacent intervals. The approximation for the integral is then:
-
-$$\int_a^b f(x) \, dx \approx \frac{h}{3} \left( f(x_0) + 4 \sum_{i=1,3,5,\dots}^{n-1} f(x_i) + 2 \sum_{i=2,4,6,\dots}^{n-2} f(x_i) + f(x_n) \right)$$
-
-where:
-- $h = \frac{b - a}{n}$ is the width of each subinterval,
-- $x_0 = a$, $x_n = b$,
-- $x_1, x_2, ..., x_{n-1}$ are the intermediate points.
-
-This formula gives a more accurate approximation by applying Simpson's Rule to multiple subintervals and summing the results.
-
----
-
-This completes the proof of Simpson's Rule. It relies on quadratic interpolation and integral calculus to arrive at the formula for approximating definite integrals.
 
 ## Code
 
@@ -231,6 +178,56 @@ plt.legend()
 plt.show()
 ```
 
-## Topics
+## Proof / derivation
 
-[[Integration]] · [[Interpolation]] · [[Linear systems]] · [[Numerical integration]]
+### Proof of Simpson's Rule
+
+Simpson's Rule is derived using polynomial interpolation. Specifically, it approximates the integral of a function by fitting a quadratic polynomial to three points. The proof involves the following steps:
+
+#### Step 1: Quadratic Interpolation
+
+Consider a function $f(x)$ over an interval $[a, b]$. The idea is to approximate $f(x)$ by a quadratic polynomial that passes through three points: $f(a)$, $f\left(\frac{a+b}{2}\right)$, and $f(b)$. Let the quadratic polynomial be of the form:
+
+$$p(x) = A x^2 + B x + C$$
+
+We can determine the coefficients $A$, $B$, and $C$ by solving the following system of equations, which ensure that the polynomial passes through the points $(a, f(a))$, $\left(\frac{a + b}{2}, f\left(\frac{a + b}{2}\right)\right)$, and $(b, f(b))$:
+
+1. $p(a) = f(a)$
+2. $p\left(\frac{a + b}{2}\right) = f\left(\frac{a + b}{2}\right)$
+3. $p(b) = f(b)$
+
+These three conditions allow us to uniquely determine the coefficients $A$, $B$, and $C$.
+
+#### Step 2: Integral of the Quadratic Polynomial
+
+Once we have the quadratic polynomial $p(x)$, we integrate it over the interval $[a, b]$ to approximate the integral of $f(x)$. The integral of a quadratic polynomial is straightforward:
+
+$$\int_a^b p(x) \, dx = \int_a^b \left(A x^2 + B x + C\right) \, dx$$
+
+The result of this integration is:
+
+$$\int_a^b p(x) \, dx = \frac{A}{3} (b^3 - a^3) + \frac{B}{2} (b^2 - a^2) + C(b - a)$$
+
+#### Step 3: Relating the Coefficients
+
+Using the system of equations, we can express the coefficients $A$, $B$, and $C$ in terms of the function values at the points $a$, $\frac{a + b}{2}$, and $b$. After substituting the expressions for $A$, $B$, and $C$, the integral simplifies to the formula for Simpson's Rule:
+$$\int_a^b f(x) \, dx \approx \frac{b - a}{6} \left( f(a) + 4 f\left(\frac{a + b}{2}\right) + f(b) \right)$$
+
+This formula gives the approximation of the integral using a quadratic polynomial fitted through the points $f(a)$, $f\left(\frac{a + b}{2}\right)$, and $f(b)$.
+
+#### Step 4: Generalization for $n$ Subdivisions
+
+For a more general case with $n$ subdivisions (where $n$ is even), we apply Simpson's Rule to each pair of adjacent intervals. The approximation for the integral is then:
+
+$$\int_a^b f(x) \, dx \approx \frac{h}{3} \left( f(x_0) + 4 \sum_{i=1,3,5,\dots}^{n-1} f(x_i) + 2 \sum_{i=2,4,6,\dots}^{n-2} f(x_i) + f(x_n) \right)$$
+
+where:
+- $h = \frac{b - a}{n}$ is the width of each subinterval,
+- $x_0 = a$, $x_n = b$,
+- $x_1, x_2, ..., x_{n-1}$ are the intermediate points.
+
+This formula gives a more accurate approximation by applying Simpson's Rule to multiple subintervals and summing the results.
+
+---
+
+This completes the proof of Simpson's Rule. It relies on quadratic interpolation and integral calculus to arrive at the formula for approximating definite integrals.

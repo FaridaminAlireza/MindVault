@@ -1,21 +1,19 @@
 ---
 type: concept
-level: 3-advanced
 subject: Image processing
-source: mathematical_concepts/img_butterworth_filter_ringing_effect.py
-tags: [math/image-processing, level/3-advanced]
 ---
 # Butterworth filter ringing
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_butterworth_filter_ringing_effect.py`
+Index: [[Image processing index]]
 
 ![[ringing_profiles.png|560]]
 *Figure: The spatial kernels of the lowpass filters (1D cut): the ideal filter's sinc-like kernel has strong side lobes that produce ringing around edges; Butterworth of order 2 has little and the Gaussian none.*
 
-
 *Butterworth lowpass filter: oscillations and the ringing effect*
 
-## 1. Introduction
+## Key idea
+
+### 1. Introduction
 
 The Butterworth Lowpass Filter (BLPF) is used to reduce high-frequency components of an image. Its frequency-domain formula is:
 
@@ -27,7 +25,7 @@ The important parameter here is $n$. As $n$ increases, the Butterworth filter be
 
 ---
 
-## 2. What happens as n increases?
+### 2. What happens as n increases?
 
 For a small $n$, the transition from passing frequencies to suppressing frequencies is gradual. For a large $n$, the transition becomes very sharp. Conceptually:
 
@@ -65,7 +63,7 @@ filter approaches Ideal Lowpass Filter
 
 ---
 
-## 3. Important: the frequency filter itself does not oscillate between positive and negative
+### 3. Important: the frequency filter itself does not oscillate between positive and negative
 
 The Butterworth frequency response is $H(D) = 1/[1 + (D/D_0)^{2n}]$. Since $D \ge 0$, $D_0 > 0$, and $(D/D_0)^{2n} \ge 0$, we always have:
 
@@ -80,7 +78,7 @@ So we must distinguish between two different things:
 
 ---
 
-## 4. From frequency domain to spatial domain
+### 4. From frequency domain to spatial domain
 
 The frequency-domain filter $H(u,v)$ is transformed into a spatial-domain filter by taking its inverse Fourier transform:
 
@@ -96,7 +94,7 @@ The function $h(x,y)$ is the spatial-domain impulse response or filter kernel. T
 
 ---
 
-## 5. Spatial-domain oscillations
+### 5. Spatial-domain oscillations
 
 For a high-order Butterworth filter, the spatial-domain impulse response can contain alternating positive and negative regions. Conceptually:
 
@@ -120,7 +118,7 @@ These oscillations become stronger as the frequency-domain cutoff becomes sharpe
 
 ---
 
-## 6. Why does a sharp cutoff produce oscillations?
+### 6. Why does a sharp cutoff produce oscillations?
 
 The important relationship is:
 
@@ -153,7 +151,7 @@ Therefore, the sharper the frequency-domain cutoff, the stronger the tendency fo
 
 ---
 
-## 7. Connection with Butterworth order n
+### 7. Connection with Butterworth order n
 
 The Butterworth filter provides a smooth transition.
 
@@ -187,7 +185,7 @@ ringing becomes stronger
 
 ---
 
-## 8. What is ringing?
+### 8. What is ringing?
 
 Ringing is the appearance of oscillating bright and dark regions near sharp transitions in an image.
 
@@ -211,7 +209,7 @@ Notice the values around the edge: −5, 8, 95, 105, 98, 102. The values alterna
 
 ---
 
-## 9. Why are negative values important?
+### 9. Why are negative values important?
 
 A spatial-domain filter kernel can contain negative coefficients. For example: $[-1, 2, -1]$.
 
@@ -221,7 +219,7 @@ Therefore, an oscillatory kernel can repeatedly add, subtract, add, subtract aro
 
 ---
 
-## 10. Negative values are not the same thing as ringing
+### 10. Negative values are not the same thing as ringing
 
 This distinction is important. Negative values in the spatial-domain kernel are not themselves the ringing effect. Instead:
 
@@ -243,7 +241,7 @@ RINGING
 
 ---
 
-## 11. Butterworth filter and ringing
+### 11. Butterworth filter and ringing
 
 The relationship can therefore be summarized as:
 
@@ -271,7 +269,7 @@ RINGING BECOMES STRONGER
 
 ---
 
-## 12. Comparison of filter orders
+### 12. Comparison of filter orders
 
 | | Low-order Butterworth ($n$ small) | High-order Butterworth ($n$ large) | Ideal Lowpass ($n \to \infty$) |
 |---|---|---|---|
@@ -281,7 +279,7 @@ RINGING BECOMES STRONGER
 
 ---
 
-## 13. Gaussian filter for comparison
+### 13. Gaussian filter for comparison
 
 The Gaussian Lowpass Filter has a very smooth frequency response:
 
@@ -304,7 +302,7 @@ very little ringing
 
 ---
 
-## 14. The main idea to remember
+### 14. The main idea to remember
 
 > **Do not say:** "Higher n makes the Butterworth frequency profile oscillate between positive and negative." That is incorrect.
 >
@@ -335,12 +333,8 @@ This distinction between the frequency-domain filter $H(u,v)$ and the spatial-do
 
 ---
 
-## Open notes
+### Open notes
 
 - zero-phase shift filters
 - Recall that a spatial representation of a frequency domain filter is obtained by (1) multiplying $H(u, v)$ by $(-1)^{u+v}$ for centering; (2) computing the inverse DFT; and (3) multiplying the real part of the inverse DFT by $(-1)^{u+v}$.
 - spot size of a filter, in high freq ideal filter, whether different values of $D$ have different spot size of filter.
-
-## Topics
-
-[[Fourier transform]] · [[Frequency-domain filtering]] · [[Normal distribution (topic)]]

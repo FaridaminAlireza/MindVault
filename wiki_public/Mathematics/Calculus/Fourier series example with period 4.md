@@ -1,17 +1,13 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_fourier_series_ex_period_4.py
-tags: [math/calculus, level/2-core]
 ---
 # Fourier series example with period 4
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_fourier_series_ex_period_4.py`
+Index: [[Calculus index]]
 
 ![[fourier_period4.png|560]]
 *Figure: Partial sums 1/2 + Σ 2/(nπ)·sin(nπt/2) over odd n for the period-4 step function; the overshoot near the jumps (Gibbs phenomenon) stays about 9 % however many terms are added.*
-
 
 *Example: Fourier Series with Period T = 4*
 
@@ -23,7 +19,9 @@ The function repeats every 4 units ($T = 4$).
 
 ---
 
-## 1. General Fourier Series Formula
+## Key idea
+
+### 1. General Fourier Series Formula
 
 For a function with period $T$:
 
@@ -35,7 +33,7 @@ $$\omega_0 = \frac{2\pi}{T}$$
 
 ---
 
-## 2. Substitute T = 4
+### 2. Substitute T = 4
 
 $$\omega_0 = \frac{2\pi}{4} = \frac{\pi}{2}$$
 
@@ -43,7 +41,7 @@ So the Fourier series terms will use $\cos(n\pi t/2)$ and $\sin(n\pi t/2)$. This
 
 ---
 
-## 3. Compute a₀
+### 3. Compute a₀
 
 **Formula:**
 
@@ -65,7 +63,7 @@ $$a_0 = \frac12(2) = 1$$
 
 ---
 
-## 4. Compute aₙ
+### 4. Compute aₙ
 
 **Formula:**
 
@@ -89,7 +87,7 @@ $$a_n = 0$$
 
 ---
 
-## 5. Compute bₙ
+### 5. Compute bₙ
 
 **Formula:**
 
@@ -117,13 +115,13 @@ $$b_n = \frac{1 - (-1)^n}{n\pi}$$
 
 ---
 
-## 6. Final Fourier Series
+### 6. Final Fourier Series
 
 $$f(t) = \frac12 + \sum \frac{1 - (-1)^n}{n\pi}\sin(n\pi t/2)$$
 
 ---
 
-## 7. Simplified Pattern
+### 7. Simplified Pattern
 
 - If $n$ is even: $b_n = 0$
 - If $n$ is odd: $b_n = 2/(n\pi)$
@@ -134,7 +132,7 @@ $$f(t) = \frac12 + \frac{2}{\pi}\left[\sin(\pi t/2) + \frac13\sin(3\pi t/2) + \f
 
 ---
 
-## 8. Where T = 4 Appears
+### 8. Where T = 4 Appears
 
 The period $T = 4$ affects three things:
 
@@ -146,10 +144,6 @@ The period $T = 4$ affects three things:
 
 These changes adapt the general Fourier series to a period of 4.
 
-## Topics
+## Related
 
-[[Fourier series]] · [[Integration]]
-
-## See also (other sources)
-
-- [[Harmonics]]
+- [[Theory 06 - Spectral analysis#6. Harmonics|Harmonics]]

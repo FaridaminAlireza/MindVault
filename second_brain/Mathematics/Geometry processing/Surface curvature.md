@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 3-advanced
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_surface_curvature.py
-tags: [math/geometry-processing, level/3-advanced]
 ---
 # Surface curvature
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_surface_curvature.py`
-
+Index: [[Geometry processing index]]
 
 *Surface curvature, normal curvature, and the second fundamental form*
 
-## 1. The basic idea: what is surface curvature?
+## Key idea
+
+### 1. The basic idea: what is surface curvature?
 
 For a curve, curvature measures how quickly its direction changes as we move along it. For example:
 
@@ -24,7 +22,7 @@ For a surface, the idea is similar, but there is an additional difficulty: a sur
 
 Therefore, to understand the curvature of a surface at a point, we first study the curvature of curves that lie on the surface. This leads to the concept of **NORMAL CURVATURE**.
 
-## 2. Describing a surface mathematically
+### 2. Describing a surface mathematically
 
 Let a surface be represented by a parametrization:
 
@@ -42,7 +40,7 @@ $$n = \frac{x_u \times x_v}{\|x_u \times x_v\|}$$
 
 The vector $n$ is important because normal curvature measures how much a surface bends in a particular tangent direction, relative to this normal.
 
-## 3. What is normal curvature?
+### 3. What is normal curvature?
 
 At a point $p$ on a surface, choose a unit tangent direction $t$. Imagine intersecting the surface with a plane that contains:
 
@@ -68,7 +66,7 @@ Thus, at the same point on the same surface, different directions produce differ
 
 > **Important distinction:** Normal curvature is not the same as the full curvature of every possible curve drawn on the surface. A curve can also bend within the tangent plane. Normal curvature measures only the surface-normal component of its curvature vector.
 
-## 4. Deriving normal curvature step by step
+### 4. Deriving normal curvature step by step
 
 We will derive a formula for normal curvature using a surface parametrization.
 
@@ -110,7 +108,7 @@ $$k_n = (n\cdot x_{uu})a^2 + 2(n\cdot x_{uv})ab + (n\cdot x_{vv})b^2$$
 
 This is the fundamental formula for normal curvature.
 
-## 5. What is the second fundamental form?
+### 5. What is the second fundamental form?
 
 Look at the three coefficients in the formula we just derived: $n\cdot x_{uu}$, $n\cdot x_{uv}$, $n\cdot x_{vv}$. We give them special names:
 
@@ -144,7 +142,7 @@ $$k_n(t) = \frac{e\,a^2 + 2f\,ab + g\,b^2}{E\,a^2 + 2F\,ab + G\,b^2}$$
 
 This formula is valid for any nonzero tangent direction, with the sign convention determined by $n$.
 
-## 6. Why do second derivatives appear in the second fundamental form?
+### 6. Why do second derivatives appear in the second fundamental form?
 
 The first derivatives $x_u$ and $x_v$ describe the tangent plane and how the surface changes locally. The second derivatives describe how those tangent vectors change as we move across the surface. For example, $x_{uu} = \partial^2x/\partial u^2$ describes how $x_u$ changes when $u$ changes.
 
@@ -152,7 +150,7 @@ But $x_{uu}$ is not necessarily perpendicular to the surface. It may contain bot
 
 These coefficients capture how the surface's tangent directions change in the normal direction. That is why the second fundamental form describes bending, while the first fundamental form describes lengths and angles.
 
-## 7. How does the second fundamental form relate to surface curvature?
+### 7. How does the second fundamental form relate to surface curvature?
 
 A surface does not have just one curvature at a point. Its normal curvature depends on the chosen tangent direction. However, two special directions give the maximum and minimum normal curvatures. These are called **PRINCIPAL DIRECTIONS**. The corresponding curvatures are called **PRINCIPAL CURVATURES**: $k_1$ and $k_2$.
 
@@ -162,7 +160,7 @@ For a sphere of radius $R$, with outward normal and the convention used above: $
 
 > Some textbooks define the shape operator with the opposite sign, producing positive principal curvatures for an outward-oriented sphere. Always check the convention being used.
 
-## 8. Gaussian curvature and mean curvature
+### 8. Gaussian curvature and mean curvature
 
 Two important quantities summarize the principal curvatures.
 
@@ -188,7 +186,7 @@ $$K = \frac{eg - f^2}{EG - F^2}, \qquad H = \frac{eG - 2fF + gE}{2(EG - F^2)}$$
 
 These formulas assume the same normal-curvature sign convention used above.
 
-## 9. The complete logical connection
+### 9. The complete logical connection
 
 The concepts fit together in this order:
 
@@ -207,7 +205,3 @@ The concepts fit together in this order:
 13. Their product gives Gaussian curvature $K$, and their average gives mean curvature $H$.
 
 > **In one sentence:** The first fundamental form tells us how to measure directions on a surface, while the second fundamental form tells us how the surface bends in those directions.
-
-## Topics
-
-[[Arc length (topic)]] · [[Chain rule]] · [[Curvature]] · [[Derivative]] · [[Dot product]] · [[Fundamental forms]] · [[Normal distribution (topic)]] · [[Parametric curves and surfaces]] · [[Span and rank (topic)]]

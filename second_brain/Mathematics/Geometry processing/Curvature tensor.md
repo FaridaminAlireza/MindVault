@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 3-advanced
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_curvature_tensor.py
-tags: [math/geometry-processing, level/3-advanced]
 ---
 # Curvature tensor
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_curvature_tensor.py`
-
+Index: [[Geometry processing index]]
 
 *Curvature tensor, mean curvature, and Gaussian curvature*
 
-## 1. Curvature tensor
+## Key idea
+
+### 1. Curvature tensor
 
 The curvature tensor describes how a surface bends in different tangent directions at a point.
 
@@ -53,7 +51,7 @@ Therefore, the curvature tensor allows us to calculate the normal curvature in a
 
 > **Note:** In differential geometry, the precise name for this operator is the **shape operator**, or **Weingarten map**. The curvature tensor terminology can refer to other related objects, including the Riemann curvature tensor, depending on the context.
 
-## 2. Mean curvature
+### 2. Mean curvature
 
 Mean curvature describes the average of the two principal curvatures at a point. Its formula is:
 
@@ -79,7 +77,7 @@ $$H = \frac{2 - 2}{2} = 0$$
 
 The mean curvature is zero because the positive and negative principal curvatures cancel. This does NOT mean the surface is flat. A saddle can bend upward in one direction and downward in the other.
 
-## 3. Gaussian curvature
+### 3. Gaussian curvature
 
 Gaussian curvature measures the combined effect of the two principal curvatures by multiplying them. Its formula is:
 
@@ -107,7 +105,7 @@ $$K = (2)(-2) = -4$$
 
 Gaussian curvature is negative because the surface bends in opposite directions.
 
-## 4. Comparison
+### 4. Comparison
 
 | Quantity | Formula | Meaning |
 |---|---|---|
@@ -115,7 +113,7 @@ Gaussian curvature is negative because the surface bends in opposite directions.
 | Gaussian curvature | $K = k_1 \times k_2$ | their product |
 | Curvature tensor / shape operator | — | represents the directional curvature information and allows us to determine the normal curvature in any tangent direction |
 
-## 5. How to interpret the sign of Gaussian curvature
+### 5. How to interpret the sign of Gaussian curvature
 
 | | Principal curvatures | Local shape | Example |
 |---|---|---|---|
@@ -124,7 +122,3 @@ Gaussian curvature is negative because the surface bends in opposite directions.
 | $K = 0$ | at least one is zero | flat in at least one principal direction | cylinder and plane |
 
 > **Be careful:** $K = 0$ does not necessarily mean the whole surface is flat. A cylinder is curved, but its Gaussian curvature is zero.
-
-## Topics
-
-[[Circular statistics]] · [[Curvature]] · [[Normal distribution (topic)]]

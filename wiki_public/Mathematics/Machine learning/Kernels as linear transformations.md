@@ -1,21 +1,20 @@
 ---
 type: concept
-level: 3-advanced
 subject: Machine learning
-source: mathematical_concepts/ML_kernels_linear_transformation.py
-tags: [math/machine-learning, level/3-advanced]
 ---
 # Kernels as linear transformations
 
-Map: [[Machine learning (map)]] · Source: `mathematical_concepts/ML_kernels_linear_transformation.py`
+Index: [[Machine learning index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A kernel $K(x, y)$ computes a dot product $\langle\phi(x), \phi(y)\rangle$ of feature vectors without building them. This note explains why such a kernel is linear in the feature space: linear combinations of feature vectors, the quadratic form $\alpha^\top K \alpha = \lVert \sum_i \alpha_i \phi(x_i) \rVert^2 \ge 0$ that makes every kernel matrix positive semi-definite, and worked examples. Context: [[Kernels and the kernel trick]], [[Kernels and quadratic forms]].
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Brownian kernel: the feature map $t \mapsto \mathbf{1}_{[0,t]}$ lives in the infinite-dimensional space $L^2$, so it is explicit but not finite-dimensional.
 
-## 1. What precisely is a linear combination of feature vectors
+## Key idea
+
+### 1. What precisely is a linear combination of feature vectors
 
 A feature vector is a vector of numbers representing an object. A linear combination of feature vectors means you multiply each vector by a scalar and then add the results.
 
@@ -45,7 +44,7 @@ Linear combination: $0.5v_1 - 2v_2$
 
 A linear combination gives another vector in the same space and represents any vector you can make from scaling and adding the originals.
 
-## 2. Importance of linear combinations in quadratic forms for the dot-product kernel
+### 2. Importance of linear combinations in quadratic forms for the dot-product kernel
 
 The dot-product kernel is simply $k(x_i, x_j) = x_i \cdot x_j$.
 
@@ -78,7 +77,7 @@ Take $a = [2, 1]$:
 
 ---
 
-## A kernel matrix of dot products is positive semi-definite
+### A kernel matrix of dot products is positive semi-definite
 
 A kernel matrix made from pairwise dot products is always positive semi-definite. This means: for any vector of coefficients $a = [a_1, a_2, \dots, a_n]$, the value $a^TKa$ is always greater than or equal to zero.
 
@@ -100,7 +99,7 @@ $$a^TKa = v \cdot v \ge 0 \quad \text{for all choices of } a.$$
 
 ---
 
-## K(x, z) = ⟨φ(x), φ(z)⟩_H — Hilbert space and feature map
+### K(x, z) = ⟨φ(x), φ(z)⟩_H — Hilbert space and feature map
 
 A kernel can be written as:
 
@@ -108,7 +107,7 @@ $$K(x, z) = \langle\varphi(x), \varphi(z)\rangle_H \quad \text{(inner product of
 
 What this means:
 
-### 1. Feature map φ
+#### 1. Feature map φ
 
 The function $\varphi$ maps the original input $x$ into a (possibly very high-dimensional) feature space.
 
@@ -118,7 +117,7 @@ $$\varphi(x) = [1,\ \sqrt2\,x,\ x^2].$$
 
 Often $\varphi$ is very large or infinite-dimensional, and we never compute it directly. Instead, we compute $K(x,z)$, which gives the same result as the inner product of $\varphi(x)$ and $\varphi(z)$.
 
-### 2. Hilbert space H
+#### 2. Hilbert space H
 
 A Hilbert space is basically a vector space with:
 
@@ -129,19 +128,19 @@ Euclidean space $\mathbb{R}^n$ is a simple example of a Hilbert space. But Hilbe
 
 > **The point:** $\varphi(x)$ does NOT have to live in regular finite-dimensional $\mathbb{R}^n$. It can live in a huge or infinite-dimensional Hilbert space $H$. The kernel trick lets us work *as if* we are doing inner products in that large space without ever leaving the original input space.
 
-### 3. Why write K this way
+#### 3. Why write K this way
 
 The expression $K(x, z) = \langle\varphi(x), \varphi(z)\rangle_H$ means the kernel computes the similarity between $x$ and $z$ in the feature space. If we tried to compute $\varphi(x)$ explicitly, it might be very expensive or impossible. But computing $K(x,z)$ directly is easy.
 
-### 4. Why this matters for SVMs and kernel methods
+#### 4. Why this matters for SVMs and kernel methods
 
 When training an SVM (or any kernel machine), the algorithm needs only inner products between feature vectors. Because those inner products equal $K(x,z)$, we never compute $\varphi(x)$ explicitly. This is the "kernel trick."
 
-### 5. Positive semi-definiteness
+#### 5. Positive semi-definiteness
 
 The reason every valid kernel must be positive semi-definite is that $K(x, z)$ is literally an inner product in some Hilbert space. Inner products automatically generate positive semi-definite Gram matrices.
 
-### 6. Example with numbers
+#### 6. Example with numbers
 
 Let $x = 2$, $z = 3$, and use the polynomial kernel $K(x,z) = (1 + xz)^2$.
 
@@ -162,7 +161,7 @@ So $K(x, z)$ matches the inner product in the feature space without needing to c
 
 ---
 
-## Is a kernel always a dot product of its pairs?
+### Is a kernel always a dot product of its pairs?
 
 *Every valid kernel is equivalent to a dot product in some feature space, but not always in the original space.*
 
@@ -191,7 +190,7 @@ for some feature map $\varphi$ into some Hilbert space. This means:
 
 ---
 
-## A Hilbert space is not the dot product itself
+### A Hilbert space is not the dot product itself
 
 A Hilbert space is the *type of space* where those transformed features live. More precisely:
 
@@ -216,7 +215,70 @@ You can think of it like this:
 
 ---
 
-## Example: Polynomial kernel of degree 2
+### Brownian kernel and RBF (Gaussian) kernel
+
+*Definitions, examples, proofs they are inner products (positive semidefinite), and applications*
+
+#### Applications of Brownian kernel
+
+- Modeling stochastic processes with Brownian motion covariance (Gaussian process models of random walk / integrated noise).
+- Nonparametric regression when the prior on functions is a Brownian motion (e.g., smoothing splines connection).
+- Time-series / functional data contexts where cumulative or integrated behavior is natural.
+
+#### RBF (Radial Basis Function) / Gaussian kernel
+
+**Definition** (Euclidean input $x, z \in \mathbb{R}^d$):
+
+$$K_G(x, z) = \exp\left(-\frac{\|x - z\|^2}{2\sigma^2}\right)$$
+
+Equivalent common form uses parameter $\gamma = 1/(2\sigma^2)$: $K(x,z) = \exp(-\gamma\|x-z\|^2)$.
+
+**Example (numeric, 2D points):** Let $x_1 = [1,2]$, $x_2 = [3,4]$, choose $\sigma = 1$ (so $2\sigma^2 = 2$).
+
+- Compute squared distance: $\|x_1 - x_2\|^2 = (1-3)^2 + (2-4)^2 = 4 + 4 = 8$.
+- $K_G(x_1,x_2) = \exp(-8/2) = \exp(-4) \approx 0.018315$.
+
+**Applications of RBF kernel:**
+
+- Support Vector Machines with RBF kernel: flexible nonlinear boundary, widely used default kernel.
+- Gaussian Process regression with squared-exponential kernel: smooth function priors, interpolation, uncertainty quantification.
+- Kernel density estimation variants, kernel PCA, manifold learning — generally anywhere flexible, infinitely-smooth similarity is desirable.
+- RBF is universal: with appropriate parameters it can approximate any continuous function on compact sets (powerful for nonparametric learning).
+
+#### Comparison, feature maps, and intuitive differences
+
+**Feature maps (explicit):**
+
+- **Brownian kernel:** finite, explicit feature map $\varphi(t) = 1_{[0,t]}$ in $L^2([0,\infty))$. Feature vectors are "cumulative indicators"; the RKHS functions generated are integrated / non-smooth (Brownian sample paths are nowhere differentiable).
+- **RBF kernel:** feature map is infinite-dimensional. One constructive viewpoint is random Fourier features: $\varphi(x) = \left(\sqrt2\cos(w\cdot x + b)\right)_w$ as a function indexed by $w$ with $w$ drawn from Gaussian spectral density. Another viewpoint: $\varphi(x) = k(x, \cdot)$ in the RKHS (function-valued feature).
+
+**Smoothness and behavior:**
+
+- Brownian kernel produces functions with roughness like Brownian motion (not differentiable). It encodes cumulative / integrated structure and grows with time.
+- RBF kernel produces very smooth functions (infinitely differentiable) and enforces local, rapidly decaying similarity with distance.
+
+#### Short worked examples summary (raw numbers)
+
+**Brownian example:** Times $t_1=1$, $t_2=2$
+
+$$K_B = \begin{bmatrix} 1 & 1 \\ 1 & 2 \end{bmatrix}$$
+
+For any $a = [a_1, a_2]$, $a^TK_Ba = E[(a_1B_1 + a_2B_2)^2] \ge 0$.
+
+**RBF example:** Points $x_1=[1,2]$, $x_2=[3,4]$, $\sigma=1$
+
+- $\|x_1-x_2\|^2 = 8$
+- $K_G(x_1,x_2) = \exp(-8/2) = \exp(-4) \approx 0.018315$.
+
+Gram matrix with self-similarity $K_G(x_1,x_1)=1$, $K_G(x_2,x_2)=1$:
+
+$$K = \begin{bmatrix} 1 & 0.018315 \\ 0.018315 & 1 \end{bmatrix}$$
+
+This matrix is PSD (eigenvalues $1\pm0.018315$ positive).
+
+## Example
+
+### Example: Polynomial kernel of degree 2
 
 Kernel definition:
 
@@ -224,7 +286,7 @@ $$K(x, z) = (1 + x \cdot z)^2$$
 
 This kernel is a valid Mercer kernel and has a finite-dimensional feature map $\varphi$ that makes $K(x, z)$ equal to an inner product $\langle\varphi(x), \varphi(z)\rangle$ in a feature space.
 
-### 1. Feature map for scalar inputs (x is a real number)
+#### 1. Feature map for scalar inputs (x is a real number)
 
 If $x \in \mathbb{R}$ (a scalar), one valid feature map is:
 
@@ -249,7 +311,7 @@ So $K(x, z) = \langle\varphi(x), \varphi(z)\rangle$.
 
 They match.
 
-### 2. Feature map for 2D vectors (x = [x₁, x₂])
+#### 2. Feature map for 2D vectors (x = [x₁, x₂])
 
 For $x \in \mathbb{R}^2$, expand $(1 + x\cdot z)^2 = 1 + 2(x\cdot z) + (x\cdot z)^2$. A convenient explicit feature map $\varphi(x)$ that reproduces this (one correct choice) is:
 
@@ -284,7 +346,7 @@ $$\begin{aligned}
 
 Direct kernel: $x\cdot z = 1\cdot3 + 2\cdot4 = 3 + 8 = 11$, so $K(x,z) = (1 + 11)^2 = 12^2 = 144$. They match.
 
-### 3. Gram matrix for a small dataset and positive semidefiniteness
+#### 3. Gram matrix for a small dataset and positive semidefiniteness
 
 Take three points in $\mathbb{R}^2$: $p_1 = [1,2]$, $p_2 = [3,4]$, $p_3 = [0,1]$. Compute pairwise kernels $K_{ij} = (1 + p_i \cdot p_j)^2$ to build Gram matrix $K$.
 
@@ -305,75 +367,10 @@ $$K = \begin{bmatrix} 36 & 144 & 9 \\ 144 & 676 & 25 \\ 9 & 25 & 4 \end{bmatrix}
 
 This $K$ is positive semidefinite.
 
-### 4. Summary
+#### 4. Summary
 
 - The polynomial kernel $K(x,z) = (1 + x\cdot z)^2$ is exactly an inner product $\langle\varphi(x), \varphi(z)\rangle$ in a finite-dimensional feature space.
 - We can either compute $K$ directly (cheap) or map to $\varphi(x)$ and compute an explicit dot product (explicit, sometimes more costly).
 - Kernel methods use $K$ directly (kernel trick). For polynomial kernels of finite degree you can write $\varphi$ explicitly; for kernels like RBF you cannot (it's infinite-dimensional), yet the kernel still represents an inner product in some Hilbert space.
 
 ---
-
-## Brownian kernel and RBF (Gaussian) kernel
-
-*Definitions, examples, proofs they are inner products (positive semidefinite), and applications*
-
-### Applications of Brownian kernel
-
-- Modeling stochastic processes with Brownian motion covariance (Gaussian process models of random walk / integrated noise).
-- Nonparametric regression when the prior on functions is a Brownian motion (e.g., smoothing splines connection).
-- Time-series / functional data contexts where cumulative or integrated behavior is natural.
-
-### RBF (Radial Basis Function) / Gaussian kernel
-
-**Definition** (Euclidean input $x, z \in \mathbb{R}^d$):
-
-$$K_G(x, z) = \exp\left(-\frac{\|x - z\|^2}{2\sigma^2}\right)$$
-
-Equivalent common form uses parameter $\gamma = 1/(2\sigma^2)$: $K(x,z) = \exp(-\gamma\|x-z\|^2)$.
-
-**Example (numeric, 2D points):** Let $x_1 = [1,2]$, $x_2 = [3,4]$, choose $\sigma = 1$ (so $2\sigma^2 = 2$).
-
-- Compute squared distance: $\|x_1 - x_2\|^2 = (1-3)^2 + (2-4)^2 = 4 + 4 = 8$.
-- $K_G(x_1,x_2) = \exp(-8/2) = \exp(-4) \approx 0.018315$.
-
-**Applications of RBF kernel:**
-
-- Support Vector Machines with RBF kernel: flexible nonlinear boundary, widely used default kernel.
-- Gaussian Process regression with squared-exponential kernel: smooth function priors, interpolation, uncertainty quantification.
-- Kernel density estimation variants, kernel PCA, manifold learning — generally anywhere flexible, infinitely-smooth similarity is desirable.
-- RBF is universal: with appropriate parameters it can approximate any continuous function on compact sets (powerful for nonparametric learning).
-
-### Comparison, feature maps, and intuitive differences
-
-**Feature maps (explicit):**
-
-- **Brownian kernel:** finite, explicit feature map $\varphi(t) = 1_{[0,t]}$ in $L^2([0,\infty))$. Feature vectors are "cumulative indicators"; the RKHS functions generated are integrated / non-smooth (Brownian sample paths are nowhere differentiable).
-- **RBF kernel:** feature map is infinite-dimensional. One constructive viewpoint is random Fourier features: $\varphi(x) = \left(\sqrt2\cos(w\cdot x + b)\right)_w$ as a function indexed by $w$ with $w$ drawn from Gaussian spectral density. Another viewpoint: $\varphi(x) = k(x, \cdot)$ in the RKHS (function-valued feature).
-
-**Smoothness and behavior:**
-
-- Brownian kernel produces functions with roughness like Brownian motion (not differentiable). It encodes cumulative / integrated structure and grows with time.
-- RBF kernel produces very smooth functions (infinitely differentiable) and enforces local, rapidly decaying similarity with distance.
-
-### Short worked examples summary (raw numbers)
-
-**Brownian example:** Times $t_1=1$, $t_2=2$
-
-$$K_B = \begin{bmatrix} 1 & 1 \\ 1 & 2 \end{bmatrix}$$
-
-For any $a = [a_1, a_2]$, $a^TK_Ba = E[(a_1B_1 + a_2B_2)^2] \ge 0$.
-
-**RBF example:** Points $x_1=[1,2]$, $x_2=[3,4]$, $\sigma=1$
-
-- $\|x_1-x_2\|^2 = 8$
-- $K_G(x_1,x_2) = \exp(-8/2) = \exp(-4) \approx 0.018315$.
-
-Gram matrix with self-similarity $K_G(x_1,x_1)=1$, $K_G(x_2,x_2)=1$:
-
-$$K = \begin{bmatrix} 1 & 0.018315 \\ 0.018315 & 1 \end{bmatrix}$$
-
-This matrix is PSD (eigenvalues $1\pm0.018315$ positive).
-
-## Topics
-
-[[Dot product]] · [[Kernels and SVM]] · [[Normal distribution (topic)]] · [[Parametric curves and surfaces]] · [[Quadratic form]]

@@ -1,15 +1,12 @@
 ---
 type: concept
-level: 1-foundation
 subject: Calculus
-source: mathematical_concepts/calc_linearity_definition.py
-tags: [math/calculus, level/1-foundation]
 ---
 # Linearity definition
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_linearity_definition.py`
+Index: [[Calculus index]]
 
-
+## Key idea
 
 *Function Linearity*
 

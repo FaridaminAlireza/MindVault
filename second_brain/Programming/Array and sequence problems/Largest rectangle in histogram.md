@@ -1,27 +1,26 @@
 ---
 type: snippet
-level: 3-advanced
 subject: Array and sequence problems
-source: programming_cookbook/sequence/largest_rect_in_histogram.py
-tags: [programming/sequence, level/3-advanced]
 ---
 # Largest rectangle in histogram
 
-Map: [[Array and sequence problems (map)]] · Source: `programming_cookbook/sequence/largest_rect_in_histogram.py`
+Index: [[Array and sequence problems index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The brute force tries every pair of bars ($O(n^2)$). The standard $O(n)$ solution keeps a **stack of bar indices with increasing heights**: when a lower bar arrives, the taller bars on the stack can no longer extend to the right, so their largest rectangle (height × width to the previous lower bar) is computed and they are popped. Related: [[Trapping rain water]].
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > The note names the approach "using hash map"; the standard $O(n)$ solution uses a **monotonic stack** (see the overview above). Check which one the code uses.
 
-## Problem
+## Key idea
+
+### Problem
 
 You are given an array of integers `heights[]` representing the height of bars in a histogram. Each bar has a width of 1. Your task is to find the area of the largest rectangle that can be formed within the histogram.
 
 **Example:** `heights = [2, 1, 5, 6, 2, 3]` → Output: `10`
 
-## Approach
+### Approach
 
 Approach using hash map
 
@@ -160,7 +159,3 @@ print(find_largest_rect_area(heights)) # Outputs 12
 # heights = [2, 1, 2]
 # print(find_largest_rect_area(heights))
 ```
-
-## Topics
-
-[[Hash tables]] · [[Histogram]]

@@ -1,15 +1,12 @@
 ---
 type: concept
-level: 1-foundation
 subject: Linear algebra
-source: mathematical_concepts/linalg_solving_linear_equations.py
-tags: [math/linear-algebra, level/1-foundation]
 ---
 # Solving linear equations (code)
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_solving_linear_equations.py`
+Index: [[Linear algebra index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A code-and-comments walkthrough of solving $A\mathbf{x} = \mathbf{b}$ by **Gaussian elimination** and the **pivoting** strategies that keep it numerically stable: partial pivoting (swap rows so the largest available entry is the pivot), complete pivoting (rows and columns), and scaled pivoting. Dividing by a tiny pivot magnifies rounding errors; pivoting avoids it. Related: [[LU decomposition]], [[Linear systems of equations]].
 
 *(This file holds code only.)*

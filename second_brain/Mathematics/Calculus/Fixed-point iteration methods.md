@@ -1,20 +1,19 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_fixed_point_itr_methods.py
-tags: [math/calculus, level/2-core]
 ---
 # Fixed-point iteration methods
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_fixed_point_itr_methods.py`
+Index: [[Calculus index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > (1) $x_{n+1} = 3/x_n$ does not converge slowly: it cycles $1.5 \to 2 \to 1.5 \to \dots$ forever, because $g'(\sqrt3) = -1$ and the contraction condition $\lvert g' \rvert < 1$ fails. (2) $x_{n+1} = \arctan(\tanh x_n)$ converges to **0**, not 0.3910: $\arctan(\tanh 0.391) \approx 0.356$, and the only real solution of $\tan x = \tanh x$ near the origin is $x = 0$ (the next is near 3.93).
 
 *Fixed-Point Iteration Methods for Solving Equations*
 
-## 1. Introduction
+## Key idea
+
+### 1. Introduction
 
 Fixed-point iteration is a numerical method to solve equations of the form $f(x) = 0$. The main idea is to rewrite the equation as a fixed-point problem:
 
@@ -26,11 +25,11 @@ where a solution $x^*$ satisfies $g(x^*) = x^*$.
 
 ---
 
-## 2. Approaches to Derive Iterative Expressions
+### 2. Approaches to Derive Iterative Expressions
 
 Several techniques can be used to derive fixed-point iteration formulas:
 
-### 2.1 Direct Algebraic Rearrangement
+#### 2.1 Direct Algebraic Rearrangement
 
 - Isolate $x$ in terms of other expressions in the equation.
 - **Example:** Solve $x^2 - 3 = 0$
@@ -48,7 +47,7 @@ $x^2 - 3 = 0 \Rightarrow x = \sqrt{3}$ ⇒ simple iteration $x_{n+1} = \sqrt3$ (
 
 ---
 
-### 2.2 Averaging / Babylonian Method
+#### 2.2 Averaging / Babylonian Method
 
 - Take the arithmetic mean of $x_n$ and the rearranged value to stabilize and accelerate convergence.
 
@@ -99,7 +98,7 @@ $$x_{n+1} = 0.5\left(x_n + \frac{3}{x_n}\right)$$
 
 **Geometric interpretation:** Iteration moves along the curve $y = 0.5(x + 3/x)$ to intersect with $y = x$, converging quickly to $x^*$.
 
-### 2.3 Newton-Raphson Method
+#### 2.3 Newton-Raphson Method
 
 - General method for $f(x) = 0$
 - Iteration: $x_{n+1} = x_n - f(x_n)/f'(x_n)$
@@ -115,7 +114,7 @@ $$x_{n+1} = 0.5\left(x_n + \frac{3}{x_n}\right)$$
 
 ---
 
-### Function Transformation Example
+#### Function Transformation Example
 
 - Transform the equation $f(x)=0$ into a bounded function for iteration.
 - **Example:** Solve $\cos(x) = x$
@@ -127,7 +126,7 @@ $$x_{n+1} = 0.5\left(x_n + \frac{3}{x_n}\right)$$
 
 ---
 
-### Inverse Functions / Trigonometric Transformations Example
+#### Inverse Functions / Trigonometric Transformations Example
 
 - For equations like $\tan(x) = \tanh(x)$, define $g(x)$ using the inverse function of one side.
 - **Example:** $x = \arctan(\tanh(x))$
@@ -138,7 +137,7 @@ $$x_{n+1} = 0.5\left(x_n + \frac{3}{x_n}\right)$$
 
 ---
 
-## 3. Relation to y = x Intersection
+### 3. Relation to y = x Intersection
 
 - All fixed-point iterations can be visualized as finding the intersection between the line $y = x$ and the curve $y = g(x)$.
 - Iteration moves vertically from $x_n$ to the curve $y = g(x_n)$, then horizontally to $y = x$, repeating this stair-step path until convergence.
@@ -146,7 +145,7 @@ $$x_{n+1} = 0.5\left(x_n + \frac{3}{x_n}\right)$$
 
 ---
 
-## 4. Practical Algorithm
+### 4. Practical Algorithm
 
 1. Rewrite $f(x) = 0$ as $x = g(x)$
 2. Choose interval $[a, b]$
@@ -155,7 +154,7 @@ $$x_{n+1} = 0.5\left(x_n + \frac{3}{x_n}\right)$$
 5. Iterate until $|x_{n+1} - x_n| < \varepsilon$
 6. Optionally visualize using the intersection of $y = x$ and $y = g(x)$
 
-## 5. Convergence Theorem
+### 5. Convergence Theorem
 
 *(Banach Fixed-Point Theorem)*
 
@@ -165,7 +164,3 @@ Let $g(x)$ be defined on $[a, b]$ and satisfy:
 2. **Contraction:** $|g'(x)| \le L < 1$ for all $x \in [a, b]$
 
 > Then there exists a unique fixed point $x^*$ in $[a, b]$, and for any $x_0$ in $[a, b]$, the iteration $x_{n+1} = g(x_n)$ converges to $x^*$.
-
-## Topics
-
-[[Newton's method]]

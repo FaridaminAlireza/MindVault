@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 3-advanced
 subject: Linear algebra
-source: mathematical_concepts/linalg_fourier_transfom_2D.py
-tags: [math/linear-algebra, level/3-advanced]
 ---
 # 2D Fourier transform
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_fourier_transfom_2D.py`
+Index: [[Linear algebra index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The **2D discrete Fourier transform** writes an image as a sum of 2D waves (sinusoidal patterns with a horizontal and a vertical frequency). Because the 2D DFT is **separable**, it can be computed as 1D DFTs over every row and then every column. This note gives the formulas, the separability argument, frequency resolution and the power spectrum. Applications: [[Spatial vs frequency-domain filtering]]; properties: [[Fourier transform - separability]].
 
-## 1. 1D Discrete Fourier Transform (DFT)
+## Key idea
+
+### 1. 1D Discrete Fourier Transform (DFT)
 
 **Forward DFT:**
 
@@ -33,7 +32,7 @@ $$f(x) = \frac{1}{M} \sum_{u=0}^{M-1} F(u)\, e^{+j 2\pi u x / M}$$
 
 ---
 
-## 2. 2D Discrete Fourier Transform
+### 2. 2D Discrete Fourier Transform
 
 **Forward DFT:**
 
@@ -52,13 +51,13 @@ $$f(x,y) = \frac{1}{MN} \sum_{u=0}^{M-1} \sum_{v=0}^{N-1} F(u,v)\, e^{+j 2\pi (u
 
 ---
 
-## 3. Separability of the 2D DFT
+### 3. Separability of the 2D DFT
 
 The exponential can be written as:
 
 $$e^{-j 2\pi (u x/M + v y/N)} = e^{-j 2\pi u x/M} \cdot e^{-j 2\pi v y/N}$$
 
-## 4. Rows, then columns
+### 4. Rows, then columns
 
 If we (1) apply DFT to rows, (2) apply DFT to columns, this produces exactly the same result as a full 2D DFT.
 
@@ -76,7 +75,7 @@ For each horizontal frequency $u$, measure how that frequency changes vertically
 
 ---
 
-## 5. Frequency Resolution
+### 5. Frequency Resolution
 
 Suppose:
 
@@ -100,7 +99,7 @@ $$f_u = \frac{u}{M \Delta x}$$
 
 ---
 
-## 6. Complex Representation
+### 6. Complex Representation
 
 A Fourier coefficient is complex:
 
@@ -120,13 +119,13 @@ where $|F(u,v)|$ = magnitude, $\phi(u,v)$ = phase.
 
 ---
 
-## 7. Power Spectrum
+### 7. Power Spectrum
 
 **Power:** $P(u,v) = |F(u,v)|^2$ — energy associated with each frequency.
 
 ---
 
-## 8. Complex Conjugate Rules
+### 8. Complex Conjugate Rules
 
 If $z = a + jb$ then $z^* = a - jb$.
 
@@ -142,7 +141,7 @@ If $a$ is real: $a^* = a$
 
 ---
 
-## 9. Conjugate Symmetry
+### 9. Conjugate Symmetry
 
 If $f(x,y)$ is real:
 
@@ -159,7 +158,7 @@ $$F(u,v) = F^*(M-u,\ N-v) \quad \text{(indices interpreted modulo } M \text{ and
 
 ---
 
-## 10. Spectrum Centering
+### 10. Spectrum Centering
 
 Multiply image by $(-1)^{x+y}$. Equivalent form:
 
@@ -185,7 +184,3 @@ This is why Fourier spectra are usually displayed after centering.
 **But, Why DC Is Normally in the Corner.** The DFT stores frequencies using indices $0,1,2,\dots,M-1$ and $0,1,2,\dots,N-1$. The DC component is $F(0,0)$, which is the first element of the array. Therefore when displayed as an image, DC appears in the upper-left corner.
 
 This is an indexing convention, not a physical property.
-
-## Topics
-
-[[Fourier transform]]

@@ -1,21 +1,19 @@
 ---
 type: concept
-level: 2-core
 subject: Probability and statistics
-source: mathematical_concepts/stats_poisson_dist.py
-tags: [math/probability-statistics, level/2-core]
 ---
 # Poisson distribution
 
-Map: [[Probability and statistics (map)]] · Source: `mathematical_concepts/stats_poisson_dist.py`
+Index: [[Probability and statistics index]]
 
 ![[poisson.png|560]]
 *Figure: Poisson probabilities for mean rates λ = 1, 4 and 10: the distribution is centred near λ, its variance also equals λ, and it becomes more symmetric as λ grows.*
 
-
 *Poisson distribution (from Bernoulli)*
 
-## 1. Background and motivation
+## Key idea
+
+### 1. Background and motivation
 
 The Poisson distribution models the number of times an event occurs in a fixed interval of time or space.
 
@@ -30,7 +28,7 @@ Typical examples:
 
 ---
 
-## 2. Bernoulli random variable
+### 2. Bernoulli random variable
 
 A Bernoulli random variable models a single trial with two outcomes. Let $X \sim \text{Bernoulli}(p)$.
 
@@ -45,7 +43,7 @@ A Bernoulli random variable models a single trial with two outcomes. Let $X \sim
 
 ---
 
-## 3. Binomial distribution (from Bernoulli)
+### 3. Binomial distribution (from Bernoulli)
 
 A Binomial random variable counts the number of successes in $n$ independent Bernoulli trials. Let
 
@@ -63,7 +61,7 @@ $$P(X = k) = C(n, k)\,p^k(1 - p)^{n - k}$$
 
 ---
 
-## 4. Why we move from Binomial to Poisson
+### 4. Why we move from Binomial to Poisson
 
 Binomial assumes:
 
@@ -80,7 +78,7 @@ This motivates taking a limit of the Binomial distribution.
 
 ---
 
-## 5. Dividing time into small intervals
+### 5. Dividing time into small intervals
 
 Assume we observe events over 1 unit of time. Divide this interval into $n$ equal subintervals: each subinterval has length $1/n$.
 
@@ -93,7 +91,7 @@ Each subinterval is treated as a Bernoulli trial.
 
 ---
 
-## 6. Why the probability is λ / n
+### 6. Why the probability is λ / n
 
 Let $\lambda$ be the event rate: $\lambda$ = expected number of events per unit time.
 
@@ -119,7 +117,7 @@ If we did NOT divide by $n$:
 
 ---
 
-## 7. Binomial model used for the limit
+### 7. Binomial model used for the limit
 
 Let $X_n \sim \text{Binomial}(n, \lambda/n)$. This models:
 
@@ -132,7 +130,7 @@ Let $X_n \sim \text{Binomial}(n, \lambda/n)$. This models:
 
 ---
 
-## 8. Taking the Poisson limit
+### 8. Taking the Poisson limit
 
 We now let $n \to \infty$. The probability mass function of $X_n$ is:
 
@@ -150,7 +148,7 @@ $$P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}$$
 
 ---
 
-## 9. Poisson distribution (definition)
+### 9. Poisson distribution (definition)
 
 A random variable $X$ has a Poisson distribution with parameter $\lambda > 0$ if:
 
@@ -158,7 +156,7 @@ $$P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}, \quad \text{for } k = 0, 1, 2, \
 
 ---
 
-## 10. Why this is a valid distribution
+### 10. Why this is a valid distribution
 
 **Non-negativity:** All terms are non-negative.
 
@@ -168,7 +166,7 @@ $$e^{-\lambda}\sum \frac{\lambda^k}{k!} = e^{-\lambda} \cdot e^{\lambda} = 1$$
 
 ---
 
-## 11. Expectation of Poisson
+### 11. Expectation of Poisson
 
 $$E[X] = \sum k\,\frac{\lambda^k e^{-\lambda}}{k!}$$
 
@@ -182,7 +180,7 @@ $$E[X] = \lambda e^{-\lambda}\sum \frac{\lambda^j}{j!} = \lambda e^{-\lambda}e^{
 
 ---
 
-## 12. Variance of Poisson
+### 12. Variance of Poisson
 
 Use $\operatorname{Var}(X) = E[X^2] - (E[X])^2$.
 
@@ -196,7 +194,7 @@ $$\operatorname{Var}(X) = (\lambda^2 + \lambda) - \lambda^2 = \lambda$$
 
 ---
 
-## 13. Why mean = variance = λ
+### 13. Why mean = variance = λ
 
 **Key reasons:**
 
@@ -210,7 +208,7 @@ $$\operatorname{Var}(X) = (\lambda^2 + \lambda) - \lambda^2 = \lambda$$
 
 ---
 
-## 14. Interpretation of λ
+### 14. Interpretation of λ
 
 $\lambda$ is:
 
@@ -222,7 +220,40 @@ If $\lambda = 5$: on average, 5 events occur. Typical fluctuations are of size $
 
 ---
 
-## 15. Examples
+### 16. Poisson vs Binomial
+
+| Binomial | Poisson |
+|---|---|
+| Fixed number of trials | Random number of events |
+| Probability $p$ | Rate $\lambda$ |
+| Finite $n$ | Limit of Binomial as $n \to \infty$, $p \to 0$, $np \to \lambda$ |
+
+---
+
+### 17. When Poisson is not appropriate
+
+Poisson fails when:
+
+- Events are dependent
+- Events cluster (variance > mean)
+- Events are too regular (variance < mean)
+- Rate $\lambda$ is not constant
+
+---
+
+### 18. Big picture connection
+
+> Bernoulli → Binomial → Poisson
+
+| | |
+|---|---|
+| Bernoulli | Single yes/no event |
+| Binomial | Count of successes in finite trials |
+| Poisson | Count of events in continuous time/space via a limit |
+
+## Example
+
+### 15. Examples
 
 **Example 1: Emails** — $\lambda = 2$ emails/hour
 
@@ -236,38 +267,3 @@ If $\lambda = 5$: on average, 5 events occur. Typical fluctuations are of size $
 - Standard deviation = 2
 
 ---
-
-## 16. Poisson vs Binomial
-
-| Binomial | Poisson |
-|---|---|
-| Fixed number of trials | Random number of events |
-| Probability $p$ | Rate $\lambda$ |
-| Finite $n$ | Limit of Binomial as $n \to \infty$, $p \to 0$, $np \to \lambda$ |
-
----
-
-## 17. When Poisson is not appropriate
-
-Poisson fails when:
-
-- Events are dependent
-- Events cluster (variance > mean)
-- Events are too regular (variance < mean)
-- Rate $\lambda$ is not constant
-
----
-
-## 18. Big picture connection
-
-> Bernoulli → Binomial → Poisson
-
-| | |
-|---|---|
-| Bernoulli | Single yes/no event |
-| Binomial | Count of successes in finite trials |
-| Poisson | Count of events in continuous time/space via a limit |
-
-## Topics
-
-[[Binomial distribution]] · [[Poisson distribution (topic)]] · [[Variance and standard deviation (topic)]]

@@ -1,21 +1,19 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_linalg_gradient_dot_product.py
-tags: [math/calculus, level/2-core]
 ---
 # Gradient and the dot product
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_linalg_gradient_dot_product.py`
+Index: [[Calculus index]]
 
 ![[gradient_contours.png|560]]
 *Figure: Gradient arrows of f(x, y) = x² + 2y² cross every level curve at right angles and point to the steepest increase; along a level curve the directional derivative ∇f·u is 0.*
 
-
 *Gradient Dot Product*
 
-## 1. Definition
+## Key idea
+
+### 1. Definition
 
 The **gradient** of a scalar function $f(x, y, z, \dots)$ is the vector of its partial derivatives:
 
@@ -31,7 +29,15 @@ $$D_v f = \nabla f \cdot v$$
 
 ---
 
-## 2. Example 1 (2D function)
+### 4. Key Points
+
+- The gradient points in the **direction of maximum increase** of the function.
+- The dot product with a vector $v$ measures how much the function increases in that specific direction.
+- If $\nabla f \cdot v = 0$, the function does **not change** in the direction of $v$ ($v$ is tangent to a level surface).
+
+## Example
+
+### 2. Example 1 (2D function)
 
 Let $f(x, y) = x^2 + y^2$, and let $v = (1, 2)$.
 
@@ -51,7 +57,7 @@ So the rate of change of $f$ in the direction of $v$ at $(1, 3)$ is 14.
 
 ---
 
-## 3. Example 2 (3D function)
+### 3. Example 2 (3D function)
 
 Let $f(x, y, z) = xyz$, and $v = (1, -1, 2)$.
 
@@ -70,13 +76,3 @@ $$\nabla f \cdot v = (2\cdot3) - (1\cdot3) + 2(1\cdot2) = 6 - 3 + 4 = 7$$
 So the rate of change of $f$ along $v$ at $(1, 2, 3)$ is 7.
 
 ---
-
-## 4. Key Points
-
-- The gradient points in the **direction of maximum increase** of the function.
-- The dot product with a vector $v$ measures how much the function increases in that specific direction.
-- If $\nabla f \cdot v = 0$, the function does **not change** in the direction of $v$ ($v$ is tangent to a level surface).
-
-## Topics
-
-[[Derivative]] · [[Dot product]] · [[Gradient]]

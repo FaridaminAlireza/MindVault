@@ -1,19 +1,17 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_fourier_transform_negative_frequencies_property.py
-tags: [math/image-processing, level/2-core]
 ---
 # Fourier transform: negative frequencies
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_fourier_transform_negative_frequencies_property.py`
-
+Index: [[Image processing index]]
 
 - Why do negative frequencies appear in the second half of the DFT,
 - and why do we center the Fourier spectrum?
 
-## 1. The basic DFT
+## Key idea
+
+### 1. The basic DFT
 
 For an $M$-point DFT:
 
@@ -23,7 +21,7 @@ This means that the Fourier transform is periodic with period $M$. The DFT gives
 
 ---
 
-### Example: M = 6
+#### Example: M = 6
 
 The DFT produces indices 0 1 2 3 4 5. The natural frequency interpretation is 0, +1, +2, +3, −2, −1. Why? Because the indices in the second half can be shifted by $-M$: $4 - 6 = -2$, $5 - 6 = -1$. So:
 
@@ -36,7 +34,7 @@ The DFT produces indices 0 1 2 3 4 5. The natural frequency interpretation is 0,
 | 4 | −2 |
 | 5 | −1 |
 
-### Why does u = 5 represent −1?
+#### Why does u = 5 represent −1?
 
 The DFT basis function is $e^{-j2\pi ux/M}$. For $M = 6$ and $u = 5$: $e^{-j2\pi(5)x/6}$.
 
@@ -52,7 +50,7 @@ Therefore $u = 5$ and $u = -1$ represent exactly the same DFT frequency.
 
 ---
 
-## 2. What does "negative frequency" mean?
+### 2. What does "negative frequency" mean?
 
 Negative frequency does NOT mean that the physical frequency is actually negative. It describes the direction of rotation of a complex sinusoid.
 
@@ -63,7 +61,7 @@ Therefore: $+f$ = one rotational direction, $-f$ = opposite rotational direction
 
 ---
 
-## 3. Why do real signals have both +f and −f?
+### 3. Why do real signals have both +f and −f?
 
 A cosine can be written using Euler's formula:
 
@@ -75,7 +73,7 @@ So negative frequency is a mathematical component that is necessary for represen
 
 ---
 
-## 4. Why are negative frequencies stored at the end?
+### 4. Why are negative frequencies stored at the end?
 
 The DFT stores only $0, 1, 2, \dots, M-1$. It does not store $-M/2, \dots, -1, 0, +1, \dots, +M/2$ separately.
 
@@ -91,7 +89,7 @@ This is why negative frequencies appear at the end of the DFT array.
 
 ---
 
-## 5. The problem with this arrangement
+### 5. The problem with this arrangement
 
 The DFT gives us 0, +1, +2, +3, −2, −1. This is mathematically correct. But it is not the most intuitive way to look at the frequency spectrum.
 
@@ -105,7 +103,7 @@ This makes it harder to see how the spectrum is organized around zero frequency.
 
 ---
 
-## 6. Centering the Fourier spectrum
+### 6. Centering the Fourier spectrum
 
 We can rearrange the DFT samples so that zero frequency is placed in the center. For $M = 6$:
 
@@ -124,7 +122,7 @@ The zero-frequency component is now at the center.
 
 ---
 
-## 7. What does centering actually do?
+### 7. What does centering actually do?
 
 Centering does NOT change the Fourier information. It only changes where the frequency samples are displayed. For example:
 
@@ -138,7 +136,7 @@ The same values are present. They have simply been rearranged.
 
 ---
 
-## 8. Why is centering especially useful for images?
+### 8. Why is centering especially useful for images?
 
 For a 2-D image, the zero-frequency component is normally at $(u,v) = (0,0)$, which is the corner of the Fourier spectrum. After centering, the zero-frequency component moves to the center: $(u,v) = (M/2, N/2)$.
 
@@ -149,7 +147,7 @@ This makes the frequency spectrum much easier to interpret. We can then see:
 
 ---
 
-## 9. Centering also makes symmetry easy to see
+### 9. Centering also makes symmetry easy to see
 
 For a real image, $F(-u,-v) = F^*(u,v)$. Therefore $|F(-u,-v)| = |F(u,v)|$. So the magnitude spectrum is symmetric around the origin.
 
@@ -169,7 +167,7 @@ A point at $(u,v)$ has a matching point at $(-u,-v)$ directly opposite the cente
 
 ---
 
-## 10. How do we center it?
+### 10. How do we center it?
 
 For a 1-D signal, we can multiply the input by $(-1)^x$ before taking the DFT:
 
@@ -198,7 +196,3 @@ This shifts the spectrum by $(M/2, N/2)$. Therefore the zero-frequency component
 ```
 
 where center = zero frequency / low frequencies, farther from center = higher frequencies.
-
-## Topics
-
-[[Euler's formula and complex numbers]] · [[Fourier transform]] · [[Rotation]]

@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_first_fundamental_form.py
-tags: [math/geometry-processing, level/2-core]
 ---
 # First fundamental form
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_first_fundamental_form.py`
-
+Index: [[Geometry processing index]]
 
 *First fundamental form of a surface: concepts and proof*
 
-## 1. The first fundamental form describes distances, lengths, and angles on a surface
+## Key idea
+
+### 1. The first fundamental form describes distances, lengths, and angles on a surface
 
 Imagine that you have a curved surface, such as a sphere. You want to measure how far you move when you travel along the surface.
 
@@ -27,7 +25,7 @@ To understand why, we first need to understand the
 - the tangent plane,
 - and the normal vector.
 
-## 2. Parameterization of a surface
+### 2. Parameterization of a surface
 
 A surface can be described using two parameters, $u$ and $v$. We write:
 
@@ -39,7 +37,7 @@ For example, changing $u$ while keeping $v$ fixed moves us along one family of c
 
 The parameterization gives us a way to describe positions and movements on the surface.
 
-## 3. What are $x_u$ and $x_v$?
+### 3. What are $x_u$ and $x_v$?
 
 We define the partial derivatives:
 
@@ -62,7 +60,7 @@ At the point corresponding to $u = 1$ and $v = 1$: $\mathbf{x}_u = (1, 0, 2)$, $
 
 These vectors describe two particular directions along the surface at that point. They are generally different at different points because the surface's local geometry changes.
 
-## 4. Why are $x_u$ and $x_v$ tangent vectors?
+### 4. Why are $x_u$ and $x_v$ tangent vectors?
 
 To understand this, consider the curve obtained by keeping $v$ constant and changing $u$. We can write this curve as $c(u) = \mathbf{x}(u, v_0)$. The derivative of this curve is $c'(u) = \mathbf{x}_u(u, v_0)$. The derivative of a curve gives its instantaneous tangent vector. Therefore, $\mathbf{x}_u$ is tangent to the surface.
 
@@ -76,7 +74,7 @@ $$\mathbf{x}_u \times \mathbf{x}_v \neq 0$$
 
 Here, $\times$ denotes the cross product.
 
-## 5. What is the tangent direction vector?
+### 5. What is the tangent direction vector?
 
 A tangent direction vector is any vector that describes a possible instantaneous direction of movement along the surface at a particular point.
 
@@ -98,7 +96,7 @@ If we choose $a = du$ and $b = dv$, then $\mathbf{t}$ represents the correspondi
 
 In other words, at a fixed point $(u_0,v_0)$, changing $u$ and $v$ in different combinations gives us all possible tangent directions, and these directions form the tangent plane.
 
-## 6. What is the tangent plane?
+### 6. What is the tangent plane?
 
 At a regular point on a smooth surface, the tangent plane is the plane that contains all tangent directions at that point. It is the best linear approximation to the surface near that point.
 
@@ -114,7 +112,7 @@ Notice the difference between a tangent vector and a point on the tangent plane.
 
 The tangent plane is useful because it allows us to approximate small movements on a curved surface using ordinary vector geometry. Although the surface may curve away from the plane, the difference between the surface and its tangent-plane approximation becomes small compared with the size of the movement as we approach the point.
 
-## 7. What is the normal vector?
+### 7. What is the normal vector?
 
 A normal vector is perpendicular to a plane. Since $\mathbf{x}_u$ and $\mathbf{x}_v$ span the tangent plane, we can calculate a normal vector using their cross product:
 
@@ -136,7 +134,7 @@ The unit normal has length 1.
 
 There are two possible unit normal directions: $\mathbf{N}$ and $-\mathbf{N}$. Both are perpendicular to the tangent plane. The choice depends on the orientation of the surface.
 
-## 8. What is the plane created by a tangent direction and the normal vector?
+### 8. What is the plane created by a tangent direction and the normal vector?
 
 Let $\mathbf{t}$ be a nonzero tangent vector at a surface point $\mathbf{p}$. Let $\mathbf{N}$ be the unit normal vector at $\mathbf{p}$. Because $\mathbf{t}$ lies in the tangent plane and $\mathbf{N}$ is perpendicular to the tangent plane: $\mathbf{t} \cdot \mathbf{N} = 0$. Therefore, $\mathbf{t}$ and $\mathbf{N}$ are perpendicular.
 
@@ -161,7 +159,7 @@ This is the central idea behind directional normal curvature. We choose a tangen
 
 > **Important distinction:** The tangent plane contains all tangent directions. A normal plane contains one selected tangent direction and the surface normal. The normal plane is therefore useful for examining how the surface bends in a particular direction. It is not the same as the tangent plane.
 
-## 9. What does the first fundamental form measure?
+### 9. What does the first fundamental form measure?
 
 Now we can introduce the first fundamental form. Consider a small movement on the surface:
 
@@ -191,40 +189,7 @@ $$\boxed{ds^2 = E\,du^2 + 2F\,du\,dv + G\,dv^2}$$
 
 This expression is the first fundamental form of the surface.
 
-## 10. Proof of the first fundamental form, step by step
-
-We can now state the proof in a compact form. Assume the surface is parameterized by a differentiable function $\mathbf{x} = \mathbf{x}(u,v)$.
-
-**Step 1: Write the displacement.** A small change in the parameters produces the differential $d\mathbf{x} = \mathbf{x}_u\,du + \mathbf{x}_v\,dv$. This follows from the total differential of the vector-valued function $\mathbf{x}(u,v)$.
-
-**Step 2: Define the squared length.** The squared length of the displacement vector is $ds^2 = d\mathbf{x} \cdot d\mathbf{x}$.
-
-**Step 3: Substitute the differential.**
-
-$$ds^2 = (\mathbf{x}_u\,du + \mathbf{x}_v\,dv) \cdot (\mathbf{x}_u\,du + \mathbf{x}_v\,dv)$$
-
-**Step 4: Apply distributivity of the dot product.**
-
-$$ds^2 = (\mathbf{x}_u \cdot \mathbf{x}_u)\,du^2 + (\mathbf{x}_u \cdot \mathbf{x}_v)\,du\,dv + (\mathbf{x}_v \cdot \mathbf{x}_u)\,dv\,du + (\mathbf{x}_v \cdot \mathbf{x}_v)\,dv^2$$
-
-**Step 5: Combine the mixed terms.** Because the dot product is symmetric, $\mathbf{x}_u \cdot \mathbf{x}_v = \mathbf{x}_v \cdot \mathbf{x}_u$. Therefore:
-
-$$ds^2 = \lvert \mathbf{x}_u \rvert^2\,du^2 + 2(\mathbf{x}_u \cdot \mathbf{x}_v)\,du\,dv + \lvert \mathbf{x}_v \rvert^2\,dv^2$$
-
-**Step 6: Introduce the coefficients.** Let $E = \lvert \mathbf{x}_u \rvert^2$, $F = \mathbf{x}_u \cdot \mathbf{x}_v$, $G = \lvert \mathbf{x}_v \rvert^2$. Then:
-
-$$ds^2 = E\,du^2 + 2F\,du\,dv + G\,dv^2$$
-
-This proves the formula for the first fundamental form. ■
-
-More precisely, the first fundamental form is the quadratic form that assigns a squared length to every tangent vector. For a finite movement along the surface, $ds$ represents an infinitesimal length. The total length of a curve is obtained by integrating $ds$ along that curve.
-
-> 1. $ds$ is the infinitesimal length of a tiny piece of the curve.
-> 2. To get the total length, we add all these tiny lengths.
-> 3. The Riemann sum approximates this total: $L \approx \sum ds$.
-> 4. As the pieces become infinitely small, the sum becomes an integral: $L = \int ds$.
-
-## 11. What do E, F, and G mean geometrically?
+### 11. What do E, F, and G mean geometrically?
 
 **$E = \mathbf{x}_u \cdot \mathbf{x}_u = \lvert \mathbf{x}_u \rvert^2$.** $E$ measures the squared length of the tangent vector associated with changing $u$ at unit parameter rate. If $E$ is large, a given small change in $u$ produces a relatively large displacement, with $v$ fixed.
 
@@ -242,7 +207,7 @@ $$F = \lvert \mathbf{x}_u \rvert\,\lvert \mathbf{x}_v \rvert \cos\theta$$
 
 > Notice that $F = 0$ means the parameter directions are perpendicular. It does not mean that the surface is flat.
 
-## 12. The matrix form of the first fundamental form
+### 12. The matrix form of the first fundamental form
 
 We can express the first fundamental form using a matrix:
 
@@ -258,7 +223,7 @@ The matrix $I$ represents the **metric** of the surface in the chosen parameter 
 
 This is important because the coordinates $u$ and $v$ do not necessarily measure physical distances directly. For example, a change of 0.1 in $u$ may correspond to a different physical distance at different points on the surface. The coefficients $E$, $F$, and $G$ account for this.
 
-## 13. How does the first fundamental form calculate angles?
+### 13. How does the first fundamental form calculate angles?
 
 Suppose we have two tangent vectors:
 
@@ -288,7 +253,7 @@ $$\boxed{dA = \sqrt{EG - F^2}\;du\,dv}$$
 
 Therefore, the first fundamental form also determines the local surface-area element.
 
-### Why the area element works
+#### Why the area element works
 
 1. **The cross product gives area.** For two vectors $\mathbf{a}$ and $\mathbf{b}$, the area of the parallelogram they form is: Area $= \lvert \mathbf{a} \times \mathbf{b} \rvert$.
 2. **The parallelogram from small changes.** For a surface $\mathbf{x}(u,v)$, small parameter changes $du$ and $dv$ produce two displacement vectors: $d\mathbf{x}_1 = \mathbf{x}_u\,du$, $d\mathbf{x}_2 = \mathbf{x}_v\,dv$. These form a small parallelogram in the tangent plane, approximating a tiny patch of the surface.
@@ -300,7 +265,34 @@ $$A = \iint \lvert \mathbf{x}_u \times \mathbf{x}_v \rvert\,du\,dv$$
 
 The double integral adds the infinitesimal areas over the entire parameter domain.
 
-## 14. Example: a sphere
+### 15. What the first fundamental form does not tell us
+
+The first fundamental form measures **intrinsic geometry**: lengths, angles, and areas on the surface. It does not, by itself, describe the complete way the surface bends in three-dimensional space.
+
+For example, imagine wrapping a rectangular sheet around a cylinder:
+
+- **Flat sheet:** Distances between nearby points are measured on the flat sheet.
+- **Cylinder:** The same points are now on the curved surface, but their local distances remain unchanged.
+
+For example, a tiny rectangle on the sheet becomes a tiny curved patch on the cylinder, but its lengths and angles remain the same.
+
+> **The important distinction:** The sheet and cylinder have the same intrinsic geometry, but different shapes in 3D space. The sheet is flat, while the cylinder is curved in 3D. This is why the first fundamental form can describe both surfaces identically, even though they look different.
+>
+> (Important distinction: The angle measured on the surface stays the same. The angle that the lines make in 3D space relative to some external direction may change.)
+
+Their first fundamental forms can be identical under suitable parameterizations, even though one surface is flat and the other bends in space. To describe normal curvature and other bending properties, we introduce the second fundamental form.
+
+| The first fundamental form answers | The second fundamental form helps answer |
+|---|---|
+| How long is this tangent displacement? | How does the surface bend in a particular tangent direction? |
+| What is the angle between these tangent directions? | |
+| What is the area of this small surface patch? | |
+
+These two forms describe different aspects of surface geometry. The first fundamental form measures the geometry within the surface. The second fundamental form describes how the surface bends relative to its normal direction.
+
+## Example
+
+### 14. Example: a sphere
 
 Consider a sphere of radius $R$ parameterized by longitude $u$ and latitude-like angle $v$:
 
@@ -335,31 +327,37 @@ This tells us the squared length of a small displacement along the sphere.
 - **If we move only in the $u$ direction**, then $dv = 0$: $ds^2 = R^2\cos^2 v\,du^2$. Therefore $ds = R\lvert\cos v\rvert\,\lvert du\rvert$. The physical distance associated with a given longitude change depends on the latitude-like angle $v$. Near the equator, the circles of constant $v$ have large radii. Near the poles, these circles become smaller. At the poles, longitude is not a regular coordinate, which is why this parameterization becomes singular there.
 - **If we move only in the $v$ direction**, then $du = 0$: $ds^2 = R^2\,dv^2$. Therefore $ds = R\lvert dv\rvert$. This shows that equal changes in $v$ correspond to equal distances along the meridians, away from the coordinate singularities.
 
-## 15. What the first fundamental form does not tell us
+## Proof / derivation
 
-The first fundamental form measures **intrinsic geometry**: lengths, angles, and areas on the surface. It does not, by itself, describe the complete way the surface bends in three-dimensional space.
+### 10. Proof of the first fundamental form, step by step
 
-For example, imagine wrapping a rectangular sheet around a cylinder:
+We can now state the proof in a compact form. Assume the surface is parameterized by a differentiable function $\mathbf{x} = \mathbf{x}(u,v)$.
 
-- **Flat sheet:** Distances between nearby points are measured on the flat sheet.
-- **Cylinder:** The same points are now on the curved surface, but their local distances remain unchanged.
+**Step 1: Write the displacement.** A small change in the parameters produces the differential $d\mathbf{x} = \mathbf{x}_u\,du + \mathbf{x}_v\,dv$. This follows from the total differential of the vector-valued function $\mathbf{x}(u,v)$.
 
-For example, a tiny rectangle on the sheet becomes a tiny curved patch on the cylinder, but its lengths and angles remain the same.
+**Step 2: Define the squared length.** The squared length of the displacement vector is $ds^2 = d\mathbf{x} \cdot d\mathbf{x}$.
 
-> **The important distinction:** The sheet and cylinder have the same intrinsic geometry, but different shapes in 3D space. The sheet is flat, while the cylinder is curved in 3D. This is why the first fundamental form can describe both surfaces identically, even though they look different.
->
-> (Important distinction: The angle measured on the surface stays the same. The angle that the lines make in 3D space relative to some external direction may change.)
+**Step 3: Substitute the differential.**
 
-Their first fundamental forms can be identical under suitable parameterizations, even though one surface is flat and the other bends in space. To describe normal curvature and other bending properties, we introduce the second fundamental form.
+$$ds^2 = (\mathbf{x}_u\,du + \mathbf{x}_v\,dv) \cdot (\mathbf{x}_u\,du + \mathbf{x}_v\,dv)$$
 
-| The first fundamental form answers | The second fundamental form helps answer |
-|---|---|
-| How long is this tangent displacement? | How does the surface bend in a particular tangent direction? |
-| What is the angle between these tangent directions? | |
-| What is the area of this small surface patch? | |
+**Step 4: Apply distributivity of the dot product.**
 
-These two forms describe different aspects of surface geometry. The first fundamental form measures the geometry within the surface. The second fundamental form describes how the surface bends relative to its normal direction.
+$$ds^2 = (\mathbf{x}_u \cdot \mathbf{x}_u)\,du^2 + (\mathbf{x}_u \cdot \mathbf{x}_v)\,du\,dv + (\mathbf{x}_v \cdot \mathbf{x}_u)\,dv\,du + (\mathbf{x}_v \cdot \mathbf{x}_v)\,dv^2$$
 
-## Topics
+**Step 5: Combine the mixed terms.** Because the dot product is symmetric, $\mathbf{x}_u \cdot \mathbf{x}_v = \mathbf{x}_v \cdot \mathbf{x}_u$. Therefore:
 
-[[Cross product]] · [[Curvature]] · [[Derivative]] · [[Dot product]] · [[Fundamental forms]] · [[Integration]] · [[Span and rank (topic)]]
+$$ds^2 = \lvert \mathbf{x}_u \rvert^2\,du^2 + 2(\mathbf{x}_u \cdot \mathbf{x}_v)\,du\,dv + \lvert \mathbf{x}_v \rvert^2\,dv^2$$
+
+**Step 6: Introduce the coefficients.** Let $E = \lvert \mathbf{x}_u \rvert^2$, $F = \mathbf{x}_u \cdot \mathbf{x}_v$, $G = \lvert \mathbf{x}_v \rvert^2$. Then:
+
+$$ds^2 = E\,du^2 + 2F\,du\,dv + G\,dv^2$$
+
+This proves the formula for the first fundamental form. ■
+
+More precisely, the first fundamental form is the quadratic form that assigns a squared length to every tangent vector. For a finite movement along the surface, $ds$ represents an infinitesimal length. The total length of a curve is obtained by integrating $ds$ along that curve.
+
+> 1. $ds$ is the infinitesimal length of a tiny piece of the curve.
+> 2. To get the total length, we add all these tiny lengths.
+> 3. The Riemann sum approximates this total: $L \approx \sum ds$.
+> 4. As the pieces become infinitely small, the sum becomes an integral: $L = \int ds$.

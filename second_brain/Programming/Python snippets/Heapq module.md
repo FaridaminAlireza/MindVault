@@ -1,18 +1,17 @@
 ---
 type: snippet
-level: 2-core
 subject: Python snippets
-source: programming_cookbook/handy_snippets/heapq.py
-tags: [programming/handy-snippets, level/2-core]
 ---
 # Heapq module
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/heapq.py`
+Index: [[Python snippets index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > `heapq` turns a plain list into a **binary min-heap**: the smallest item is always at index 0, `heappush` and `heappop` take $O(\log n)$, and `heapify` builds a heap in $O(n)$. `nlargest(k, ...)` and `nsmallest(k, ...)` return the top $k$ items in $O(n \log k)$, faster than sorting everything ($O(n \log n)$) when $k$ is small. Heaps also power [[Dijkstra]], [[A-star search]] and [[Heap sort]].
 
-## Top-K with `heapq`
+## Key idea
+
+### Top-K with `heapq`
 
 ```python
 from collections import Counter
@@ -30,7 +29,7 @@ smallest = heapq.nsmallest(k, nums)
 print(smallest)  # [3, 4, 7]
 ```
 
-## The same with sorting
+### The same with sorting
 
 ```python
 nums = [10, 4, 7, 20, 15, 3]
@@ -45,7 +44,7 @@ smallest = sorted(nums)[:k]
 print(smallest)  # [3, 4, 7]
 ```
 
-## Top-K frequent items
+### Top-K frequent items
 
 ```python
 def top_k_frequent_items(nums, k):
@@ -90,7 +89,3 @@ print(top_k_frequent_items([1,1,1,2,2,3], 2))  # [1, 2]
 
 # print(top_k_frequent_items([1,1,1,2,2,3], 2))  # [1, 2]
 ```
-
-## Topics
-
-[[Sorting algorithms]]

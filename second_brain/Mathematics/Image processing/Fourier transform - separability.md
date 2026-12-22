@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_fourier_transform_separablity_property.py
-tags: [math/image-processing, level/2-core]
 ---
 # Fourier transform: separability
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_fourier_transform_separablity_property.py`
-
+Index: [[Image processing index]]
 
 *Separability and the Fast Fourier Transform (FFT)*
 
-## 1. The basic problem
+## Key idea
+
+### 1. The basic problem
 
 Suppose we have a 2-D discrete image $f(x,y)$ with $x = 0,1,\dots,M-1$ and $y = 0,1,\dots,N-1$. Its 2-D Discrete Fourier Transform (DFT) is
 
@@ -24,7 +22,7 @@ The important question is: *Can we calculate this 2-D transform more efficiently
 
 ---
 
-## 2. What does "separable" mean?
+### 2. What does "separable" mean?
 
 Separability means that a 2-D operation can be broken into two independent 1-D operations.
 
@@ -40,7 +38,7 @@ The $x$ part and $y$ part are now separated. This is the key idea of separabilit
 
 ---
 
-## 3. First transform in the x direction
+### 3. First transform in the x direction
 
 For each fixed $y$, take a 1-D DFT along $x$:
 
@@ -58,7 +56,7 @@ G(u,y)
 
 ---
 
-## 4. Then transform in the y direction
+### 4. Then transform in the y direction
 
 Now take a 1-D DFT along $y$:
 
@@ -86,7 +84,7 @@ This is called SEPARABILITY.
 
 ---
 
-## 5. Why is this useful?
+### 5. Why is this useful?
 
 A direct 2-D DFT requires approximately $M^2N^2$ operations. That becomes very expensive for large images. For example: $M = N = 1024$ would involve an enormous number of calculations.
 
@@ -98,7 +96,7 @@ So we perform $2N$ one-dimensional $N$-point DFTs. This is already a major simpl
 
 ---
 
-## 6. But a 1-D DFT is still expensive
+### 6. But a 1-D DFT is still expensive
 
 A direct $N$-point DFT is
 
@@ -110,7 +108,7 @@ So even after using separability, an image transform still requires many calcula
 
 ---
 
-## 7. What is the FFT?
+### 7. What is the FFT?
 
 FFT = Fast Fourier Transform.
 
@@ -121,7 +119,7 @@ FFT = Fast Fourier Transform.
 
 So: DFT = mathematical transform; **FFT = fast algorithm for calculating the DFT**.
 
-## 8. The basic idea behind the FFT
+### 8. The basic idea behind the FFT
 
 Consider the $N$-point DFT:
 
@@ -145,7 +143,7 @@ $$E(k) = \sum_{r=0}^{N/2-1} x(2r)\,W_{N/2}^{rk}, \qquad O(k) = \sum_{r=0}^{N/2-1
 
 So instead of calculating ONE $N$-point DFT, we calculate ONE $N/2$-point DFT of the even samples and ONE $N/2$-point DFT of the odd samples.
 
-## 9. The process can be repeated
+### 9. The process can be repeated
 
 Each $N/2$-point DFT can again be separated: $N/2 \to N/4 + N/4$. Then $N/4 \to N/8 + N/8$, and so on. Eventually we reach:
 
@@ -165,7 +163,7 @@ N/8 + ...
 
 This repeated decomposition is the fundamental idea behind the FFT.
 
-## 10. Why does this give N log₂(N)?
+### 10. Why does this give N log₂(N)?
 
 At each level, all $N$ samples are still involved. But the number of levels is $\log_2(N)$, because we repeatedly divide $N$ by 2: $N$, $N/2$, $N/4$, $N/8$, …, 1. Therefore:
 
@@ -177,7 +175,62 @@ $$\text{FFT complexity} = O(N\log_2 N)$$
 
 Compare: Direct DFT: $O(N^2)$. FFT: $O(N\log_2 N)$.
 
-## 11. Simple example: N = 8
+### 12. The "butterfly"
+
+The basic FFT combination is often called a BUTTERFLY. Suppose we have $A$ and $B$. The FFT combines them approximately as:
+
+$$X = A + WB, \qquad Y = A - WB$$
+
+where $W$ is the appropriate Fourier factor. Diagrammatically:
+
+```
+A -----------+------ X = A + WB
+              \    /
+               \  /
+                \/
+                /\
+               /  \
+B -- W ------+------ Y = A - WB
+```
+
+This small operation is repeated many times. The entire FFT is essentially a huge collection of these small butterfly operations.
+
+---
+
+### 13. Now connect this to a 2-D image
+
+Remember that the 2-D DFT is separable:
+
+$$\text{2-D DFT} = \text{DFT of rows} + \text{DFT of columns}$$
+
+But instead of calculating each 1-D DFT directly, we use the FFT. Therefore:
+
+$$\text{2-D FFT} = \text{FFT of every row} + \text{FFT of every column}$$
+
+For an $M \times N$ image:
+
+1. Apply a 1-D FFT to every row.
+2. Apply a 1-D FFT to every column.
+
+The result is $F(u,v)$.
+
+### 17. Why this matters for image processing
+
+Images can be large. For example: 1024 × 1024 image. A direct 2-D DFT is extremely expensive. Using separability + FFT makes frequency-domain image processing practical.
+
+This is why operations such as:
+
+- Fourier filtering
+- low-pass filtering
+- high-pass filtering
+- frequency-domain enhancement
+- image restoration
+
+can be implemented efficiently.
+
+## Example
+
+### 11. Simple example: N = 8
 
 Suppose we have $x(0), x(1), x(2), x(3), x(4), x(5), x(6), x(7)$. First split into even and odd indices:
 
@@ -205,46 +258,7 @@ x(3)     x(7)
 
 Eventually everything becomes a 1-point transform. The FFT then combines these small transforms together to reconstruct the complete 8-point DFT.
 
-## 12. The "butterfly"
-
-The basic FFT combination is often called a BUTTERFLY. Suppose we have $A$ and $B$. The FFT combines them approximately as:
-
-$$X = A + WB, \qquad Y = A - WB$$
-
-where $W$ is the appropriate Fourier factor. Diagrammatically:
-
-```
-A -----------+------ X = A + WB
-              \    /
-               \  /
-                \/
-                /\
-               /  \
-B -- W ------+------ Y = A - WB
-```
-
-This small operation is repeated many times. The entire FFT is essentially a huge collection of these small butterfly operations.
-
----
-
-## 13. Now connect this to a 2-D image
-
-Remember that the 2-D DFT is separable:
-
-$$\text{2-D DFT} = \text{DFT of rows} + \text{DFT of columns}$$
-
-But instead of calculating each 1-D DFT directly, we use the FFT. Therefore:
-
-$$\text{2-D FFT} = \text{FFT of every row} + \text{FFT of every column}$$
-
-For an $M \times N$ image:
-
-1. Apply a 1-D FFT to every row.
-2. Apply a 1-D FFT to every column.
-
-The result is $F(u,v)$.
-
-## 14. A small conceptual example
+### 14. A small conceptual example
 
 Imagine a 4 × 4 image:
 
@@ -262,21 +276,3 @@ Then apply a 1-D FFT to each column: FFT(column 1), FFT(column 2), FFT(column 3)
 This is exactly the same 2-D DFT that we would obtain using the original 2-D DFT equation. The difference is that we calculated it much more efficiently.
 
 ---
-
-## 17. Why this matters for image processing
-
-Images can be large. For example: 1024 × 1024 image. A direct 2-D DFT is extremely expensive. Using separability + FFT makes frequency-domain image processing practical.
-
-This is why operations such as:
-
-- Fourier filtering
-- low-pass filtering
-- high-pass filtering
-- frequency-domain enhancement
-- image restoration
-
-can be implemented efficiently.
-
-## Topics
-
-[[Algorithm complexity]] · [[Fourier transform]] · [[Frequency-domain filtering]]

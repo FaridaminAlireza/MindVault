@@ -1,21 +1,19 @@
 ---
 type: snippet
-level: 2-core
 subject: Graph search and path finding
-source: programming_cookbook/path_finding/dijkstra.py
-tags: [programming/path-finding, level/2-core]
 ---
 # Dijkstra
 
-Map: [[Graph search and path finding (map)]] · Source: `programming_cookbook/path_finding/dijkstra.py`
+Index: [[Graph search and path finding index]]
 
 ![[dijkstra.png|560]]
 *Figure: Dijkstra's algorithm from A on a weighted graph: the label under each node is its shortest distance, and the red edges form the shortest-path tree (the shortest route to F is A → C → E → F, total 13).*
 
-
 **Dijkstra's algorithm** is a graph search algorithm used to find the shortest path from a starting node (source) to all other nodes in a weighted graph with **non-negative edge weights**. It is widely used in routing, network optimization, and GPS navigation systems.
 
-## Approach
+## Key idea
+
+### Approach
 
 1. **Initialize:**
    - Set the distance to the source node as 0.
@@ -114,10 +112,6 @@ print(dijkstra(graph_w, 'A'))  # {'A': 0, 'B': 1, 'C': 3, 'D': 4}
 # A: 0, B: 1, C: 3
 ```
 
-## Topics
-
-[[Algorithm complexity]] · [[Graph search]] · [[Trees]]
-
-## See also (other sources)
+## Related
 
 - [[How to read maths books (example)]]

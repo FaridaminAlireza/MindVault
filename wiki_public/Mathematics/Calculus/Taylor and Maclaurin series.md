@@ -1,29 +1,28 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_tylers_and_Maclaurin_series.ipynb
-tags: [math/calculus, level/2-core]
 ---
 # Taylor and Maclaurin series
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_tylers_and_Maclaurin_series.ipynb`
+Index: [[Calculus index]]
 
 ![[taylor_sin.png|560]]
 *Figure: Maclaurin polynomials of sin x of degree 1, 3, 5 and 7: the approximation is exact at 0 and improves away from it as terms are added.*
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A **Taylor series** writes a smooth function as an infinite polynomial around a point $a$: $f(x) = \sum_n \frac{f^{(n)}(a)}{n!}(x-a)^n$; with $a = 0$ it is called a **Maclaurin series**. This note covers convergent and divergent series, the binomial expansion and the series for $\sin$ and $\cos$. Related: [[Taylor expansion (code)]], [[Taylor series and the max-min test]].
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Maclaurin step: after putting $x = 0$, the series should be in $x$: $f(x) = f(0) + x f'(0) + \frac{x^2}{2!}f''(0) + \dots$ (the $\Sigma$ form on the next line is right). Also, putting $h = 0$ gives $f'(x) = A_1$, $f''(x) = 2A_2$, …, not $f'(x+h)$.
 
-## Divergent and Convergent Series
+## Key idea
+
+### Divergent and Convergent Series
 
 1. **Convergent Series:** $S_n$ approaches a finite limit when $n \to \infty$
 2. **Divergent Series:** $S_n$ approaches infinity when $n \to \infty$
 
-## Binomial expansion
+### Binomial expansion
 
 $f(x+h)$ can be expanded in a series of ascending powers of $h$. Such an expansion is not possible for all functions, and there are limitations to the applications of the method.
 
@@ -35,7 +34,7 @@ $$f(x+h) = f(x) + \frac{h}{1!}f'(x) + \frac{h^2}{2!}f''(x) + \frac{h^3}{3!}f'''(
 2. The series is convergent
 3. The successive derivatives $f'(x), f''(x), f'''(x), \dots, f^{(n)}(x)$ all exist.
 
-### Proof
+#### Proof
 
 Assume that $f(x+h)$ can be expanded as
 
@@ -68,7 +67,7 @@ Substituting the coefficients in the equation leads to the **Taylor's expansion*
 
 $$f(x+h) = f(x) + \frac{h}{1!}f'(x) + \frac{h^2}{2!}f''(x) + \frac{h^3}{3!}f'''(x) + \dots + \frac{h^n}{n!}f^{(n)}(x) + \dots$$
 
-### Maclaurin's series
+#### Maclaurin's series
 
 Maclaurin's series is a special case of Taylor's series. It can be obtained by putting $x = 0$, and then, for convenience, replacing $h$ by $x$. This is possible since Taylor's expansion is true for all values of $x$ and $h$. Therefore, let $x=0$ and replace $x$ by $h$:
 
@@ -78,9 +77,9 @@ $$f(x) = \sum_{n=0}^{\infty} \frac{f^{(n)}(0)}{n!}x^n$$
 
 ---
 
-## Sine and Cosine Using Taylor (Maclaurin) Series
+### Sine and Cosine Using Taylor (Maclaurin) Series
 
-### Derivation of sin(x)
+#### Derivation of sin(x)
 
 **Step 1: Derivatives of $\sin(x)$**
 
@@ -116,7 +115,7 @@ This is the Taylor series expansion of $\sin(x)$.
 
 ---
 
-### Derivation of cos(x)
+#### Derivation of cos(x)
 
 **Step 1: Derivatives of $\cos(x)$**
 
@@ -153,7 +152,7 @@ This is the Taylor series expansion of $\cos(x)$.
 
 ---
 
-## Why Do Taylor Series for Sine and Cosine Work for All x?
+### Why Do Taylor Series for Sine and Cosine Work for All x?
 
 Even though the Taylor (Maclaurin) series for $\sin(x)$ and $\cos(x)$ are centered at $x = 0$, they still represent the functions correctly for **all** real numbers $x$.
 
@@ -163,7 +162,7 @@ $$\sin(x) = \sum_{n=0}^{\infty} \frac{(-1)^n x^{2n+1}}{(2n+1)!}, \qquad \cos(x) 
 
 are not just local approximations — they converge to the exact values of $\sin(x)$ and $\cos(x)$ for all $x \in \mathbb{R}$.
 
-### Visual Explanation
+#### Visual Explanation
 
 Below is a plot showing how the Taylor series approximations for $\sin(x)$ and $\cos(x)$ improve as more terms are added.
 
@@ -223,7 +222,3 @@ plt.legend()
 plt.tight_layout()
 plt.show()
 ```
-
-## Topics
-
-[[Derivative]] · [[Taylor series]]

@@ -1,20 +1,17 @@
 ---
 type: concept
-level: 2-core
 subject: Probability and statistics
-source: mathematical_concepts/stochastic_law_of_large_numbers.ipynb
-tags: [math/probability-statistics, level/2-core]
 ---
 # Law of large numbers
 
-Map: [[Probability and statistics (map)]] · Source: `mathematical_concepts/stochastic_law_of_large_numbers.ipynb`
+Index: [[Probability and statistics index]]
 
 ![[lln_dice.png|560]]
 *Figure: Running means of four independent sequences of fair-die rolls: early means wander, but all settle towards the expected value 3.5 as the number of rolls grows.*
 
+## Key idea
 
-
-## Law of Large Numbers
+### Law of Large Numbers
 
 The **law of large numbers** is a fundamental theorem in probability theory. It states that if an experiment is repeated many times, the average of the observed outcomes tends to approach the expected value.
 
@@ -26,7 +23,7 @@ be the sample mean based on observations $X_1, X_2, \dots, X_n$ drawn from a dis
 
 ---
 
-## Weak Law of Large Numbers
+### Weak Law of Large Numbers
 
 If $X_1, X_2, \dots$ are independent and identically distributed (i.i.d.) random variables with a finite expectation $\mu$, then the sample mean $\overline{X}_n$ satisfies:
 
@@ -36,7 +33,7 @@ This means that for large $n$, the probability that the sample mean deviates fro
 
 ---
 
-## Strong Law of Large Numbers (SLLN)
+### Strong Law of Large Numbers (SLLN)
 
 The **strong law** strengthens this result by stating that:
 
@@ -48,7 +45,7 @@ $$P\left( \lim_{n \to \infty} \overline{X}_n = \mu \right) = 1$$
 
 This guarantees that the sample mean converges to the true mean with probability one as the number of trials becomes large (in the long run).
 
-## Empirical Distribution Function (EDF)
+### Empirical Distribution Function (EDF)
 
 The **Empirical Distribution Function (EDF)** is a statistical tool used to estimate the cumulative distribution function (CDF) of a given sample. It provides a non-parametric estimate of the distribution from which the sample was drawn.
 
@@ -70,7 +67,7 @@ where $1_{ X_i \leq x}$ is the indicator function that equals 1 if $X_i \leq x$ 
 
 ---
 
-## Properties of the Empirical Distribution Function
+### Properties of the Empirical Distribution Function
 
 - **Step Function**: The EDF is a step function that increases by $\frac{1}{n}$ at each sample point.
 - **Convergence**: As $n \to \infty$, $F_n(x)$ converges uniformly to the true cumulative distribution function $F(x)$.
@@ -80,12 +77,12 @@ where $1_{ X_i \leq x}$ is the indicator function that equals 1 if $X_i \leq x$ 
 
 - **Law of Large Numbers**: The EDF satisfies the Law of Large Numbers, meaning it approaches the true distribution function as more data is collected.
 
-### Identically distributed and Independent Random Variables
+#### Identically distributed and Independent Random Variables
 Identically distributed: Each $X_i$ should come from the same underlying distribution.
 
 Independent: No sample value should influence another.
 
-### The Inverse Cumulative Distribution Function (CDF)
+#### The Inverse Cumulative Distribution Function (CDF)
 
 The inverse cumulative distribution function (CDF) is a function that "reverses" the effect of the cumulative distribution function. Given a probability $p$, it returns the value of the random variable such that the probability of the random variable being less than or equal to that value is $p$.
 
@@ -95,7 +92,7 @@ $$F^{-1}(p) = x \quad \text{if} \quad F(x) = p$$
 
 In simpler terms, given a probability $p$, the inverse CDF provides the value $x$ such that $F(x) = p$.
 
-## Non-Parametric Estimates
+### Non-Parametric Estimates
 
 In situations where we lack sufficient knowledge about the underlying phenomenon, it is often preferable not to assume a specific parametric form for the probability distribution. Instead, we treat the available dataset as a realization of a random sample of size $N$ drawn from an unknown continuous probability distribution.
 
@@ -164,7 +161,3 @@ p = 0.9331927987311419
 x = inverse_normal_cdf(p, mu, sigma)
 print(f"The value corresponding to the probability {p}: {x}")
 ```
-
-## Topics
-
-[[Histogram]] · [[Law of large numbers (topic)]] · [[Parametric curves and surfaces]] · [[Probability density]]

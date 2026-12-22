@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 2-core
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_distant_fields.py
-tags: [math/geometry-processing, level/2-core]
 ---
 # Distance fields
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_distant_fields.py`
+Index: [[Geometry processing index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A **distance field** stores, for every point in space, how far it is from a shape; a **signed** distance field (SDF) also says whether the point is inside (negative) or outside (positive). The surface is then the zero level set, and the gradient of the SDF gives the surface normal. SDFs are used in [[Implicit surface approximation]], [[Marching cubes]], collision detection and rendering; see also [[Octrees]].
 
-## Distance field
+## Key idea
+
+### Distance field
 
 A distance field is a function that tells us the distance from every point in space to a geometric object, usually a surface. For a 3D object, the distance field is written as $d(x,y,z)$. This means that for every point $(x,y,z)$, the function gives the distance from that point to the surface.
 
@@ -38,7 +37,7 @@ Here X represents the object or surface, and the numbers represent distances fro
 
 In 3D, the same idea is used with voxels. Each voxel can store a distance value: voxel $(i,j,k) \to d(i,j,k)$. Thus, a voxel grid can represent a discrete 3D distance field.
 
-## Signed distance field (SDF)
+### Signed distance field (SDF)
 
 There is an important version called a **signed distance field**, or SDF. Instead of storing only the magnitude of the distance, we also use the sign to indicate whether a point is inside or outside the object. A common convention is:
 
@@ -60,7 +59,7 @@ So a mesh explicitly describes the surface using triangles, while a distance fie
 
 Distance fields are useful in mesh processing because they allow us to perform computations throughout the volume around an object. They can be used for collision detection, proximity queries, shape comparison, surface reconstruction, deformation, segmentation, and path planning.
 
-## Gradient and surface normal
+### Gradient and surface normal
 
 Another important property is that the gradient of the distance field gives the direction of the surface normal. (A distance field changes most rapidly in the direction perpendicular to the surface.) The gradient is:
 
@@ -82,7 +81,7 @@ $$\frac{\partial d}{\partial y} \approx \frac{d(i,j+1,k) - d(i,j-1,k)}{2h_y}, \q
 
 Therefore, a voxel grid can store not only whether a region is inside or outside an object, but also how far that region is from the surface.
 
-## The overall relationship
+### The overall relationship
 
 ```
 triangle mesh                 distance field
@@ -99,7 +98,3 @@ d(x,y,z)
 ```
 
 > This is why distance fields are important in geometry processing: they provide a bridge between a triangle-based surface representation and a volumetric representation of the surrounding 3D space.
-
-## Topics
-
-[[Gradient]] · [[Polygon meshes]]

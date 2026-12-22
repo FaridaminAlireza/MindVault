@@ -1,21 +1,20 @@
 ---
 type: concept
-level: 1-foundation
 subject: Calculus
-source: mathematical_concepts/calc_law_of_growth.ipynb
-tags: [math/calculus, level/1-foundation]
 ---
 # Law of natural growth
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_law_of_growth.ipynb`
+Index: [[Calculus index]]
 
 ![[compound_growth.png|560]]
 *Figure: Growth of 1 unit at 10 % a year: simple interest is linear; compounding more often approaches the continuous law of growth e^(rt) (2.72 after 10 years vs 2.59 yearly).*
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Many quantities grow (or decay) at a rate proportional to their size: $dy/dt = ky$, whose solution is $y = y_0 e^{kt}$. The note arrives there through compound interest — compounding more and more often gives continuous growth and the number $e$ — and then connects it to the **exponential distribution** and its memoryless property. Related: [[The number e]].
 
-## Compound Interest Law of growth
+## Key idea
+
+### Compound Interest Law of growth
 
 Compound interest provides an excellent real-world context for understanding exponential growth. The core concept is that the value increases by a fixed percentage each period.
 
@@ -71,17 +70,17 @@ Letting $x = \frac{rt}{100}$, we can rewrite the formula as:
 
 $$A = Pe^x$$
 
-## The Exponential Function
+### The Exponential Function
 
 The function $e^x$ is called an exponential function because the variable appears in the exponent.
 
-## Continuous Growth
+### Continuous Growth
 
 Under continuous compounding, the growth of the principal occurs smoothly over time, rather than through discrete increases at regular intervals.
 
 This kind of continuous growth is a fundamental principle in natural and scientific processes. In many physical, chemical, electrical, and engineering contexts, the rate of change of a quantity is proportional to the quantity itself. In such cases, the mathematical models often involve exponential functions.
 
-## Exponential Distribution
+### Exponential Distribution
 
 **Example:**  
 Imagine a chemical reactor. Let $v$ be the effluent volumetric flow rate, i.e., the volume that leaves the reactor over a time interval $[0, t]$ is $vt$ (an equal volume enters the vessel at the other end). Let $V$ be the volume of the reactor vessel.
@@ -115,7 +114,7 @@ This is an example of an **exponential distribution** with rate parameter $\lamb
 
 ---
 
-### Exponential Distribution (General Definition)
+#### Exponential Distribution (General Definition)
 
 A continuous random variable has an **exponential distribution** with rate parameter $\lambda$ if its probability density function is defined as:
 
@@ -133,14 +132,14 @@ The cumulative distribution function (CDF) for an $\text{Exp}(\lambda)$ random v
 
 $$F(x) = 1 - e^{-\lambda x}$$
 
-### Memoryless property of exponential distribution
+#### Memoryless property of exponential distribution
 
 If X has an exponential distribution, then for all s,t>0, 
 $$P(X > s+t | X > s) = P(X > t)$$
 This follows from:
 $$P(X> s+t | X >s) = \frac{P(X>s+t)}{P(X>s)} = \frac{e^{- \lambda (s+t)}}{e^{-\lambda s}} = e^{- \lambda t} = P(X>t)$$
 
-### Applications of the Exponential Distribution
+#### Applications of the Exponential Distribution
 
 The exponential distribution is widely used to model the time between successive events in a Poisson process. Common applications include:
 
@@ -203,7 +202,3 @@ plt.scatter(x_points, exp_distribution,label='exponential distribution function 
 plt.plot(x_points, exp_distribution)
 display_plot(plt)
 ```
-
-## Topics
-
-[[Logarithm and exponential]] · [[Probability density]]

@@ -1,15 +1,12 @@
 ---
 type: concept
-level: 1-foundation
 subject: Calculus
-source: mathematical_concepts/calc_power_identity.py
-tags: [math/calculus, level/1-foundation]
 ---
 # Power identity (code)
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_power_identity.py`
+Index: [[Calculus index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > How does a computer evaluate $a^b$ for non-integer $b$? Through $a^b = e^{b \ln a}$ (for $a > 0$), because exp and ln are inverse functions. The code explains the identity and why it is the basis of power functions in calculators and libraries. See [[How computers compute roots and powers]].
 
 Compute $a^b$ using the identity
@@ -105,7 +102,3 @@ print(power_via_identity(9, 0.5))  # Expected output: 3.0
 # - Multiplying b * math.log(a) and exponentiating gives
 # the same result as a ** b
 ```
-
-## Topics
-
-[[Logarithm and exponential]]

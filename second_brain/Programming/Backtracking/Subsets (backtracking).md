@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 2-core
 subject: Backtracking
-source: programming_cookbook/backtracking/subset.py
-tags: [programming/backtracking, level/2-core]
 ---
 # Subsets (backtracking)
 
-Map: [[Backtracking (map)]] · Source: `programming_cookbook/backtracking/subset.py`
+Index: [[Backtracking index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The **subsets** (power set) of a set with $n$ elements number $2^n$, because each element is either included or excluded. The backtracking code makes exactly that two-way choice for each element in turn, and records the current `path` when it has decided for all elements. Copying each subset costs up to $O(n)$, so the total is $O(n \cdot 2^n)$. Related: [[Permutations (backtracking)]].
 
 ## Code
@@ -52,7 +49,3 @@ def subsets(nums):
 # Recursion stack: O(n)
 # Storing all subsets: O(n * 2^n)
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Recursion]]

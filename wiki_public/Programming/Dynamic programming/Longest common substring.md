@@ -1,20 +1,19 @@
 ---
 type: snippet
-level: 2-core
 subject: Dynamic programming
-source: programming_cookbook/dynamic_pr/common_substr.py
-tags: [programming/dynamic-pr, level/2-core]
 ---
 # Longest common substring
 
-Map: [[Dynamic programming (map)]] · Source: `programming_cookbook/dynamic_pr/common_substr.py`
+Index: [[Dynamic programming index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A **substring** is contiguous (unlike a *subsequence*). Dynamic programming: let $dp[i][j]$ be the length of the longest common substring that **ends** at `S1[i]` and `S2[j]`. If the characters match, $dp[i][j] = 1 + dp[i-1][j-1]$; otherwise it is 0. The largest entry gives the length, and its position gives the substring. Time and memory $O(nm)$.
 >
 > Note: the function is named `LCS`, which usually means longest common *subsequence*, a different problem.
 
-## Problem
+## Key idea
+
+### Problem
 
 Given two strings:
 
@@ -66,7 +65,3 @@ print(LCS(s1,s2))
 # After filling the table, slice the substring from s1 using
 #  the ending index and maximum length.
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Dynamic programming]]

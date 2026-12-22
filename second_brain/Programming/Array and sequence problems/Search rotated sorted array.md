@@ -1,21 +1,20 @@
 ---
 type: snippet
-level: 2-core
 subject: Array and sequence problems
-source: programming_cookbook/sequence/search_rotated_sorted_array.py
-tags: [programming/sequence, level/2-core]
 ---
 # Search rotated sorted array
 
-Map: [[Array and sequence problems (map)]] · Source: `programming_cookbook/sequence/search_rotated_sorted_array.py`
+Index: [[Array and sequence problems index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A variation of [[Binary search]]: the array is sorted but "rotated", e.g. `[4,5,6,7,0,1,2]`. At each step, check which half (left or right of `mid`) is in sorted order, decide whether the target lies in that half, and discard the other one. Still $O(\log n)$.
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > The rotated order should read `[nums[k], nums[k+1], ..., nums[n-1], nums[0], nums[1], ..., nums[k-1]]` — after `nums[k+1]` it continues to the last element `nums[n-1]` before wrapping to `nums[0]`.
 
-## Problem
+## Key idea
+
+### Problem
 
 You are given an integer array `nums` that was originally sorted in ascending order, but then rotated at some pivot index $k$ ($0 \le k < \text{nums.length}$):
 
@@ -25,7 +24,13 @@ You are given an integer array `nums` that was originally sorted in ascending or
 
 You are also given an integer `target` — and you must return the index of `target` in `nums` if it exists, otherwise return `-1`.
 
+### Intuition
+
+> Since the array is sorted but rotated, at least one half is still sorted. We can use a modified binary search to exploit this property.
+
 ## Example
+
+### Example
 
 | Input | Output |
 |---|---|
@@ -33,10 +38,6 @@ You are also given an integer `target` — and you must return the index of `tar
 | `nums = [4,5,6,7,0,1,2]`, `target = 3` | `-1` |
 
 **Desired time complexity:** $O(\log n)$
-
-## Intuition
-
-> Since the array is sorted but rotated, at least one half is still sorted. We can use a modified binary search to exploit this property.
 
 ## Code
 
@@ -137,7 +138,3 @@ print(search_sorted_arr([1], 0, 0, 1))  # 0
 #      # The second half include the rotation,
 #     return search_sorted_arr(nums, mid_indx+1, end_indx, target)
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Binary search (topic)]] · [[Rotation]] · [[Sorting algorithms]]

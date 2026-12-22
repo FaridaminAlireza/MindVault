@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 3-advanced
 subject: Object-oriented Python
-source: programming_cookbook/oop_class/abstract.py
-tags: [programming/oop-class, level/3-advanced]
 ---
 # Abstract classes
 
-Map: [[Object-oriented Python (map)]] · Source: `programming_cookbook/oop_class/abstract.py`
+Index: [[Object-oriented Python index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > An **abstract class** defines an interface that subclasses must fill in. Inheriting from `abc.ABC` and marking a method with `@abstractmethod` means the base class (`Vehicle`) cannot be instantiated, and any subclass (`Car`) must implement `start_engine` before it can be created — otherwise Python raises `TypeError`. It is a way to enforce a contract across related classes. See also [[Inheritance]].
 
 ## Code

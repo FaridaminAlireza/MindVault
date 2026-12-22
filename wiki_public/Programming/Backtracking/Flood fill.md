@@ -1,20 +1,17 @@
 ---
 type: snippet
-level: 2-core
 subject: Backtracking
-source: programming_cookbook/backtracking/flood_fill.py
-tags: [programming/backtracking, level/2-core]
 ---
 # Flood fill
 
-Map: [[Backtracking (map)]] · Source: `programming_cookbook/backtracking/flood_fill.py`
+Index: [[Backtracking index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Flood fill** changes a connected region of same-coloured cells to a new colour, starting from one cell — the "paint bucket" tool in image editors. From the start cell it spreads to the four neighbours (up, down, left, right) that still have the original colour.
 >
 > The code gives two versions: a recursive one (depth-first, see [[DFS (recursion)]]) and one with a queue (breadth-first, see [[Breadth-first search]]). Both visit each cell at most once: $O(\text{rows} \times \text{cols})$.
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > The labels in the code are swapped: the recursive function marked `#BFS Approach` is a depth-first search, and the queue-based function marked `#DFS Approach` (it uses `deque.popleft()`) is a breadth-first search. Also, the recursive version needs `target != replacement`, otherwise it recurses forever.
 
 ## Code
@@ -75,7 +72,3 @@ def flood_fill(image, sr, sc, new_color):
 
 # 1 flood fill
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Graph search]] · [[Recursion]]

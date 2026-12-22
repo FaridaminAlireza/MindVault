@@ -1,18 +1,15 @@
 ---
 type: snippet
-level: 2-core
 subject: Sorting
-source: programming_cookbook/sort/merge_sort.py
-tags: [programming/sort, level/2-core]
 ---
 # Merge sort
 
-Map: [[Sorting (map)]] · Source: `programming_cookbook/sort/merge_sort.py`
+Index: [[Sorting index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Merge sort** is a divide-and-conquer algorithm: split the list in half, sort each half recursively, then **merge** the two sorted halves by repeatedly taking the smaller front element. The recurrence $T(n) = 2T(n/2) + O(n)$ gives $O(n \log n)$ in every case (see [[Recurrence relations]]). It needs $O(n)$ extra memory for the merged lists.
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > In `merge`, the test `left[i] < right[j]` takes the element from the **right** half when two values are equal, so equal elements can change order and this version is **not stable**. [[Sorting stability]] lists merge sort as stable; that needs `left[i] <= right[j]`.
 
 ## Code
@@ -50,7 +47,3 @@ def merge(left, right):
 # Space Complexity:
 # Recursive stack+temporary arrays=O(logn)+O(n)=O(n) (the dominant term is O(n))
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Recursion]] · [[Sorting algorithms]]

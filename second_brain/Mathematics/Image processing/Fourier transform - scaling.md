@@ -1,21 +1,20 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_fourier_transform_scaling_property.py
-tags: [math/image-processing, level/2-core]
 ---
 # Fourier transform: scaling
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_fourier_transform_scaling_property.py`
+Index: [[Image processing index]]
 
 ![[ft_scaling.png|560]]
 *Figure: The scaling property: a box 4 times wider has a spectrum 4 times narrower (the sinc's first zero moves from 1/8 to 1/32). Stretching in space compresses in frequency.*
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Scaling property:** squeezing an image in space spreads its spectrum, and stretching it concentrates the spectrum: $f(ax, by) \Leftrightarrow \frac{1}{\lvert ab \rvert}F(u/a, v/b)$. This is the frequency-domain side of the uncertainty principle — a signal cannot be narrow in both space and frequency.
 
-## Fourier transform scaling property
+## Key idea
+
+### Fourier transform scaling property
 
 The property is:
 
@@ -30,7 +29,7 @@ $$f(ax, by) \;\Leftrightarrow\; \frac{1}{ab}\,F(u/a, v/b)$$
 
 ---
 
-## 1. Start with the 2-D continuous Fourier transform
+### 1. Start with the 2-D continuous Fourier transform
 
 The 2-D Fourier transform is:
 
@@ -46,7 +45,7 @@ $$G(u,v) = \iint f(ax,by)\,e^{-j2\pi(ux + vy)}\,dx\,dy$$
 
 ---
 
-## 2. Change the variables
+### 2. Change the variables
 
 We want to get back to the original function $f$. Define:
 
@@ -60,7 +59,7 @@ for positive $a$ and $b$.
 
 ---
 
-## 3. Substitute everything
+### 3. Substitute everything
 
 Starting with:
 
@@ -76,7 +75,7 @@ $$G(u,v) = \frac{1}{ab}\iint f(x',y')\,e^{-j2\pi((u/a)x' + (v/b)y')}\,dx'\,dy'$$
 
 ---
 
-## 4. Recognize the Fourier transform
+### 4. Recognize the Fourier transform
 
 Recall the definition:
 
@@ -100,7 +99,7 @@ $$f(ax,by) \;\Leftrightarrow\; \frac{1}{|ab|}\,F(u/a,v/b)$$
 
 ---
 
-## 5. What does this mean?
+### 5. What does this mean?
 
 There are TWO effects.
 
@@ -112,7 +111,7 @@ $$dx\,dy = \frac{1}{|ab|}\,dx'\,dy'$$
 
 ---
 
-## 6. Simple 1-D intuition
+### 6. Simple 1-D intuition
 
 First consider $g(x) = f(ax)$. The Fourier transform becomes:
 
@@ -131,7 +130,7 @@ Notice: $u$ becomes $u/2$. Therefore the spectrum is stretched along the frequen
 
 ---
 
-## 7. Why do they move in opposite directions?
+### 7. Why do they move in opposite directions?
 
 This is one of the most important ideas. Suppose a function becomes narrower in space. A narrow spatial function requires a wider range of frequencies to represent its rapid spatial variation. Therefore:
 
@@ -142,26 +141,7 @@ This is the spatial-frequency scaling relationship.
 
 ---
 
-## 8. 2-D example
-
-Suppose $g(x,y) = f(2x,3y)$. Then $a = 2$, $b = 3$. The scaling property gives:
-
-$$g(x,y) \;\Leftrightarrow\; \frac16\,F(u/2,v/3)$$
-
-Therefore:
-
-| Direction | Spatial scale | Frequency scale |
-|---|---|---|
-| $x$ | 2 | 1/2 |
-| $y$ | 3 | 1/3 |
-
-So the transformation is:
-
-$$f(2x,3y) \;\Leftrightarrow\; \frac16\,F(u/2,v/3)$$
-
----
-
-## In summary
+### In summary
 
 | Operation | Effect on image | Effect on spectrum |
 |---|---|---|
@@ -183,6 +163,23 @@ The two important consequences are:
 1. Spatial scaling by $a,b$ produces inverse frequency scaling by $1/a, 1/b$.
 2. The change of variables produces the amplitude factor $1/|ab|$.
 
-## Topics
+## Example
 
-[[Fourier transform]] · [[Integration]]
+### 8. 2-D example
+
+Suppose $g(x,y) = f(2x,3y)$. Then $a = 2$, $b = 3$. The scaling property gives:
+
+$$g(x,y) \;\Leftrightarrow\; \frac16\,F(u/2,v/3)$$
+
+Therefore:
+
+| Direction | Spatial scale | Frequency scale |
+|---|---|---|
+| $x$ | 2 | 1/2 |
+| $y$ | 3 | 1/3 |
+
+So the transformation is:
+
+$$f(2x,3y) \;\Leftrightarrow\; \frac16\,F(u/2,v/3)$$
+
+---

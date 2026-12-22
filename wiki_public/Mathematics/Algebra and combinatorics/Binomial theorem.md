@@ -1,20 +1,19 @@
 ---
 type: concept
-level: 1-foundation
 subject: Algebra and combinatorics
-source: mathematical_concepts/alg_combinatorics_bionomial_theorem.py
-tags: [math/algebra-combinatorics, level/1-foundation]
 ---
 # Binomial theorem
 
-Map: [[Algebra and combinatorics (map)]] · Source: `mathematical_concepts/alg_combinatorics_bionomial_theorem.py`
+Index: [[Algebra and combinatorics index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Method 2: the count is $\frac{5!}{2!\,2!\,1!} = 30$ (as the enumeration shows), not $5!/2!$. Method 1's simplified result should read $\frac{n!}{k_1!\,k_2!\cdots k_m!}$.
 
 *Multinomial and binomial theorem*
 
-## 1. Binomial theorem
+## Key idea
+
+### 1. Binomial theorem
 
 **Statement:** For any non-negative integer $n$ and numbers $a, b$:
 
@@ -49,7 +48,7 @@ Expansion: $x^4 + 4x^3y + 6x^2y^2 + 4xy^3 + y^4$
 
 ---
 
-## 2. Multinomial theorem
+### 2. Multinomial theorem
 
 **Statement:** For $m$ variables $x_1, x_2, \dots, x_m$ and integer $n \ge 0$:
 
@@ -76,13 +75,13 @@ Where:
 
 ---
 
-## 3. Multinomial coefficient formula
+### 3. Multinomial coefficient formula
 
 **General formula:**
 
 $$\text{Coefficient of } x_1^{k_1}x_2^{k_2}\cdots x_m^{k_m} = \frac{n!}{k_1!\,k_2!\cdots k_m!}$$
 
-### Method 1: Derivation of the formula by Sequential Choosing
+#### Method 1: Derivation of the formula by Sequential Choosing
 
 We want to count the number of ways to form the term $x_1^{k_1}x_2^{k_2}\cdots x_m^{k_m}$.
 
@@ -98,7 +97,7 @@ $$C(n, k_1) \times C(n - k_1, k_2) \times C(n - k_1 - k_2, k_3) \times \dots \ti
 
 **Simplified result:** $n!/(n_1!\,n_2!\cdots n_k!)$
 
-### Method 2: Arrangements
+#### Method 2: Arrangements
 
 Instead of sequential choosing, think of the arrangements of the terms. For example for $(a+b+c)^5$, for taking 2 a, 2 b and 1 c:
 
@@ -150,7 +149,7 @@ There are exactly 30 distinct sequences, matching the multinomial formula. Notic
 
 ---
 
-## 4. Counting number of repetitions
+### 4. Counting number of repetitions
 
 - Coefficient counts how many times a term appears in the expansion
 - **Binomial case:** $(x+y)^n$, term $x^ky^{n-k}$ → choose $k$ positions for $x$ → $C(n,k)$
@@ -167,7 +166,7 @@ There are exactly 30 distinct sequences, matching the multinomial formula. Notic
 
 ---
 
-## 5. Systematic generation of terms
+### 5. Systematic generation of terms
 
 To generate all exponent tuples $(k_1,\dots,k_m)$ with sum $n$:
 
@@ -197,14 +196,10 @@ Each tuple → term with coefficient $n!/(k_1!\,k_2!\,k_3!)$
 
 ---
 
-## 6. Key insights
+### 6. Key insights
 
 - Multinomial coefficient = number of sequences producing a term
 - Rule of product = multiply sequential independent choices
 - Systematic generation = enumerate all non-negative integer solutions to $k_1+\dots+k_m=n$
 - Binomial theorem is a special case of multinomial theorem ($m=2$)
 - Visualizing "slots" for each variable helps understand coefficients and terms
-
-## Topics
-
-[[Binomial distribution]]

@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 3-advanced
 subject: Image processing
-source: mathematical_concepts/img_differentiation_in_fouriter_transform_discrete.py
-tags: [math/image-processing, level/3-advanced]
 ---
 # Differentiation in the discrete Fourier transform
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_differentiation_in_fouriter_transform_discrete.py`
-
+Index: [[Image processing index]]
 
 *Part 1 — Discrete differentiation and the DFT*
 
-## 1. The basic idea
+## Key idea
+
+### 1. The basic idea
 
 For a continuous function, $\dfrac{df(x)}{dx}$ has Fourier transform:
 
@@ -24,7 +22,7 @@ $$\frac{df}{dx} \approx f[x+1] - f[x]$$
 
 We want to find the DFT of this difference.
 
-## 2. Define the DFT
+### 2. Define the DFT
 
 For an $N$-point discrete signal:
 
@@ -32,7 +30,7 @@ $$F[k] = \sum_{n=0}^{N-1} f[n]\,e^{-j2\pi kn/N}$$
 
 Let $g[n] = f[n+1] - f[n]$. We want to find $G[k]$.
 
-## 3. Take the DFT of the difference
+### 3. Take the DFT of the difference
 
 By definition:
 
@@ -42,7 +40,7 @@ Substitute $g[n] = f[n+1] - f[n]$. Therefore:
 
 $$G[k] = \sum f[n+1]\,e^{-j2\pi kn/N} - \sum f[n]\,e^{-j2\pi kn/N}$$
 
-## 4. Focus on the first sum
+### 4. Focus on the first sum
 
 Consider $\sum f[n+1]\,e^{-j2\pi kn/N}$.
 
@@ -58,7 +56,7 @@ But the sum is exactly $F[k]$. Therefore:
 
 $$\text{first sum} = e^{+j2\pi k/N}\,F[k]$$
 
-## 5. Put everything together
+### 5. Put everything together
 
 We had $G[k] = \text{first sum} - \text{second sum}$. Therefore:
 
@@ -76,7 +74,7 @@ This is the discrete equivalent of the continuous result:
 
 $$\mathcal{F}\left\{\frac{df}{dx}\right\} = j2\pi u\,F(u)$$
 
-## 6. Why is this similar to j2πu?
+### 6. Why is this similar to j2πu?
 
 For small values of $k/N$:
 
@@ -100,7 +98,7 @@ DIFFERENCE IN DISCRETE DOMAIN
 MULTIPLICATION IN FREQUENCY DOMAIN
 ```
 
-## 7. Central difference
+### 7. Central difference
 
 Another common discrete derivative is:
 
@@ -118,7 +116,7 @@ So:
 
 $$\boxed{\text{DFT}\{\text{central difference}\} = j\sin(2\pi k/N)\,F[k]}$$
 
-## 8. 2D version
+### 8. 2D version
 
 For an image $f[m,n]$, a forward difference in the x-direction is:
 
@@ -138,7 +136,3 @@ Therefore:
 |---|---|
 | x-difference | $\left[e^{+j2\pi u/M} - 1\right]$ |
 | y-difference | $\left[e^{+j2\pi v/N} - 1\right]$ |
-
-## Topics
-
-[[Derivative]] · [[Fourier transform]]

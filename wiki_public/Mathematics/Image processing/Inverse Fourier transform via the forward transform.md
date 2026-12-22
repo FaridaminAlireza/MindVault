@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_fourier_transform_inverse_by_forward_transform.py
-tags: [math/image-processing, level/2-core]
 ---
 # Inverse Fourier transform via the forward transform
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_fourier_transform_inverse_by_forward_transform.py`
-
+Index: [[Image processing index]]
 
 *Computing the inverse Fourier transform using a forward transform algorithm — Gonzalez & Woods, Digital Image Processing, Chapter 4, Section 4.6.2*
 
-## 1. The problem
+## Key idea
+
+### 1. The problem
 
 We already know the 2-D forward DFT:
 
@@ -28,7 +26,7 @@ The book shows that we can do exactly this by using the complex conjugate.
 
 ---
 
-## 2. Start with the inverse transform
+### 2. Start with the inverse transform
 
 Start with:
 
@@ -42,7 +40,7 @@ This is the starting point of the book's derivation.
 
 ---
 
-## 3. Take the complex conjugate
+### 3. Take the complex conjugate
 
 Now take the complex conjugate of both sides:
 
@@ -64,7 +62,7 @@ $$MN\,f^*(x,y) = \sum_{u,v} F^*(u,v)\,e^{-j2\pi(ux/M + vy/N)}$$
 
 ---
 
-## 4. Look at the result
+### 4. Look at the result
 
 We now have:
 
@@ -82,22 +80,7 @@ This is exactly the observation made by the book.
 
 ---
 
-## 5. So what do we do in practice?
-
-Suppose we have $F(u,v)$ and want $f(x,y)$. The book's procedure is:
-
-1. **Step 1.** Take the complex conjugate of the frequency-domain image: $F^*(u,v)$
-2. **Step 2.** Put $F^*(u,v)$ into the SAME algorithm that calculates the forward DFT. The result is: $MN\,f^*(x,y)$
-3. **Step 3.** Take the complex conjugate of the result: $[MN\,f^*(x,y)]^*$. Since $MN$ is real: $= MN\,f(x,y)$
-4. **Step 4.** Divide by $MN$:
-
-$$f(x,y) = \frac{1}{MN}\left[\text{DFT}\{F^*(u,v)\}\right]^*$$
-
-This is the inverse Fourier transform, calculated using a forward-transform algorithm.
-
----
-
-## 6. The book's idea in one line
+### 6. The book's idea in one line
 
 The whole trick can be summarized mathematically as:
 
@@ -107,7 +90,7 @@ This is the central result of Section 4.6.2.
 
 ---
 
-## 7. Why does the conjugate help?
+### 7. Why does the conjugate help?
 
 The entire trick works because of:
 
@@ -121,7 +104,7 @@ Now the expression has exactly the form required by the forward DFT algorithm.
 
 ---
 
-## 8. Think of it as a transformation of the formula
+### 8. Think of it as a transformation of the formula
 
 - **Before taking the conjugate:** $F(u,v)\,e^{+j\theta}$. This is the inverse-transform form.
 - **After taking the conjugate:** $F^*(u,v)\,e^{-j\theta}$. This is the forward-transform form.
@@ -140,7 +123,7 @@ That is the mathematical trick used by the book.
 
 ---
 
-## 9. Important: why does the book get f*(x,y)?
+### 9. Important: why does the book get f*(x,y)?
 
 This point can initially be confusing. After taking the conjugate of the inverse equation, we obtain $MN\,f^*(x,y)$, NOT $MN\,f(x,y)$. That is why the forward transform gives us the COMPLEX CONJUGATE of the desired image. Specifically:
 
@@ -159,7 +142,7 @@ This is why there are TWO conjugations in the procedure:
 
 ---
 
-## 10. Visual summary
+### 10. Visual summary
 
 ```
 F(u,v)
@@ -185,7 +168,7 @@ So the forward-transform algorithm has effectively been used as an inverse-trans
 
 ---
 
-## 11. Why this matters for FFT
+### 11. Why this matters for FFT
 
 This section is part of the book's "Implementation" discussion. The practical importance is that we may already have an efficient algorithm for computing the forward Fourier transform. Later, the book discusses the FAST FOURIER TRANSFORM (FFT).
 
@@ -220,7 +203,7 @@ IFFT2(F) = conjugate( FFT2( conjugate(F) ) ) / (MN)
 
 ---
 
-## 12. Connection with the previous section on separability
+### 12. Connection with the previous section on separability
 
 This is particularly useful for a 2-D image. Earlier, the book explains that the 2-D DFT is SEPARABLE. That means:
 
@@ -246,10 +229,23 @@ divide by MN
 
 ---
 
-## 13. The most important part to understand
+### 13. The most important part to understand
 
 > The book's trick is: Modify the input using complex conjugation so that the inverse-transform expression becomes mathematically identical to a forward-transform expression.
 
-## Topics
+## Example
 
-[[Fourier transform]]
+### 5. So what do we do in practice?
+
+Suppose we have $F(u,v)$ and want $f(x,y)$. The book's procedure is:
+
+1. **Step 1.** Take the complex conjugate of the frequency-domain image: $F^*(u,v)$
+2. **Step 2.** Put $F^*(u,v)$ into the SAME algorithm that calculates the forward DFT. The result is: $MN\,f^*(x,y)$
+3. **Step 3.** Take the complex conjugate of the result: $[MN\,f^*(x,y)]^*$. Since $MN$ is real: $= MN\,f(x,y)$
+4. **Step 4.** Divide by $MN$:
+
+$$f(x,y) = \frac{1}{MN}\left[\text{DFT}\{F^*(u,v)\}\right]^*$$
+
+This is the inverse Fourier transform, calculated using a forward-transform algorithm.
+
+---

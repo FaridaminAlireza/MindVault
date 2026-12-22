@@ -1,14 +1,10 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_horner_recurrence.py
-tags: [math/calculus, level/2-core]
 ---
 # Horner's method and recurrence
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_horner_recurrence.py`
-
+Index: [[Calculus index]]
 
 *Horner's method — the recurrence computers actually use to evaluate a polynomial*
 
@@ -18,28 +14,9 @@ $$f(x) = a_nx^n + a_{n-1}x^{n-1} + \dots + a_1x + a_0.$$
 
 Computers almost always evaluate this using **Horner's rule**, which rewrites the polynomial to expose a simple recurrence and needs only $n$ multiplications and $n$ additions.
 
-## Why Horner's rule works (derivation)
+## Key idea
 
-Start from the polynomial and factor $x$ repeatedly:
-
-$$
-\begin{aligned}
-f(x) &= a_nx^n + a_{n-1}x^{n-1} + \dots + a_1x + a_0 \\
-&= x\left(a_nx^{n-1} + a_{n-1}x^{n-2} + \dots + a_1\right) + a_0 \\
-&= x\left(x\left(a_nx^{n-2} + \dots + a_2\right) + a_1\right) + a_0 \\
-&= \left(\left(\left(a_nx + a_{n-1}\right)x + a_{n-2}\right)x + \dots\right)x + a_0.
-\end{aligned}
-$$
-
-Define a sequence $b_k$ by computing from the top coefficient down:
-
-$$b_n = a_n, \qquad \text{for } k = n-1, n-2, \dots, 0: \quad b_k = b_{k+1}\,x + a_k.$$
-
-After doing those steps, $b_0 = f(x)$.
-
-> This recurrence is exactly what Horner's method implements.
-
-## Algorithm (procedural)
+### Algorithm (procedural)
 
 1. Set result $= a_n$.
 2. For $k = n-1$ down to 0: result $=$ result $\cdot x + a_k$
@@ -47,27 +24,7 @@ After doing those steps, $b_0 = f(x)$.
 
 **Cost:** exactly $n$ multiplications and $n$ additions.
 
-## Worked example — careful step-by-step arithmetic
-
-Take the polynomial
-
-$$f(x) = 3x^4 - 5x^3 + 0x^2 + 2x - 1$$
-
-so coefficients are $a_4 = 3$, $a_3 = -5$, $a_2 = 0$, $a_1 = 2$, $a_0 = -1$. Evaluate at $x = 2$.
-
-Using the recurrence:
-
-1. $b_4 = a_4 = 3$.
-2. $b_3 = b_4 \cdot 2 + a_3 = 3 \cdot 2 + (-5)$. Compute: $3 \cdot 2 = 6$. Then $6 + (-5) = 1$. So $b_3 = 1$.
-3. $b_2 = b_3 \cdot 2 + a_2 = 1 \cdot 2 + 0 = 2$. So $b_2 = 2$.
-4. $b_1 = b_2 \cdot 2 + a_1 = 2 \cdot 2 + 2 = 6$. So $b_1 = 6$.
-5. $b_0 = b_1 \cdot 2 + a_0 = 6 \cdot 2 + (-1) = 11$. So $b_0 = 11$.
-
-Therefore $f(2) = 11$.
-
-You can check by expanding: $3 \cdot 2^4 - 5 \cdot 2^3 + 0 + 2 \cdot 2 - 1 = 48 - 40 + 0 + 4 - 1 = 11$.
-
-## Notes
+### Notes
 
 - **Efficiency:** Horner uses $O(n)$ operations ($n$ multiplies, $n$ adds). Naively computing powers separately can cost much more.
 - **Numerical stability:** Horner is generally better than naive power evaluation, but floating-point rounding and cancellation can still cause errors for ill-conditioned inputs.
@@ -91,7 +48,7 @@ print(horner_eval(coeffs, 2))  # prints 11
 
 ---
 
-## 1. Computing f'(x) alongside f(x) with almost no extra work
+### 1. Computing f'(x) alongside f(x) with almost no extra work
 
 You can compute $f(x)$ and $f'(x)$ in a single pass through the coefficients using a small companion recurrence (often called **synthetic differentiation**). The idea: while you form the Horner sequence for $f$, maintain a second accumulator that builds the derivative.
 
@@ -116,7 +73,7 @@ After the loop: $f(x) = b$, $f'(x) = c$.
 - $b$ implements the usual Horner recurrence: $b_k = b_{k+1}\,x + a_k$.
 - $c$ accumulates sums of the $b_{k+1}$ terms in the pattern that yields the derivative; algebraically this corresponds to differentiating the nested Horner form.
 
-### Worked example (same polynomial as above)
+#### Worked example (same polynomial as above)
 
 $f(x) = 3x^4 - 5x^3 + 0x^2 + 2x - 1$, $x = 2$. Coefficients: $a_4 = 3$, $a_3 = -5$, $a_2 = 0$, $a_1 = 2$, $a_0 = -1$.
 
@@ -150,7 +107,42 @@ def horner_with_derivative(coeffs, x):
 
 ---
 
-## 2. Demonstrate Horner with floating-point coefficients and show rounding error
+### Explanation of why this happens
+
+- Floating point stores numbers with a fixed number of significant bits. If two operands differ hugely in magnitude, adding the small one may change no significant digits of the large one, so the small one is effectively ignored (rounded away).
+- Cancellation occurs when you subtract nearly equal large numbers; the leading digits cancel leaving a small difference which may have far fewer accurate bits than either original operand.
+- Horner itself does not create cancellation; it simply performs the polynomial evaluation in a numerically efficient way. But it cannot avoid inherent issues of floating-point arithmetic. When coefficients or $x$ cause near-cancellation, results can be inaccurate.
+
+### Practical tips to reduce floating-point error
+
+- Rescale variables if possible (evaluate polynomial at a transformed $x$).
+- Use higher precision if required (decimal, mpfr, or arbitrary-precision libraries).
+- Reorder operations only when numerically justified — in general Horner is already a good choice.
+- Use compensated algorithms or libraries designed for numerically sensitive computations.
+
+## Example
+
+### Worked example — careful step-by-step arithmetic
+
+Take the polynomial
+
+$$f(x) = 3x^4 - 5x^3 + 0x^2 + 2x - 1$$
+
+so coefficients are $a_4 = 3$, $a_3 = -5$, $a_2 = 0$, $a_1 = 2$, $a_0 = -1$. Evaluate at $x = 2$.
+
+Using the recurrence:
+
+1. $b_4 = a_4 = 3$.
+2. $b_3 = b_4 \cdot 2 + a_3 = 3 \cdot 2 + (-5)$. Compute: $3 \cdot 2 = 6$. Then $6 + (-5) = 1$. So $b_3 = 1$.
+3. $b_2 = b_3 \cdot 2 + a_2 = 1 \cdot 2 + 0 = 2$. So $b_2 = 2$.
+4. $b_1 = b_2 \cdot 2 + a_1 = 2 \cdot 2 + 2 = 6$. So $b_1 = 6$.
+5. $b_0 = b_1 \cdot 2 + a_0 = 6 \cdot 2 + (-1) = 11$. So $b_0 = 11$.
+
+Therefore $f(2) = 11$.
+
+You can check by expanding: $3 \cdot 2^4 - 5 \cdot 2^3 + 0 + 2 \cdot 2 - 1 = 48 - 40 + 0 + 4 - 1 = 11$.
+
+### 2. Demonstrate Horner with floating-point coefficients and show rounding error
 
 Floating-point arithmetic is finite-precision. When coefficients differ greatly in magnitude or when cancellation occurs, Horner's method can produce results with significant rounding error — sometimes **catastrophic cancellation**. Here is a simple, dramatic example that shows the effect.
 
@@ -210,19 +202,25 @@ def horner_decimal(coeffs, x):
 print(horner_decimal(coeffs, Decimal('1')))   # prints Decimal('1')
 ```
 
-## Explanation of why this happens
+## Proof / derivation
 
-- Floating point stores numbers with a fixed number of significant bits. If two operands differ hugely in magnitude, adding the small one may change no significant digits of the large one, so the small one is effectively ignored (rounded away).
-- Cancellation occurs when you subtract nearly equal large numbers; the leading digits cancel leaving a small difference which may have far fewer accurate bits than either original operand.
-- Horner itself does not create cancellation; it simply performs the polynomial evaluation in a numerically efficient way. But it cannot avoid inherent issues of floating-point arithmetic. When coefficients or $x$ cause near-cancellation, results can be inaccurate.
+### Why Horner's rule works (derivation)
 
-## Practical tips to reduce floating-point error
+Start from the polynomial and factor $x$ repeatedly:
 
-- Rescale variables if possible (evaluate polynomial at a transformed $x$).
-- Use higher precision if required (decimal, mpfr, or arbitrary-precision libraries).
-- Reorder operations only when numerically justified — in general Horner is already a good choice.
-- Use compensated algorithms or libraries designed for numerically sensitive computations.
+$$
+\begin{aligned}
+f(x) &= a_nx^n + a_{n-1}x^{n-1} + \dots + a_1x + a_0 \\
+&= x\left(a_nx^{n-1} + a_{n-1}x^{n-2} + \dots + a_1\right) + a_0 \\
+&= x\left(x\left(a_nx^{n-2} + \dots + a_2\right) + a_1\right) + a_0 \\
+&= \left(\left(\left(a_nx + a_{n-1}\right)x + a_{n-2}\right)x + \dots\right)x + a_0.
+\end{aligned}
+$$
 
-## Topics
+Define a sequence $b_k$ by computing from the top coefficient down:
 
-[[Bit manipulation]] · [[Derivative]]
+$$b_n = a_n, \qquad \text{for } k = n-1, n-2, \dots, 0: \quad b_k = b_{k+1}\,x + a_k.$$
+
+After doing those steps, $b_0 = f(x)$.
+
+> This recurrence is exactly what Horner's method implements.

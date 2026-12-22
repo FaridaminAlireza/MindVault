@@ -1,17 +1,16 @@
 ---
 type: snippet
-level: 2-core
 subject: Sorting
-source: programming_cookbook/sort/quick_sort.py
-tags: [programming/sort, level/2-core]
 ---
 # Quick sort
 
-Map: [[Sorting (map)]] · Source: `programming_cookbook/sort/quick_sort.py`
+Index: [[Sorting index]]
 
 **Quick Sort** is a divide-and-conquer, comparison-based sorting algorithm.
 
-## How it works
+## Key idea
+
+### How it works
 
 1. Choose a **pivot** element from the array.
 2. **Partition** the array into two sub-arrays:
@@ -20,7 +19,7 @@ Map: [[Sorting (map)]] · Source: `programming_cookbook/sort/quick_sort.py`
 3. **Recursively** apply quick sort to the two sub-arrays.
 4. **Combine** the sorted sub-arrays with the pivot in the middle.
 
-## Time Complexity
+### Time Complexity
 
 | Case | Time |
 |---|---|
@@ -31,7 +30,7 @@ Map: [[Sorting (map)]] · Source: `programming_cookbook/sort/quick_sort.py`
 - There are about $\log n$ levels.
 - Therefore: $O(n)$ (per level) × $O(\log n)$ (levels) $= O(n \log n)$
 
-## Space Complexity
+### Space Complexity
 
 For creating new subarrays at each recursion, instead of doing in-place swaps:
 
@@ -39,6 +38,8 @@ For creating new subarrays at each recursion, instead of doing in-place swaps:
 - Total memory = $O(n \log n)$ in average case, $O(n^2)$ in worst case
 
 ## Example
+
+### Example
 
 ```
             [1,0,2,7,3,10,8]
@@ -133,7 +134,3 @@ print("Sorted array:", arr)
 # O(log n) for recursive stack (best and average cases).
 # O(n) in the worst case due to recursion depth (if the array is extremely unbalanced).
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Recursion]] · [[Sorting algorithms]]

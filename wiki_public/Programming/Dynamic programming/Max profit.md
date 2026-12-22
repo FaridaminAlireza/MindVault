@@ -1,22 +1,21 @@
 ---
 type: snippet
-level: 2-core
 subject: Dynamic programming
-source: programming_cookbook/dynamic_pr/max_profit.py
-tags: [programming/dynamic-pr, level/2-core]
 ---
 # Max profit
 
-Map: [[Dynamic programming (map)]] · Source: `programming_cookbook/dynamic_pr/max_profit.py`
+Index: [[Dynamic programming index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > "Best time to buy and sell a stock" (one buy, one sell). Instead of checking every buy–sell pair ($O(n^2)$), scan once and remember the cheapest price so far: the best profit for selling today is today's price minus that minimum. $O(n)$ time, $O(1)$ memory.
 
-## Problem
+## Key idea
+
+### Problem
 
 You're given an array `prices[]` where `prices[i]` is the price of a stock on day $i$. You must decide when to buy and sell to achieve the maximum profit.
 
-## The idea
+### The idea
 
 - Track the minimum price seen so far (`min_price`).
 - Track the maximum profit if you sold on each day (`max_profit`).
@@ -84,7 +83,3 @@ prices = [10,11,5,7,4,20,17]
 print(max_profit_v1(prices))
 print(max_profit_v2(prices))
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Dynamic programming]]

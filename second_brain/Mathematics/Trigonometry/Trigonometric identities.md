@@ -1,16 +1,14 @@
 ---
 type: concept
-level: 1-foundation
 subject: Trigonometry
-source: mathematical_concepts/trig_identity.py
-tags: [math/trigonometry, level/1-foundation]
 ---
 # Trigonometric identities
 
-Map: [[Trigonometry (map)]] · Source: `mathematical_concepts/trig_identity.py`
+Index: [[Trigonometry index]]
 
+## Key idea
 
-## What is an Identity in Trigonometry?
+### What is an Identity in Trigonometry?
 
 In trigonometry, an *identity* is an equation that is **true for all values** of the variable for which the expressions are defined. Identities do not depend on a particular angle; they work universally.
 
@@ -22,11 +20,11 @@ These are always true for every $\theta$ where the expressions make sense.
 
 ---
 
-## How to Prove an Identity
+### How to Prove an Identity
 
 There are two main methods used to prove trigonometric identities:
 
-### Method 1: Manipulate One Side (usually the more complicated side)
+#### Method 1: Manipulate One Side (usually the more complicated side)
 
 - Start with the **left-hand side (LHS)** or **right-hand side (RHS)**
 - Use known identities to simplify or transform it
@@ -50,7 +48,7 @@ $$
 
 Thus LHS = RHS → Identity proven.
 
-### Method 2: Bring All Terms to One Side and Show the Result is Zero
+#### Method 2: Bring All Terms to One Side and Show the Result is Zero
 
 - Rewrite: (LHS − RHS) or (LHS + negative RHS)
 - Simplify using known identities
@@ -76,7 +74,7 @@ Therefore, identity proven.
 
 ---
 
-## Helpful Tips for Proving Identities
+### Helpful Tips for Proving Identities
 
 1. Convert everything to sine and cosine if unsure
 2. Use algebra: factor, combine fractions, common denominators
@@ -90,7 +88,7 @@ Therefore, identity proven.
 
 ---
 
-## Summary
+### Summary
 
 **What is an identity?** A trigonometric equation that is true for all acceptable angle values
 

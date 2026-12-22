@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 2-core
 subject: Hash tables and prefix sums
-source: programming_cookbook/hash_table/2D_prefix_sum
-tags: [programming/hash-table, level/2-core]
 ---
 # 2D prefix sum
 
-Map: [[Hash tables and prefix sums (map)]] · Source: `programming_cookbook/hash_table/2D_prefix_sum`
+Index: [[Hash tables and prefix sums index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A **2D prefix sum** (also called a summed-area table or *integral image*) stores, for every cell $(i, j)$, the sum of all values in the rectangle from $(0,0)$ to $(i,j)$:
 >
 > $$P[i][j] = A[i][j] + P[i-1][j] + P[i][j-1] - P[i-1][j-1]$$
@@ -20,7 +17,7 @@ Map: [[Hash tables and prefix sums (map)]] · Source: `programming_cookbook/hash
 >
 > It is the 2D version of [[Prefix sum]] and is used in image processing to compute box filters quickly.
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > The first (sparse dictionary) example only computes prefix values at the non-zero cells. A prefix sum needs a value at **every** cell, so lookups such as `prefix2D[(i-1, j)]` for cells between the stored ones return 0 and give wrong totals. Also, `recct_sum` indexes `prefix2D[x2][y2]` like a list of lists, which does not work with the `(i, j)`-keyed dictionary built above it. The pixel (integral image) example later in the code is the reliable version.
 
 ## Code
@@ -80,7 +77,3 @@ prefix = [[0]*len(binary_grid[0]) for _ in binary_grid]
 # Example: prefix sum of population density grid
 # Then average = sum_rect / area
 ```
-
-## Topics
-
-[[Hash tables]] · [[Prefix sums]]

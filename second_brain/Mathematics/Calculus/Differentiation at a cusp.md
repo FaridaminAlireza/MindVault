@@ -1,18 +1,15 @@
 ---
 type: concept
-level: 1-foundation
 subject: Calculus
-source: mathematical_concepts/calc_differentiation_cusp_case.py
-tags: [math/calculus, level/1-foundation]
 ---
 # Differentiation at a cusp
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_differentiation_cusp_case.py`
+Index: [[Calculus index]]
 
 ![[cusp_sqrt.png|560]]
 *Figure: f(x) = √(1 + sin x) touches 0 at x = −π/2, where it behaves like |x + π/2|/√2: the left slope is −1/√2 and the right slope +1/√2, so f is not differentiable there.*
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Terminology: a point where the one-sided slopes are finite but unequal (like $\lvert x \rvert$ at 0) is usually called a **corner**. A **cusp** normally means the one-sided slopes go to $+\infty$ and $-\infty$ (like $\sqrt{\lvert x \rvert}$ at 0).
 
 A cusp happens when:
@@ -20,7 +17,9 @@ A cusp happens when:
 - The function approaches a point continuously ($f(x) \to f(x_0)$)
 - But the slope from the left and right are finite but unequal, often with opposite signs
 
-## General principle
+## Key idea
+
+### General principle
 
 If a function has the form $f(x) = \sqrt{g(x)}$ and $g(x_0) = 0$ while $g(x)$ behaves like $(x - x_0)^2$ near $x_0$, then $\sqrt{g(x)}$ behaves like $|x - x_0|$.
 
@@ -28,7 +27,9 @@ If a function has the form $f(x) = \sqrt{g(x)}$ and $g(x_0) = 0$ while $g(x)$ be
 
 ---
 
-## Example 1: f(x) = √(1 + sin x)
+## Example
+
+### Example 1: f(x) = √(1 + sin x)
 
 $f(x) = \sqrt{1 + \sin x}$ is NOT differentiable at
 
@@ -93,7 +94,7 @@ The two one-sided limits are NOT equal.
 
 ---
 
-## Example 2: g(x) = √(1 − cos x)
+### Example 2: g(x) = √(1 − cos x)
 
 $$g(x) = \sqrt{1 - \cos x}$$
 
@@ -109,7 +110,7 @@ This expression has different left- and right-hand limits at 0, so $g$ is not di
 
 ---
 
-## Example 3: g(x) = (x − 2)²
+### Example 3: g(x) = (x − 2)²
 
 $$g(x) = (x - 2)^2, \qquad f(x) = \sqrt{g(x)} = \sqrt{(x - 2)^2} = |x - 2|$$
 
@@ -122,7 +123,3 @@ Check derivative near $x = 2$:
 Since the left-hand and right-hand derivatives are not equal, the derivative at $x = 2$ does not exist.
 
 > This shows that $\sqrt{g(x)}$ behaves like $|x - 2|$ near $x = 2$ and has a sharp corner at $x = 2$.
-
-## Topics
-
-[[Derivative]]

@@ -1,16 +1,14 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_fourier_transfrom_implementation.py
-tags: [math/image-processing, level/2-core]
 ---
 # Implementing the Fourier transform
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_fourier_transfrom_implementation.py`
+Index: [[Image processing index]]
 
+## Key idea
 
-## Introduction
+### Introduction
 
 When working with real digital images, we must know how the transform is actually computed on a computer. The goal is to move from theory to actual computation.
 
@@ -21,9 +19,9 @@ When working with real digital images, we must know how the transform is actuall
 
 ---
 
-## Important Fourier transform properties
+### Important Fourier transform properties
 
-### 1. Linearity
+#### 1. Linearity
 
 In linear algebra, a transformation $T$ is called linear if it satisfies both:
 
@@ -52,7 +50,7 @@ $$a f_1(x,y) + b f_2(x,y) \;\Leftrightarrow\; a F_1(u,v) + b F_2(u,v)$$
 >
 > The "thing" being transformed is the entire function, not the variable $x$. For example: $f(x) = \sin(x)$. Here, $x$ is the input/coordinate, while $f$ is the function itself. The Fourier transform operates on the whole function $f$, not directly on the variable $x$.
 
-### 2. Translation (Shifting)
+#### 2. Translation (Shifting)
 
 **Shifting property of the Fourier transform.** The shifting property says: if $f(x) \Leftrightarrow F(u)$, then shifting the function in the spatial domain, $f(x - x_0)$, produces a phase shift in the Fourier domain: $F(u)\,e^{-j2\pi ux_0}$. Therefore:
 
@@ -69,7 +67,7 @@ $$G(u) = F(u)\,e^{-j2\pi u\cdot3} = F(u)\,e^{-j6\pi u}$$
 
 Therefore: Image position mainly affects phase information.
 
-### 3. Frequency Shifting
+#### 3. Frequency Shifting
 
 Multiplying an image by $(-1)^{x+y}$ moves the Fourier spectrum origin from the upper-left corner to the center.
 
@@ -78,7 +76,7 @@ Multiplying an image by $(-1)^{x+y}$ moves the Fourier spectrum origin from the 
 
 This makes the spectrum easier to visualize and filter.
 
-### 4. Conjugate Symmetry
+#### 4. Conjugate Symmetry
 
 For real-valued images:
 
@@ -86,7 +84,7 @@ $$F(-u,-v) = F^*(u,v)$$
 
 **Meaning:** Part of the spectrum contains redundant information. Knowing one side of the spectrum determines the other side.
 
-### 5. Convolution Property
+#### 5. Convolution Property
 
 Spatial-domain convolution, $g(x,y) = f(x,y) * h(x,y)$, corresponds to:
 
@@ -94,13 +92,13 @@ $$G(u,v) = F(u,v)\,H(u,v)$$
 
 **Meaning:** Convolution in the spatial domain becomes multiplication in the frequency domain. This is the foundation of frequency-domain filtering.
 
-### 6. Multiplication Property
+#### 6. Multiplication Property
 
 Multiplication in the spatial domain corresponds to convolution in the frequency domain. This is essentially the reverse of the convolution property.
 
 ---
 
-## Implementing frequency-domain filtering
+### Implementing frequency-domain filtering
 
 A typical frequency-domain filtering procedure is:
 
@@ -116,7 +114,7 @@ A typical frequency-domain filtering procedure is:
 
 ---
 
-## Computational cost of the DFT
+### Computational cost of the DFT
 
 The direct computation of the DFT is expensive. For an image with $MN$ pixels, the amount of computation grows approximately as $(MN)^2$. This becomes extremely large for typical image sizes.
 
@@ -124,7 +122,7 @@ The direct computation of the DFT is expensive. For an image with $MN$ pixels, t
 
 ---
 
-## Fast Fourier Transform (FFT)
+### Fast Fourier Transform (FFT)
 
 The FFT is not a different transform. It computes exactly the same DFT. The difference is that it computes the result much more efficiently.
 
@@ -134,7 +132,7 @@ The FFT is not a different transform. It computes exactly the same DFT. The diff
 - Combine the results efficiently.
 - This divide-and-conquer approach greatly reduces computation time.
 
-### Computational advantage of FFT
+#### Computational advantage of FFT
 
 | Method | Operations |
 |---|---|
@@ -157,10 +155,6 @@ Because of this improvement, Fourier-based image processing becomes practical.
 | Many image-processing applications would not be feasible. | Frequency-domain filtering becomes practical. |
 | | Most modern image-processing software relies on FFT algorithms. |
 
-## Topics
+## Related
 
-[[Convolution]] · [[Fourier transform]]
-
-## See also (other sources)
-
-- [[The DFT - FFT (regular sampling)]]
+- [[Theory 06 - Spectral analysis#2. The DFT / FFT (regular sampling)|The DFT - FFT (regular sampling)]]

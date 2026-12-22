@@ -1,14 +1,10 @@
 ---
 type: concept
-level: 2-core
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_curvature_derivation.py
-tags: [math/geometry-processing, level/2-core]
 ---
 # Curvature derivation
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_curvature_derivation.py`
-
+Index: [[Geometry processing index]]
 
 *Derivation of the plane curve curvature formula*
 
@@ -28,7 +24,9 @@ Therefore, the main task is to compute $dT/dt$.
 
 ---
 
-## 1. Differentiate the unit tangent
+## Key idea
+
+### 1. Differentiate the unit tangent
 
 Starting from $T = (x', y')/v$, use the quotient rule (or product rule with $v^{-1}$):
 
@@ -38,7 +36,7 @@ To continue, we need $v'$.
 
 ---
 
-## 2. Differentiate the speed v
+### 2. Differentiate the speed v
 
 Since $v = \sqrt{x'^2 + y'^2}$, apply the chain rule:
 
@@ -56,7 +54,7 @@ where $v^2 = x'^2 + y'^2$.
 
 ---
 
-## 3. Simplify the numerator
+### 3. Simplify the numerator
 
 **First component:**
 
@@ -84,7 +82,7 @@ $$\frac{dT}{dt} = \frac{(x'y'' - y'x'')\,(-y', x')}{v^3}$$
 
 ---
 
-## 4. Compute the magnitude
+### 4. Compute the magnitude
 
 Take the norm:
 
@@ -100,7 +98,7 @@ $$\left\|\frac{dT}{dt}\right\| = \frac{|x'y'' - y'x''|}{v^2}$$
 
 ---
 
-## 5. Convert to curvature
+### 5. Convert to curvature
 
 Since $k = \|dT/ds\|$ and $dT/ds = (1/v)\,dT/dt$, we obtain
 
@@ -111,7 +109,3 @@ Finally, replacing $v = \sqrt{x'^2 + y'^2}$ gives
 $$\boxed{k(t) = \frac{|x'y'' - y'x''|}{(x'^2 + y'^2)^{3/2}}}$$
 
 This is the standard curvature formula for a plane curve parameterized by an arbitrary parameter $t$.
-
-## Topics
-
-[[Curvature]] · [[Derivative]]

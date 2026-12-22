@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 2-core
 subject: Recursion
-source: programming_cookbook/recursion/dfs.py
-tags: [programming/recursion, level/2-core]
 ---
 # DFS (recursion)
 
-Map: [[Recursion (map)]] · Source: `programming_cookbook/recursion/dfs.py`
+Index: [[Recursion index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Depth-first search (DFS)** explores a graph by going as deep as possible along one path before backtracking. The recursive version lets the call stack remember where to come back to; the iterative version uses an explicit stack (`list.pop()`). A `visited` set prevents visiting a node twice, so DFS runs in $O(V + E)$.
 >
 > Compare [[Breadth-first search]], which visits nodes level by level with a queue. See also [[Depth-first search]] and [[Flood fill]].
@@ -123,11 +120,7 @@ dfs_iterative(root)  # Output: 1 2 4 5 3
 #  we need a visited set to avoid cycles.
 ```
 
-## Topics
-
-[[Graph search]] · [[Recursion]] · [[Trees]]
-
-## See also (other sources)
+## Related
 
 - [[How to read maths books (example)]]
 - [[Octrees]]

@@ -1,25 +1,23 @@
 ---
 type: concept
-level: 1-foundation
 subject: Calculus
-source: mathematical_concepts/calc_angular_frequency.py
-tags: [math/calculus, level/1-foundation]
 ---
 # Angular frequency
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_angular_frequency.py`
-
+Index: [[Calculus index]]
 
 *Frequency vs angular (circular) frequency*
 
-## 1) Frequency (f)
+## Key idea
+
+### 1) Frequency (f)
 
 - **Symbol:** $f$
 - **Unit:** Hertz (Hz) = cycles per second
 - **Meaning:** How many complete cycles happen per second.
 - **Example:** If a signal repeats 10 times per second: $f = 10$ Hz
 
-## 2) Angular (Circular) Frequency (ω)
+### 2) Angular (Circular) Frequency (ω)
 
 - **Symbol:** $\omega$
 - **Unit:** radians per second (rad/s)
@@ -29,14 +27,14 @@ Since one full cycle $= 2\pi$ radians:
 
 $$\omega = 2\pi f, \qquad f = \frac{\omega}{2\pi}$$
 
-## Why Two Different Quantities?
+### Why Two Different Quantities?
 
 - In electronics & signal processing: $\sin(2\pi f t)$
 - In physics & differential equations: $\sin(\omega t)$
 
 Using $\omega$ makes equations cleaner (no repeated $2\pi$).
 
-## Relationship Between Cycles and Radians
+### Relationship Between Cycles and Radians
 
 One full cycle = 360° = $2\pi$ radians.
 
@@ -46,7 +44,7 @@ $$5 \times 2\pi = 10\pi \text{ radians}$$
 
 This is radians per second — not total radians in general, but rate of phase change.
 
-## Why Is This Important?
+### Why Is This Important?
 
 > Because oscillations are rotations in disguise.
 
@@ -57,7 +55,7 @@ A sine wave $\sin(\omega t)$ is the vertical projection of uniform circular moti
 
 That rate is angular frequency ($\omega$).
 
-## When Is One Cycle = 2π?
+### When Is One Cycle = 2π?
 
 One cycle equals $2\pi$ when we measure phase in radians. This happens when:
 
@@ -70,7 +68,7 @@ One cycle equals $2\pi$ when we measure phase in radians. This happens when:
 
 Because $\sin(\theta) = \sin(\theta + 2\pi)$, periodicity in radians is always $2\pi$.
 
-## When Is One Cycle NOT 2π?
+### When Is One Cycle NOT 2π?
 
 Only when measuring differently:
 
@@ -91,7 +89,7 @@ So "one cycle" depends on what variable you're measuring.
 
 But in phase space, one cycle is always $2\pi$.
 
-## Why Physicists Prefer ω?
+### Why Physicists Prefer ω?
 
 Harmonic oscillator equation:
 
@@ -103,7 +101,7 @@ $$\frac{d^2x}{dt^2} + (2\pi f)^2 x = 0$$
 
 Using $\omega$ keeps equations simpler.
 
-## Deep Intuition
+### Deep Intuition
 
 Think of oscillation as rotation. Constant rotation speed → constant angular frequency. Sine wave = projection of rotation. So:
 
@@ -113,7 +111,3 @@ Think of oscillation as rotation. Constant rotation speed → constant angular f
 Mathematically: $\omega = \dfrac{d\theta}{dt}$
 
 > Oscillation = rotation in disguise.
-
-## Topics
-
-[[Circular statistics]] · [[Rotation]]

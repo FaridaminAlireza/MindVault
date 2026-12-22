@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Hash tables and prefix sums
-source: programming_cookbook/hash_table/range_sum
-tags: [programming/hash-table, level/1-foundation]
 ---
 # Range sum
 
-Map: [[Hash tables and prefix sums (map)]] · Source: `programming_cookbook/hash_table/range_sum`
+Index: [[Hash tables and prefix sums index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The **range sum** of an array between indices $L$ and $R$ is $a_L + \dots + a_R$. With a [[Prefix sum|prefix array]] $P[i] = a_0 + \dots + a_i$, it is a single subtraction: $P[R] - P[L-1]$ (or just $P[R]$ when $L = 0$). Example: for `[1, 2, 3, 4, 5]`, sum(1..3) = $P[3] - P[0] = 10 - 1 = 9$.
 
 ## Code
@@ -27,7 +24,3 @@ def range_sum(L, R):
 
 print(range_sum(1, 3))  # Sum from index 1 to 3 -> 2+3+4 = 9
 ```
-
-## Topics
-
-[[Hash tables]] · [[Prefix sums]]

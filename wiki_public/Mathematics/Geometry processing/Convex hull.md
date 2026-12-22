@@ -1,21 +1,19 @@
 ---
 type: concept
-level: 2-core
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_convex_hull.py
-tags: [math/geometry-processing, level/2-core]
 ---
 # Convex hull
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_convex_hull.py`
+Index: [[Geometry processing index]]
 
 ![[convex_hull.png|560]]
 *Figure: The convex hull is the smallest convex polygon containing all points (like a rubber band around them); here computed with Andrew's monotone chain, which keeps only left turns.*
 
-
 *Geometry study notes: convexity, convex hulls, and related shapes (plain-text study notes)*
 
-## 1. The basic idea: shapes and their boundaries
+## Key idea
+
+### 1. The basic idea: shapes and their boundaries
 
 A geometric shape can be thought of as a set of points. Sometimes we care about just the boundary; sometimes we care about the whole filled-in region.
 
@@ -34,7 +32,7 @@ A geometric shape can be thought of as a set of points. Sometimes we care about 
 
 A shape may be described by its outline, but many geometric definitions concern every point in the filled region, not only the outline.
 
-## 2. Convex and non-convex shapes
+### 2. Convex and non-convex shapes
 
 **Convex set:** a set is convex if, whenever you choose any two points in the set, the entire straight line segment joining them also lies in the set.
 
@@ -57,17 +55,7 @@ Imagine choosing two points anywhere inside a filled shape and drawing a straigh
 
 The word "convex" does not simply mean round or curved. A square is convex, and a circle's filled disk is convex. A shape can have straight or curved boundaries and still be convex.
 
-## 3. Why the rubber-band analogy works
-
-Imagine nails placed at several points on a board. Stretch a flexible rubber band around the outside of all the nails, then release it so it tightens. The taut band forms the boundary of the convex hull of the points.
-
-**Why a rubber band?** A rubber band can stretch around the outermost points and pull tight. Wherever no point pushes it outward, it contracts into a straight segment. It ends up enclosing all the nails with the smallest convex boundary.
-
-**Why not a loose rope or yarn?** A loose rope or yarn can sag, bend, or keep extra slack, so it may not settle into the tight outer boundary. The analogy assumes a flexible band that is stretched around the points and becomes taut. The essential idea is tension and tightening, not the material itself: a suitably tensioned cord could illustrate the same idea.
-
-The band does not trace every point or every indentation in the original collection. It wraps around the outside and bridges inward dents with straight segments.
-
-## 4. Convex hull
+### 4. Convex hull
 
 **Convex hull:** the smallest convex set that contains all the given points. "Smallest" means that no smaller convex set can contain all the points. "Convex" means that every segment between two points in the hull stays inside the hull.
 
@@ -97,7 +85,7 @@ The weights make $q$ a weighted average, so $q$ cannot lie beyond the points in 
 
 > **Connection to mesh geometry:** If a mesh vertex is defined as a weighted average of its neighboring vertices using positive weights that sum to 1, its new position lies inside the convex hull of those neighbors. This is a local statement about one vertex; by itself, it does not automatically prove that an entire mesh cannot fold or cross.
 
-## 5. Related idea: convex combination
+### 5. Related idea: convex combination
 
 **Convex combination:** a weighted average of points with nonnegative weights that add up to 1.
 
@@ -111,7 +99,7 @@ The weights make $q$ a weighted average, so $q$ cannot lie beyond the points in 
 
 For example: $q = 2\cdot0 + (-1)\cdot10 = -10$. The weights add to 1, but one is negative, so this is not a convex combination.
 
-## 6. Star-shaped sets: related to, but not the same as, convex
+### 6. Star-shaped sets: related to, but not the same as, convex
 
 **Star-shaped set:** a set is star-shaped if there is at least one point inside it from which every point in the set can be reached by a straight segment that stays entirely inside the set. That special point is called a **star center** or **kernel point**.
 
@@ -124,7 +112,7 @@ Every convex set is star-shaped: choose any point in the set as the star center.
 
 A star-shaped polygon is not necessarily shaped like a regular five-pointed star; "star-shaped" is a mathematical visibility property.
 
-## 7. Simple, self-intersecting, and complex outlines
+### 7. Simple, self-intersecting, and complex outlines
 
 - **Simple polygon:** a polygon whose edges meet only at shared endpoints of neighboring edges. Its boundary does not cross itself.
 - **Self-intersecting polygon:** a polygon whose boundary crosses itself. A bow-tie outline is a common example.
@@ -136,7 +124,7 @@ A star-shaped polygon is not necessarily shaped like a regular five-pointed star
 
 A convex hull of finitely many planar points has a simple convex polygon as its boundary when the points are not all collinear and duplicate/degenerate cases are handled in the usual way.
 
-## 8. Circle, disk, sphere, and ball
+### 8. Circle, disk, sphere, and ball
 
 | Term | Meaning |
 |---|---|
@@ -150,7 +138,7 @@ The distinction is useful:
 - Circle = boundary in 2D; disk = filled region in 2D.
 - Sphere = boundary in 3D; ball = filled region in 3D.
 
-## 9. Polyhedra and three-dimensional convexity
+### 9. Polyhedra and three-dimensional convexity
 
 - **Polyhedron:** a three-dimensional solid whose boundary is made of flat polygonal faces, such as a cube or tetrahedron.
 - **Convex polyhedron:** a polyhedron with no inward dents. The segment joining any two points in the solid stays inside it.
@@ -159,7 +147,7 @@ The distinction is useful:
 
 The convex hull of points in 3D can have polygonal faces, edges, and vertices. Points strictly inside the hull do not become vertices of the hull.
 
-## 10. Bounding box and bounding circle
+### 10. Bounding box and bounding circle
 
 - **Bounding box:** a box or rectangle that contains the whole shape or all the points. A common computer-graphics version is axis-aligned: its sides are parallel to the coordinate axes.
 - **Axis-aligned bounding box (AABB):** the smallest such rectangle or box aligned with the axes that contains the object.
@@ -173,7 +161,7 @@ The convex hull of points in 3D can have polygonal faces, edges, and vertices. P
 - A convex hull follows the outer arrangement more closely, using straight edges in the finite planar-point case.
 - All three enclose the data, but they optimize or describe different things.
 
-## 11. Diameter, perimeter, area, and extreme points
+### 11. Diameter, perimeter, area, and extreme points
 
 | Term | Meaning |
 |---|---|
@@ -186,7 +174,7 @@ The convex hull of points in 3D can have polygonal faces, edges, and vertices. P
 
 The convex hull is often useful because it identifies the outermost structure while ignoring interior points.
 
-## 12. Half-planes and supporting lines
+### 12. Half-planes and supporting lines
 
 - **Line:** an infinite straight path in two directions.
 - **Line segment:** the finite portion between two endpoints.
@@ -197,7 +185,7 @@ For a convex polygon, each edge lies on a supporting line. The polygon lies enti
 
 The rubber-band picture connects to this: when the band is taut along a straight section, that section lies on a supporting line of the hull. The line touches the outermost points while the other points remain on the inside side. In 3D, the corresponding concept is a supporting plane.
 
-## 13. Hulls and boundaries: important distinctions
+### 13. Hulls and boundaries: important distinctions
 
 | Term | Meaning |
 |---|---|
@@ -210,7 +198,7 @@ The rubber-band picture connects to this: when the band is taut along a straight
 
 > Do not treat "convex hull," "boundary," "outline," and "bounding box" as synonyms. They mean different things.
 
-## 14. Why convexity matters in geometry and meshes
+### 14. Why convexity matters in geometry and meshes
 
 Convexity is useful because it gives strong guarantees:
 
@@ -221,7 +209,7 @@ Convexity is useful because it gives strong guarantees:
 
 For Tutte-style mesh embedding, the boundary is placed on a strictly convex polygon, and each interior vertex is placed at a weighted average of its neighbors with positive weights that sum to 1. Under the theorem's other graph/connectivity assumptions, this supports a crossing-free planar embedding. The convex boundary condition is not a claim that the original 3D surface itself must be convex; it concerns the 2D boundary placement in the planar embedding.
 
-## 15. Quick comparison
+### 15. Quick comparison
 
 | Term | Meaning |
 |---|---|
@@ -238,7 +226,7 @@ For Tutte-style mesh embedding, the boundary is placed on a strictly convex poly
 
 > **The precise meaning of the convex hull:** The convex hull is the smallest convex set containing the given points. "Smallest" means that the hull is contained in every other convex set that contains those points. For example, a large square might contain all the points, but the convex hull could be a much smaller polygon that follows their outer arrangement. The hull may have fewer edges than that square, but minimizing the number of edges is not the goal. Remember: smallest region, not fewest edges.
 
-## 16. A final mental picture
+### 16. A final mental picture
 
 Imagine points scattered on a flat board.
 
@@ -252,6 +240,14 @@ Imagine points scattered on a flat board.
 
 > That is the central connection: convexity is a property of a region; the convex hull is the smallest convex region enclosing given points; the rubber-band analogy gives a physical way to imagine constructing it.
 
-## Topics
+## Proof / derivation
 
-[[Polygon meshes]]
+### 3. Why the rubber-band analogy works
+
+Imagine nails placed at several points on a board. Stretch a flexible rubber band around the outside of all the nails, then release it so it tightens. The taut band forms the boundary of the convex hull of the points.
+
+**Why a rubber band?** A rubber band can stretch around the outermost points and pull tight. Wherever no point pushes it outward, it contracts into a straight segment. It ends up enclosing all the nails with the smallest convex boundary.
+
+**Why not a loose rope or yarn?** A loose rope or yarn can sag, bend, or keep extra slack, so it may not settle into the tight outer boundary. The analogy assumes a flexible band that is stretched around the points and becomes taut. The essential idea is tension and tightening, not the material itself: a suitably tensioned cord could illustrate the same idea.
+
+The band does not trace every point or every indentation in the original collection. It wraps around the outside and bridges inward dents with straight segments.

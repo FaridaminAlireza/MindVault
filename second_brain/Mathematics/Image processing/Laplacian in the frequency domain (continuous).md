@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 3-advanced
 subject: Image processing
-source: mathematical_concepts/img_laplacian_frequency_domain_continous.py
-tags: [math/image-processing, level/3-advanced]
 ---
 # Laplacian in the frequency domain (continuous)
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_laplacian_frequency_domain_continous.py`
+Index: [[Image processing index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Section 13: the sharpened transform is written $F \cdot [-4\pi^2(u^2+v^2)F]$. It should be a subtraction: $F - \big(-4\pi^2(u^2+v^2)\big)F = \big[1 + 4\pi^2(u^2+v^2)\big]F$.
 
-## 1. Introduction
+## Key idea
+
+### 1. Introduction
 
 The Laplacian is a second-order derivative operator. Its purpose is to measure how rapidly image intensity changes in space. Because derivatives respond strongly to rapid changes, the Laplacian is useful for:
 
@@ -25,7 +24,7 @@ Unlike gradient operators, which measure change in a specific direction, the Lap
 
 ---
 
-## 2. The spatial-domain Laplacian
+### 2. The spatial-domain Laplacian
 
 For a continuous image $f(x,y)$ the Laplacian is defined as:
 
@@ -40,7 +39,7 @@ $$\nabla^2 f(x,y) = \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\par
 
 ---
 
-## 3. Why study the Laplacian in the frequency domain?
+### 3. Why study the Laplacian in the frequency domain?
 
 The advantage is that differentiation becomes multiplication. Instead of calculating derivatives directly, we multiply by a simple function.
 
@@ -52,7 +51,7 @@ The advantage is that differentiation becomes multiplication. Instead of calcula
 
 ---
 
-## 4. Fourier transform property of derivatives
+### 4. Fourier transform property of derivatives
 
 The key result is:
 
@@ -65,7 +64,7 @@ This is the foundation of the Laplacian frequency-domain formula.
 
 ---
 
-## 5. For the second derivative
+### 5. For the second derivative
 
 *(For continuous Fourier transform)*
 
@@ -76,7 +75,7 @@ Let $F(u,v)$ be the Fourier transform of $f(x,y)$.
 
 ---
 
-## 6. Simplifying the square
+### 6. Simplifying the square
 
 Recall: $j^2 = -1$. Therefore:
 
@@ -92,7 +91,7 @@ $$\mathcal{F}\left[\frac{\partial^2 f}{\partial y^2}\right] = -4\pi^2v^2\,F(u,v)
 
 ---
 
-## 7. Deriving the Laplacian formula
+### 7. Deriving the Laplacian formula
 
 The Laplacian is $\partial^2 f/\partial x^2 + \partial^2 f/\partial y^2$. Using linearity:
 
@@ -110,7 +109,7 @@ This is the fundamental frequency-domain Laplacian formula for continuous domain
 
 ---
 
-## 9. Why does this emphasize high frequencies?
+### 9. Why does this emphasize high frequencies?
 
 Observe the factor $(u^2+v^2)$.
 
@@ -126,7 +125,7 @@ This is why the Laplacian behaves as a highpass operator.
 
 ---
 
-## 10. Radial interpretation
+### 10. Radial interpretation
 
 Distance from the frequency origin is $D^2 = u^2 + v^2$. Therefore the Laplacian multiplier may also be written as:
 
@@ -136,7 +135,7 @@ This shows that the response depends only on distance from the origin. Therefore
 
 ---
 
-## 11. Laplacian filter shape
+### 11. Laplacian filter shape
 
 - **At the frequency origin:** $u = 0$, $v = 0$. Therefore $H = 0$.
 - **Moving away from the center:** $D$ increases. Therefore $H$ increases proportionally to $D^2$.
@@ -145,7 +144,7 @@ Unlike lowpass filters, the Laplacian is weakest at the center and strongest nea
 
 ---
 
-## 12. Sharpening using the Laplacian
+### 12. Sharpening using the Laplacian
 
 The Laplacian itself highlights rapid changes. To sharpen an image, combine the original image with its Laplacian. General form:
 
@@ -155,7 +154,7 @@ The sign convention depends on the definition used for the Laplacian. Some texts
 
 ---
 
-## 13. Frequency-domain sharpening formula
+### 13. Frequency-domain sharpening formula
 
 Let $F(u,v)$ be the image transform. The Laplacian transform is $-4\pi^2(u^2+v^2)F(u,v)$. The sharpened image transform becomes:
 
@@ -169,7 +168,7 @@ This is the frequency-domain sharpening filter.
 
 ---
 
-## 14. Interpreting the sharpening filter
+### 14. Interpreting the sharpening filter
 
 The multiplier is $1 + 4\pi^2(u^2+v^2)$.
 
@@ -178,7 +177,7 @@ The multiplier is $1 + 4\pi^2(u^2+v^2)$.
 
 ---
 
-## Key properties of Laplacian filter
+### Key properties of Laplacian filter
 
 - Isotropic.
 - Depends only on distance from the origin.
@@ -191,7 +190,3 @@ The multiplier is $1 + 4\pi^2(u^2+v^2)$.
 $$H(u,v) = 1 + 4\pi^2(u^2+v^2) \quad\text{or equivalently}\quad H(u,v) = 1 + 4\pi^2D^2$$
 
 This filter preserves low frequencies while increasingly amplifying higher frequencies as distance from the frequency origin increases.
-
-## Topics
-
-[[Derivative]] · [[Fourier transform]] · [[Frequency-domain filtering]] · [[Laplacian]]

@@ -1,18 +1,15 @@
 ---
 type: concept
-level: 1-foundation
 subject: Probability and statistics
-source: mathematical_concepts/stochastic_probability_definition.ipynb
-tags: [math/probability-statistics, level/1-foundation]
 ---
 # Probability definitions
 
-Map: [[Probability and statistics (map)]] · Source: `mathematical_concepts/stochastic_probability_definition.ipynb`
+Index: [[Probability and statistics index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The formal starting point of probability: a **sample space** $\Omega$ (all possible outcomes), **events** (subsets of $\Omega$), and a **probability function** $P$ that assigns each event a number in $[0, 1]$ with $P(\Omega) = 1$ and additivity for disjoint events. The note then builds product sample spaces for repeated independent experiments, with a biased-coin example.
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Product of sample spaces: an outcome is an **element** of a sample space, so $\omega_1 \in \Omega_1$ (not $\omega_1 \subset \Omega_1$).
 
 ### Sample spaces:
@@ -26,7 +23,9 @@ Therefore, the total number of possible permutations of $n$ distinct objects is:
 
 $$n! = n \cdot (n - 1) \cdot (n - 2) \cdots 3 \cdot 2 \cdot 1$$
 
-## Events
+## Key idea
+
+### Events
 
 Subsets of the sample space are called **events**. An event $A$ occurs if the outcome of the experiment is an element of the set $A$.
 
@@ -47,7 +46,7 @@ $$E \cap G = \{4, 6\}$$
 **DeMorgan's laws:** For any two events A and B:
 $$(A \cup B)^c = A^c \cap B^c  \text{  and  } (A \cap B)^c = A^c \cup B^c$$
 
-## Probability Function $P$
+### Probability Function $P$
 
 A **probability function** $P$ on a finite or infinite sample space $\Omega$ assigns to each event $A \subseteq \Omega$ a number $P(A) \in [0, 1]$ such that:
 
@@ -67,11 +66,25 @@ $P(A) = P(A \cap B) + P(A \cap B^c)$
 The probability of union: $P(A \cup B) = P(A) + P(B) - P (A \cap B)$ 
 The probability of complement: $A \cup A^c = \Omega$,  $P(A^c) = 1 - P(A)$
 
-### Product of sample spaces
+#### Product of sample spaces
 
 $$\Omega = \Omega_1 \times \Omega_2 \times \Omega_3 = \{(\omega_1, \omega_2, \omega_3): \omega_1 \subset \Omega_1, \omega_2 \subset \Omega_2, \omega_3 \subset \Omega_3\}$$
 
-## Example: Tossing a Biased Coin Three Times
+### General Probability Function for Independent Events
+
+More generally, if the sample space $\Omega$ is the Cartesian product of $n$ independent sample spaces:
+
+$$\Omega = \Omega_1 \times \Omega_2 \times \dots \times \Omega_n$$
+
+Then the probability of an outcome $(\omega_1, \omega_2, \dots, \omega_n)$ is the product of the probabilities of each individual outcome:
+
+$$P((\omega_1, \omega_2, \dots, \omega_n)) = p_1 \cdot p_2 \cdot \dots \cdot p_n$$
+
+where each $\omega_i$ has probability $p_i$.
+
+## Example
+
+### Example: Tossing a Biased Coin Three Times
 
 Suppose we repeat an experiment three times—flipping a biased coin—where the outcome of each flip is either 1 (heads/success) or 0 (tails/failure). Let the probability of heads be $p$, and tails be $1 - p$.
 
@@ -89,15 +102,3 @@ Each outcome in $A$ has a probability of $p(1 - p)^2$, since one flip is a succe
 There are 3 such outcomes in total, so the probability of event $A$ is:
 
 $$P(A) = 3 \cdot p \cdot (1 - p)^2$$
-
-## General Probability Function for Independent Events
-
-More generally, if the sample space $\Omega$ is the Cartesian product of $n$ independent sample spaces:
-
-$$\Omega = \Omega_1 \times \Omega_2 \times \dots \times \Omega_n$$
-
-Then the probability of an outcome $(\omega_1, \omega_2, \dots, \omega_n)$ is the product of the probabilities of each individual outcome:
-
-$$P((\omega_1, \omega_2, \dots, \omega_n)) = p_1 \cdot p_2 \cdot \dots \cdot p_n$$
-
-where each $\omega_i$ has probability $p_i$.

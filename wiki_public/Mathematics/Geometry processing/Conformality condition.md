@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_conformality_condition.py
-tags: [math/geometry-processing, level/2-core]
 ---
 # Conformality condition
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_conformality_condition.py`
-
+Index: [[Geometry processing index]]
 
 *Understanding the conformality condition*
 
-## 1. The main idea
+## Key idea
+
+### 1. The main idea
 
 We have a map from a surface in 3D to a flat region in 2D.
 
@@ -28,7 +26,7 @@ Compare two kinds of gradients:
 
 These gradients are related, but they describe different things.
 
-## 2. What are iso-u and iso-v lines?
+### 2. What are iso-u and iso-v lines?
 
 - An **iso-u line** contains points with the same $u$-value.
 - An **iso-v line** contains points with the same $v$-value.
@@ -41,7 +39,7 @@ For example, imagine ordinary Cartesian coordinates. Iso-u lines are vertical li
 
 The same idea applies to coordinates on a surface. An iso-u line follows the surface while keeping $u$ constant. An iso-v line follows the surface while keeping $v$ constant.
 
-## 3. Why is the gradient perpendicular to iso-lines?
+### 3. Why is the gradient perpendicular to iso-lines?
 
 Consider the function $u$. Along an iso-u line, the value of $u$ does not change. Therefore, moving along that line produces zero change in $u$. The gradient points in the direction of the greatest increase in $u$. Consequently, the gradient is perpendicular to the iso-u line. Similarly:
 
@@ -50,7 +48,7 @@ Consider the function $u$. Along an iso-u line, the value of $u$ does not change
 
 This is a general property of gradients, not just conformal maps.
 
-## 4. Compare gradients associated with opposite directions of the mapping
+### 4. Compare gradients associated with opposite directions of the mapping
 
 **Case A: Mapping the surface to the plane.** We start on the surface $S$ and map it to $\Omega$. The functions $u$ and $v$ describe the planar coordinates. Their gradients on the surface, $\nabla u$ and $\nabla v$, point perpendicular to their respective iso-lines.
 
@@ -60,7 +58,7 @@ The corresponding directions are related differently: a coordinate direction can
 
 > **Important:** The gradient of a coordinate function is not itself the tangent direction of its iso-line.
 
-## 5. Why the inverse norm?
+### 5. Why the inverse norm?
 
 The gradient norm is the inverse of the corresponding norm computed earlier. The reason is that a map and its inverse undo each other's stretching. Imagine a direction that is stretched by a factor of 3. The inverse map compresses that direction by a factor of 1/3. More generally:
 
@@ -71,7 +69,7 @@ For a conformal map, the stretching is locally equal in every direction. The inv
 
 > The inverse map is conformal because angle preservation works in both directions. The gradient equation ($\nabla v = n \times \nabla u$) expresses the local orthogonality and equal scaling of the inverse coordinates, using the surface normal to define the 90-degree rotation.
 
-## 6. Understanding the equation ∇v = n × ∇u
+### 6. Understanding the equation ∇v = n × ∇u
 
 $$\nabla v = n \times \nabla u$$
 
@@ -102,7 +100,7 @@ Therefore, the equation guarantees that the two gradients are perpendicular and 
 
 These are the local geometric conditions for conformality, assuming the gradients are nonzero and the orientation is consistent.
 
-## 7. Why is this conformality?
+### 7. Why is this conformality?
 
 A conformal map preserves angles locally. For the coordinate directions, this means that the two coordinate directions remain perpendicular. The equal gradient magnitudes also ensure that the coordinate directions have consistent local scaling.
 
@@ -125,17 +123,13 @@ Therefore:
 
 These are the key local geometric properties associated with conformal coordinates.
 
-## 8. Final summary
+### 8. Final summary
 
 > The central idea is that the equation describes two coordinate gradients that are perpendicular, equally scaled, and consistently oriented on the surface.
 
-## Review of definitions
+### Review of definitions
 
 1. **Iso-u line:** A line where $u$ stays constant. Example: $x + 2y = 5$, so $u = 5$.
 2. **Gradient:** The direction in which $u$ increases most rapidly. Example: For $u(x,y) = x + 2y$, gradient = $(1, 2)$.
 3. **Direction vector:** A vector describing movement along a line. Example: From $(1, 2)$ to $(3, 1)$, the movement is $(2, -1)$. Both points satisfy $x + 2y = 5$.
 4. **Perpendicularity:** The gradient is perpendicular to the iso-u line because moving along it produces zero change in $u$. Example: Gradient $(1, 2)$ and direction vector $(2, -1)$ have dot product $(2) + 2(-1) = 0$. Therefore, they are perpendicular.
-
-## Topics
-
-[[Conformal maps (topic)]] · [[Cross product]] · [[Gradient]] · [[Orthogonality]] · [[Rotation]]

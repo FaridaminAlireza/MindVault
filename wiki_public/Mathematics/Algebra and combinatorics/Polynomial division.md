@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 1-foundation
 subject: Algebra and combinatorics
-source: mathematical_concepts/alg_polynomial_division.py
-tags: [math/algebra-combinatorics, level/1-foundation]
 ---
 # Polynomial division
 
-Map: [[Algebra and combinatorics (map)]] · Source: `mathematical_concepts/alg_polynomial_division.py`
-
+Index: [[Algebra and combinatorics index]]
 
 *Polynomial division (long division and synthetic division)*
 
-## 1. Overview
+## Key idea
+
+### 1. Overview
 
 Polynomial division is similar to integer division:
 
@@ -24,7 +22,7 @@ $$\frac{P(x)}{D(x)} = Q(x) + \frac{R(x)}{D(x)}$$
 
 where degree of $R(x)$ < degree of $D(x)$.
 
-## 2. Polynomial long division
+### 2. Polynomial long division
 
 Used when the divisor is ANY polynomial (linear, quadratic, etc.).
 
@@ -35,7 +33,7 @@ Used when the divisor is ANY polynomial (linear, quadratic, etc.).
 3. Subtract
 4. Repeat until remainder degree is smaller than divisor degree
 
-### 2.1 Long Division Example (Linear Divisor)
+#### 2.1 Long Division Example (Linear Divisor)
 
 Divide $(2x^3 + 3x^2 - x + 5) \div (x + 1)$
 
@@ -47,7 +45,7 @@ Divide $(2x^3 + 3x^2 - x + 5) \div (x + 1)$
 
 **Final result:** Quotient $= 2x^2 + x - 2$, Remainder $= 7$
 
-### 2.2 Long Division Example (Quadratic Divisor)
+#### 2.2 Long Division Example (Quadratic Divisor)
 
 Divide $(x^3 - 1) \div (x^2 + x + 1)$
 
@@ -60,11 +58,11 @@ Divide $(x^3 - 1) \div (x^2 + x + 1)$
 
 ---
 
-## 3. Synthetic division
+### 3. Synthetic division
 
 Synthetic division is a shortcut for long division. It works ONLY when the divisor is of the form $x - a$.
 
-### 3.1 Synthetic Division Algorithm
+#### 3.1 Synthetic Division Algorithm
 
 1. Write coefficients of the polynomial (include zeros)
 2. Use '$a$' from $x - a$
@@ -74,7 +72,7 @@ Synthetic division is a shortcut for long division. It works ONLY when the divis
 6. Repeat
 7. Last number is the remainder
 
-### 3.2 Synthetic Division Example
+#### 3.2 Synthetic Division Example
 
 Divide $(2x^3 - 3x^2 + 5) \div (x - 1)$
 
@@ -84,7 +82,7 @@ Divide $(2x^3 - 3x^2 + 5) \div (x - 1)$
 - **Quotient:** $2x^2 - x - 1$
 - **Remainder:** 4
 
-### 3.3 Synthetic Division with Zero Remainder
+#### 3.3 Synthetic Division with Zero Remainder
 
 Divide $(x^3 - 6x^2 + 11x - 6) \div (x - 2)$
 
@@ -96,7 +94,7 @@ Divide $(x^3 - 6x^2 + 11x - 6) \div (x - 2)$
 
 ---
 
-## 4. When synthetic division does not work
+### 4. When synthetic division does not work
 
 Synthetic division does NOT work when:
 
@@ -108,7 +106,7 @@ Synthetic division does NOT work when:
 
 ---
 
-## 5. Special case: non-monic linear divisors
+### 5. Special case: non-monic linear divisors
 
 Divisor: $2x - 3$. Cannot apply synthetic division directly.
 
@@ -116,7 +114,7 @@ Rewrite: $2x - 3 = 2(x - 3/2)$. Then synthetic division can be applied using $a 
 
 ---
 
-## 6. Important theorems
+### 6. Important theorems
 
 > **Remainder Theorem:** If $P(x)$ is divided by $x - a$, the remainder is $P(a)$.
 >
@@ -124,7 +122,17 @@ Rewrite: $2x - 3 = 2(x - 3/2)$. Then synthetic division can be applied using $a 
 
 ---
 
-## 7. Common mistakes
+### 8. Summary
+
+| Polynomial Long Division | Synthetic Division |
+|---|---|
+| Works for all polynomials | Faster |
+| More steps, but always valid | Only works for $x - a$ |
+| | Useful for remainders and factor testing |
+
+## Pitfalls
+
+### 7. Common mistakes
 
 - Forgetting missing powers (always include zero coefficients)
 - Using the wrong sign for '$a$'
@@ -132,11 +140,3 @@ Rewrite: $2x - 3 = 2(x - 3/2)$. Then synthetic division can be applied using $a 
 - Stopping long division too early
 
 ---
-
-## 8. Summary
-
-| Polynomial Long Division | Synthetic Division |
-|---|---|
-| Works for all polynomials | Faster |
-| More steps, but always valid | Only works for $x - a$ |
-| | Useful for remainders and factor testing |

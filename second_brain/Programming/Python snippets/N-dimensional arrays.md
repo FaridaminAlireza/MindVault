@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 2-core
 subject: Python snippets
-source: programming_cookbook/handy_snippets/n_d_array.py
-tags: [programming/handy-snippets, level/2-core]
 ---
 # N-dimensional arrays
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/n_d_array.py`
+Index: [[Python snippets index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A 2D (or higher) array can be stored in Python in three common ways, shown below:
 >
 > 1. a **NumPy array**, indexed as `arr[i, j]`: fast, one data type, vectorized maths (see [[Numpy arrays]]);

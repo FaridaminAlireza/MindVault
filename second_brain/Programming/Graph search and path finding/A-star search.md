@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 3-advanced
 subject: Graph search and path finding
-source: programming_cookbook/path_finding/A_star.py
-tags: [programming/path-finding, level/3-advanced]
 ---
 # A-star search
 
-Map: [[Graph search and path finding (map)]] · Source: `programming_cookbook/path_finding/A_star.py`
+Index: [[Graph search and path finding index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **A\* search** finds a shortest path from a start node to one goal node. Like [[Dijkstra]], it always expands the most promising node from a priority queue, but it ranks nodes by
 >
 > $$f(n) = g(n) + h(n)$$
@@ -70,7 +67,3 @@ print(a_star(graph_w, 'A', 'D', heuristic))  # ['A', 'B', 'C', 'D']
 # O(E) worst case (same as Dijkstra)
 # Often faster in practice due to heuristic
 ```
-
-## Topics
-
-[[Graph search]]

@@ -1,24 +1,23 @@
 ---
 type: snippet
-level: 2-core
 subject: Greedy algorithms
-source: programming_cookbook/greedy/fractional_knapsack.py
-tags: [programming/greedy, level/2-core]
 ---
 # Fractional knapsack
 
-Map: [[Greedy algorithms (map)]] · Source: `programming_cookbook/greedy/fractional_knapsack.py`
+Index: [[Greedy algorithms index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Unlike the [[Knapsack|0/1 knapsack]], items can be split here, and that makes a [[Greedy approach|greedy]] rule optimal: take items in order of **value per unit weight** until the bag is full, taking a fraction of the last one. Cost $O(n \log n)$ for the sort.
 
-## Problem
+## Key idea
+
+### Problem
 
 Items have weight and value. Knapsack has capacity $W$.
 
 **Goal:** Maximize total value; you **can** take fractions of items (compare [[Knapsack|0/1 knapsack]]).
 
-## Greedy strategy
+### Greedy strategy
 
 1. Compute value/weight ratio for each item.
 2. Sort items by ratio in descending order.
@@ -66,7 +65,3 @@ print("Maximum value (fractional knapsack):", max_val)
 # time complexity: O(n)
 # space complexity: O(n)
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Greedy algorithms]] · [[Sorting algorithms]]

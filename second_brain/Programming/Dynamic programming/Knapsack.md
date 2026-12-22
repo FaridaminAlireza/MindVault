@@ -1,18 +1,17 @@
 ---
 type: snippet
-level: 2-core
 subject: Dynamic programming
-source: programming_cookbook/dynamic_pr/knapsack.py
-tags: [programming/dynamic-pr, level/2-core]
 ---
 # Knapsack
 
-Map: [[Dynamic programming (map)]] · Source: `programming_cookbook/dynamic_pr/knapsack.py`
+Index: [[Dynamic programming index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The 0/1 knapsack is the classic 2D dynamic-programming problem: $dp[i][w]$ is the best value using the first $i$ items with capacity $w$, and each item is either skipped or taken: $dp[i][w] = \max(dp[i-1][w],\; dp[i-1][w - w_i] + v_i)$. Time $O(nW)$. Greedy does not work here — compare [[Fractional knapsack]], where items can be split.
 
-## Problem (0/1 knapsack)
+## Key idea
+
+### Problem (0/1 knapsack)
 
 You are given:
 
@@ -84,7 +83,3 @@ print("Maximum value in Knapsack =", knapsack_01(values, weights, W))
 
 # Brute Force solution: explore all subsets: O(2^n).
 ```
-
-## Topics
-
-[[Dynamic programming]]

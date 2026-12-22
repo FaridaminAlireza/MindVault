@@ -1,22 +1,27 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Bit operations
-source: programming_cookbook/bit_ops/count_1_bits.py
-tags: [programming/bit-ops, level/1-foundation]
 ---
 # Counting 1 bits
 
-Map: [[Bit operations (map)]] · Source: `programming_cookbook/bit_ops/count_1_bits.py`
+Index: [[Bit operations index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The number of 1 bits in a number's binary form is called its *population count* or *Hamming weight*. Besides counting each number separately, there is an $O(n)$ dynamic-programming trick for all numbers $0 \dots n$: `ans[i] = ans[i >> 1] + (i & 1)` — the count for $i$ equals the count for $i$ without its last bit, plus that last bit.
 
-## Problem
+## Key idea
+
+### Problem
 
 Given an integer `n`, return an array `ans` of length `n + 1` such that `ans[i]` is the number of 1's in the binary representation of `i`.
 
+### Approaches
+
+**Approach 1:** counting the number of 1s for each number.
+
 ## Example
+
+### Example
 
 **Input:** `n = 5` → **Output:** `[0, 1, 1, 2, 1, 2]`
 
@@ -30,10 +35,6 @@ Given an integer `n`, return an array `ans` of length `n + 1` such that `ans[i]`
 | 3 | `11` | 2 ones |
 | 4 | `100` | 1 one |
 | 5 | `101` | 2 ones |
-
-## Approaches
-
-**Approach 1:** counting the number of 1s for each number.
 
 ## Code
 
@@ -148,7 +149,3 @@ def hammingWeight(n: int) -> int:
         n >>= 1         # Shift right
     return count
 ```
-
-## Topics
-
-[[Bit manipulation]]

@@ -1,18 +1,17 @@
 ---
 type: concept
-level: 1-foundation
 subject: CS notes
-source: programming_cookbook/notes/network_protocols.txt
-tags: [programming/notes, level/1-foundation]
 ---
 # Network protocols
 
-Map: [[CS notes (map)]] · Source: `programming_cookbook/notes/network_protocols.txt`
+Index: [[CS notes index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Network communication is organised in **layers**: each layer offers a service to the one above and relies on the one below (e.g. HTTPS runs on TLS, which runs on TCP, which runs on IP). The OSI model names seven such layers; the table below lists them, then summarises common protocols with their layers and ports.
 
-## OSI model: 7 layers
+## Key idea
+
+### OSI model: 7 layers
 
 | # | Layer | Explanation | Function | Example |
 |---|---|---|---|---|
@@ -24,7 +23,7 @@ Map: [[CS notes (map)]] · Source: `programming_cookbook/notes/network_protocols
 | 6 | Presentation | Translates, encrypts, or compresses data for the application layer. | Data formatting, encryption, compression. | SSL/TLS, JPEG, ASCII |
 | 7 | Application | Provides network services directly to end-user applications. | High-level protocols for communication and resource sharing. | HTTP, FTP, SMTP, WebSocket |
 
-## Protocol details
+### Protocol details
 
 | Protocol | Layer | Function | Port | Example |
 |---|---|---|---|---|

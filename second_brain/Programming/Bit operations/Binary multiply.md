@@ -1,24 +1,24 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Bit operations
-source: programming_cookbook/bit_ops/binary_multiply.py
-tags: [programming/bit-ops, level/1-foundation]
 ---
 # Binary multiply
 
-Map: [[Bit operations (map)]] · Source: `programming_cookbook/bit_ops/binary_multiply.py`
-
+Index: [[Bit operations index]]
 
 Binary multiplication works the same as decimal multiplication, but simpler because multiplying by 0 or 1 is trivial.
 
-## Steps
+## Key idea
+
+### Steps
 
 1. Multiply each bit of one number by each bit of the other (bitwise AND).
 2. Shift left according to the position (like adding zeros in decimal multiplication).
 3. Add all the shifted results.
 
 ## Example
+
+### Example
 
 ```
    101   (5 in decimal)
@@ -100,7 +100,3 @@ print(f"{a} * {b} = {binary_multiply(a, b)}")  # Output should be "1111" (15 in 
 # This allows multiplication in a single CPU cycle or a few cycles,
 # unlike shift-and-add which is slower.
 ```
-
-## Topics
-
-[[Bit manipulation]]

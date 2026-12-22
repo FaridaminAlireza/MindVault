@@ -1,14 +1,12 @@
 ---
 type: concept
-level: 2-core
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_distance_weighted_interpolation.py
-tags: [math/geometry-processing, level/2-core]
 ---
 # Distance-weighted interpolation
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_distance_weighted_interpolation.py`
+Index: [[Geometry processing index]]
 
+## Key idea
 
 *Proof of the distance-weighted interpolation formula*
 
@@ -44,7 +42,3 @@ The weights are opposite distances because each endpoint's weight indicates how 
 **For example**, if $|d_2|$ is very small, $s$ is close to $p_2$. Then weight($p_1$) → 0, weight($p_2$) → 1.
 
 > Thus the formula is simply ordinary linear interpolation, with $t$ written directly using the scalar values $d_1$ and $d_2$.
-
-## Topics
-
-[[Interpolation]]

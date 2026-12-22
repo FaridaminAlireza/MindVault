@@ -1,14 +1,10 @@
 ---
 type: concept
-level: 1-foundation
 subject: Calculus
-source: mathematical_concepts/calc_e.py
-tags: [math/calculus, level/1-foundation]
 ---
 # The number e
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_e.py`
-
+Index: [[Calculus index]]
 
 *The number e:*
 
@@ -21,7 +17,9 @@ Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_e.py`
 
 *The exponential function and the number e.*
 
-## 1. Power series definition of exp(x)
+## Key idea
+
+### 1. Power series definition of exp(x)
 
 The exponential function $\exp(x)$ is defined by the infinite series
 
@@ -29,15 +27,7 @@ $$\exp(x) = \sum_{n=0}^{\infty} \frac{x^n}{n!}.$$
 
 This series converges for every real or complex $x$, so the exponential function is defined everywhere.
 
-## 2. Proof of convergence
-
-Consider $a_n = x^n / n!$. Apply the ratio test:
-
-$$\frac{|a_{n+1}|}{|a_n|} = \frac{|x|}{n+1}.$$
-
-As $n$ goes to infinity, $|x|/(n+1)$ goes to 0, which is less than 1. Therefore the series converges absolutely for every $x$. This proves that the radius of convergence is infinite.
-
-## 3. Differentiating the series
+### 3. Differentiating the series
 
 Because the series converges absolutely and uniformly on bounded intervals, we can differentiate term-by-term:
 
@@ -47,26 +37,7 @@ Thus $\exp'(x) = \exp(x)$.
 
 > Since $\exp(0) = 1$, the power series is the unique solution of the differential equation $y' = y$, $y(0) = 1$.
 
-## 4. Example: approximating e from the series
-
-Take $x = 1$:
-
-$$e = \sum_{n=0}^{\infty} \frac{1}{n!} = 1 + 1 + \frac12 + \frac16 + \frac1{24} + \frac1{120} + \dots$$
-
-**Partial sums:**
-
-| | |
-|---|---|
-| $S_0$ | 1 |
-| $S_1$ | 2 |
-| $S_2$ | 2.5 |
-| $S_3$ | 2.666666... |
-| $S_4$ | 2.708333... |
-| $S_5$ | 2.716666... |
-
-The true value is approximately 2.7182818..., so the series converges rapidly.
-
-## 5. Error bound for the series at x = 1
+### 5. Error bound for the series at x = 1
 
 For $n \ge 1$, $n! \ge 2^{n-1}$, so $1/n! \le 1/2^{n-1}$. Therefore the tail after $N$ satisfies
 
@@ -76,7 +47,7 @@ $$R_N = \sum_{n=N+1}^{\infty} \frac{1}{n!} \le \sum_{n=N+1}^{\infty} \frac{1}{2^
 
 Thus $S_{10}$ approximates $e$ within about 1/512.
 
-## 6. Is this how e was originally defined?
+### 6. Is this how e was originally defined?
 
 One historically important and mathematically rigorous definition of $e$ is indeed the convergent series
 
@@ -86,7 +57,7 @@ After proving the series converges to a finite number, that number is called $e$
 
 However, that was not the first historical appearance of $e$. Multiple equivalent definitions appeared over time.
 
-## 7. Historical definitions of e
+### 7. Historical definitions of e
 
 **(1) Bernoulli's limit (1683).** One of the earliest definitions of $e$ came from studying compound interest:
 
@@ -110,7 +81,7 @@ and then define $e$ as the unique number such that $\ln(e) = 1$.
 
 All these definitions produce the same number.
 
-## 8. Equivalence of the definitions
+### 8. Equivalence of the definitions
 
 It can be proved that:
 
@@ -118,7 +89,7 @@ $$e = \lim_{n\to\infty}\left(1 + \frac1n\right)^n \;=\; \sum_{n=0}^{\infty} \fra
 
 Thus all definitions agree.
 
-## 9. Important properties of e
+### 9. Important properties of e
 
 1. $\exp(x) = \sum x^n/n!$ for all real or complex $x$.
 2. $\exp'(x) = \exp(x)$.
@@ -131,10 +102,37 @@ Thus all definitions agree.
 9. $e$ is transcendental; it is not the root of any nonzero algebraic polynomial with integer coefficients.
 10. $\exp(x)$ is entire, meaning analytic on the whole complex plane.
 
-## 10. Summary
+### 10. Summary
 
 > The number $e$ can be defined in several equivalent ways: as the convergent series $\sum 1/n!$, as the limit $(1 + 1/n)^n$, as the base of the exponential function satisfying $y' = y$, or as the number whose natural logarithm equals one. The series representation for $\exp(x)$ converges for every real or complex $x$, and it gives $\exp'(x) = \exp(x)$. Historically, Bernoulli's limit came first, but Euler's power series is the cleanest analytic definition and underlies modern calculus.
 
-## Topics
+## Example
 
-[[Derivative]] · [[Logarithm and exponential]]
+### 4. Example: approximating e from the series
+
+Take $x = 1$:
+
+$$e = \sum_{n=0}^{\infty} \frac{1}{n!} = 1 + 1 + \frac12 + \frac16 + \frac1{24} + \frac1{120} + \dots$$
+
+**Partial sums:**
+
+| | |
+|---|---|
+| $S_0$ | 1 |
+| $S_1$ | 2 |
+| $S_2$ | 2.5 |
+| $S_3$ | 2.666666... |
+| $S_4$ | 2.708333... |
+| $S_5$ | 2.716666... |
+
+The true value is approximately 2.7182818..., so the series converges rapidly.
+
+## Proof / derivation
+
+### 2. Proof of convergence
+
+Consider $a_n = x^n / n!$. Apply the ratio test:
+
+$$\frac{|a_{n+1}|}{|a_n|} = \frac{|x|}{n+1}.$$
+
+As $n$ goes to infinity, $|x|/(n+1)$ goes to 0, which is less than 1. Therefore the series converges absolutely for every $x$. This proves that the radius of convergence is infinite.

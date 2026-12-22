@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 3-advanced
 subject: Python snippets
-source: programming_cookbook/handy_snippets/AST.py
-tags: [programming/handy-snippets, level/3-advanced]
 ---
 # AST
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/AST.py`
+Index: [[Python snippets index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Before Python runs code, it parses the text into an **abstract syntax tree**: assignments, calls, loops and functions become nested node objects. With the `ast` module you can inspect that tree from Python. This is how linters, code formatters and tools that "understand" code work (see also [[CPython interpreter]]).
 >
 > The examples print the tree for a small expression and walk a tree to find function definitions.
@@ -18,7 +15,11 @@ An **Abstract Syntax Tree (AST)** is a tree representation of your code's struct
 
 Python provides a built-in `ast` module.
 
-## Example 1
+## Example
+
+### Example 1
+
+
 
 ## Code
 
@@ -53,7 +54,3 @@ for node in ast.walk(tree):
     if isinstance(node, ast.Lambda):
         print(f"Found lambda function: {node}")
 ```
-
-## Topics
-
-[[Trees]]

@@ -1,18 +1,18 @@
 ---
 type: concept
-level: 2-core
 subject: Probability and statistics
-source: mathematical_concepts/stochastic_continous_random_variables.ipynb
-tags: [math/probability-statistics, level/2-core]
 ---
 # Continuous random variables
 
-Map: [[Probability and statistics (map)]] · Source: `mathematical_concepts/stochastic_continous_random_variables.ipynb`
+Index: [[Probability and statistics index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A **continuous** random variable takes values in an interval, so any single value has probability 0; probabilities come from areas under a **density** $f(x)$: $P(a \le X \le b) = \int_a^b f(x)\,dx$. The note defines the distribution function $F(x) = P(X \le x)$ and the uniform distribution. Related: [[Normal distribution]], [[Probability definitions]].
 
-## Continuous random variables
+## Key idea
+
+### Continuous random variables
+
 A random variable $X$ is said to be **continuous** if there exists a function $f: \mathbb{R} \to \mathbb{R}$ such that for any real numbers $a \leq b$:
 
 $$P(a \leq X \leq b) = \int_{a}^{b} f(x) \, dx$$
@@ -24,7 +24,7 @@ The function $f$ must satisfy the following conditions:
 
 The function $f$ is called the **probability density function** (PDF) of the random variable $X$.
 
-## Distribution Function
+### Distribution Function
 
 For a continuous random variable $X$, the probability that $X$ lies between $a$ and $b$ is given by:
 
@@ -38,7 +38,7 @@ $$
 f(x) = \frac{d}{dx} F(x)
 $$
 
-## Uniform Distribution
+### Uniform Distribution
 
 A continuous uniform distribution occurs when a random variable $X$ is equally likely to take any value within the interval $[\alpha, \beta]$.
 
@@ -101,7 +101,3 @@ plt.scatter(x_points, uniform_dens,label='uniform density f(x)')
 plt.plot(x_points, uniform_dens)
 display_plot(plt)
 ```
-
-## Topics
-
-[[Probability density]]

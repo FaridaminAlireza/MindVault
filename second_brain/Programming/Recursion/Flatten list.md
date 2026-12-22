@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Recursion
-source: programming_cookbook/recursion/flatten_list.py
-tags: [programming/recursion, level/1-foundation]
 ---
 # Flatten list
 
-Map: [[Recursion (map)]] · Source: `programming_cookbook/recursion/flatten_list.py`
+Index: [[Recursion index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Flattening** turns a nested list such as `[1, [[2, 3], 4], 5]` into a single flat list `[1, 2, 3, 4, 5]`. Because nesting can go arbitrarily deep, recursion fits naturally: if an element is itself a list, flatten it; otherwise append it. The iterative version replaces the call stack with an explicit stack, which avoids Python's recursion limit for very deep nesting.
 
 Recursive approach
@@ -55,7 +52,3 @@ def flatten_list_iterative(nested_list):
 x = [1,[[2,3],4],5,[[[[[6]]]]]]
 print(flatten_list_iterative(x))
 ```
-
-## Topics
-
-[[Recursion]]

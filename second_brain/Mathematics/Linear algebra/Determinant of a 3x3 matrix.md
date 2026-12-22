@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 1-foundation
 subject: Linear algebra
-source: mathematical_concepts/linalg_determinant_3d.py
-tags: [math/linear-algebra, level/1-foundation]
 ---
 # Determinant of a 3x3 matrix
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_determinant_3d.py`
-
+Index: [[Linear algebra index]]
 
 *Determinant in 3D and Its Geometric Meaning*
 
-## 1. Setup: Three vectors in 3D
+## Key idea
+
+### 1. Setup: Three vectors in 3D
 
 Let three vectors in 3D be:
 
@@ -22,7 +20,7 @@ We want the volume of the parallelepiped formed by these three vectors.
 
 ---
 
-## 2. Volume of a parallelepiped
+### 2. Volume of a parallelepiped
 
 The geometric formula for volume: **Volume = base area × height**
 
@@ -41,7 +39,7 @@ This is the **scalar triple product**, which gives a scalar.
 
 ---
 
-## 3. Determinant as the Algebraic Tool
+### 3. Determinant as the Algebraic Tool
 
 The scalar triple product can be written as a determinant:
 
@@ -59,7 +57,7 @@ $$A \cdot (B \times C) = \begin{vmatrix} A_x & A_y & A_z \\ B_x & B_y & B_z \\ C
 
 ---
 
-## 4. Geometric interpretation
+### 4. Geometric interpretation
 
 - **Magnitude:** |determinant| = volume of parallelepiped spanned by $A, B, C$
 - **Sign:** orientation (right-handed vs left-handed)
@@ -72,7 +70,7 @@ This is analogous to 2D:
 
 ---
 
-## 5. Generalization to $n$ dimensions
+### 5. Generalization to $n$ dimensions
 
 Let $n$ vectors in $n$-dimensional space: $v_1, v_2, \dots, v_n$. Form an $n \times n$ matrix where each row (or column) is a vector. Then:
 
@@ -92,7 +90,7 @@ Let $n$ vectors in $n$-dimensional space: $v_1, v_2, \dots, v_n$. Form an $n \ti
 
 ---
 
-## 6. Connection to Cross Product
+### 6. Connection to Cross Product
 
 - In 3D, the cross product gives a vector perpendicular to two vectors with magnitude equal to the area of the base parallelogram.
 - Dotting this with a third vector gives the volume → exactly the determinant.
@@ -103,13 +101,9 @@ Let $n$ vectors in $n$-dimensional space: $v_1, v_2, \dots, v_n$. Form an $n \ti
 
 ---
 
-## 7. Summary
+### 7. Summary
 
 - Determinants in 2D, 3D, and nD encode magnitude (area/volume) and orientation.
 - 2D: 2×2 determinant → signed area of parallelogram
 - 3D: 3×3 determinant → signed volume of parallelepiped
 - nD: $n \times n$ determinant → signed hypervolume of $n$-dimensional parallelepiped
-
-## Topics
-
-[[Cross product]] · [[Determinant]]

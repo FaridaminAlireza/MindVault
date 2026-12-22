@@ -1,28 +1,27 @@
 ---
 type: concept
-level: 2-core
 subject: Algebra and combinatorics
-source: mathematical_concepts/alg_combinatorics_bionomial_and_geometric_dist.ipynb
-tags: [math/algebra-combinatorics, level/2-core]
 ---
 # Binomial and geometric distributions
 
-Map: [[Algebra and combinatorics (map)]] · Source: `mathematical_concepts/alg_combinatorics_bionomial_and_geometric_dist.ipynb`
+Index: [[Algebra and combinatorics index]]
 
 ![[binomial_geometric.png|560]]
 *Figure: Left: the binomial distribution counts successes in a fixed number of trials (mean np = 3). Right: the geometric distribution counts trials until the first success, P(k) = (1 − p)^(k−1) p, mean 1/p ≈ 3.3.*
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Two of the most used discrete distributions, both built from independent yes/no (**Bernoulli**) trials with success probability $p$: the **binomial** counts successes in $n$ trials, $P(X = k) = \binom{n}{k}p^k(1-p)^{n-k}$; the **geometric** counts trials until the first success, $P(X = k) = (1-p)^{k-1}p$. The note starts with the general definitions of PMF and CDF. Related: [[Binomial theorem]], [[Poisson distribution]].
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Geometric distribution (number of the trial with the first success): the support is $k = 1, 2, \dots$, not $k = 0, 1, \dots$, and the parameter range should be $0 < p \le 1$ (with $p = 0$ the first success never happens).
 
-## Discrete Random Variables
+## Key idea
+
+### Discrete Random Variables
 
 Let $\Omega$ be a sample space. A **discrete random variable** is a function $X: \Omega \to \mathbb{R}$ that takes on either a **finite** number of values $a_1, a_2, \dots, a_n$, or a **countably infinite** set of values $a_1, a_2, \dots$.
 
-### Probability Mass Function (PMF)
+#### Probability Mass Function (PMF)
 
 The **probability mass function** $p$ of a discrete random variable $X$ is defined as:
 
@@ -30,7 +29,7 @@ $$p(a) = P(X = a), \quad \text{for } -\infty < a < \infty$$
 
 This function assigns a probability to each possible value that $X$ can take.
 
-### Distribution Function (CDF)
+#### Distribution Function (CDF)
 
 The **cumulative distribution function** $F$ of a discrete random variable $X$ is the function $F: \mathbb{R} \to [0,1]$, defined by:
 
@@ -44,7 +43,7 @@ then the cumulative distribution function is given by:
 
 $$F(a) = \sum_{a_i \leq a} p(a_i)$$
 
-## The Bernoulli distribution. Ber(P)
+### The Bernoulli distribution. Ber(P)
 
 - $p(1) = p(X=1) = P$
 
@@ -52,18 +51,19 @@ $$F(a) = \sum_{a_i \leq a} p(a_i)$$
 
 where $0 \le P < 1$
 
-## The binomial distribution. Bin(p) 
+### The binomial distribution. Bin(p)
+
 The possibility of k success and  n-k failure with different possible combinations that this can happen.
 
 $$p(k)= p(X=k) =  \binom{n}{k} p^k (1-p)^{n-k}$$
 $$\text{ where } n= 1, 2, ... \quad, 0 <= p < 1 \quad, k = 0,1,..., n$$
 
-## The Geometric distribution. Geo(p)
+### The Geometric distribution. Geo(p)
 
 $$p(k)=(X=k) = (1-p)^{k-1} p$$
 $$\text{ where }  0 <= p < 1. \quad \text{ For } k = 0,1,...$$
 
-## Choosing $k$ out of $n$
+### Choosing $k$ out of $n$
 
 Example:
 
@@ -101,13 +101,13 @@ $$\binom{n}{k} = \frac{n(n - 1)(n - 2) \dots (n - k + 1)}{k(k - 1)(k - 2) \dots 
 
 $$\binom{n}{n-k} = \binom{n}{k}$$
 
-## The Geometric Distribution
+### The Geometric Distribution
 
 The **geometric distribution** is a discrete probability distribution that describes the number of independent Bernoulli trials required to obtain the **first success**.
 
 It is particularly useful in modeling situations where an experiment is repeated under identical conditions until a success occurs, with each trial having a constant probability of success.
 
-## Properties of the Geometric Distribution
+### Properties of the Geometric Distribution
 
 Let $X \sim \text{Geo}(p)$ (X has a Geo(p) distribution), where $p$ is the probability of success on each trial.
 
@@ -121,7 +121,7 @@ $$P(X \leq k) = 1 - P(X > k) = 1 - (1 - p)^k$$
 
 This represents the probability that success occurs within the first $k$ trials.
 
-## Memoryless Property of the Geometric Distribution
+### Memoryless Property of the Geometric Distribution
 
 The geometric distribution possesses the **memoryless property**, which states that:
 
@@ -229,7 +229,3 @@ plt.scatter(x_points, geometric_cum,label='geom(0.5) F(x)')
 plt.step(x_points, geometric_cum)
 display_plot(plt)
 ```
-
-## Topics
-
-[[Binomial distribution]] · [[Geometric distribution]]

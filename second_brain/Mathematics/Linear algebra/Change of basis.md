@@ -1,21 +1,19 @@
 ---
 type: concept
-level: 2-core
 subject: Linear algebra
-source: mathematical_concepts/linalg_linearTransformation_change_of_basis.py
-tags: [math/linear-algebra, level/2-core]
 ---
 # Change of basis
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_linearTransformation_change_of_basis.py`
+Index: [[Linear algebra index]]
 
 ![[change_of_basis.png|560]]
 *Figure: Change of basis: the point (2.2, 1.9) in standard coordinates has coordinates (1.85, 1.16) in the basis b₁ = (1, 0.4), b₂ = (0.3, 1), found by solving B c = p.*
 
-
 *Understanding Linear Transformations Through Basis Vectors*
 
-## Introduction
+## Key idea
+
+### Introduction
 
 A useful way to understand linear transformations is to start with the idea of a basis.
 
@@ -37,7 +35,7 @@ The important idea is that a matrix transformation can be understood by asking:
 
 ---
 
-## 1. Matrix Transformation and Basis Vectors
+### 1. Matrix Transformation and Basis Vectors
 
 Suppose we have a matrix $A$ and a vector $x$:
 
@@ -66,7 +64,7 @@ So the same coefficients $x_1$ and $x_2$ are used, but the basis vectors have be
 
 ---
 
-## Two Ways to Interpret a Transformation
+### Two Ways to Interpret a Transformation
 
 There are two closely related ways to think about a matrix.
 
@@ -81,7 +79,7 @@ The two interpretations use the same mathematical machinery, but they answer dif
 
 ---
 
-## 2. Rotation
+### 2. Rotation
 
 A rotation changes the direction of a vector while preserving its length. The 2D rotation matrix for an angle $\theta$ is:
 
@@ -99,7 +97,7 @@ These are the original basis vectors after they have been rotated.
 
 ---
 
-## 3. Scaling
+### 3. Scaling
 
 Scaling changes the length of vectors. A simple 2D scaling matrix is:
 
@@ -125,7 +123,7 @@ Therefore, the first basis vector becomes twice as long, while the second basis 
 
 ---
 
-## 4. Shear Transformation
+### 4. Shear Transformation
 
 A shear transformation tilts an object by moving points in one direction according to their position in another direction.
 
@@ -141,7 +139,7 @@ Therefore: $x_{\text{new}} = x + ky$, $y_{\text{new}} = y$.
 
 The vertical coordinate does not change. The horizontal coordinate changes according to the height $y$. This means that points higher up move farther horizontally.
 
-### Shear and the Basis Vectors
+#### Shear and the Basis Vectors
 
 The easiest way to understand the shear matrix is again to look at what it does to the basis vectors. The standard basis is:
 
@@ -162,7 +160,7 @@ $$He_1 = \begin{bmatrix} 1 \\ 0 \end{bmatrix}, \qquad He_2 = \begin{bmatrix} 1 \
 
 The horizontal axis stays where it was, while the vertical basis vector becomes tilted. Consequently, a square becomes a parallelogram.
 
-### What Happens to a Square Under Shear?
+#### What Happens to a Square Under Shear?
 
 Start with the unit square: $(0,0), (1,0), (0,1), (1,1)$. Using $H = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ we transform each corner:
 
@@ -177,7 +175,7 @@ The square therefore becomes a parallelogram.
 
 > The important point is that the object has been tilted, rather than simply rotated or uniformly stretched.
 
-### Shear Does Not Change Area
+#### Shear Does Not Change Area
 
 The determinant of the horizontal shear matrix is:
 
@@ -187,7 +185,7 @@ Therefore $\det(H) = 1$. The absolute value of the determinant tells us the area
 
 It changes the shape but not the area. For example, a unit square has area 1. After the shear, the resulting parallelogram still has area 1.
 
-### Vertical Shear
+#### Vertical Shear
 
 There is also a vertical shear:
 
@@ -208,7 +206,7 @@ This time, the horizontal position determines how much a point moves vertically.
 
 ---
 
-## 5. Comparing the Main Transformations
+### 5. Comparing the Main Transformations
 
 **Rotation:** The direction of vectors changes. Length is preserved. Angles are preserved.
 
@@ -222,7 +220,7 @@ $$S = \begin{bmatrix} s_x & 0 \\ 0 & s_y \end{bmatrix}$$
 
 **Vertical shear:** The shape is tilted vertically. $x_{\text{new}} = x$, $y_{\text{new}} = y + kx$
 
-### → The Unifying Idea
+#### → The Unifying Idea
 
 Rotation, scaling, and shear may look like very different operations, but they can all be understood through the same idea:
 
@@ -241,7 +239,7 @@ So a matrix transformation can be thought of as changing the basis vectors and t
 
 ---
 
-## Geometric Summary
+### Geometric Summary
 
 The most useful mental picture is:
 
@@ -257,7 +255,7 @@ More generally, a matrix can simultaneously rotate, stretch, shrink, reflect, an
 
 ---
 
-## Important Distinction: Transformation vs Change of Basis
+### Important Distinction: Transformation vs Change of Basis
 
 There is one subtle point to keep separate.
 
@@ -268,7 +266,3 @@ But when we talk about a change of basis, we are asking a different question: *"
 The same kinds of matrices appear in both contexts, but the interpretation is different.
 
 > The safest way to avoid confusion is to always ask: *"Am I moving the vector, or am I changing the coordinate system used to describe the vector?"*
-
-## Topics
-
-[[Change of basis (topic)]] · [[Determinant]] · [[Rotation]]

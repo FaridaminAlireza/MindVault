@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Binary trees
-source: programming_cookbook/binary_tree/binary_tree.py
-tags: [programming/binary-tree, level/1-foundation]
 ---
 # Binary tree
 
-Map: [[Binary trees (map)]] · Source: `programming_cookbook/binary_tree/binary_tree.py`
+Index: [[Binary trees index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A **binary tree** is a set of nodes in which each node has at most two children, `left` and `right`, and every node except the root has exactly one parent. The code builds a small tree and walks it with an **in-order traversal** (left subtree, node, right subtree); for a binary *search* tree this visits the values in sorted order. Related: [[Binary tree height]], [[Depth-first search]].
 
 > In a tree, the number of edges is $E = V - 1$ (since trees are acyclic and connected).
@@ -203,10 +200,6 @@ print("After deleting 10: ", end="")
 bst.inorder()   # 2 5 7 12 15 20
 ```
 
-## Topics
-
-[[Algorithm complexity]] · [[Recursion]] · [[Trees]]
-
-## See also (other sources)
+## Related
 
 - [[Octrees]]

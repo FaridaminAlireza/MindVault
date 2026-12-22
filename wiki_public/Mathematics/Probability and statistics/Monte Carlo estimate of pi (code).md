@@ -1,18 +1,15 @@
 ---
 type: concept
-level: 1-foundation
 subject: Probability and statistics
-source: mathematical_concepts/stochastic_sim_monte_carlo_circle_est.py
-tags: [math/probability-statistics, level/1-foundation]
 ---
 # Monte Carlo estimate of pi (code)
 
-Map: [[Probability and statistics (map)]] · Source: `mathematical_concepts/stochastic_sim_monte_carlo_circle_est.py`
+Index: [[Probability and statistics index]]
 
 ![[monte_carlo_pi.png|560]]
 *Figure: Monte Carlo estimate of π: random points in the unit square fall inside the quarter circle with probability π/4, so 4 × (share inside) estimates π; the error shrinks like 1/√N.*
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Monte Carlo** methods estimate a quantity by random sampling. Throw random points into the unit square; the fraction landing inside the quarter circle $x^2 + y^2 \le 1$ approaches its area $\pi/4$, so $\pi \approx 4 \times$ (hits / throws). The error shrinks like $1/\sqrt{N}$: 100 times more points for one more correct digit. See [[Law of large numbers]].
 
 *(This file holds code only.)*
@@ -96,7 +93,3 @@ num_samples = 1_000_000  # 1 million points
 area_estimate = monte_carlo_circle_vectorized(num_samples)
 print(f"Estimated area of the circle: {area_estimate}")
 ```
-
-## Topics
-
-[[Monte Carlo]]

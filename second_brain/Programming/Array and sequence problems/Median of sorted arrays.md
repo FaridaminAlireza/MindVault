@@ -1,18 +1,17 @@
 ---
 type: snippet
-level: 3-advanced
 subject: Array and sequence problems
-source: programming_cookbook/sequence/median_of_sorted_arrays.py
-tags: [programming/sequence, level/3-advanced]
 ---
 # Median of sorted arrays
 
-Map: [[Array and sequence problems (map)]] · Source: `programming_cookbook/sequence/median_of_sorted_arrays.py`
+Index: [[Array and sequence problems index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The **median** is the middle value of a sorted list (or the average of the two middle values when the length is even). Merging both arrays would take $O(m + n)$. The $O(\log(\min(m, n)))$ method binary-searches a cut in the shorter array so that the left parts of both arrays together contain half the elements and every left element is $\le$ every right element; the median then comes from the values on either side of the cut. Related: [[Binary search]].
 
-## Problem
+## Key idea
+
+### Problem
 
 Given two sorted arrays `nums1` and `nums2` of sizes $m$ and $n$, find the median of the combined sorted array without merging them directly.
 
@@ -119,7 +118,3 @@ print(get_median([], [5, 10, 15]))      # 10.0
 print(get_median([1], []))              # 1.0
 print(get_median([], []))               # None
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Sorting algorithms]]

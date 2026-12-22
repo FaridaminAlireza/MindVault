@@ -1,13 +1,10 @@
 ---
 type: concept
-level: 3-advanced
 subject: Geometry processing
-source: mathematical_concepts/polygon_mesh_processing_tuttes_theorem.py
-tags: [math/geometry-processing, level/3-advanced]
 ---
 # Tutte's embedding theorem
 
-Map: [[Geometry processing (map)]] · Source: `mathematical_concepts/polygon_mesh_processing_tuttes_theorem.py`
+Index: [[Geometry processing index]]
 
 
 *Tutte's theorem and mean value weights*
@@ -119,6 +116,3 @@ Therefore, this combination gives a mathematically justified construction, rathe
 
 > Mean value weights provide suitable local averaging equations. Tutte's theorem explains why, with the correct mesh and boundary conditions, solving those equations gives a globally valid 2D parameterization.
 
-## Topics
-
-[[Polygon meshes]]

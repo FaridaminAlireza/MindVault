@@ -1,20 +1,18 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_multivariate_chain_rule.py
-tags: [math/calculus, level/2-core]
 ---
 # Multivariate chain rule
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_multivariate_chain_rule.py`
-
+Index: [[Calculus index]]
 
 *Multivariable Chain Rule*
 
 The multivariable chain rule is a way to differentiate a function that depends on multiple variables, each of which may also depend on other variables.
 
-## 1. General Form
+## Key idea
+
+### 1. General Form
 
 Suppose we have a function
 
@@ -33,7 +31,15 @@ $$\frac{dz}{dt} = \frac{\partial f}{\partial x}\frac{dx}{dt} + \frac{\partial f}
 
 ---
 
-## 2. Example 1 (Single parameter t)
+### 4. Key Takeaways
+
+1. Compute partial derivatives of the outer function first.
+2. Multiply by the derivative of the inner function w.r.t the variable of interest.
+3. Sum contributions from all paths through which the variable affects the function.
+
+## Example
+
+### 2. Example 1 (Single parameter t)
 
 Let:
 
@@ -57,7 +63,7 @@ $$\frac{dz}{dt} = 4t^3 + 3\sin^2(t)\cos(t)$$
 
 ---
 
-## 3. Example 2 (Two variables)
+### 3. Example 2 (Two variables)
 
 Suppose $z = f(x, y)$ and $x, y$ depend on two variables $s$ and $t$:
 
@@ -84,13 +90,3 @@ $$\frac{\partial z}{\partial s} = (2x)(t) + (2y)(1) = 2xt + 2y, \qquad \frac{\pa
 $$\frac{\partial z}{\partial s} = 2st^2 + 2s + 2t, \qquad \frac{\partial z}{\partial t} = 2s^2t + 2s + 2t$$
 
 ---
-
-## 4. Key Takeaways
-
-1. Compute partial derivatives of the outer function first.
-2. Multiply by the derivative of the inner function w.r.t the variable of interest.
-3. Sum contributions from all paths through which the variable affects the function.
-
-## Topics
-
-[[Chain rule]] · [[Derivative]]

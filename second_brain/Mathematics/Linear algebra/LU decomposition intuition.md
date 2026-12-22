@@ -1,20 +1,18 @@
 ---
 type: concept
-level: 2-core
 subject: Linear algebra
-source: mathematical_concepts/linalg_LU_decomposition_intuition.py
-tags: [math/linear-algebra, level/2-core]
 ---
 # LU decomposition intuition
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_LU_decomposition_intuition.py`
-
+Index: [[Linear algebra index]]
 
 *LU Decomposition — Intuition and Reasoning*
 
 **Goal:** Understand $L \cdot U = A$ and why the multipliers in Gaussian elimination go into $L$.
 
-## 1. Gaussian elimination = a sequence of linear transformations
+## Key idea
+
+### 1. Gaussian elimination = a sequence of linear transformations
 
 When you perform Gaussian elimination on $A$, you're doing row operations to eliminate entries below the diagonal. Each of those row operations can be represented by multiplying $A$ by a special matrix.
 
@@ -32,7 +30,7 @@ $$E_1 A = A^{(1)} \quad \text{(after eliminating the first column below the pivo
 
 ---
 
-## 2. Elimination matrices are invertible — and their inverses are easy
+### 2. Elimination matrices are invertible — and their inverses are easy
 
 The inverse of $E_1$ reverses the elimination:
 
@@ -42,7 +40,7 @@ This inverse matrix has exactly the structure of $L$.
 
 ---
 
-## 3. Chaining all elimination steps
+### 3. Chaining all elimination steps
 
 For a 3×3 matrix, you perform two elimination steps:
 
@@ -60,7 +58,7 @@ So, $L$ is the product of the inverses of the elimination matrices — which enc
 
 ---
 
-## 4. Why $L$ has the multipliers
+### 4. Why $L$ has the multipliers
 
 Each inverse elimination matrix $E_k^{-1}$ looks like:
 
@@ -72,7 +70,7 @@ Thus, $L$ records how much of one row was subtracted from another during elimina
 
 ---
 
-## 5. Checking what happens when we multiply $L \times U$
+### 5. Checking what happens when we multiply $L \times U$
 
 **Example:**
 
@@ -98,7 +96,7 @@ Therefore, $L \cdot U$ reconstructs $A$ exactly.
 
 ---
 
-## 6. Intuitive Summary
+### 6. Intuitive Summary
 
 | | |
 |---|---|
@@ -108,10 +106,6 @@ Therefore, $L \cdot U$ reconstructs $A$ exactly.
 | **$U$** | the result after elimination |
 | **$A = L \times U$** | Applying all elimination inverses ($L$) to $U$ reconstructs $A$ |
 
-## 7. Another way to see it
+### 7. Another way to see it
 
 When you multiply $L \times U$, you're reapplying the same combinations of rows that you did during elimination — but in reverse — to rebuild $A$ exactly. Each row of $A$ is formed as a linear combination of rows of $U$, with the coefficients (multipliers) stored in $L$. That's why $L \cdot U = A$.
-
-## Topics
-
-[[LU and Cholesky decomposition]] · [[Normal distribution (topic)]]

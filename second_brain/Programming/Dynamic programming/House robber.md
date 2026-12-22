@@ -1,22 +1,21 @@
 ---
 type: snippet
-level: 2-core
 subject: Dynamic programming
-source: programming_cookbook/dynamic_pr/rob.py
-tags: [programming/dynamic-pr, level/2-core]
 ---
 # House robber
 
-Map: [[Dynamic programming (map)]] · Source: `programming_cookbook/dynamic_pr/rob.py`
+Index: [[Dynamic programming index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A standard 1D dynamic-programming problem. For each house $i$, the best total is either the best up to house $i-1$ (skip house $i$) or the best up to house $i-2$ plus house $i$ (rob it): $\text{best}[i] = \max(\text{best}[i-1],\; \text{best}[i-2] + v_i)$. One pass, $O(n)$.
 
-## Problem
+## Key idea
+
+### Problem
 
 Find the maximum amount of money you can steal from a row of houses, with the constraint that you **cannot rob two adjacent houses**. Each house has a certain amount of money stashed.
 
-## Approach
+### Approach
 
 Using a list to hold the intermediate suboptimal results.
 
@@ -75,7 +74,3 @@ print(rob(nums))  # Output: 12
 #    ├─ rob(1)
 #    └─ rob(0)
 ```
-
-## Topics
-
-[[Dynamic programming]] · [[Recursion]]

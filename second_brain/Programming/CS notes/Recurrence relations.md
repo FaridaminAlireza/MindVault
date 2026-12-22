@@ -1,21 +1,20 @@
 ---
 type: concept
-level: 3-advanced
 subject: CS notes
-source: programming_cookbook/notes/recurrence.txt
-tags: [programming/notes, level/3-advanced]
 ---
 # Recurrence relations
 
-Map: [[CS notes (map)]] · Source: `programming_cookbook/notes/recurrence.txt`
+Index: [[CS notes index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A **recurrence relation** expresses an algorithm's running time in terms of its running time on smaller inputs, e.g. merge sort's $T(n) = 2T(n/2) + n$. Solving the recurrence — by expanding it, drawing a recursion tree, or the Master Theorem — gives the closed-form complexity, here $\Theta(n \log n)$. Prerequisites: [[Complexity notations]], [[Common series]].
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > "Total work per level is always $n^d$" holds only when $a = b^d$, as in merge sort ($a = b = 2$, $d = 1$). In general level $j$ costs $a^j (n/b^j)^d$: for Strassen ($a = 7$, $b = 2$, $d = 2$) the work grows by a factor $7/4$ per level, which is why its total is $\Theta(n^{\log_2 7})$, not $\Theta(n^2 \log n)$.
 
-## Divide-and-conquer recurrence
+## Key idea
+
+### Divide-and-conquer recurrence
 
 For a divide-and-conquer algorithm, the recurrence is typically written as:
 
@@ -40,7 +39,7 @@ Where:
 - $b$ (division factor) determines the size of each subproblem.
 - $n^d$ only represents the cost of combining at the current level.
 
-### Recursion tree example (Merge Sort)
+#### Recursion tree example (Merge Sort)
 
 | Level | # subproblems | Size per subproblem | Work per node | Total work per level |
 |---|---|---|---|---|
@@ -55,7 +54,7 @@ $$\begin{aligned} T(n) &= 2\,T(n/2) + O(n) \\ T(n/2) &= 2\,T(n/4) + O(n/2) \\ &\
 - Total work per level is always $n^d = n$ (for Merge Sort, $d = 1$).
 - The exponent $d$ is from the combining step, not the number of recursive calls.
 
-### Another example (Strassen's matrix multiplication)
+#### Another example (Strassen's matrix multiplication)
 
 - Recurrence: $T(n) = 7T(n/2) + O(n^2)$
 - $a = 7$ (number of subproblems)
@@ -65,7 +64,7 @@ $$\begin{aligned} T(n) &= 2\,T(n/2) + O(n) \\ T(n/2) &= 2\,T(n/4) + O(n/2) \\ &\
 
 ---
 
-## Solving the recurrence for merge sort by induction reasoning
+### Solving the recurrence for merge sort by induction reasoning
 
 Recurrence: $T(n) = 2T(n/2) + n$.
 
@@ -73,7 +72,7 @@ For merge sort, we use the identity:
 
 $$T(n) = 2^i \cdot T(n / 2^i) + i \cdot n$$
 
-### Proof by induction for the merge sort expansion identity
+#### Proof by induction for the merge sort expansion identity
 
 **1. Base case ($i = 0$).** When $i = 0$ the identity becomes $T(n) = 2^0 \cdot T(n / 2^0) + 0 \cdot n = T(n) + 0$, which is trivially true.
 
@@ -89,7 +88,7 @@ $$\begin{aligned} T(n) &= 2 \left[ 2^k \cdot T\big(n / 2^{k+1}\big) + \frac{k \c
 
 This proves the identity for $i = k + 1$. By mathematical induction the identity holds for all integers $i \ge 0$. ■
 
-### Applying the identity until the recursion bottoms out
+#### Applying the identity until the recursion bottoms out
 
 Choose $i$ such that $n / 2^i = 1$, i.e. $2^i = n$, so $i = \log_2 n$ (for $n$ a power of two). Substitute $i = \log_2 n$:
 
@@ -101,7 +100,7 @@ $$T(n) = n \cdot c + n \log_2 n = n(\log_2 n + c)$$
 
 which implies the asymptotic result $\boxed{T(n) = \Theta(n \log n)}$.
 
-### Recursion tree view example for $n = 16$
+#### Recursion tree view example for $n = 16$
 
 | Level | # of subproblems | Size per subproblem | Work per node | Total work per level |
 |---|---|---|---|---|
@@ -119,7 +118,7 @@ For $n = 16$, total merge work = 64, base work = $16c$, total = $16c + 64$.
 
 ---
 
-## Master theorem
+### Master theorem
 
 The same pattern generalizes to the recurrence $T(n) = a\,T(n/b) + f(n)$; repeated substitution yields the general expanded form
 
@@ -127,10 +126,6 @@ $$T(n) = a^i \cdot T(n / b^i) + \sum_{j=0}^{i-1} a^j \cdot f(n / b^j)$$
 
 which forms the basis for the Master Theorem.
 
-## Topics
-
-[[Algorithm complexity]] · [[Recursion]] · [[Sorting algorithms]] · [[Trees]]
-
-## See also (other sources)
+## Related
 
 - [[Octrees]]

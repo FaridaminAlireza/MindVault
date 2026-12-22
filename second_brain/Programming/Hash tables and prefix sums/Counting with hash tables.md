@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Hash tables and prefix sums
-source: programming_cookbook/hash_table/counting
-tags: [programming/hash-table, level/1-foundation]
 ---
 # Counting with hash tables
 
-Map: [[Hash tables and prefix sums (map)]] · Source: `programming_cookbook/hash_table/counting`
+Index: [[Hash tables and prefix sums index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Two ways to count how often values occur:
 >
 > 1. **Prefix counts in an array:** store running counts so that "how many 1s between index $L$ and $R$?" takes $O(1)$ per query after an $O(n)$ pass (see [[Prefix sum]]).
@@ -48,7 +45,3 @@ print(freq)  # Output: {1: 3, 2: 2, 3: 1}
 # Count of 1s in the whole array
 print(freq[1])
 ```
-
-## Topics
-
-[[Hash tables]] · [[Prefix sums]]

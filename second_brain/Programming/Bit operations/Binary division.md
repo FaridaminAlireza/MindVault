@@ -1,18 +1,16 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Bit operations
-source: programming_cookbook/bit_ops/binary_dividision.py
-tags: [programming/bit-ops, level/1-foundation]
 ---
 # Binary division
 
-Map: [[Bit operations (map)]] · Source: `programming_cookbook/bit_ops/binary_dividision.py`
-
+Index: [[Bit operations index]]
 
 Binary division works similarly to long division in decimal, but with only two digits: 0 and 1.
 
-## Steps
+## Key idea
+
+### Steps
 
 1. Start from the leftmost bits (most significant bits).
 2. Check if the divisor can fit into the current bits of the dividend.
@@ -21,6 +19,8 @@ Binary division works similarly to long division in decimal, but with only two d
 3. Bring down the next bit and repeat until all bits are processed.
 
 ## Example
+
+### Example
 
 Divide `1011` (11 decimal) by `11` (3 decimal):
 
@@ -203,7 +203,3 @@ print(f"Quotient: {q}, Remainder: {r}") # Quotient: 11, Remainder: 10
 # 0011...  <- remainder, continue with fractional zeros
 # ...      <- repeating division to get fraction
 ```
-
-## Topics
-
-[[Bit manipulation]]

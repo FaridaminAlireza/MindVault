@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 2-core
 subject: Backtracking
-source: programming_cookbook/backtracking/permuation.py
-tags: [programming/backtracking, level/2-core]
 ---
 # Permutations (backtracking)
 
-Map: [[Backtracking (map)]] · Source: `programming_cookbook/backtracking/permuation.py`
+Index: [[Backtracking index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A **permutation** is an ordering of all elements; $n$ distinct elements have $n!$ permutations (3 → 6). **Backtracking** builds them one position at a time: pick an element for the next position, recurse on the remaining elements, then undo the choice and try the next one. The tree of choices has $n!$ leaves, so generating all permutations costs at least $O(n \cdot n!)$. The code also counts the recursive calls in `counter`. Related: [[Subsets (backtracking)]].
 
 ## Code
@@ -109,7 +106,3 @@ for i in perumation_with_result([1,2,3]):
 # Recursion stack: O(n)
 # Storing permutations: O(n * n!)
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Recursion]]

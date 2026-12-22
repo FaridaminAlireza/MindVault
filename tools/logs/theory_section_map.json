@@ -1,0 +1,218 @@
+{
+ "Theory 11 - Multi-agent interaction": {
+  "From independent agents to interacting agents": "1. From independent agents to interacting agents",
+  "Interaction model verification checks": "9. Verification checks (what the tests should show)",
+  "Bounded movement (home range)": "6. Bounded movement (home range)",
+  "ODD additions for the interaction model": "8. ODD additions (design concepts that become relevant)",
+  "Interacting agents - consequences for the experiment design": "7. Consequences for the experiment design",
+  "Leaving a patch - a giving-up rule": "3. Leaving a patch: a giving-up rule",
+  "Choosing where to go - a weighted (softmax-like) choice": "4. Choosing where to go: a weighted (softmax-like) choice",
+  "Emergent flight durations (why this targets the bout-length tail)": "5. Emergent flight durations (why this targets the bout-length tail)",
+  "The environment - logistic regeneration with depletion": "2. The environment: logistic regeneration with depletion"
+ },
+ "Theory 03a - Proofs for note 3": {
+  "Zero phase for symmetric kernels": "8. Zero phase for symmetric kernels",
+  "Convolution output length": "4. Output length $N + L - 1$",
+  "Convolution associativity": "2. Associativity: $(s*h_1)*h_2 = s*(h_1*h_2)$",
+  "The convolution theorem": "7. The convolution theorem",
+  "Cross-correlation is a convolution (used in note 12)": "9. Cross-correlation is a convolution (used in note 12)",
+  "DC gain of a filter": "5. DC gain = $\\sum_m h[m]$",
+  "Noise variance through an FIR filter": "6. Noise variance through an FIR filter: $\\sigma^2\\sum h^2$",
+  "Prerequisites for proofs 3a": "0. Prerequisites (review)",
+  "Convolution distributivity and identity": "3. Distributivity and identity",
+  "Convolution commutativity": "1. Commutativity: $s * h = h * s$"
+ },
+ "Theory 03 - Convolution and LTI systems": {
+  "Convolution worked example on a speed signal": "4. Worked example on a speed signal",
+  "Signals and systems - main terms": "2. Main terms",
+  "The setting - a system acting on a signal": "1. The setting: a system acting on a signal",
+  "Derivation - from impulse response to convolution": "3. Derivation: from impulse response to convolution",
+  "Convolution properties worth knowing": "6. Properties worth knowing",
+  "Filter edge effects at segment ends": "7. Edges: what happens at the ends of a segment",
+  "Convolution theorem - the link to frequencies": "5. Convolution theorem: the link to frequencies"
+ },
+ "Theory 12 - Social interaction and proximity": {
+  "Social interaction - what this dataset allows": "1. What this dataset allows",
+  "Detecting siblings from the data": "5. Detecting siblings from the data",
+  "Static vs dynamic interaction": "2. Static vs dynamic interaction",
+  "Interaction measures also suffer from the sampling interval": "6. Interaction measures also suffer from the sampling interval",
+  "Proximity is not interaction - null models": "4. Proximity is not interaction: null models",
+  "Social interaction - feasibility check": "10. Feasibility check (hours, before building anything)",
+  "Social interaction - prior work": "7. Prior work (has this been done?)",
+  "Dyadic interaction measures": "3. Measures (for a pair, or \"dyad\", a and b)",
+  "Social interaction extension - advantages": "8. Advantages for this project and for you",
+  "Social interaction - limitations": "9. Limitations to state up front"
+ },
+ "Theory 10 - Movement ecology context": {
+  "Continuous-time movement models (worth knowing)": "3. Continuous-time movement models (worth knowing)",
+  "Hidden Markov models (HMMs) - the standard method": "2. Hidden Markov models (HMMs): the standard method",
+  "Tools ecologists use (mostly R)": "5. Tools ecologists use (mostly R)",
+  "Accelerometer (ACC) data - the skipped sensor": "4. Accelerometer (ACC) data: the skipped sensor",
+  "Where the stork results sit in the field": "6. Where your results sit",
+  "Movement ecology vocabulary": "7. Vocabulary checklist",
+  "The movement ecology framework": "1. The movement ecology framework"
+ },
+ "Theory 09a - Proofs for note 9": {
+  "All four birds agree - a sign test": "6. \"All four birds agree\": a sign test",
+  "Confidence interval across agents": "3. Confidence interval across agents",
+  "Pseudo-replication - autocorrelation inflates the variance of a mean": "4. Pseudo-replication: autocorrelation inflates the variance of a mean",
+  "F1 is a harmonic mean, so it punishes the weaker of P and R": "1. F1 is a harmonic mean, so it punishes the weaker of P and R",
+  "Chance levels - why accuracy misleads": "2. Chance levels: why accuracy misleads",
+  "Prerequisites for proofs 9a": "0. Prerequisites (review)",
+  "Block bootstrap": "5. Block bootstrap"
+ },
+ "Theory 07a - Proofs for note 7": {
+  "Truncated likelihood": "2. Truncated likelihood",
+  "Cohen's kappa": "9. Cohen's kappa",
+  "Gamma MLE": "1. Gamma MLE",
+  "Prerequisites for proofs 7a": "0. Prerequisites (review)",
+  "Soft (posterior-weighted) per-state fits": "6. Soft (posterior-weighted) per-state fits",
+  "Von Mises facts": "3. Von Mises facts",
+  "BIC": "8. BIC",
+  "EM for a Gaussian mixture never decreases the likelihood": "5. EM for a Gaussian mixture never decreases the likelihood",
+  "PCA = eigen-decomposition of the covariance": "10. PCA = eigen-decomposition of the covariance",
+  "Hard labels of a 1-D GMM are thresholds": "7. Hard labels of a 1-D GMM are thresholds",
+  "KS statistic and AIC (definitions, why they're used)": "4. KS statistic and AIC (definitions, why they're used)"
+ },
+ "Theory 01 - Signals and variables": {
+  "Signals as noise + truth": "4. Signals as noise + truth",
+  "Stork data units and scales": "5. Units and scales to keep in mind",
+  "The raw signal - positions over time": "1. The raw signal: positions over time",
+  "Measuring movement from GPS fixes - step length, speed, bearing, turning angle, activity and behaviour state": "2. Measuring movement from GPS fixes: step length, speed, bearing, turning angle, activity and behaviour state",
+  "Why angles are special (circular signals)": "3. Why angles are special (circular signals)"
+ },
+ "Theory 09 - Evaluation and uncertainty": {
+  "Confusion matrix and per-class scores": "1. Confusion matrix and per-class scores",
+  "Bout detection, and why a high score can mislead": "3. Bout detection, and why a high score can mislead",
+  "Defining truth for a coarse step": "2. Defining \"truth\" for a coarse step",
+  "Real data have no labels - two substitutes": "7. Real data have no labels: two substitutes",
+  "Caveat on the 5-min ranking": "8. Caveat on the 5-min ranking",
+  "Downsampling phases": "4. Downsampling phases",
+  "Confidence intervals - what is the unit of independence": "5. Confidence intervals: what is the unit of independence?",
+  "Sampling interval findings summary": "9. Summary of the findings in one table",
+  "Four real storks - what can be concluded": "6. Four real storks: what can be concluded"
+ },
+ "Theory 05a - Proofs for note 5": {
+  "Linear interpolation": "1. Linear interpolation",
+  "Consequence - thresholds can't be scaled linearly": "6. Consequence: thresholds can't be scaled linearly",
+  "Coarse steps are vector sums; the chord is never longer than the path": "4. Coarse steps are vector sums; the chord is never longer than the path",
+  "Prerequisites for proofs 5a": "0. Prerequisites (review)",
+  "Probability that a short bout gets a fix": "3. Probability that a short bout gets a fix",
+  "Spectrum of a downsampled signal (aliasing formula)": "2. Spectrum of a downsampled signal (aliasing formula)",
+  "Mean squared displacement (MSD)": "5. Mean squared displacement (MSD)"
+ },
+ "Theory 04a - Proofs for note 4": {
+  "Savitzky–Golay coefficients for k = 2, p = 2": "3. Savitzky–Golay coefficients for $k = 2$, $p = 2$",
+  "Noise reduction of smoothing filters (proof)": "5. Noise reduction: $\\sum h^2$",
+  "Savitzky–Golay is exact for polynomials of degree ≤ p": "4. SG is exact for polynomials of degree ≤ p",
+  "Moving-average frequency response (Dirichlet kernel)": "1. Moving-average frequency response (Dirichlet kernel)",
+  "Moving-average bias on a parabola": "2. Moving-average bias on a parabola",
+  "Prerequisites for proofs 4a": "0. Prerequisites (review)"
+ },
+ "Theory 01a - Proofs for note 1": {
+  "A still bird's step is GPS noise - the ~3 m mode": "5. A still bird's step is GPS noise: the ~3 m mode",
+  "Bearing (initial compass direction)": "2. Bearing (initial compass direction)",
+  "Equirectangular projection error (the Day 4 correction)": "6. Equirectangular projection error (the Day 4 correction)",
+  "Turning angle - wrapping and sign": "3. Turning angle: wrapping and sign",
+  "Circular mean and mean resultant length": "4. Circular mean and mean resultant length",
+  "Prerequisites for proofs 1a": "0. Prerequisites (review)",
+  "Haversine distance": "1. Haversine distance"
+ },
+ "Theory 08 - Markov chains and agent-based models": {
+  "Correlated random walk (CRW) for movement": "4. Correlated random walk (CRW) for movement",
+  "Stochasticity, replicates and sensitivity": "10. Stochasticity, replicates and sensitivity",
+  "Verification, calibration, validation (three different things)": "8. Verification, calibration, validation (three different things)",
+  "Markov chain of behaviour states": "1. Markov chain of behaviour states",
+  "Pattern-oriented modelling (POM)": "9. Pattern-oriented modelling (POM)",
+  "What makes something an ABM": "6. What makes something an ABM",
+  "Stationary distribution (long-run time budget)": "2. Stationary distribution (long-run time budget)",
+  "The ODD protocol (standard in ecology)": "7. The ODD protocol (standard in ecology)",
+  "Reproducible random streams (seeds)": "5. Reproducibility",
+  "Bout lengths are geometric (memoryless)": "3. Bout lengths are geometric (memoryless)"
+ },
+ "Theory 02a - Proofs for note 2": {
+  "The median filter is not linear (but is time-invariant)": "6. The median filter is not linear (but is time-invariant)",
+  "Mean vs median on a spike (the worked example)": "7. Mean vs median on a spike (the worked example)",
+  "Median filter preserves edges": "5. Edges (steps) are preserved",
+  "Numbers in the speed and excursion rules": "9. Numbers in the speed / excursion rules",
+  "Median filter passes monotone signals": "4. Monotone signals pass unchanged",
+  "Median filter lemma - at most k outliers": "2. Lemma: with at most $k$ outliers, the median stays among the good values",
+  "Median spike rule - deviation and shape condition": "8. The deviation and the shape condition",
+  "Why a median is robust - it minimises absolute deviation": "1. Why a median is robust: it minimises absolute deviation",
+  "A run of k+1 outliers survives the median filter": "3. A run of $k+1$ outliers survives",
+  "Prerequisites for proofs 2a": "0. Prerequisites"
+ },
+ "Theory 08a - Proofs for note 8": {
+  "HMM forward algorithm (note 10)": "6. HMM forward algorithm (note 10)",
+  "Bout lengths are geometric": "3. Bout lengths are geometric",
+  "Prerequisites for proofs 8a": "0. Prerequisites (review)",
+  "Multi-step transitions (Chapman–Kolmogorov)": "1. Multi-step transitions: $P^n$ (Chapman–Kolmogorov)",
+  "Stationary distribution": "2. Stationary distribution",
+  "Share of time spent in long bouts (length-biased sampling)": "4. Share of time spent in long bouts (length-biased sampling)",
+  "Correlated random walk": "5. Correlated random walk"
+ },
+ "Theory 05 - Resampling, interpolation and aliasing": {
+  "Why the ABM makes this measurable": "5. Why the ABM makes this measurable",
+  "Linear interpolation onto a clock-aligned grid": "2. Linear interpolation onto a clock-aligned grid",
+  "Why resample at all": "1. Why resample at all",
+  "Sampling interval - prediction before results": "6. Prediction before you look at results",
+  "Aliasing for behaviour - what actually goes wrong": "4. Aliasing for behaviour: what actually goes wrong",
+  "Downsampling (decimation)": "3. Downsampling (decimation)"
+ },
+ "Theory 06 - Spectral analysis": {
+  "The DFT - FFT (regular sampling)": "2. The DFT / FFT (regular sampling)",
+  "Daily cycle - what it tells about behaviour": "7. What it tells you about behaviour",
+  "Harmonics": "6. Harmonics",
+  "The null model - within-day rotation": "5. The null model: within-day rotation",
+  "The sampling itself has a spectrum (spectral window)": "4. The sampling itself has a spectrum (spectral window)",
+  "Daily rhythm question": "1. Question",
+  "Lomb–Scargle (irregular sampling)": "3. Lomb–Scargle (irregular sampling)"
+ },
+ "Theory 07 - Statistical classification": {
+  "Agreement between methods - Cohen's kappa": "5. Agreement between methods: Cohen's kappa",
+  "Truncated likelihood (why the rule-based foraging fit failed)": "3. Truncated likelihood (why the rule-based foraging fit failed)",
+  "PCA (principal component analysis)": "6. PCA (principal component analysis)",
+  "Step and turn distributions (gamma, Weibull, von Mises)": "1. The distributions",
+  "Gaussian mixture model (GMM) on log step length": "4. Gaussian mixture model (GMM) on log step length",
+  "Feature validity (a methodological lesson)": "7. Feature validity (a methodological lesson)",
+  "Fitting - maximum likelihood (MLE)": "2. Fitting: maximum likelihood (MLE)"
+ },
+ "Theory 06a - Proofs for note 6": {
+  "Spectral leakage": "3. Leakage",
+  "Prerequisites for proofs 6a": "0. Prerequisites (review)",
+  "DFT resolution and Nyquist": "2. Resolution and Nyquist",
+  "Permutation p-value - why +1": "6. Permutation (null-model) p-value: why \"+1\"",
+  "DFT inversion and Parseval": "1. DFT inversion and Parseval",
+  "Harmonics of a non-sinusoidal daily pattern": "5. Harmonics of a non-sinusoidal daily pattern",
+  "Lomb–Scargle = least-squares sinusoid fit": "4. Lomb–Scargle = least-squares sinusoid fit"
+ },
+ "Theory 12a - Proofs for note 12": {
+  "Prerequisites for proofs 12a": "0. Prerequisites (review)",
+  "Cross-correlation finds the leader's lag": "3. Cross-correlation finds the leader's lag",
+  "Synchrony ratio is 1 under independence": "4. Synchrony ratio is 1 under independence",
+  "Time-shift null keeps each bird and breaks the timing": "5. Time-shift null keeps each bird and breaks the timing",
+  "Why the contact distance must exceed ~20 m": "2. Why the contact distance must exceed ~20 m",
+  "Ranges of interaction measures": "1. Ranges of the measures"
+ },
+ "Theory 02 - Median filter and outliers": {
+  "Median filter": "2. Theory: the median filter",
+  "Median filter as an outlier detector": "3. How this project uses it (not as a smoother, as a detector)",
+  "The complementary speed-excursion rule": "4. The complementary speed/excursion rule",
+  "Flag outliers instead of deleting": "5. Why flag instead of delete?",
+  "GPS outliers - the problem": "1. The problem"
+ },
+ "Theory 04 - Smoothing filters": {
+  "Noise reduction, quantified": "5. Noise reduction, quantified",
+  "Moving average (MA)": "2. Moving average (MA)",
+  "The trade-off in this project - noise vs. signal time scale": "4. The trade-off in this project: noise vs. signal time scale",
+  "Savitzky–Golay (SG)": "3. Savitzky–Golay (SG)",
+  "Linear filters as convolution": "1. Linear filters as convolution"
+ },
+ "Theory 11a - Proofs for note 11": {
+  "Patch choice": "3. Patch choice",
+  "Flight duration from distance": "4. Flight duration from distance",
+  "Equilibrium resource level with n foragers": "1. Equilibrium resource level with $n$ foragers",
+  "Giving-up rule": "2. Giving-up rule",
+  "Prerequisites for proofs 11a": "0. Prerequisites (review)"
+ }
+}

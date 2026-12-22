@@ -1,14 +1,10 @@
 ---
 type: concept
-level: 2-core
 subject: Trigonometry
-source: mathematical_concepts/trig_jacobian_polar_coords.py
-tags: [math/trigonometry, level/2-core]
 ---
 # Jacobian of polar coordinates
 
-Map: [[Trigonometry (map)]] · Source: `mathematical_concepts/trig_jacobian_polar_coords.py`
-
+Index: [[Trigonometry index]]
 
 *Jacobian and the differential area element*
 
@@ -36,7 +32,9 @@ $$\boxed{dx\,dy = r\,dr\,d\theta}$$
 
 ---
 
-## Geometric interpretation
+## Key idea
+
+### Geometric interpretation
 
 1. A small change $dr$ in the radial direction corresponds to a vector in Cartesian coordinates:
    $$v_r = [\cos\theta, \sin\theta]\,dr$$
@@ -49,7 +47,7 @@ $$\text{Area} = |v_{r,x}\,v_{\theta,y} - v_{r,y}\,v_{\theta,x}| = r\,dr\,d\theta
 
 This matches the determinant formula exactly, because in 2D, the determinant of the Jacobian is algebraically equivalent to the parallelogram area.
 
-## What the determinant of the Jacobian means
+### What the determinant of the Jacobian means
 
 - The Jacobian matrix describes how small changes in the new coordinates $(r, \theta)$ map to changes in $(x, y)$.
 - The columns of $J$ are vectors corresponding to steps along each coordinate:
@@ -62,7 +60,7 @@ This ensures the calculation accounts for rotation and stretching of the coordin
 
 ---
 
-## Distinction from steepest slope / gradient
+### Distinction from steepest slope / gradient
 
 - **Jacobian columns:** indicate how Cartesian coordinates move when stepping along $r$ or $\theta$. These are displacement vectors, not gradients of a scalar function.
 - **Gradient of a scalar function $f(x, y)$:** points in the direction of steepest increase of $f$. Its magnitude is the rate of increase along that direction.
@@ -70,34 +68,7 @@ This ensures the calculation accounts for rotation and stretching of the coordin
 
 ---
 
-## Example tying it together
-
-Let's compute the vectors and area for $r = 2$, $\theta = \pi/4$, $dr = 0.1$, $d\theta = 0.05$:
-
-- $v_r = (\cos(\pi/4) \cdot 0.1,\ \sin(\pi/4) \cdot 0.1) \approx (0.0707, 0.0707)$
-- $v_\theta = (-2\sin(\pi/4) \cdot 0.05,\ 2\cos(\pi/4) \cdot 0.05) \approx (-0.0707, 0.0707)$
-
-**Area via parallelogram:**
-
-$$|0.0707 \cdot 0.0707 - 0.0707 \cdot (-0.0707)| = |0.005 + 0.005| = 0.01$$
-
-**Area via Jacobian determinant result:**
-
-$$dx\,dy = r\,dr\,d\theta = 2 \cdot 0.1 \cdot 0.05 = 0.01$$
-
-> Perfect match.
-
----
-
-## Important subtlety: product of norms
-
-- $\|v_r\| = dr$, $\|v_\theta\| = r\,d\theta$
-- If the vectors are perpendicular, then $\|v_r\| \cdot \|v_\theta\| = r\,dr\,d\theta$, matching the determinant.
-- If they are not perpendicular, the simple norm product overestimates the area. The determinant (or 2D cross product) is the correct general formula.
-
----
-
-## Key takeaways
+### Key takeaways
 
 1. Jacobian determinant measures area (or volume) scaling under a coordinate transformation.
 2. Columns of $J$ are vectors of displacement in Cartesian coordinates due to unit changes in the new coordinates.
@@ -107,7 +78,7 @@ $$dx\,dy = r\,dr\,d\theta = 2 \cdot 0.1 \cdot 0.05 = 0.01$$
 
 ---
 
-## Applications of the Jacobian transformation
+### Applications of the Jacobian transformation
 
 The Jacobian transformation is widely used in mathematics, physics, and engineering whenever we change variables in integrals or coordinate systems. Its main purpose is to correctly account for how areas, volumes, or higher-dimensional measures scale under a transformation.
 
@@ -145,6 +116,33 @@ The Jacobian transformation is widely used in mathematics, physics, and engineer
 
 > In short, the Jacobian transformation is essential whenever a change of variables is performed, ensuring that all measures (area, volume, density) are correctly scaled.
 
-## Topics
+## Example
 
-[[Derivative]] · [[Determinant]] · [[Distance on a sphere]] · [[Gradient]] · [[Integration]] · [[Jacobian]] · [[Polar coordinates (topic)]] · [[Probability density]]
+### Example tying it together
+
+Let's compute the vectors and area for $r = 2$, $\theta = \pi/4$, $dr = 0.1$, $d\theta = 0.05$:
+
+- $v_r = (\cos(\pi/4) \cdot 0.1,\ \sin(\pi/4) \cdot 0.1) \approx (0.0707, 0.0707)$
+- $v_\theta = (-2\sin(\pi/4) \cdot 0.05,\ 2\cos(\pi/4) \cdot 0.05) \approx (-0.0707, 0.0707)$
+
+**Area via parallelogram:**
+
+$$|0.0707 \cdot 0.0707 - 0.0707 \cdot (-0.0707)| = |0.005 + 0.005| = 0.01$$
+
+**Area via Jacobian determinant result:**
+
+$$dx\,dy = r\,dr\,d\theta = 2 \cdot 0.1 \cdot 0.05 = 0.01$$
+
+> Perfect match.
+
+---
+
+## Pitfalls
+
+### Important subtlety: product of norms
+
+- $\|v_r\| = dr$, $\|v_\theta\| = r\,d\theta$
+- If the vectors are perpendicular, then $\|v_r\| \cdot \|v_\theta\| = r\,dr\,d\theta$, matching the determinant.
+- If they are not perpendicular, the simple norm product overestimates the area. The determinant (or 2D cross product) is the correct general formula.
+
+---

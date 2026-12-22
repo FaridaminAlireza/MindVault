@@ -1,18 +1,16 @@
 ---
 type: snippet
-level: 2-core
 subject: Python snippets
-source: programming_cookbook/handy_snippets/closure.py
-tags: [programming/handy-snippets, level/2-core]
 ---
 # Closure
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/closure.py`
-
+Index: [[Python snippets index]]
 
 A **closure** in Python is a function object that remembers variables from its enclosing lexical scope, even if the outer function has finished executing. It allows you to "capture" and use data from a surrounding context without using global variables or classes.
 
-## Advantages
+## Key idea
+
+### Advantages
 
 1. **Encapsulation without classes** — you can keep related logic and data together privately inside a function.
 2. **State retention between calls** — the closure "remembers" data between calls without global state.

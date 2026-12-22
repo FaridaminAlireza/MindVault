@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: CS notes
-source: programming_cookbook/notes/topdown_bottomup.txt
-tags: [programming/notes, level/2-core]
 ---
 # Top-down vs bottom-up
 
-Map: [[CS notes (map)]] · Source: `programming_cookbook/notes/topdown_bottomup.txt`
-
+Index: [[CS notes index]]
 
 *Top-down vs bottom-up dynamic programming*
 
-## 1. Top-down DP (memoization)
+## Key idea
+
+### 1. Top-down DP (memoization)
 
 **Idea:** Start with the original problem and recursively break it into smaller subproblems, storing results to avoid recomputation.
 
@@ -47,7 +45,7 @@ print(fib_top_down(10))  # Output: 55
 
 > **Visual:** Think recursion tree where repeated calls are avoided by memoization.
 
-## 2. Bottom-up DP (tabulation)
+### 2. Bottom-up DP (tabulation)
 
 **Idea:** Solve smaller subproblems first, and use their solutions to build up to the original problem.
 
@@ -78,7 +76,7 @@ print(fib_bottom_up(10))  # Output: 55
 
 > **Visual:** Imagine filling a table from index 0 to $n$, then reading the last value.
 
-## 3. Comparison table
+### 3. Comparison table
 
 | Feature | Top-down (memoization) | Bottom-up (tabulation) |
 |---|---|---|
@@ -89,7 +87,3 @@ print(fib_bottom_up(10))  # Output: 55
 | Problem suitability | Sparse subproblems (not all needed) | When all subproblems are needed |
 
 > **Key takeaway:** Both achieve the same time complexity, but top-down is natural if you have a recursive solution, while bottom-up is often more efficient in practice, especially with space.
-
-## Topics
-
-[[Algorithm complexity]] · [[Dynamic programming]] · [[Recursion]]

@@ -1,18 +1,16 @@
 ---
 type: snippet
-level: 3-advanced
 subject: Python snippets
-source: programming_cookbook/handy_snippets/functor.py
-tags: [programming/handy-snippets, level/3-advanced]
 ---
 # Functor
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/functor.py`
-
+Index: [[Python snippets index]]
 
 In functional programming, **"functor"** and **"monad"** are abstract patterns for working with computations and data transformations in a clean, composable way. While Python is not a purely functional language, it supports these concepts through objects, methods, and classes that behave similarly.
 
-## Functor
+## Key idea
+
+### Functor
 
 A **functor** is a container-like structure that can apply a function to the value(s) it holds without changing the structure itself — something that implements `map(function)`.
 

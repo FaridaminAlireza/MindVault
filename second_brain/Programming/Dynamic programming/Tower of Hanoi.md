@@ -1,22 +1,21 @@
 ---
 type: snippet
-level: 2-core
 subject: Dynamic programming
-source: programming_cookbook/dynamic_pr/tower_of_hanoi.py
-tags: [programming/dynamic-pr, level/2-core]
 ---
 # Tower of Hanoi
 
-Map: [[Dynamic programming (map)]] · Source: `programming_cookbook/dynamic_pr/tower_of_hanoi.py`
+Index: [[Dynamic programming index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A classic recursion puzzle. To move $n$ disks from rod A to rod C: move the top $n-1$ disks to B, move the largest disk to C, then move the $n-1$ disks from B onto C. The move count satisfies $T(n) = 2T(n-1) + 1$, so $T(n) = 2^n - 1$ — exponential (see [[Recurrence relations]]).
 
-## Problem
+## Key idea
+
+### Problem
 
 You are given 3 rods (or pegs) and $n$ disks of different sizes. All disks start stacked on the first rod, largest at the bottom, smallest on top.
 
-## Goal
+### Goal
 
 Move all disks to the third rod (destination), following these rules:
 
@@ -107,7 +106,3 @@ tower_of_hanoi(n, S1,S2,S3)
 #                 = 2 * 2^(n - 1) - 1
 #                 = 2^n - 1
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Dynamic programming]] · [[Recursion]]

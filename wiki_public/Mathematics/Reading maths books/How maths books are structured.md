@@ -1,24 +1,23 @@
 ---
 type: concept
-level: 1-foundation
 subject: Reading maths books
-source: mathematical_concepts/math_books_format.py
-tags: [math/reading-maths-books, level/1-foundation]
 ---
 # How maths books are structured
 
-Map: [[Reading maths books (map)]] · Source: `mathematical_concepts/math_books_format.py`
+Index: [[Reading maths books index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > Corollary example: "every subgroup of a cyclic group is cyclic" does not follow from the theorem about finite subgroups of a field's multiplicative group; and the root-count lemma is not what proves the fundamental theorem of algebra.
 
 University-level math books tend to follow a very standardized "logical" structure. The goal is to present ideas in a precise, rigorous, and cumulative way, where each statement builds on previous ones.
 
 ---
 
-## Typical Format in University Math Books
+## Key idea
 
-### 1. Definition
+### Typical Format in University Math Books
+
+#### 1. Definition
 
 A *definition* introduces a new concept, object, or notation.
 
@@ -26,7 +25,7 @@ A *definition* introduces a new concept, object, or notation.
 
 > **Example.** Definition. A *group* is a set $G$ with an operation $\cdot$ satisfying …
 
-### 2. Remark
+#### 2. Remark
 
 A *remark* is an explanatory note—something that helps you understand a definition or theorem but is not logically necessary.
 
@@ -34,7 +33,7 @@ A *remark* is an explanatory note—something that helps you understand a defini
 
 > **Example.** Remark. Not every binary operation makes a group; associativity is essential.
 
-### 3. Example
+#### 3. Example
 
 An *example* illustrates how a definition applies in practice.
 
@@ -42,7 +41,7 @@ An *example* illustrates how a definition applies in practice.
 
 > **Example.** Example. The integers $(\mathbb{Z}, +)$ form a group.
 
-### 4. Theorem
+#### 4. Theorem
 
 A *theorem* is a major mathematical result—important, general, and usually central to the chapter.
 
@@ -50,7 +49,7 @@ A *theorem* is a major mathematical result—important, general, and usually cen
 
 > **Example.** Theorem. Every finite subgroup of the multiplicative group of a field is cyclic.
 
-### 5. Proposition
+#### 5. Proposition
 
 A *proposition* is a true mathematical statement that is important but not as major as a theorem.
 
@@ -58,7 +57,7 @@ A *proposition* is a true mathematical statement that is important but not as ma
 
 > **Example.** Proposition. Every injective linear map between finite-dimensional vector spaces of equal dimension is surjective.
 
-### 6. Lemma
+#### 6. Lemma
 
 A *lemma* is a "helper" result—a smaller theorem used mainly to prove a larger theorem.
 
@@ -68,7 +67,7 @@ A *lemma* is a "helper" result—a smaller theorem used mainly to prove a larger
 >
 > Used to prove: Theorem: The fundamental theorem of algebra (among others).
 
-### 7. Corollary
+#### 7. Corollary
 
 A *corollary* is a statement that follows immediately from a theorem with almost no extra work.
 
@@ -78,7 +77,7 @@ A *corollary* is a statement that follows immediately from a theorem with almost
 >
 > (From the theorem: "Finite subgroups of the multiplicative group of a field are cyclic.")
 
-### 8. Proof
+#### 8. Proof
 
 A *proof* is the logical argument demonstrating that a theorem, lemma, or proposition is true.
 
@@ -93,13 +92,13 @@ A *proof* is the logical argument demonstrating that a theorem, lemma, or propos
 
 Sometimes proofs end with ■ or QED.
 
-### 9. Exercise
+#### 9. Exercise
 
 Problems for the reader to solve.
 
 **Purpose:** To practice the material and develop problem-solving skills. Exercises often range from simple checks to research-level challenges.
 
-### 10. Note / Convention
+#### 10. Note / Convention
 
 A *note* is extra clarification; a *convention* is a rule the authors adopt for simplification.
 
@@ -109,7 +108,7 @@ A *note* is extra clarification; a *convention* is a rule the authors adopt for 
 
 ---
 
-## Summary Table
+### Summary Table
 
 | Heading | Meaning | Importance |
 |---|---|---|

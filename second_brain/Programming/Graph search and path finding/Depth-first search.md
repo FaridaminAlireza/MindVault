@@ -1,18 +1,15 @@
 ---
 type: snippet
-level: 2-core
 subject: Graph search and path finding
-source: programming_cookbook/path_finding/dfs_search.py
-tags: [programming/path-finding, level/2-core]
 ---
 # Depth-first search
 
-Map: [[Graph search and path finding (map)]] · Source: `programming_cookbook/path_finding/dfs_search.py`
+Index: [[Graph search and path finding index]]
 
 ![[bfs_dfs.png|560]]
 *Figure: Visit order (numbers) of breadth-first and depth-first search on the same tree: BFS finishes each level before going deeper, DFS follows one branch to a leaf before backtracking.*
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Depth-first search (DFS)** explores a graph by following one path as deep as possible, then backing up to the last branch point and trying the next neighbour. This version is recursive and stops as soon as it reaches the target. With a `visited` set it runs in $O(V + E)$.
 >
 > DFS does not find shortest paths (use [[Breadth-first search]] for that), but it is the basis of cycle detection, topological sorting and [[Subsets (backtracking)|backtracking]]. See also [[DFS (recursion)]].
@@ -65,7 +62,3 @@ print(dfs(graph, 'A', 'E'))  # True
 
 # Combining Both: T(V,E)=O(V)+O(E)=O(V+E)
 ```
-
-## Topics
-
-[[Graph search]]

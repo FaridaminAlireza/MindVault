@@ -1,18 +1,17 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Bit operations
-source: programming_cookbook/bit_ops/binary_subtract.py
-tags: [programming/bit-ops, level/1-foundation]
 ---
 # Binary subtract
 
-Map: [[Bit operations (map)]] · Source: `programming_cookbook/bit_ops/binary_subtract.py`
+Index: [[Bit operations index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > CPUs do not have separate circuits for subtraction: they compute $A - B$ as $A + (-B)$, where $-B$ is stored in **two's complement** form (invert the bits, add 1). This note explains why that works — arithmetic in $n$ bits is arithmetic modulo $2^n$ (see [[Modular arithmetic]]) — with 8-bit and 64-bit examples.
 
-## Subtraction as addition
+## Key idea
+
+### Subtraction as addition
 
 To subtract numbers in binary, the CPU performs addition using the identity:
 
@@ -38,32 +37,7 @@ $$-B = \big[(2^n - 1) - B\big] + 1$$
 
 Once $-B$ is computed, subtraction can be performed as a regular binary addition: $A - B = A + (-B)$. This approach eliminates the need for the more complex subtraction logic that involves borrow bits, allowing the CPU to use the same adder circuitry for both addition and subtraction efficiently.
 
-## Example representation
-
-Computers store negative numbers using this two's complement system. Given an $n$-bit binary number $B$:
-
-1. Invert all bits (called **one's complement**)
-2. Add 1
-
-The result is the binary encoding of $-B$.
-
-**Example (8-bit system):**
-
-```
-B = 00001101   (13)
-Invert bits → 11110010
-Add 1       → 11110011   (represents -13)
-```
-
-When added to $B$:
-
-```
-00001101 + 11110011 = 1 00000000  → discard overflow → 00000000 (0)
-```
-
-The discarded carry is the "wrap-around" of modulo $2^n$ arithmetic.
-
-## 64-bit registers
+### 64-bit registers
 
 On a current MacBook Pro (with Apple Silicon), integers in the CPU registers for arithmetic operations are 64-bit, meaning the CPU naturally works modulo $2^{64}$. That is, the largest unsigned integer that fits is:
 
@@ -93,6 +67,33 @@ so subtraction via two's complement works natively in 64-bit registers.
    = 1 0000000000000000000000000000000000000000000000000000000000000000  (overflow ignored)
    ```
    Result = 0
+
+## Example
+
+### Example representation
+
+Computers store negative numbers using this two's complement system. Given an $n$-bit binary number $B$:
+
+1. Invert all bits (called **one's complement**)
+2. Add 1
+
+The result is the binary encoding of $-B$.
+
+**Example (8-bit system):**
+
+```
+B = 00001101   (13)
+Invert bits → 11110010
+Add 1       → 11110011   (represents -13)
+```
+
+When added to $B$:
+
+```
+00001101 + 11110011 = 1 00000000  → discard overflow → 00000000 (0)
+```
+
+The discarded carry is the "wrap-around" of modulo $2^n$ arithmetic.
 
 ## Code
 
@@ -256,7 +257,3 @@ print(bitwise_subtract(10, negate_num(6,nbits),nbits))
 # and integer-like mantissas, not on the floating-point
 # numbers as a monolithic entity.
 ```
-
-## Topics
-
-[[Bit manipulation]]

@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Object-oriented Python
-source: programming_cookbook/oop_class/inheritence.py
-tags: [programming/oop-class, level/1-foundation]
 ---
 # Inheritance
 
-Map: [[Object-oriented Python (map)]] · Source: `programming_cookbook/oop_class/inheritence.py`
+Index: [[Object-oriented Python index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > **Inheritance** lets a class reuse and extend another: `class Dog(Animal)` gets every method of `Animal` and can override some of them. The code shows three related object-oriented ideas:
 >
 > - **Encapsulation:** `BankAccount` hides its balance in `self.__balance`; the double underscore triggers name mangling, so it is reached only through methods such as `deposit` and `get_balance`.

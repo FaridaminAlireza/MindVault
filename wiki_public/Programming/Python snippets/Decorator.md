@@ -1,18 +1,16 @@
 ---
 type: snippet
-level: 2-core
 subject: Python snippets
-source: programming_cookbook/handy_snippets/decorator.py
-tags: [programming/handy-snippets, level/2-core]
 ---
 # Decorator
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/decorator.py`
-
+Index: [[Python snippets index]]
 
 **Decorators** are functions that wrap another function to extend or modify its behavior without changing its code. They're a very Pythonic way to separate concerns like logging, timing, or access control.
 
-## Example 1
+## Example
+
+### Example 1
 
 A decorator that caches the results of a function (memoization) but also prints the number of cache hits.
 
@@ -194,7 +192,3 @@ def greet(name):
 greet = repeat_flat(greet, 3)  # Manual decoration
 greet("Alice")
 ```
-
-## Topics
-
-[[Dynamic programming]]

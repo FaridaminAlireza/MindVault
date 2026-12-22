@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: Image processing
-source: mathematical_concepts/img_convolution_zero_padding.py
-tags: [math/image-processing, level/2-core]
 ---
 # Convolution and zero padding
 
-Map: [[Image processing (map)]] · Source: `mathematical_concepts/img_convolution_zero_padding.py`
-
+Index: [[Image processing index]]
 
 *DFT convolution: periodicity, wrap-around, and zero padding*
 
-## 1. The main idea
+## Key idea
+
+### 1. The main idea
 
 When we use the DFT to perform convolution, we calculate:
 
@@ -38,11 +36,7 @@ $$f[m + N] = f[m]$$
 
 So the function repeats every $N$ samples.
 
-## 2. A simple example
-
-Let $f = [1\ \ 1\ \ 1]$ and $h = [1\ \ 1\ \ 1]$. We first calculate their ordinary (linear) convolution.
-
-## 3. Linear convolution
+### 3. Linear convolution
 
 Imagine $h$ sliding across $f$. The result is:
 
@@ -62,7 +56,7 @@ Therefore: **LINEAR CONVOLUTION:** $[1\ \ 2\ \ 3\ \ 2\ \ 1]$. The result has 5 s
 
 $$\text{length}(f) + \text{length}(h) - 1 = 3 + 3 - 1 = 5$$
 
-## 4. Now use a 3-point DFT
+### 4. Now use a 3-point DFT
 
 Suppose we take a 3-point DFT because both functions have length 3. The DFT assumes $f = [1\ 1\ 1]$ actually represents the periodic signal:
 
@@ -72,7 +66,7 @@ Suppose we take a 3-point DFT because both functions have length 3. The DFT assu
 
 The same happens to $h$. So the DFT does NOT think the signal ends after the third sample. It thinks it immediately starts again.
 
-## 5. This causes wrap-around
+### 5. This causes wrap-around
 
 The linear convolution was $[1\ \ 2\ \ 3\ \ 2\ \ 1]$. Think of its positions as:
 
@@ -95,7 +89,7 @@ Therefore the values are combined like this:
 
 Therefore: **CIRCULAR CONVOLUTION:** $[3\ \ 3\ \ 3]$. This is different from **LINEAR CONVOLUTION:** $[1\ \ 2\ \ 3\ \ 2\ \ 1]$.
 
-## 6. Visualizing the wrap-around
+### 6. Visualizing the wrap-around
 
 ```
 position:   0   1   2   3   4
@@ -110,7 +104,7 @@ So: $1 + 2 = 3$, $2 + 1 = 3$, $3 = 3$, giving $[3\ \ 3\ \ 3]$.
 
 This unwanted contribution is called **WRAP-AROUND**.
 
-## 7. Why does the book say "periodic"?
+### 7. Why does the book say "periodic"?
 
 The DFT assumes $f[m + N] = f[m]$. For $N = 3$: $f[m + 3] = f[m]$. Therefore:
 
@@ -128,7 +122,7 @@ So $[1\ 1\ 1]$ is interpreted as:
 
 The DFT sees the signal as a circle rather than a finite line.
 
-## 8. The solution: zero padding
+### 8. The solution: zero padding
 
 If we want LINEAR convolution using the DFT, we need to increase the DFT length. For functions of lengths $M$ and $N$:
 
@@ -140,7 +134,7 @@ $$f = [1\ \ 1\ \ 1\ \ 0\ \ 0], \qquad h = [1\ \ 1\ \ 1\ \ 0\ \ 0]$$
 
 Then use a 5-point DFT.
 
-## 9. Why do the zeros fix the problem?
+### 9. Why do the zeros fix the problem?
 
 The DFT now assumes a period of 5. So $f = [1\ 1\ 1\ 0\ 0]$ is interpreted as:
 
@@ -150,7 +144,7 @@ The DFT now assumes a period of 5. So $f = [1\ 1\ 1\ 0\ 0]$ is interpreted as:
 
 Notice the zeros between the copies. The convolution result is $[1\ \ 2\ \ 3\ \ 2\ \ 1]$. It fits completely inside the 5 available positions. There is therefore no unwanted nonzero value wrapping from the end back to the beginning.
 
-## 10. Linear vs circular convolution
+### 10. Linear vs circular convolution
 
 ```
 WITHOUT ZERO PADDING:              WITH ZERO PADDING:
@@ -170,7 +164,7 @@ circular convolution               circular convolution
                                    linear convolution.
 ```
 
-## 11. The most important formula
+### 11. The most important formula
 
 If $\text{length}(f) = M$ and $\text{length}(h) = N$, then the length of their linear convolution is:
 
@@ -180,7 +174,7 @@ Therefore, to use the DFT to calculate linear convolution:
 
 > Choose DFT length $L$ such that $L \ge M + N - 1$, and zero-pad both signals to length $L$.
 
-## 12. Intuition
+### 12. Intuition
 
 Think of the DFT as putting the signal on a CIRCLE. Without zero padding:
 
@@ -208,7 +202,7 @@ it comes back to the beginning. That is the WRAP-AROUND effect.
 
 Zero padding makes the circle large enough that the complete linear convolution fits inside it before wrapping can occur.
 
-## 13. The book's sentence in simple words
+### 13. The book's sentence in simple words
 
 > **Book:** "Using the DFT allows us to perform convolution in the frequency domain, but the functions are treated as periodic, with a period equal to the length of the functions."
 
@@ -220,7 +214,7 @@ Zero padding makes the circle large enough that the complete linear convolution 
 - If we want ordinary linear convolution, we prevent this by zero-padding the inputs.
 - For lengths $M$ and $N$, use a DFT length of at least $M + N - 1$.
 
-## Final memory picture
+### Final memory picture
 
 ```
 LINEAR CONVOLUTION:
@@ -245,6 +239,8 @@ ZERO-PADDED DFT:
 
 > **The central idea is:** DFT = periodic world. Zero padding = create enough space so that periodic wrap-around does not corrupt the linear convolution.
 
-## Topics
+## Example
 
-[[Circular statistics]] · [[Convolution]] · [[Fourier transform]]
+### 2. A simple example
+
+Let $f = [1\ \ 1\ \ 1]$ and $h = [1\ \ 1\ \ 1]$. We first calculate their ordinary (linear) convolution.

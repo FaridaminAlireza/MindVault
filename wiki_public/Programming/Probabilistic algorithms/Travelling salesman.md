@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 3-advanced
 subject: Probabilistic algorithms
-source: programming_cookbook/probabilistic/travelling_salesman.py
-tags: [programming/probabilistic, level/3-advanced]
 ---
 # Travelling salesman
 
-Map: [[Probabilistic algorithms (map)]] · Source: `programming_cookbook/probabilistic/travelling_salesman.py`
+Index: [[Probabilistic algorithms index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The **travelling salesman problem (TSP)** asks for the shortest round trip that visits every city once and returns to the start. Trying every order costs $O(n!)$, so for more than a handful of cities we use heuristics.
 >
 > The code below uses **simulated annealing**, a probabilistic method: it repeatedly swaps two cities, always keeps a shorter route, and sometimes keeps a *longer* one with probability $e^{-\Delta/T}$. The "temperature" $T$ falls slowly (multiplied by `alpha` each step), so early on the search can escape local minima and later it settles. The result is a good route, not a guaranteed optimum.
@@ -121,7 +118,3 @@ plt.legend()
 plt.grid(True)
 plt.show()
 ```
-
-## Topics
-
-[[Greedy algorithms]]

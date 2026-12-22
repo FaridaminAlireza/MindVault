@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Recursion
-source: programming_cookbook/recursion/fibonacci.py
-tags: [programming/recursion, level/1-foundation]
 ---
 # Fibonacci
 
-Map: [[Recursion (map)]] · Source: `programming_cookbook/recursion/fibonacci.py`
+Index: [[Recursion index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > The **Fibonacci numbers** are $F_0 = 0$, $F_1 = 1$, $F_n = F_{n-1} + F_{n-2}$ (0, 1, 1, 2, 3, 5, 8, …). The plain recursive version recomputes the same values again and again and takes exponential time, about $O(\varphi^n)$ with $\varphi \approx 1.618$.
 >
 > The code then shows the standard fixes: caching with `@lru_cache` or a `memo` dictionary (top-down) and an iterative loop (bottom-up), both $O(n)$. This is the classic first example of [[Top-down vs bottom-up|dynamic programming]].
@@ -107,7 +104,3 @@ def fib(x):
 # total space = O(n * s). Since s is constant per call 
 # (stores local vars + return address), we usually drop it and just say O(n).
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Dynamic programming]] · [[Recursion]]

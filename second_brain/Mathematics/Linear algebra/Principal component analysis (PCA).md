@@ -1,13 +1,10 @@
 ---
 type: concept
-level: 3-advanced
 subject: Linear algebra
-source: mathematical_concepts/linalg_PCA.py
-tags: [math/linear-algebra, level/3-advanced]
 ---
 # Principal component analysis (PCA)
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_PCA.py`
+Index: [[Linear algebra index]]
 
 ![[pca.png|560]]
 *Figure: PCA on a correlated 2D cloud: the principal components are the eigenvectors of the covariance matrix (arrows of length 2√λ); PC1 points along the largest spread and the two new axes are uncorrelated.*
@@ -15,7 +12,9 @@ Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_PCA.py`
 
 > It chooses them because eigenvectors are the directions where the covariance matrix acts as a pure scaling, and the extreme values of the variance occur exactly in those directions.
 
-## Introduction
+## Key idea
+
+### Introduction
 
 The goal of PCA (Principal Component Analysis), also called the Hotelling Transform in many image processing books, is to find a new coordinate system that describes the variation in data more naturally.
 
@@ -31,7 +30,7 @@ Geometrically, PCA rotates the coordinate system so that it aligns with the natu
 
 ---
 
-## 1. Data as observations and variables
+### 1. Data as observations and variables
 
 Suppose we have 6 observations of 3 variables:
 
@@ -46,7 +45,7 @@ Think of each observation as a point in 3D space. If we plot all observations, t
 
 PCA tries to answer: *"What directions best describe the spread of this cloud?"*
 
-### Center the data
+#### Center the data
 
 First compute the mean: $m_x$ = average of all observations. Then subtract the mean from every observation:
 
@@ -68,7 +67,7 @@ This moves the cloud so that its center is located at the origin.
 
 ---
 
-## 2. Building the covariance matrix
+### 2. Building the covariance matrix
 
 Covariance matrix:
 
@@ -107,13 +106,13 @@ So the six observations provide the data used to calculate the covariance.
 | $X_c^T X_c$ | $(3 \times 6)(6 \times 3)$ |
 | $C_x = \frac{1}{N} X_c^T X_c$ | $3 \times 3$ |
 
-### Why covariance looks like dot products
+#### Why covariance looks like dot products
 
 The covariance matrix is built from $(x - m_x)(x - m_x)^T$. It can be viewed as a type of averaged dot-product relationship between variables.
 
 ---
 
-## 3. Eigenvectors and eigenvalues
+### 3. Eigenvectors and eigenvalues
 
 Next solve:
 
@@ -130,7 +129,7 @@ For an eigenvector, the covariance matrix does not change its direction. It only
 
 $$e_i \longrightarrow \lambda_i e_i$$
 
-### Why eigenvectors are orthogonal
+#### Why eigenvectors are orthogonal
 
 The covariance matrix is symmetric: $C_x = C_x^T$
 
@@ -145,7 +144,7 @@ So PCA axes are perpendicular to one another.
 
 ---
 
-## 4. Building the matrix E
+### 4. Building the matrix E
 
 Place eigenvectors as columns:
 
@@ -157,7 +156,7 @@ The first column corresponds to the direction with the largest variance.
 
 ---
 
-## 5. Building the Hotelling transform
+### 5. Building the Hotelling transform
 
 The book defines $A = E^T$, which means the eigenvectors are placed as rows:
 
@@ -167,7 +166,7 @@ The PCA transformation is:
 
 $$y = A(x - m_x) \qquad \text{or} \qquad y = E^T(x - m_x)$$
 
-### What does y represent?
+#### What does y represent?
 
 The transformed vector:
 
@@ -183,7 +182,7 @@ $$y_1 = e_1^T(x - m_x), \quad y_2 = e_2^T(x - m_x), \quad y_3 = e_3^T(x - m_x)$$
 - $y_2$ = distance from the mean along principal axis 2
 - $y_3$ = distance from the mean along principal axis 3
 
-### Geometric interpretation
+#### Geometric interpretation
 
 **Before PCA:**
 
@@ -203,7 +202,7 @@ $$y_1 = e_1^T(x - m_x), \quad y_2 = e_2^T(x - m_x), \quad y_3 = e_3^T(x - m_x)$$
 
 ---
 
-## 6. Covariance of the transformed data
+### 6. Covariance of the transformed data
 
 The covariance of $y$ is:
 
@@ -221,57 +220,7 @@ This is the general covariance transformation formula.
 
 ---
 
-## 7. The key PCA derivation
-
-### Why matrix multiplication acts on each column
-
-Suppose $E = [e_1\ e_2\ e_3]$. Then $C_x E$ means:
-
-$$C_x E = [C_x e_1\ \ C_x e_2\ \ C_x e_3]$$
-
-This follows directly from the definition of matrix multiplication. The matrix acts separately on each column.
-
-### Putting it together
-
-Because each column is an eigenvector:
-
-$$C_x e_1 = \lambda_1 e_1, \quad C_x e_2 = \lambda_2 e_2, \quad C_x e_3 = \lambda_3 e_3$$
-
-Therefore:
-
-$$C_x E = E\Lambda, \qquad \Lambda = \begin{bmatrix} \lambda_1 & 0 & 0 \\ 0 & \lambda_2 & 0 \\ 0 & 0 & \lambda_3 \end{bmatrix}$$
-
-Now $C_y = E^T C_x E$. Substitute $C_x E = E\Lambda$, giving:
-
-$$C_y = E^T E \Lambda$$
-
-Since eigenvectors are orthonormal: $E^T E = I$. Therefore:
-
-$$C_y = \Lambda$$
-
-> This is the central result of PCA.
-
-### Why the off-diagonals become zero
-
-After PCA:
-
-$$C_y = \begin{bmatrix} \lambda_1 & 0 & 0 \\ 0 & \lambda_2 & 0 \\ 0 & 0 & \lambda_3 \end{bmatrix}$$
-
-The off-diagonal entries are covariances. Therefore:
-
-$$\operatorname{cov}(y_1,y_2) = 0, \quad \operatorname{cov}(y_1,y_3) = 0, \quad \operatorname{cov}(y_2,y_3) = 0$$
-
-The transformed variables are uncorrelated.
-
-> This does NOT happen merely because the axes are orthogonal. It happens because:
-> 1. The axes are eigenvectors of the covariance matrix.
-> 2. The eigenvectors are orthogonal.
->
-> Both facts are required.
-
----
-
-## 8. What the eigenvalues mean in PCA
+### 8. What the eigenvalues mean in PCA
 
 After transformation:
 
@@ -285,7 +234,7 @@ This is one of the most important interpretations in PCA.
 
 ---
 
-## 9. Dimensionality reduction
+### 9. Dimensionality reduction
 
 Suppose: $\lambda_1 = 100$, $\lambda_2 = 20$, $\lambda_3 = 1$
 
@@ -295,7 +244,7 @@ We may keep $y_1$, $y_2$ and discard $y_3$. This reduces dimensionality while pr
 
 ---
 
-## 10. Reconstruction
+### 10. Reconstruction
 
 The forward transform is:
 
@@ -313,7 +262,7 @@ Thus the original data can be approximated using only the most important princip
 
 ---
 
-## 11. PCA for images
+### 11. PCA for images
 
 Suppose we have 6 registered images. For each pixel location:
 
@@ -321,7 +270,7 @@ $$x = \begin{bmatrix} I_1(r,c) \\ I_2(r,c) \\ \vdots \\ I_6(r,c) \end{bmatrix}$$
 
 Apply PCA, $y = A(x - m_x)$, which gives $[y_1, y_2, \dots, y_6]^T$ for that pixel. Now repeat for every pixel location.
 
-### Principal component images
+#### Principal component images
 
 The first component image is formed by collecting all $y_1$ values. For every pixel: store $y_1(r,c)$ and reshape into image form.
 
@@ -341,7 +290,7 @@ Typically:
 
 ---
 
-## 12. The most important point
+### 12. The most important point
 
 > PCA finds a new orthogonal coordinate system, centered at the data mean, in which:
 >
@@ -350,11 +299,59 @@ Typically:
 > - Each eigenvalue equals the variance along its eigenvector.
 > - The first few principal directions contain most of the information in the data.
 
-## Topics
+## Proof / derivation
 
-[[Covariance]] · [[Eigenvalues and eigenvectors]] · [[Orthogonality]] · [[Principal component analysis]] · [[Variance and standard deviation (topic)]]
+### 7. The key PCA derivation
 
-## See also (other sources)
+#### Why matrix multiplication acts on each column
 
-- [[PCA = eigen-decomposition of the covariance]]
-- [[PCA (principal component analysis)]]
+Suppose $E = [e_1\ e_2\ e_3]$. Then $C_x E$ means:
+
+$$C_x E = [C_x e_1\ \ C_x e_2\ \ C_x e_3]$$
+
+This follows directly from the definition of matrix multiplication. The matrix acts separately on each column.
+
+#### Putting it together
+
+Because each column is an eigenvector:
+
+$$C_x e_1 = \lambda_1 e_1, \quad C_x e_2 = \lambda_2 e_2, \quad C_x e_3 = \lambda_3 e_3$$
+
+Therefore:
+
+$$C_x E = E\Lambda, \qquad \Lambda = \begin{bmatrix} \lambda_1 & 0 & 0 \\ 0 & \lambda_2 & 0 \\ 0 & 0 & \lambda_3 \end{bmatrix}$$
+
+Now $C_y = E^T C_x E$. Substitute $C_x E = E\Lambda$, giving:
+
+$$C_y = E^T E \Lambda$$
+
+Since eigenvectors are orthonormal: $E^T E = I$. Therefore:
+
+$$C_y = \Lambda$$
+
+> This is the central result of PCA.
+
+#### Why the off-diagonals become zero
+
+After PCA:
+
+$$C_y = \begin{bmatrix} \lambda_1 & 0 & 0 \\ 0 & \lambda_2 & 0 \\ 0 & 0 & \lambda_3 \end{bmatrix}$$
+
+The off-diagonal entries are covariances. Therefore:
+
+$$\operatorname{cov}(y_1,y_2) = 0, \quad \operatorname{cov}(y_1,y_3) = 0, \quad \operatorname{cov}(y_2,y_3) = 0$$
+
+The transformed variables are uncorrelated.
+
+> This does NOT happen merely because the axes are orthogonal. It happens because:
+> 1. The axes are eigenvectors of the covariance matrix.
+> 2. The eigenvectors are orthogonal.
+>
+> Both facts are required.
+
+---
+
+## Related
+
+- [[Theory 07a - Proofs for note 7#10. PCA = eigen-decomposition of the covariance|PCA = eigen-decomposition of the covariance]]
+- [[Theory 07 - Statistical classification#6. PCA (principal component analysis)|PCA (principal component analysis)]]

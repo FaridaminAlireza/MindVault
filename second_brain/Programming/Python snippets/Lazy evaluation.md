@@ -1,14 +1,10 @@
 ---
 type: snippet
-level: 2-core
 subject: Python snippets
-source: programming_cookbook/handy_snippets/lazy_evaluation.py
-tags: [programming/handy-snippets, level/2-core]
 ---
 # Lazy evaluation
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/lazy_evaluation.py`
-
+Index: [[Python snippets index]]
 
 **Lazy evaluation** is a programming concept where an expression is not evaluated until its value is actually needed. This helps improve performance by avoiding unnecessary computations and saving memory — especially when dealing with large datasets or potentially infinite sequences.
 
@@ -18,7 +14,11 @@ In Python, lazy evaluation is often seen in:
 - Iterators
 - Some built-in functions (like `map()`, `filter()`, `range()` in Python 3)
 
-## Eager evaluation (normal behavior)
+## Key idea
+
+### Eager evaluation (normal behavior)
+
+
 
 ## Code
 

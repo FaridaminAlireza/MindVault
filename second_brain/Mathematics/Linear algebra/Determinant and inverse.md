@@ -1,20 +1,19 @@
 ---
 type: concept
-level: 2-core
 subject: Linear algebra
-source: mathematical_concepts/linalg_determinant_and_inverse.py
-tags: [math/linear-algebra, level/2-core]
 ---
 # Determinant and inverse
 
-Map: [[Linear algebra (map)]] · Source: `mathematical_concepts/linalg_determinant_and_inverse.py`
+Index: [[Linear algebra index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > A square matrix has an inverse **exactly when its determinant is non-zero**. Geometrically, $\det A = 0$ means $A$ flattens space (a nonzero volume becomes zero volume), so different inputs land on the same output and the map cannot be undone. This note gives the intuition, the definition of the inverse, 2D and 3D examples, and a proof via linear dependence of the columns. See [[Determinant - geometric interpretation]].
 
-## Why a Matrix with Determinant 0 Has No Inverse
+## Key idea
 
-### 1. Intuition: Determinant as Volume Scaling
+### Why a Matrix with Determinant 0 Has No Inverse
+
+#### 1. Intuition: Determinant as Volume Scaling
 
 A square matrix $A$ can be thought of as a linear transformation of space:
 
@@ -28,7 +27,7 @@ The determinant $\det(A)$ tells us how the matrix scales volume:
 
 > **Intuition:** If space collapses, multiple points map to the same output. Therefore, the transformation cannot be reversed uniquely.
 
-### 2. Definition of Inverse
+#### 2. Definition of Inverse
 
 A square matrix $A$ is invertible if there exists a matrix $A^{-1}$ such that:
 
@@ -36,7 +35,7 @@ $$A A^{-1} = A^{-1} A = I$$
 
 (where $I$ is the identity matrix). If $\det(A) = 0$, no such $A^{-1}$ exists because $A$ is singular.
 
-### 3. Example in 2D
+#### 3. Example in 2D
 
 Let $A = \begin{bmatrix} 2 & 4 \\ 1 & 2 \end{bmatrix}$
 
@@ -45,7 +44,7 @@ Let $A = \begin{bmatrix} 2 & 4 \\ 1 & 2 \end{bmatrix}$
 
 **Geometric intuition:** The second row is half of the first row. Outputs lie along a line in 2D, so there is no unique inverse.
 
-### 4. Proof via Linear Dependence
+#### 4. Proof via Linear Dependence
 
 - $\det(A) = 0 \iff$ rows or columns are linearly dependent
 - Then the system $A x = b$ cannot have a unique solution
@@ -53,7 +52,7 @@ Let $A = \begin{bmatrix} 2 & 4 \\ 1 & 2 \end{bmatrix}$
   $$\det(A A^{-1}) = \det(A) \det(A^{-1}) = \det(I) = 1$$
   If $\det(A) = 0$, left-hand side = 0, which is a contradiction. Hence, no inverse exists.
 
-### 5. Determinant in 3D
+#### 5. Determinant in 3D
 
 **a) Definition for 3x3 matrix**
 
@@ -77,14 +76,14 @@ $$A = \begin{bmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ 0 & 1 & 1 \end{bmatrix}$$
 - $\det(A) = 0$
 - Columns are linearly dependent → vectors lie in a plane → no inverse.
 
-### 6. Non-Unit Cube Case
+#### 6. Non-Unit Cube Case
 
 - Determinant measures volume scaling.
 - For any parallelepiped (not necessarily a unit cube):
   $$\text{Volume}_{\text{new}} = |\det(A)| \cdot \text{Volume}_{\text{original}}$$
 - If $\det(A) = 0$ → $\text{Volume}_{\text{new}} = 0$ → space collapses → no inverse
 
-### 7. Summary
+#### 7. Summary
 
 | | |
 |---|---|
@@ -93,7 +92,7 @@ $$A = \begin{bmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ 0 & 1 & 1 \end{bmatrix}$$
 
 ---
 
-## The determinant of a matrix $A$ tells you
+### The determinant of a matrix $A$ tells you
 
 **how much $A$ scales volume (or area) when it transforms space**
 
@@ -118,7 +117,3 @@ Then: $\det(A) = 2 \times 3 = 6$. So:
 
 > **Important insight:** If you take many vectors forming a shape, $x_1, x_2, x_3$ forming a cube/parallelepiped, then:
 > $$\text{volume}(Ax_1, Ax_2, Ax_3) = |\det(A)| \times \text{volume}(x_1, x_2, x_3)$$
-
-## Topics
-
-[[Determinant]]

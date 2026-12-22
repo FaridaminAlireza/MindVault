@@ -1,18 +1,16 @@
 ---
 type: concept
-level: 2-core
 subject: CS notes
-source: programming_cookbook/notes/ex_of_redis_rdb_s3.txt
-tags: [programming/notes, level/2-core]
 ---
 # Example of Redis RDB and S3
 
-Map: [[CS notes (map)]] · Source: `programming_cookbook/notes/ex_of_redis_rdb_s3.txt`
-
+Index: [[CS notes index]]
 
 A simple architecture for an audio app using S3, a relational database, and Redis.
 
-## Audio app architecture diagram
+## Key idea
+
+### Audio app architecture diagram
 
 ```
            ┌─────────────┐
@@ -40,7 +38,7 @@ A simple architecture for an audio app using S3, a relational database, and Redi
            └─────────────┘
 ```
 
-## Request flow
+### Request flow
 
 1. Client requests a song → check Redis.
    - If song is cached, serve directly (fast).
@@ -49,7 +47,7 @@ A simple architecture for an audio app using S3, a relational database, and Redi
 3. Client fetches the MP3 from S3 → can be streamed directly.
 4. Optionally, store the song in Redis cache if it's popular.
 
-## Why this setup?
+### Why this setup?
 
 | Component | Role |
 |---|---|

@@ -1,15 +1,12 @@
 ---
 type: snippet
-level: 2-core
 subject: Sorting
-source: programming_cookbook/sort/heap_sort.py
-tags: [programming/sort, level/2-core]
 ---
 # Heap sort
 
-Map: [[Sorting (map)]] · Source: `programming_cookbook/sort/heap_sort.py`
+Index: [[Sorting index]]
 
-> [!warning] Check *(added)*
+> [!warning] ⁂ !
 > "Heapify each node upwards" can mislead: building the heap walks the nodes from the last non-leaf node **back to the root**, but each heapify call moves the value **down** (sift-down) until both children are smaller.
 
 **Heap sort** is a comparison-based sorting algorithm that uses a binary heap data structure to sort elements. It is **in-place** but **not stable**.
@@ -18,20 +15,22 @@ Map: [[Sorting (map)]] · Source: `programming_cookbook/sort/heap_sort.py`
 
 **Heap type:** Usually a max-heap for ascending order.
 
-## Steps
+## Key idea
 
-### Step 1: Build a max-heap
+### Steps
+
+#### Step 1: Build a max-heap
 
 - Convert the array into a max-heap where parent ≥ children.
 - Start from the last non-leaf node and heapify each node upwards.
 - The heapify operation ensures the subtree rooted at a node satisfies the max-heap property.
 
-### Step 2: Swap max with last element
+#### Step 2: Swap max with last element
 
 - Swap the root of the heap (maximum element) with the last element in the heap.
 - Reduce the heap size by 1.
 
-### Step 3: Heapify the root
+#### Step 3: Heapify the root
 
 - Restore the max-heap property for the reduced heap.
 
@@ -163,7 +162,3 @@ n = len(arr)  # 6
 #   /  \      /
 #  1    3    2
 ```
-
-## Topics
-
-[[Algorithm complexity]] · [[Sorting algorithms]] · [[Trees]]

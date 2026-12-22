@@ -1,22 +1,21 @@
 ---
 type: snippet
-level: 1-foundation
 subject: Python snippets
-source: programming_cookbook/handy_snippets/list_initialization.py
-tags: [programming/handy-snippets, level/1-foundation]
 ---
 # List initialization
 
-Map: [[Python snippets (map)]] · Source: `programming_cookbook/handy_snippets/list_initialization.py`
+Index: [[Python snippets index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Ways to create a list: literal brackets, the `list()` constructor, repetition with `*`, and list comprehensions.
 >
 > The key pitfall is shown in the code: `[[]] * 3` makes **three references to the same inner list**, so changing one changes all three. For nested lists, use a comprehension: `[[] for _ in range(3)]`.
 
-## Basic list initialization
+## Key idea
 
-### Empty list
+### Basic list initialization
+
+#### Empty list
 
 ## Code
 

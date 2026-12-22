@@ -1,14 +1,12 @@
 ---
 type: concept
-level: 1-foundation
 subject: Trigonometry
-source: mathematical_concepts/trig_circumcircle_rule.py
-tags: [math/trigonometry, level/1-foundation]
 ---
 # Circumcircle rule
 
-Map: [[Trigonometry (map)]] · Source: `mathematical_concepts/trig_circumcircle_rule.py`
+Index: [[Trigonometry index]]
 
+## Key idea
 
 The **circumcircle** of $\triangle ABC$ is a circle that passes through each vertex of $\triangle ABC$.
 

@@ -4,7 +4,7 @@ done = json.load(open(LOG)) if os.path.exists(LOG) else {}
 tok = lambda s: collections.Counter(re.findall(r"[A-Za-z0-9]+", s))
 END = re.compile(r"\n(## Code\n|## Topics\n|## See also|← \[\[|\[\[[^\]]+\]\] →)")
 def split(s):
-    lines = s.split("\n"); i = next(k for k, l in enumerate(lines) if l.startswith("Map: ") or l.startswith("Part ") or l.startswith("From [["))
+    lines = s.split("\n"); i = next(k for k, l in enumerate(lines) if (l.startswith("Map: ") or l.startswith("Index: ")) or l.startswith("Part ") or l.startswith("From [["))
     j = i + 1
     while j < len(lines) and (not lines[j].strip() or lines[j].startswith("![[") or lines[j].startswith("*Figure:")): j += 1
     pre = "\n".join(lines[:j]); rest = "\n".join(lines[j:]); m = END.search("\n" + rest)

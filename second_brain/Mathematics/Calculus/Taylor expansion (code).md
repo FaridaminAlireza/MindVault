@@ -1,15 +1,12 @@
 ---
 type: concept
-level: 2-core
 subject: Calculus
-source: mathematical_concepts/calc_tyler_mehod.py
-tags: [math/calculus, level/2-core]
 ---
 # Taylor expansion (code)
 
-Map: [[Calculus (map)]] · Source: `mathematical_concepts/calc_tyler_mehod.py`
+Index: [[Calculus index]]
 
-> [!abstract] Overview *(added)*
+> [!abstract] ⁂
 > Python code that sums the first $n$ terms of a [[Taylor and Maclaurin series|Taylor series]], $\sum_{i<n} \frac{f^{(i)}(a)}{i!}(x-a)^i$, computing the derivatives numerically with [[Central finite difference|central differences]]. For $e^x$ at $x = 1$ with 6 terms it gives about 2.7167 versus $e \approx 2.7183$. Higher numerical derivatives become noisy, so this is for illustration, not production use.
 
 - Compute Taylor expansion of function $f$ around point $a$ up to $n$ terms.
@@ -40,7 +37,3 @@ approx = taylor_expansion(math.exp, a=0, x=1, n=6)
 print(f"Approximation of e^1 using 6 terms: {approx}")
 print(f"Actual value: {math.e}")
 ```
-
-## Topics
-
-[[Derivative]] · [[Taylor series]]
