@@ -1,5 +1,5 @@
 configuration:
-  pageTitle: Notes on Maths, Signals and Movement Data
+  pageTitle: "Alireza's Notes on Maths and Signals"
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
