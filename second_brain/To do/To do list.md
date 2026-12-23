@@ -77,8 +77,7 @@ All 51 checked problems were reviewed and fixed on 23 Dec; no `⁂ !` boxes are 
 - [x] The 7 code bugs (plus *Largest rectangle in histogram*: both versions were wrong, replaced)
 - [x] Maths errors and slips in all notes
 - [x] Wording issues
-- [x] Merged/removed the clear repeats (23 Dec; see the Done list in [[Repetition review]])
-- [ ] The 🟡 same-topic groups in [[Repetition review]] — only when you study that topic
+- [x] Merged/removed the clear repeats (23 Dec)
 
 ## Later
 

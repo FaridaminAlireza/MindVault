@@ -10,7 +10,7 @@ Index: [[Mathematics/Numerical methods/index|Numerical methods]]
 *Figure: The trapezoidal rule replaces the curve between neighbouring samples by straight lines and adds the trapezoid areas.*
 
 > [!abstract] ⁂
-> Two classic ways to approximate a definite integral from samples: the **trapezoidal rule** (join the points with straight lines; error $O(h^2)$) and **Simpson's rule** (join each three points with a parabola; error $O(h^4)$), with examples and a proof of Simpson's rule. It overlaps with [[Simpson's rule]] and [[Simpson's rule#Numerical integration and Simpson's rule|Numerical integration and Simpson's rule]] (see [[Repetition review]]).
+> Two classic ways to approximate a definite integral from samples: the **trapezoidal rule** (join the points with straight lines; error $O(h^2)$) and **Simpson's rule** (join each three points with a parabola; error $O(h^4)$), with examples and a proof of Simpson's rule. It overlaps with [[Simpson's rule]] and [[Simpson's rule#Numerical integration and Simpson's rule|Numerical integration and Simpson's rule]].
 
 ## Key idea
 

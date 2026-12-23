@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mathematics/Trigonometry/Compound angles.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Compound angles"
+              "title": "Home"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Mathematics/Trigonometry/Compound angles.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Mathematics/Trigonometry/Compound angles.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Mathematics/Trigonometry/Compound angles.md",
+                "file": "Home.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,6 +190,7 @@
   },
   "active": "fa8e04e3c559399c",
   "lastOpenFiles": [
+    "Mathematics/Trigonometry/Compound angles.md",
     "Programming/CS notes/Recurrence relations.md",
     "Programming/Sorting/Index sort.md",
     "Programming/Sorting/Heap sort.md",
@@ -215,7 +216,6 @@
     "Programming/Graph search and path finding/DFS (recursion).md",
     "Programming/Recursion/Tower of Hanoi.md",
     "Applied mathematics/Image processing/2D Fourier transform.md",
-    "Mathematics/Probability and statistics/Mahalanobis distance.md",
     "Mathematics/Numerical methods",
     "attachments/illustrations/tutte_embedding.png",
     "attachments/illustrations/det3_volume.png",
