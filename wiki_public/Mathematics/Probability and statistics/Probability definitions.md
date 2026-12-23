@@ -9,9 +9,6 @@ Index: [[Mathematics/Probability and statistics/index|Probability and statistics
 > [!abstract] ⁂
 > The formal starting point of probability: a **sample space** $\Omega$ (all possible outcomes), **events** (subsets of $\Omega$), and a **probability function** $P$ that assigns each event a number in $[0, 1]$ with $P(\Omega) = 1$ and additivity for disjoint events. The note then builds product sample spaces for repeated independent experiments, with a biased-coin example.
 
-> [!warning] ⁂ !
-> Product of sample spaces: an outcome is an **element** of a sample space, so $\omega_1 \in \Omega_1$ (not $\omega_1 \subset \Omega_1$).
-
 ### Sample spaces:
 Sample spaces are sets that contain all the possible outcomes of an experiment or random process we are analyzing.
 
@@ -71,7 +68,9 @@ The probability of complement: $A \cup A^c = \Omega$,  $P(A^c) = 1 - P(A)$
 
 #### Product of sample spaces
 
-$$\Omega = \Omega_1 \times \Omega_2 \times \Omega_3 = \{(\omega_1, \omega_2, \omega_3): \omega_1 \subset \Omega_1, \omega_2 \subset \Omega_2, \omega_3 \subset \Omega_3\}$$
+$$\Omega = \Omega_1 \times \Omega_2 \times \Omega_3 = \{(\omega_1, \omega_2, \omega_3): \omega_1 \in \Omega_1, \omega_2 \in \Omega_2, \omega_3 \in \Omega_3\}$$
+
+⁂✓
 
 ### General Probability Function for Independent Events
 

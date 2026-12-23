@@ -125,9 +125,6 @@ Compound angle rules help calculate trigonometric values of angles not on standa
 
 ### Multiple angle formulas
 
-> [!warning] ⁂ !
-> Corrected in place during formatting: the source had $\cos\theta = 2\cos^2\theta - 1$; it should be $\cos\theta = 2\cos^2(\theta/2) - 1$. Please confirm.
-
 *Multiple Angle Formula*
 
 #### sin 2A
@@ -203,9 +200,6 @@ $$\Rightarrow \tan(\theta) = \frac{2\tan(\tfrac12\theta)}{1 - \tan^2(\tfrac12\th
 
 ### Compound angles - proof for restricted angles
 
-> [!warning] ⁂ !
-> $\sin(A+B)$ proof: the last line should read $\sin(A+B) = \cos B\sin A + \cos A\sin B$ (it says $\cos A \sin A$). $\cos(A+B)$ proof: after dividing by $2rp$ the result is $(h^2 - xy)/rp$, not $/2rp$.
-
 *A different proof for restricted angles, where angles $A$ and $B$ are both between 0 and 90.*
 
 #### Proof for sin(A+B) and sin(A−B)
@@ -226,7 +220,9 @@ $$\Rightarrow \sin(A+B) = \frac{h}{p}\sin A + \frac{h}{r}\sin B$$
 
 $h/p = \cos B$ and $h/r = \cos A$. Therefore:
 
-$$\Rightarrow \sin(A+B) = \cos A\sin A + \cos A\sin B$$
+$$\Rightarrow \sin(A+B) = \cos B\sin A + \cos A\sin B$$
+
+⁂✓
 
 (this is proved for acute angles $A$ and $B$, but the result is true for all angles $A$ and $B$)
 
@@ -259,7 +255,9 @@ $$
 
 Dividing both sides by $2rp$ gives:
 
-$$\cos(A+B) = \frac{h^2 - xy}{2rp}$$
+$$\cos(A+B) = \frac{h^2 - xy}{rp}$$
+
+⁂✓
 
 $$\cos(A+B) = \frac{h^2}{rp} - \frac{xy}{rp}$$
 

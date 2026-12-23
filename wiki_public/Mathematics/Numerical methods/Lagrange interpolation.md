@@ -7,7 +7,7 @@ subject: Numerical methods
 Index: [[Mathematics/Numerical methods/index|Numerical methods]]
 
 > [!abstract] ⁂
-> Given $n+1$ points with distinct $x$ values, there is exactly one polynomial of degree at most $n$ that passes through all of them. **Lagrange's formula** writes it directly as a weighted sum of basis polynomials $\ell_i(x)$, each equal to 1 at its own point and 0 at all the others. This note gives the formula, the linear and quadratic cases, and a proof. Related: [[Lagrange interpolation (calculus notes)]], [[Spline curves]] (piecewise instead of one high-degree polynomial).
+> Given $n+1$ points with distinct $x$ values, there is exactly one polynomial of degree at most $n$ that passes through all of them. **Lagrange's formula** writes it directly as a weighted sum of basis polynomials $\ell_i(x)$, each equal to 1 at its own point and 0 at all the others. This note gives the formula, the linear and quadratic cases, two numerical examples, and a proof. Related: [[Spline curves]] (piecewise instead of one high-degree polynomial).
 
 ![[lagrange_interp.png|560]]
 *Figure: Lagrange interpolation: the polynomial is a weighted sum of basis polynomials, each equal to 1 at its own point and 0 at the others, so it passes through every data point.*
@@ -89,6 +89,51 @@ This is the Lagrange form of any quadratic polynomial.
 - **Intuition for $l_i(x)$:** $l_i(x)$ is built to be 1 at $x_i$ and 0 at the other interpolation nodes; multiplying $l_i(x)$ by $y_i$ places the correct value at $x_i$ and contributes nothing at other nodes. Summing over $i$ stitches all values together.
 - **Practical note:** the Lagrange form is explicit and conceptually simple, but for numerical work with many nodes it can be inefficient; alternatives include Newton form (divided differences) or barycentric Lagrange for stable evaluation.
 - The Lagrange formula gives a polynomial of degree $\le n$ that matches all values. Because the matching polynomial is unique, the Lagrange one must be the polynomial. Therefore the Lagrange polynomial is guaranteed to represent the original polynomial exactly.
+
+
+### Why each basis polynomial is 1 at its own point
+
+- **Numerator:** product of $(x - x_j)$ for $j \ne i$ → zero at all points except $x_i$
+- **Denominator:** numerator evaluated at $x_i$ → normalizes to 1
+- At $x=x_i$, numerator = denominator → $L_i(x_i)=1$
+- At $x=x_j$, $j \ne i$, numerator contains $(x_j-x_j)=0$ → $L_i(x_j)=0$
+
+## Example
+
+### Example with 3 points
+
+Points: $(1,2), (2,3), (4,1)$
+
+- $L_0(x) = \dfrac{(x-2)(x-4)}{3}$
+- $L_1(x) = -\dfrac{(x-1)(x-4)}{2}$
+- $L_2(x) = \dfrac{(x-1)(x-2)}{6}$
+
+**Polynomial:**
+
+$$P(x) = 2L_0(x) + 3L_1(x) + 1L_2(x) = \frac{2(x-2)(x-4)}{3} - \frac{3(x-1)(x-4)}{2} + \frac{(x-1)(x-2)}{6}$$
+
+**Check:** $P(1)=2$, $P(2)=3$, $P(4)=1$
+
+### Example with 2 points
+
+Points: $(1,5), (3,9)$
+
+- $L_0(x) = \dfrac{x-3}{1-3} = -\dfrac{x-3}{2}$
+- $L_1(x) = \dfrac{x-1}{3-1} = \dfrac{x-1}{2}$
+
+**Polynomial:**
+
+$$
+\begin{aligned}
+P(x) &= 5L_0(x) + 9L_1(x) \\
+&= 5\left(-\frac{x-3}{2}\right) + 9\left(\frac{x-1}{2}\right) \\
+&= -\frac{5(x-3)}{2} + \frac{9(x-1)}{2} \\
+&= \frac{-(5x-15) + (9x-9)}{2} = \frac{4x+6}{2} = 2x+3
+\end{aligned}
+$$
+
+**Check:** $P(1)=5$, $P(3)=9$
+
 
 ## Proof / derivation
 

@@ -6,9 +6,6 @@ subject: Numerical methods
 
 Index: [[Mathematics/Numerical methods/index|Numerical methods]]
 
-> [!warning] ⁂ !
-> Section 5: the left-hand sides are missing their divisors. They should read $\frac{f(x+h) - f(x)}{h} = f'(x) + \frac{h}{2}f''(x) + O(h^2)$ and $\frac{f(x+h) - f(x-h)}{2h} = f'(x) + \frac{h^2}{6}f'''(x) + O(h^4)$.
-
 *Finite Differences, Central Differences, and Order of Accuracy*
 
 ---
@@ -69,7 +66,9 @@ $$\frac{f(x_i + h) - f(x_i)}{h}$$
 
 Taylor expansion gives:
 
-$$f(x_i + h) = f'(x_i) + \frac{h}{2}f''(x_i) + O(h^2)$$
+$$\frac{f(x_i + h) - f(x_i)}{h} = f'(x_i) + \frac{h}{2}f''(x_i) + O(h^2)$$
+
+⁂✓
 
 Error order: $O(h)$
 
@@ -85,7 +84,9 @@ $$\frac{f(x_i + h) - f(x_i - h)}{2h}$$
 
 Taylor expansion gives:
 
-$$f(x+h) - f(x-h) = f'(x_i) + \frac{h^2}{6}f'''(x_i) + O(h^4)$$
+$$\frac{f(x_i + h) - f(x_i - h)}{2h} = f'(x_i) + \frac{h^2}{6}f'''(x_i) + O(h^4)$$
+
+⁂✓
 
 Error order: $O(h^2)$
 

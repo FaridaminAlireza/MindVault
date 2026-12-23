@@ -9,9 +9,6 @@ Index: [[Programming/CS notes/index|CS notes]]
 > [!abstract] ⁂
 > A **recurrence relation** expresses an algorithm's running time in terms of its running time on smaller inputs, e.g. merge sort's $T(n) = 2T(n/2) + n$. Solving the recurrence — by expanding it, drawing a recursion tree, or the Master Theorem — gives the closed-form complexity, here $\Theta(n \log n)$. Prerequisites: [[Complexity notations]], [[Common series]].
 
-> [!warning] ⁂ !
-> "Total work per level is always $n^d$" holds only when $a = b^d$, as in merge sort ($a = b = 2$, $d = 1$). In general level $j$ costs $a^j (n/b^j)^d$: for Strassen ($a = 7$, $b = 2$, $d = 2$) the work grows by a factor $7/4$ per level, which is why its total is $\Theta(n^{\log_2 7})$, not $\Theta(n^2 \log n)$.
-
 ![[recurrence_tree.png|600]]
 *Figure: Recursion tree for T(n) = 2T(n/2) + n (merge sort): level d has 2ᵈ subproblems of size n/2ᵈ, so every level costs n in total, and there are log₂ n levels. Summing gives T(n) = Θ(n log n).*
 
@@ -54,7 +51,7 @@ Where:
 
 $$\begin{aligned} T(n) &= 2\,T(n/2) + O(n) \\ T(n/2) &= 2\,T(n/4) + O(n/2) \\ &\;\;\vdots \end{aligned}$$
 
-- Total work per level is always $n^d = n$ (for Merge Sort, $d = 1$).
+- For merge sort the total work per level is $n^d = n$ at every level, because $a = b^d$ ($2 = 2^1$). In general level $j$ costs $a^j (n/b^j)^d$, which can grow or shrink from level to level, as in the Strassen example below. ⁂✓
 - The exponent $d$ is from the combining step, not the number of recursive calls.
 
 #### Another example (Strassen's matrix multiplication)

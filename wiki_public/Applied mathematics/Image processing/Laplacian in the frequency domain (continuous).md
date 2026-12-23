@@ -6,9 +6,6 @@ subject: Image processing
 
 Index: [[Applied mathematics/Image processing/index|Image processing]]
 
-> [!warning] ⁂ !
-> Section 13: the sharpened transform is written $F \cdot [-4\pi^2(u^2+v^2)F]$. It should be a subtraction: $F - \big(-4\pi^2(u^2+v^2)\big)F = \big[1 + 4\pi^2(u^2+v^2)\big]F$.
-
 ## Key idea
 
 ### 1. Introduction
@@ -158,7 +155,9 @@ The sign convention depends on the definition used for the Laplacian. Some texts
 
 Let $F(u,v)$ be the image transform. The Laplacian transform is $-4\pi^2(u^2+v^2)F(u,v)$. The sharpened image transform becomes:
 
-$$G(u,v) = F(u,v) * \left[-4\pi^2(u^2+v^2)F(u,v)\right]$$
+$$G(u,v) = F(u,v) - \left[-4\pi^2(u^2+v^2)F(u,v)\right]$$
+
+⁂✓
 
 Factor out $F(u,v)$:
 

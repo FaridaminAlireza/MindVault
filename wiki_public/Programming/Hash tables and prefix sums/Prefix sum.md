@@ -9,13 +9,10 @@ Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix su
 ![[prefix_sum.png|560]]
 *Figure: With prefix sums computed once in O(n), any range sum is a single subtraction: sum(a[l..r]) = P[r] − P[l−1], answered in O(1).*
 
+The **prefix sum** technique belongs to the broader category of array processing algorithms / cumulative algorithms. More specifically, it is often considered a **preprocessing technique** that helps speed up range query problems.
+
 > [!abstract] ⁂
 > For an array $a$, the prefix sum is $P[i] = a_0 + a_1 + \dots + a_i$, computed in one $O(n)$ pass because $P[i] = P[i-1] + a_i$. After that, the sum of any range is $P[R] - P[L-1]$ in $O(1)$ (see [[Range sum]] and [[Optimizing repeated queries]]). `itertools.accumulate` builds the same list in one line. Extensions: [[2D prefix sum]], [[Subarray with sum k]], [[Cumulative statistic]].
-
-> [!warning] ⁂ !
-> The code comment says "Pydantic Version" above the `itertools.accumulate` example; it presumably means the "Pythonic" version (Pydantic is an unrelated data-validation library).
-
-The **prefix sum** technique belongs to the broader category of array processing algorithms / cumulative algorithms. More specifically, it is often considered a **preprocessing technique** that helps speed up range query problems.
 
 ## Code
 
@@ -35,16 +32,13 @@ def prefix_sum(arr):
     
     return prefix
 
-
-
-# Pydantic Version
+# Pythonic version  # ⁂✓
 from itertools import accumulate
 
 arr = [1, 2, 3, 4, 5]
 prefix = list(accumulate(arr))
 
 print(prefix)  # Output: [1, 3, 6, 10, 15]
-
 
 # In case of sparse array
 arr = {0: 1, 100: 5, 1000: 10}  # sparse array

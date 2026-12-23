@@ -4,5 +4,3 @@ tools/logs/backups/
 tools/logs/backups_added/
 __pycache__/
 .DS_Store
-tools/logs/figtmp/
-tools/logs/_to_delete/

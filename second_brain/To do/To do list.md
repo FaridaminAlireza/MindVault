@@ -13,8 +13,8 @@ Goal: be ready to start applying on **Mon 4 January 2027**. Tick items off as yo
 - [ ] Record the current public state: `python3 tools/publish.py --init`
 - [ ] Commit and push; check the site rebuilds (GitHub → Actions)
 - [ ] Check GitHub → MindVault → Settings: is the repository public? If yes, decide whether `second_brain` (interview notes, thesis notes) should be on GitHub
-- [ ] Delete one of the two identical notes: *Arc length in polar coordinates - parametric vs Cartesian* / *Parametric vs Cartesian arc length*
-- [ ] Fill or delete the empty notes *Rotation formula (code)* and *Integration by substitution (code)*
+- [x] Removed the duplicate arc-length section (Arc length now links to Polar coordinates)
+- [x] Deleted the empty notes *Rotation formula (code)* and *Integration by substitution (code)*
 - [ ] Decide on the "remove me" paragraph in *Least squares conformal maps (LSCM)*
 - [x] Move misplaced notes: 10 single moves and a new *Numerical methods* subject (done 22 Dec)
 - [ ] Optional: a *Fourier analysis* subject, and the judgement calls (Binary search, Subarray with max sum, Linearity definition, Histogram moments)
@@ -72,13 +72,13 @@ Goal: be ready to start applying on **Mon 4 January 2027**. Tick items off as yo
 
 ## 4. Notes — corrections (30–45 min a day, until 4 January, then stop)
 
-Search `⁂ !` in Obsidian to see all check boxes.
+All 51 checked problems were reviewed and fixed on 23 Dec; no `⁂ !` boxes are left in the notes (only in the three project notes, which are about the repositories).
 
-- [ ] The 7 code bugs: *Find duplicates*, *Reverse dictionary*, *Fast power*, *Subarray with sum k*, *Merge sort*, *Flood fill*, *2D prefix sum*
-- [ ] Maths errors in notes you will reuse: *Complexity notations*, *Recurrence relations*, *Common series*, *Sorting comparability*, *SVD*, *QR factorization*, *Second derivative test*, *Fixed-point iteration*, *Central finite difference*, *Finite-difference numerical differentiation*
-- [ ] Remaining maths slips (geometry, trigonometry, probability) — when you open those notes
-- [ ] Wording issues — when you open those notes
-- [ ] Merging repeated notes (see [[Repetition review]]) — only when you study that topic
+- [x] The 7 code bugs (plus *Largest rectangle in histogram*: both versions were wrong, replaced)
+- [x] Maths errors and slips in all notes
+- [x] Wording issues
+- [x] Merged/removed the clear repeats (23 Dec; see the Done list in [[Repetition review]])
+- [ ] The 🟡 same-topic groups in [[Repetition review]] — only when you study that topic
 
 ## Later
 

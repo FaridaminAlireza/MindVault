@@ -6,9 +6,6 @@ subject: Algebra and combinatorics
 
 Index: [[Mathematics/Algebra and combinatorics/index|Algebra and combinatorics]]
 
-> [!warning] ⁂ !
-> Method 2: the count is $\frac{5!}{2!\,2!\,1!} = 30$ (as the enumeration shows), not $5!/2!$. Method 1's simplified result should read $\frac{n!}{k_1!\,k_2!\cdots k_m!}$.
-
 *Multinomial and binomial theorem*
 
 ![[pascal_triangle.png|500]]
@@ -98,7 +95,7 @@ Continue this process until all variables are assigned.
 
 $$C(n, k_1) \times C(n - k_1, k_2) \times C(n - k_1 - k_2, k_3) \times \dots \times C(k_m, k_m)$$
 
-**Simplified result:** $n!/(n_1!\,n_2!\cdots n_k!)$
+**Simplified result:** $n!/(k_1!\,k_2!\cdots k_m!)$ ⁂✓
 
 #### Method 2: Arrangements
 
@@ -112,7 +109,7 @@ But:
 - swapping b's → divide by 2!
 - c is single → divide by 1!
 
-So $5!/2!$
+So $\dfrac{5!}{2!\,2!\,1!} = \dfrac{120}{4} = 30$ ⁂✓
 
 This automatically includes all possible "orders" of picking.
 

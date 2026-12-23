@@ -12,9 +12,6 @@ Index: [[Mathematics/Calculus/index|Calculus]]
 > [!abstract] ⁂
 > A **Taylor series** writes a smooth function as an infinite polynomial around a point $a$: $f(x) = \sum_n \frac{f^{(n)}(a)}{n!}(x-a)^n$; with $a = 0$ it is called a **Maclaurin series**. This note covers convergent and divergent series, the binomial expansion and the series for $\sin$ and $\cos$. Related: [[Taylor expansion (code)]], [[Taylor series and the max-min test]].
 
-> [!warning] ⁂ !
-> Maclaurin step: after putting $x = 0$, the series should be in $x$: $f(x) = f(0) + x f'(0) + \frac{x^2}{2!}f''(0) + \dots$ (the $\Sigma$ form on the next line is right). Also, putting $h = 0$ gives $f'(x) = A_1$, $f''(x) = 2A_2$, …, not $f'(x+h)$.
-
 ## Key idea
 
 ### Divergent and Convergent Series
@@ -57,7 +54,9 @@ $$
 
 Putting $h = 0$ results in
 
-$$f'(x+h) = A_1, \qquad f''(x+h) = 2A_2, \qquad f'''(x+h) = 3 \cdot 2A_3, \qquad \dots$$
+$$f'(x) = A_1, \qquad f''(x) = 2A_2, \qquad f'''(x) = 3 \cdot 2A_3, \qquad \dots$$
+
+⁂✓
 
 Which leads:
 
@@ -69,9 +68,9 @@ $$f(x+h) = f(x) + \frac{h}{1!}f'(x) + \frac{h^2}{2!}f''(x) + \frac{h^3}{3!}f'''(
 
 #### Maclaurin's series
 
-Maclaurin's series is a special case of Taylor's series. It can be obtained by putting $x = 0$, and then, for convenience, replacing $h$ by $x$. This is possible since Taylor's expansion is true for all values of $x$ and $h$. Therefore, let $x=0$ and replace $x$ by $h$:
+Maclaurin's series is a special case of Taylor's series. It can be obtained by putting $x = 0$, and then, for convenience, replacing $h$ by $x$. This is possible since Taylor's expansion is true for all values of $x$ and $h$. Therefore, let $x=0$ and replace $h$ by $x$: ⁂✓
 
-$$f(x) = f(0) + \frac{h}{1!}f'(0) + \frac{h^2}{2!}f''(0) + \frac{h^3}{3!}f'''(0) + \dots + \frac{h^n}{n!}f^{(n)}(0) + \dots$$
+$$f(x) = f(0) + \frac{x}{1!}f'(0) + \frac{x^2}{2!}f''(0) + \frac{x^3}{3!}f'''(0) + \dots + \frac{x^n}{n!}f^{(n)}(0) + \dots$$
 
 $$f(x) = \sum_{n=0}^{\infty} \frac{f^{(n)}(0)}{n!}x^n$$
 

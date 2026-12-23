@@ -12,9 +12,6 @@ Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 > [!abstract] ⁂
 > The **inscribed angle theorem**: an angle drawn from a point on a circle to two other points on the circle is **half the central angle** that subtends the same arc. Consequences: all inscribed angles on the same arc are equal, and an angle inscribed in a semicircle is a right angle (Thales). The proof splits into three cases depending on where the circle's centre lies.
 
-> [!warning] ⁂ !
-> Case 3 has the factor 2 on the wrong side: it should be $\angle COD = 2\angle CAD$ and $\angle BOD = 2\angle BAD$, giving $\angle BOC = 2\angle BAC$, not $\angle BAC = 2\angle BOC$.
-
 ## Key idea
 
 ### Key terms
@@ -86,13 +83,13 @@ Let's call $\angle OAC = \alpha_1$, $\angle BAC = \alpha_2$.
 
 Based on Case 1 and 2 proofs:
 
-- eq1) $\angle CAD = 2\angle COD$
-- eq2) $\angle BAD = 2\angle BOD$
+- eq1) $\angle COD = 2\angle CAD$ ⁂✓
+- eq2) $\angle BOD = 2\angle BAD$
 
 Deducting eq1 from eq2 gives:
 
-$$\angle BAD - \angle CAD = 2\angle BOD - 2\angle COD$$
+$$\angle BOD - \angle COD = 2\angle BAD - 2\angle CAD$$
 
-$$\angle BAC = 2(\angle BOD - \angle COD) = 2(\angle BOC)$$
+$$\angle BOC = 2(\angle BAD - \angle CAD) = 2\angle BAC$$
 
 ($2 \times$ angle $BAC = BOC$)

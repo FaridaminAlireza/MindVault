@@ -9,9 +9,6 @@ Index: [[Mathematics/Calculus/index|Calculus]]
 ![[slope_field.png|560]]
 *Figure: Slope field of dy/dx = x − y: each dash shows the slope at that point, and the solutions y = x − 1 + C·e^(−x) follow the dashes and approach the line y = x − 1.*
 
-> [!warning] ⁂ !
-> Example 3: the surface $z = y$ is a tilted plane (it rises with $y$), not a vertical sheet.
-
 *Slope fields, ODEs, multivariate functions*
 
 ## Key idea
@@ -172,7 +169,7 @@ The field vectors in a direction field are often normalized so that each vector 
 |---|---|---|
 | **Example 1** — $x + y$ | $z = x + y$ → a tilted plane in 3D | $dy/dx = x + y$ → slope increases as $x$ or $y$ increases |
 | **Example 2** — $\sin(xy)$ | $z$ varies sinusoidally based on $xy$ | $dy/dx = \sin(xy)$, meaning the slope oscillates depending on the product $xy$. |
-| **Example 3** — $y$ | $z = y$ → flat vertical sheet | $dy/dx = y$, which has exponential solutions: $y = Ce^x$ |
+| **Example 3** — $y$ | $z = y$ → tilted plane (height equals $y$) | $dy/dx = y$, which has exponential solutions: $y = Ce^x$ ⁂✓ |
 
 These two interpretations are unrelated.
 

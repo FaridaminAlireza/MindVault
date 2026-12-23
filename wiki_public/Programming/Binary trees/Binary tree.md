@@ -6,10 +6,10 @@ subject: Binary trees
 
 Index: [[Programming/Binary trees/index|Binary trees]]
 
+> In a tree, the number of edges is $E = V - 1$ (since trees are acyclic and connected).
+
 > [!abstract] ⁂
 > A **binary tree** is a set of nodes in which each node has at most two children, `left` and `right`, and every node except the root has exactly one parent. The code builds a small tree and walks it with an **in-order traversal** (left subtree, node, right subtree); for a binary *search* tree this visits the values in sorted order. Related: [[Binary tree height]], [[Depth-first search]].
-
-> In a tree, the number of edges is $E = V - 1$ (since trees are acyclic and connected).
 
 ![[binary_tree.png|540]]
 *Figure: A binary tree (here also a binary search tree: smaller keys go left). Its height is the number of edges on the longest root-to-leaf path, 3 here (red path 8 → 3 → 6 → 4); recursively height(node) = 1 + max(height(left), height(right)), with an empty tree at −1.*
@@ -44,8 +44,6 @@ def inorder(root):
         return []
     return inorder(root.left) + [root.val] + inorder(root.right)
 
-
-
 def preorder(node):
     if node:
         print(node.value, end=" ")
@@ -61,8 +59,6 @@ def postorder(node):
         print(node.value, end=" ")
 
 postorder(root)  # 5 15 10
-
-
 
 #Recursive Approach
 def search_bst(node, key):
@@ -83,7 +79,6 @@ root.right = Node(15)
 print(search_bst(root, 15))  # True
 print(search_bst(root, 7))   # False
 
-
 #Iterative Approach
 def search_iterative(root, x):
     current = root
@@ -96,8 +91,6 @@ def search_iterative(root, x):
             current = current.right
     return False
 
-
-
 # Time Complexity:
 # In the worst case, you may have to visit every node to find the target: O(n)
 # Best case: O(1) (if the element is at the root)
@@ -109,8 +102,6 @@ def search_iterative(root, x):
 # Worst case (skewed tree): O(n)
 # Best case (balanced tree): O(logn)
 # Iterative: O(1), it is Loop-based, more memory-efficient.
-
-
 
 class BST:
     def __init__(self):
@@ -185,7 +176,6 @@ class BST:
             self._inorder(node.left)
             print(node.value, end=" ")
             self._inorder(node.right)
-
 
 # ✅ Example Usage
 bst = BST()

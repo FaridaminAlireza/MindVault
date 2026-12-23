@@ -6,12 +6,11 @@ type: index
 
 Up: [[Programming/index|Programming]] · [[Home]]
 
-7 topics.
+6 topics.
 
 - [[A-star search]]
 - [[Breadth-first search]]
 - [[Depth-first search]]
-- [[DFS (recursion)]]
 - [[Dijkstra]]
 - [[Minimum spanning tree]]
 - [[Union-find]]

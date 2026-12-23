@@ -6,9 +6,6 @@ subject: Image processing
 
 Index: [[Applied mathematics/Image processing/index|Image processing]]
 
-> [!warning] ⁂ !
-> The log examples use $\log_{10}$ of $r$ ($\log 1 = 0$, $\log 10 = 1$, …) while the stated transform is $c\log(1+r)$, and the "after logarithm 2.3 / 4.6 / 6.9" example uses the natural log $\ln$. The bases are mixed.
-
 ![[log_transform.png|440]]
 *Figure: Log transform for dynamic range compression on 8-bit values, with c = 255/ln 256 ≈ 46.0 so that 255 maps to 255: dark values are stretched (10 → 110) and bright values squeezed together (100 → 212).*
 
@@ -76,12 +73,14 @@ where:
 
 #### Example
 
-| Original intensity | Logarithm |
+| Original intensity | Logarithm (base 10) ⁂✓ |
 |---|---|
-| 1 | $\log(1) = 0$ |
-| 10 | $\log(10) = 1$ |
-| 100 | $\log(100) = 2$ |
-| 1000 | $\log(1000) = 3$ |
+| 1 | $\log_{10}(1) = 0$ |
+| 10 | $\log_{10}(10) = 1$ |
+| 100 | $\log_{10}(100) = 2$ |
+| 1000 | $\log_{10}(1000) = 3$ |
+
+The base only rescales the result ($\ln x = 2.303 \cdot \log_{10} x$); the constant $c$ absorbs it.
 
 Notice:
 
@@ -113,7 +112,7 @@ $$f = i \times r \quad\text{into}\quad \ln(f) = \ln(i) + \ln(r)$$
 
 However, the logarithm also performs dynamic range compression. Example:
 
-| Original values | After logarithm |
+| Original values | After natural logarithm ($\ln$) ⁂✓ |
 |---|---|
 | 10 | 2.3 |
 | 100 | 4.6 |
@@ -135,6 +134,6 @@ Imagine a scene containing:
 
 Intensity values: Window = 10000, Room = 100. Ratio: $10000 / 100 = 100$
 
-After logarithm: $\log(10000) = 4$, $\log(100) = 2$. Ratio becomes: $4 / 2 = 2$
+After logarithm: $\log_{10}(10000) = 4$, $\log_{10}(100) = 2$. Ratio becomes: $4 / 2 = 2$ ⁂✓
 
 > The brightness difference is greatly reduced. Now details inside the room become easier to see.

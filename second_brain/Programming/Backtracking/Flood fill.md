@@ -9,10 +9,7 @@ Index: [[Programming/Backtracking/index|Backtracking]]
 > [!abstract] ⁂
 > **Flood fill** changes a connected region of same-coloured cells to a new colour, starting from one cell — the "paint bucket" tool in image editors. From the start cell it spreads to the four neighbours (up, down, left, right) that still have the original colour.
 >
-> The code gives two versions: a recursive one (depth-first, see [[DFS (recursion)]]) and one with a queue (breadth-first, see [[Breadth-first search]]). Both visit each cell at most once: $O(\text{rows} \times \text{cols})$.
-
-> [!warning] ⁂ !
-> The labels in the code are swapped: the recursive function marked `#BFS Approach` is a depth-first search, and the queue-based function marked `#DFS Approach` (it uses `deque.popleft()`) is a breadth-first search. Also, the recursive version needs `target != replacement`, otherwise it recurses forever.
+> The code gives two versions: a recursive one (depth-first, see [[Depth-first search#Recursive and iterative traversal|DFS (recursion)]]) and one with a queue (breadth-first, see [[Breadth-first search]]). Both visit each cell at most once: $O(\text{rows} \times \text{cols})$.
 
 ![[flood_fill.png|560]]
 *Figure: Flood fill from the starred cell: every cell of the old colour (0) that is connected to it through up/down/left/right steps is recoloured (14 cells). The 0 in the top-left corner keeps its colour: no up/down/left/right path of 0s connects it to the start (diagonal steps do not count).*
@@ -22,8 +19,10 @@ Index: [[Programming/Backtracking/index|Backtracking]]
 ```python
 from collections import deque
 
-#BFS Approach
+#DFS Approach (recursive)  # ⁂✓
 def flood_fill(grid, i, j, target, replacement):
+    if target == replacement:  # nothing to change; also stops endless recursion
+        return
     if i < 0 or i >= len(grid) or j < 0 or j >= len(grid[0]) or grid[i][j] != target:
         return
     grid[i][j] = replacement
@@ -32,7 +31,7 @@ def flood_fill(grid, i, j, target, replacement):
     flood_fill(grid, i, j+1, target, replacement)
     flood_fill(grid, i, j-1, target, replacement)
 
-#DFS Approach
+#BFS Approach (queue)  # ⁂✓
 def flood_fill(image, sr, sc, new_color):
     rows, cols = len(image), len(image[0])
     target_color = image[sr][sc]

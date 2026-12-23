@@ -10,9 +10,6 @@ Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 ### QR factorization
 
-> [!warning] ⁂ !
-> Cost of Householder QR for a dense $m \times n$ matrix: about $2mn^2 - \tfrac{2}{3}n^3$ flops, not $\tfrac{2}{3}mn^2$.
-
 *QR factorization (orthogonalization)*
 
 #### Prerequisites
@@ -181,7 +178,7 @@ Each Householder reflection $H = I - 2vv^T / (v^Tv)$ zeroes entries below diagon
 
 #### Numerical complexity
 
-For dense $m \times n$ ($m \ge n$): $\sim \frac{2}{3} m n^2$ operations. Economy form (thin $Q$, $n \times n$ $R$) saves time and memory.
+For dense $m \times n$ ($m \ge n$): $\sim 2mn^2 - \frac{2}{3}n^3$ flops with Householder reflections ($\approx \frac{4}{3}n^3$ for a square matrix). Economy form (thin $Q$, $n \times n$ $R$) saves time and memory. ⁂✓
 
 ---
 

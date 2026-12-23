@@ -6,9 +6,6 @@ subject: Reading maths books
 
 Index: [[Mathematics/Reading maths books/index|Reading maths books]]
 
-> [!warning] ⁂ !
-> Corollary example: "every subgroup of a cyclic group is cyclic" does not follow from the theorem about finite subgroups of a field's multiplicative group; and the root-count lemma is not what proves the fundamental theorem of algebra.
-
 University-level math books tend to follow a very standardized "logical" structure. The goal is to present ideas in a precise, rigorous, and cumulative way, where each statement builds on previous ones.
 
 ---
@@ -65,7 +62,7 @@ A *lemma* is a "helper" result—a smaller theorem used mainly to prove a larger
 
 > **Example.** Lemma. A nonzero polynomial of degree $n$ over a field has at most $n$ roots.
 >
-> Used to prove: Theorem: The fundamental theorem of algebra (among others).
+> Used to prove: Theorem: Every finite subgroup of the multiplicative group of a field is cyclic (the example above). ⁂✓
 
 #### 7. Corollary
 
@@ -73,9 +70,9 @@ A *corollary* is a statement that follows immediately from a theorem with almost
 
 **Purpose:** To highlight quick consequences of major results.
 
-> **Example.** Corollary. Every subgroup of a cyclic group is cyclic.
+> **Example.** Corollary. The multiplicative group of a finite field is cyclic.
 >
-> (From the theorem: "Finite subgroups of the multiplicative group of a field are cyclic.")
+> (From the theorem: "Finite subgroups of the multiplicative group of a field are cyclic" — the whole group of a finite field is such a finite subgroup.)
 
 #### 8. Proof
 

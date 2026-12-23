@@ -223,9 +223,6 @@ This example trains an SVM on the Iris dataset and evaluates its accuracy.
 
 ### Linear SVM derivation
 
-> [!warning] ⁂ !
-> KKT table: $\alpha_i(C - \alpha_i) = 0$ is not a KKT condition; the real one is $\mu_i \xi_i = 0$ with $\mu_i = C - \alpha_i$. XOR example: for $x_1x_2 = +1$ the middle feature coordinate is $+\sqrt2$, not $\pm\sqrt2$.
-
 *Linear SVM — mathematical derivation*
 
 #### 1. Problem statement (hard-margin linear SVM)
@@ -414,7 +411,7 @@ This is the XOR pattern: label = +1 if the coordinates have opposite signs; −1
 
 Observe: $\varphi(1,1) = \varphi(-1,-1)$ and $\varphi(1,-1) = \varphi(-1,1)$. In φ-space the two classes separate along the middle coordinate sign (the $\sqrt2\,x_1x_2$ component): the class +1 points have the middle coordinate negative; class −1 points have it positive. So a linear separator in φ-space that depends only on the second component ($\sqrt2\,x_1x_2$) suffices.
 
-We can show a separating hyperplane in φ-space: choose $w_\varphi = (0, w_2, 0)$ with $w_2 < 0$, and $b = 0$. Then $w_\varphi\cdot\varphi(x) = w_2(\sqrt2\,x_1x_2)$. For $x$ with $x_1x_2 = +1$ (same signs), $\sqrt2\,x_1x_2 = \pm\sqrt2$; for $x_1x_2 = -1$ (opposite signs), the sign flips. So we can classify XOR via this linear rule in φ-space. Using kernel $K(x,z) = (x\cdot z)^2$ we never compute $\varphi$ explicitly in practice; we compute $K$ values and solve the dual.
+We can show a separating hyperplane in φ-space: choose $w_\varphi = (0, w_2, 0)$ with $w_2 < 0$, and $b = 0$. Then $w_\varphi\cdot\varphi(x) = w_2(\sqrt2\,x_1x_2)$. For $x$ with $x_1x_2 = +1$ (same signs), $\sqrt2\,x_1x_2 = +\sqrt2$; for $x_1x_2 = -1$ (opposite signs), it is $-\sqrt2$. So we can classify XOR via this linear rule in φ-space. Using kernel $K(x,z) = (x\cdot z)^2$ we never compute $\varphi$ explicitly in practice; we compute $K$ values and solve the dual. ⁂✓
 
 ##### Dual with kernel (symbolic)
 
@@ -445,7 +442,7 @@ KKT conditions for soft-margin (primal variables $w,b,\xi$ and dual $\alpha$, $\
 - $\alpha_i \ge 0$, $\mu_i \ge 0$, $\xi_i \ge 0$
 - **Primal feasibility:** $y_i(w\cdot x_i + b) \ge 1 - \xi_i$
 - **Complementary slackness:** $\alpha_i\left[y_i(w\cdot x_i + b) - 1 + \xi_i\right] = 0$
-- $\alpha_i(C - \alpha_i) = 0$ effectively in box-constrained dual ($0 \le \alpha_i \le C$)
+- $\mu_i\xi_i = 0$ with $\mu_i = C - \alpha_i$, so $0 \le \alpha_i \le C$, and a point with slack $\xi_i > 0$ has $\alpha_i = C$ ⁂✓
 
 **Meaning:**
 

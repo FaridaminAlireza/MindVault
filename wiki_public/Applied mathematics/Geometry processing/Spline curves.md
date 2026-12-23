@@ -9,9 +9,6 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 > [!abstract] ⁂
 > A **spline** joins several low-degree polynomial pieces so that the whole curve passes through given data points and is smooth where the pieces meet. For a **cubic spline**, position, slope and second derivative all match at each joint ($C^2$). This note derives the equations for the unknown second derivatives $M_i$ and solves a small example. Related: [[Splines]], [[B-splines]] (a control-point version that does not interpolate), [[Lagrange interpolation]] (one high-degree polynomial instead).
 
-> [!warning] ⁂ !
-> Section 15 says "four unknown second derivatives: $M_0, M_1, M_2$" — that lists three. A typo in section 5 ("$a_i + {} + \dots + (x - x_i)^3$", missing $d_i$) was fixed during formatting. The note ends mid-word in Step 5; the source file is cut off there.
-
 ![[bspline_basis.png|560]]
 *Figure: Uniform cubic B-spline basis functions: each is non-zero over only four knot intervals (local control), all are shifted copies, and where four overlap they sum to 1 (partition of unity).*
 
@@ -276,13 +273,13 @@ Given the points $(x_0, y_0), \dots, (x_n, y_n)$:
    $$h_iM_i + 2(h_i + h_{i+1})M_{i+1} + h_{i+1}M_{i+2} = 6\left[\frac{y_{i+2} - y_{i+1}}{h_{i+1}} - \frac{y_{i+1} - y_i}{h_i}\right].$$
 
 4. **Step 4:** Add two boundary conditions. For a natural spline: $M_0 = 0$, $M_n = 0$.
-5. **Step 5:** Solve the resulting tr…
+5. **Step 5:** Solve the resulting tridiagonal system for the $M_i$, then evaluate each cubic piece $S_i(x)$ from $M_i$, $M_{i+1}$, $y_i$, $y_{i+1}$ and $h_i$. ⁂✓
 
 ## Example
 
 ### 15. Example: three points
 
-Suppose we have $(x_0, y_0)$, $(x_1, y_1)$, $(x_2, y_2)$. There are two intervals: $[x_0, x_1]$ and $[x_1, x_2]$. There are therefore two cubic pieces: $S_0(x)$ and $S_1(x)$. We have four unknown second derivatives: $M_0$, $M_1$, $M_2$.
+Suppose we have $(x_0, y_0)$, $(x_1, y_1)$, $(x_2, y_2)$. There are two intervals: $[x_0, x_1]$ and $[x_1, x_2]$. There are therefore two cubic pieces: $S_0(x)$ and $S_1(x)$. We have three unknown second derivatives: $M_0$, $M_1$, $M_2$.
 
 For a natural spline: $M_0 = 0$ and $M_2 = 0$. Only $M_1$ remains unknown. The continuity equation becomes
 

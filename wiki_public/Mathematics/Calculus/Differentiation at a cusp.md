@@ -9,13 +9,12 @@ Index: [[Mathematics/Calculus/index|Calculus]]
 ![[cusp_sqrt.png|560]]
 *Figure: f(x) = √(1 + sin x) touches 0 at x = −π/2, where it behaves like |x + π/2|/√2: the left slope is −1/√2 and the right slope +1/√2, so f is not differentiable there.*
 
-> [!warning] ⁂ !
-> Terminology: a point where the one-sided slopes are finite but unequal (like $\lvert x \rvert$ at 0) is usually called a **corner**. A **cusp** normally means the one-sided slopes go to $+\infty$ and $-\infty$ (like $\sqrt{\lvert x \rvert}$ at 0).
-
-A cusp happens when:
+A corner (often loosely called a cusp) happens when: ⁂✓
 
 - The function approaches a point continuously ($f(x) \to f(x_0)$)
 - But the slope from the left and right are finite but unequal, often with opposite signs
+
+Strictly, a cusp has one-sided slopes going to $+\infty$ and $-\infty$, like $\sqrt{\lvert x \rvert}$ at 0 (the figure); both make the function non-differentiable.
 
 ## Key idea
 

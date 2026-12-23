@@ -6,10 +6,7 @@ subject: Sorting
 
 Index: [[Programming/Sorting/index|Sorting]]
 
-> [!warning] ⁂ !
-> Radix sort is not usually called bucket sort. **Bucket sort** is a different algorithm: it spreads values into buckets by value range, sorts each bucket, and concatenates. Radix sort uses one pass per digit with a stable sort (usually counting sort).
-
-**Radix sort** (also called bucket sort) is a non-comparison-based sorting algorithm that sorts numbers (or strings) digit by digit (or character by character), starting either from the **least significant digit (LSD)** or the **most significant digit (MSD)**. It's especially efficient when sorting large lists of numbers with the same number of digits.
+**Radix sort** is a non-comparison-based sorting algorithm that sorts numbers (or strings) digit by digit (or character by character), starting either from the **least significant digit (LSD)** or the **most significant digit (MSD)**. It's especially efficient when sorting large lists of numbers with the same number of digits. Not to be confused with bucket sort, which splits values into ranges and sorts each range. ⁂✓
 
 It works best for integers or strings of equal length. Unlike [[Quick sort|QuickSort]] or [[Merge sort|MergeSort]], it doesn't compare elements directly; it groups them by digits.
 
@@ -43,7 +40,7 @@ So, if you're sorting integers where the keys (digits or values) can take $k$ po
 ## Code
 
 ```python
-# Radix sort (also called bucket sort) is a non-comparison-based sorting algorithm that
+# Radix sort is a non-comparison-based sorting algorithm that  # ⁂✓
 # sorts numbers (or strings) digit by digit (or character by character),
 # starting either from the least significant digit (LSD) or 
 # the most significant digit (MSD). It’s especially efficient when sorting

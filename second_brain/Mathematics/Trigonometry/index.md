@@ -6,7 +6,7 @@ type: index
 
 Up: [[Mathematics/index|Mathematics]] · [[Home]]
 
-17 topics.
+16 topics.
 
 - [[Arc length]]
     - [[Arc length#Arc length in trigonometry and polar coordinates|Arc length in trigonometry and polar coordinates]]
@@ -30,7 +30,6 @@ Up: [[Mathematics/index|Mathematics]] · [[Home]]
     - [[Polar coordinates#Arc length in polar coordinates - parametric vs Cartesian|Arc length in polar coordinates - parametric vs Cartesian]]
     - [[Polar coordinates#Polar coordinates numerical example|Polar coordinates numerical example]]
 - [[Principal angles]]
-- [[Rotation formula (code)]]
 - [[Sine and cosine waves]]
 - [[Sine rule]]
 - [[Trigonometric identities]]

@@ -17,31 +17,35 @@ Index: [[Programming/Hash tables and prefix sums/index|Hash tables and prefix su
 >
 > It is the 2D version of [[Prefix sum]] and is used in image processing to compute box filters quickly.
 
-> [!warning] ⁂ !
-> The first (sparse dictionary) example only computes prefix values at the non-zero cells. A prefix sum needs a value at **every** cell, so lookups such as `prefix2D[(i-1, j)]` for cells between the stored ones return 0 and give wrong totals. Also, `recct_sum` indexes `prefix2D[x2][y2]` like a list of lists, which does not work with the `(i, j)`-keyed dictionary built above it. The pixel (integral image) example later in the code is the reliable version.
-
 ![[prefix_sum_2d.png|440]]
 *Figure: Rectangle query with a 2D prefix sum: take the big rectangle from the origin to the query's far corner (blue outline), subtract the strip to the left and the strip below (red), and add back their overlap at the origin corner, which was subtracted twice. Four lookups, O(1) per query.*
 
 ## Code
 
 ```python
-grid = {(0,0):1, (2,3):5}  # only a few non-zero entries
-prefix2D = {}
-for (i,j), val in grid.items():
-    prefix2D[(i,j)] = val
-    prefix2D[(i,j)] += prefix2D.get((i-1,j),0) + prefix2D.get((i,j-1),0) - prefix2D.get((i-1,j-1),0)
+# Build a prefix table padded with one row and one column of zeros,  # ⁂✓
+# so P[i+1][j+1] = sum of grid[0..i][0..j] and no boundary checks are needed.
+def build_prefix(grid):
+    n, m = len(grid), len(grid[0])
+    P = [[0] * (m + 1) for _ in range(n + 1)]
+    for i in range(n):
+        for j in range(m):
+            P[i + 1][j + 1] = grid[i][j] + P[i][j + 1] + P[i + 1][j] - P[i][j]
+    return P
 
-print(prefix2D)
-
-#Avoids creating a huge NxM array when most entries are zero.
+grid = [[1, 0, 0, 0],  # ⁂✓
+        [0, 0, 0, 0],
+        [0, 0, 0, 5]]
+P = build_prefix(grid)
 
 #Applications:
 # 1. Sum of any submatrix
-# Compute sum of rectangle (x1,y1) to (x2,y2)
-def recct_sum(prefix2D, x1,y1, x2, y2):
-    sum_rect = prefix2D[x2][y2] - prefix2D[x1-1][y2] - prefix2D[x2][y1-1] + prefix2D[x1-1][y1-1]
-    return sum_rect
+# Sum of the rectangle from (x1, y1) to (x2, y2), corners included, in O(1)
+def rect_sum(P, x1, y1, x2, y2):
+    return P[x2 + 1][y2 + 1] - P[x1][y2 + 1] - P[x2 + 1][y1] + P[x1][y1]
+
+print(rect_sum(P, 0, 0, 2, 3))  # whole grid: 6
+print(rect_sum(P, 1, 1, 2, 3))  # bottom-right block: 5
 
 # 2. Image processing (Integral Images)
 # Compute sum of pixel intensities in a region

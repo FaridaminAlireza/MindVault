@@ -12,9 +12,6 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 > [!abstract] ⁂
 > A single [[Bézier curves|Bézier curve]] uses all its control points everywhere, so moving one point changes the whole curve, and many points mean a high degree. **B-splines** fix both problems: the curve is built from low-degree pieces, and each control point only influences a few neighbouring pieces (local support). A **knot vector** decides where the pieces join and how smoothly. Next: [[NURBS]]; compare [[Spline curves]].
 
-> [!warning] ⁂ !
-> Section 6: with knot vector $\{0,0,0,0,1,2,3,4,4,4,4\}$ the non-empty knot spans are $[0,1], [1,2], [2,3], [3,4]$ — the list in the note leaves out $[0,1]$ (and 4 is the end knot, not an interior knot).
-
 ## Key idea
 
 ### 1. Why do we need B-splines?
@@ -97,7 +94,7 @@ The next important concept is the knot vector. A knot vector is a nondecreasing 
 
 $$U = \{u_0, u_1, \dots, u_m\}$$
 
-For example, we might have $U = \{0, 0, 0, 0, 1, 2, 3, 4, 4, 4, 4\}$. The values in this sequence are called **knots**. The knots divide the parameter domain into intervals called **knot spans**. For example, the interior knots 1, 2, 3, and 4 divide the parameter domain into intervals $[1,2]$, $[2,3]$, and $[3,4]$.
+For example, we might have $U = \{0, 0, 0, 0, 1, 2, 3, 4, 4, 4, 4\}$. The values in this sequence are called **knots**. The knots divide the parameter domain into intervals called **knot spans**. For example, the distinct knots 0, 1, 2, 3, 4 divide the parameter domain $[0, 4]$ into the knot spans $[0,1]$, $[1,2]$, $[2,3]$ and $[3,4]$; 1, 2 and 3 are the interior knots. ⁂✓
 
 The knot vector is one of the major differences between Bézier curves and B-splines. In a Bézier curve, the basis functions are fixed Bernstein polynomials. In a B-spline, the knot vector helps determine where each basis function is active and how its influence is distributed along the parameter domain.
 

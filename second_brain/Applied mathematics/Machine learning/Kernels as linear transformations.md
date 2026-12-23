@@ -9,9 +9,6 @@ Index: [[Applied mathematics/Machine learning/index|Machine learning]]
 > [!abstract] ⁂
 > A kernel $K(x, y)$ computes a dot product $\langle\phi(x), \phi(y)\rangle$ of feature vectors without building them. This note explains why such a kernel is linear in the feature space: linear combinations of feature vectors, the quadratic form $\alpha^\top K \alpha = \lVert \sum_i \alpha_i \phi(x_i) \rVert^2 \ge 0$ that makes every kernel matrix positive semi-definite, and worked examples. Context: [[Kernels and the kernel trick]], [[Kernels and quadratic forms]].
 
-> [!warning] ⁂ !
-> Brownian kernel: the feature map $t \mapsto \mathbf{1}_{[0,t]}$ lives in the infinite-dimensional space $L^2$, so it is explicit but not finite-dimensional.
-
 ## Key idea
 
 ### 1. What precisely is a linear combination of feature vectors
@@ -249,7 +246,7 @@ Equivalent common form uses parameter $\gamma = 1/(2\sigma^2)$: $K(x,z) = \exp(-
 
 **Feature maps (explicit):**
 
-- **Brownian kernel:** finite, explicit feature map $\varphi(t) = 1_{[0,t]}$ in $L^2([0,\infty))$. Feature vectors are "cumulative indicators"; the RKHS functions generated are integrated / non-smooth (Brownian sample paths are nowhere differentiable).
+- **Brownian kernel:** explicit (but infinite-dimensional) feature map $\varphi(t) = 1_{[0,t]}$ in $L^2([0,\infty))$, since $\langle 1_{[0,x]}, 1_{[0,z]}\rangle = \min(x, z)$. Feature vectors are "cumulative indicators"; the RKHS functions generated are integrated / non-smooth (Brownian sample paths are nowhere differentiable). ⁂✓
 - **RBF kernel:** feature map is infinite-dimensional. One constructive viewpoint is random Fourier features: $\varphi(x) = \left(\sqrt2\cos(w\cdot x + b)\right)_w$ as a function indexed by $w$ with $w$ drawn from Gaussian spectral density. Another viewpoint: $\varphi(x) = k(x, \cdot)$ in the RKHS (function-valued feature).
 
 **Smoothness and behavior:**

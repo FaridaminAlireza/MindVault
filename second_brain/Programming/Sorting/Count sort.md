@@ -60,3 +60,46 @@ print("Sorted array:", sorted_arr)
 # into exact positions in the output array, which is why Counting Sort
 # can sort elements efficiently and stably.
 ```
+
+
+### Simple version (formerly Index sort)
+
+Without the cumulative sums: count how often each value occurs, then write each value out as many times as it was counted. It gives the same sorted list in $O(n + k)$ time and $O(k)$ extra memory, but since it rebuilds values instead of moving records, it cannot carry other data along and is not a stable sort of records. Works only for non-negative integers whose maximum $k$ is not much larger than $n$.
+
+```python
+def index_sort(arr):
+    if not arr:
+        return []
+
+    # Step 1: Find the maximum value
+    max_val = max(arr)
+
+    # Step 2: Create the index array
+    index_arr = [0] * (max_val + 1)
+
+    # Step 3: Count occurrences
+    for num in arr:
+        index_arr[num] += 1
+
+    # Step 4: Reconstruct the sorted array
+    sorted_arr = []
+    for i, count in enumerate(index_arr):
+        sorted_arr.extend([i] * count)
+
+    return sorted_arr
+
+# Example usage
+arr = [4, 2, 2, 3, 1]
+sorted_arr = index_sort(arr)
+print("Sorted array:", sorted_arr)
+
+# Time Complexity: O(n + k), where n = array size, k = maximum value.
+# Space Complexity: O(k) (index array).
+
+# Suitable for Arrays where max(arr) is not huge compared to n
+# Not suitable for Arrays with very large max(arr). For ex, If max_val is
+#  much larger than n (e.g., n=10^3 and max_val=10^9), this algorithm
+#  becomes inefficient in both time and memory
+
+# Not stable (stability requires using cumulative sums, like in counting sort)
+```

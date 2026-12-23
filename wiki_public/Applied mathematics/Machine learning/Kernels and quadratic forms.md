@@ -6,9 +6,6 @@ subject: Machine learning
 
 Index: [[Applied mathematics/Machine learning/index|Machine learning]]
 
-> [!warning] ⁂ !
-> Section 7: every symmetric matrix can be diagonalized by an orthogonal matrix, not only PSD ones. And $\alpha^\top A \alpha = 1$ is an ellipse only when $A$ is positive **definite**; a PSD matrix with a zero eigenvalue gives a pair of parallel lines.
-
 *Dot product kernels, kernel matrix coefficients, quadratic forms, and PSD*
 
 This document covers:
@@ -104,7 +101,7 @@ $$Q(x,y) = ax^2 + 2bxy + cy^2$$
 
 This describes conic sections (ellipse, hyperbola, parabola).
 
-- If $A$ is PSD (all eigenvalues $\ge 0$), then $\{\alpha \mid \alpha^TA\alpha = 1\}$ is an **ellipse**
+- If $A$ is positive definite (all eigenvalues $> 0$), then $\{\alpha \mid \alpha^TA\alpha = 1\}$ is an **ellipse**; if $A$ is only PSD with a zero eigenvalue, the set is a pair of parallel lines (a cylinder in 3D) ⁂✓
 - If $A$ is indefinite, the curve becomes a hyperbola.
 
 **The cross term ($2bxy$):**
@@ -117,7 +114,7 @@ This describes conic sections (ellipse, hyperbola, parabola).
 
 ### 7. Diagonalization removes cross terms
 
-Any symmetric PSD matrix $A$ can be diagonalized:
+Any symmetric matrix $A$ (PSD or not) can be diagonalized by an orthogonal matrix (spectral theorem): ⁂✓
 
 $$A = P\Lambda P^T$$
 

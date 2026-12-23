@@ -75,10 +75,53 @@ $$\det(A) = a_{11} \cdot \prod_{i=2}^{n} a_{ii} = \prod_{i=1}^{n} a_{ii} \quad \
 
 Thus, $\det(A) = a_{11} \cdot a_{22} \cdots a_{nn}$.
 
-### Determinant as product of pivots
+#### Example: a lower triangular matrix
 
-> [!warning] ⁂ !
-> In the numerical example, Row3 − 0.5·Row1 $= [1-1,\; 1-0.5,\; 1-1.5] = [0,\; 0.5,\; -0.5]$, not $[0, 0, -0.5]$. The final answer $\det(A) = 0$ is still right, because rows 1 and 2 are proportional.
+Consider a 3x3 lower triangular matrix:
+
+$$A = \begin{vmatrix} 2 & 0 & 0 \\ 3 & 4 & 0 \\ 1 & -2 & 5 \end{vmatrix}$$
+
+We want to compute $\det(A)$ and show the determinant rule holds.
+
+##### Step 1: Identify pivots
+
+Since $A$ is lower triangular, the pivots are the diagonal elements:
+
+- Pivot 1 = $a_{11}$ = 2
+- Pivot 2 = $a_{22}$ = 4
+- Pivot 3 = $a_{33}$ = 5
+
+##### Step 2: Gaussian elimination (for demonstration)
+
+We perform elimination to make entries below the diagonal zero, but they are already zero above the diagonal.
+
+- Row 1 pivot = 2 → no elimination needed (row 2 and 3 already have zeros above column 1 in upper triangular form, but let's simulate). Eliminate below pivot:
+  - row2 = row2 − (3/2)·row1 → new row2 = $[0, 4, 0]$
+  - row3 = row3 − (1/2)·row1 → new row3 = $[0, -2, 5]$
+- Row 2 pivot = 4 → eliminate below:
+  - row3 = row3 − (−2/4)·row2 = row3 + 0.5·row2 → new row3 = $[0, 0, 5]$
+
+Now matrix is upper triangular:
+
+$$U = \begin{vmatrix} 2 & 0 & 0 \\ 0 & 4 & 0 \\ 0 & 0 & 5 \end{vmatrix}$$
+
+##### Step 3: Determinant from pivots
+
+Determinant = product of pivots = $2 \cdot 4 \cdot 5 = 40$
+
+##### Step 4: Verify determinant using original formula
+
+For a lower triangular matrix, determinant = product of diagonal elements:
+
+$$\det(A) = a_{11} \cdot a_{22} \cdot a_{33} = 2 \cdot 4 \cdot 5 = 40 \quad \text{True}$$
+
+##### Step 5: Conclusion
+
+- The pivots in Gaussian elimination are the diagonal elements for triangular matrices.
+- Gaussian elimination provides an algebraic confirmation of the rule (the determinant for triangular matrices (product of diagonal elements)).
+- This method works for upper or lower triangular matrices and scales to any $n \times n$ matrix.
+
+### Determinant as product of pivots
 
 *Determinant = Product of Pivots in Row Echelon Form*
 
@@ -140,17 +183,17 @@ $$A = \begin{vmatrix} 2 & 1 & 3 \\ 4 & 2 & 6 \\ 1 & 1 & 1 \end{vmatrix}$$
 **Step 1:** Pivot 1 = 2. Eliminate below pivot:
 
 - Row2 = Row2 − 2·Row1 → $[0\ 0\ 0]$
-- Row3 = Row3 − 0.5·Row1 → $[0\ 0\ {-0.5}]$
+- Row3 = Row3 − 0.5·Row1 → $[0\ 0.5\ {-0.5}]$ ⁂✓
 
-**Step 2:** Pivot 2 = 0 (skip or swap row2/row3). Swap row2 and row3: determinant sign changes. New row2 = $[0\ 0\ {-0.5}]$, row3 = $[0\ 0\ 0]$
+**Step 2:** Pivot 2 would be 0 (row 2 is all zeros), so swap row2 and row3: determinant sign changes. New row2 = $[0\ 0.5\ {-0.5}]$, row3 = $[0\ 0\ 0]$
 
-**Step 3:** Pivot 3 = −0.5. Matrix is now upper triangular:
+**Step 3:** Pivot 2 = 0.5; row 3 is all zeros, so pivot 3 = 0. Matrix is now upper triangular:
 
-$$U = \begin{vmatrix} 2 & 1 & 3 \\ 0 & 0 & -0.5 \\ 0 & 0 & 0 \end{vmatrix}$$
+$$U = \begin{vmatrix} 2 & 1 & 3 \\ 0 & 0.5 & -0.5 \\ 0 & 0 & 0 \end{vmatrix}$$
 
 **Step 4:** Determinant = product of pivots × swap sign
 
-$$\det(A) = (-1)^1 \cdot 2 \cdot 0 \cdot (-0.5) = 0$$
+$$\det(A) = (-1)^1 \cdot 2 \cdot 0.5 \cdot 0 = 0$$
 
 ### Row operations and the determinant
 
@@ -192,46 +235,6 @@ Add $2 \cdot \text{Row1}$ to Row2 → new Row2 = $[6\ 9\ 12]$
 
 $$B = \begin{vmatrix} 1 & 2 & 3 \\ 6 & 9 & 12 \\ 7 & 8 & 9 \end{vmatrix}$$
 
-Check determinant: $\det(B) = \det(A) = 0$
-
-#### Step 6: Conclusion
-
-- Adding multiples of one row to another preserves determinant.
-- This is because determinant is linear in rows and vanishes when two rows are equal.
-- This property is fundamental in Gaussian elimination, allowing elimination without changing determinant.
-
-### Multilinearity of the determinant
-
-*Multilinearity of Determinant Explained*
-
-#### Step 1: Multilinearity Definition
-
-- Determinant is linear in each row separately.
-- If we change one row as a sum of two vectors: $\text{Row}_i \to \text{Row}_i + k \cdot \text{Row}_j$
-- Determinant splits into sum of two determinants:
-
-$$\det(\text{row}_1, \dots, \text{row}_i + k\,\text{row}_j, \dots, \text{row}_n) = \underbrace{\det(\text{row}_1, \dots, \text{row}_i, \dots, \text{row}_n)}_{\text{First term: original row}_i} + \underbrace{k \cdot \det(\text{row}_1, \dots, \text{row}_j, \dots, \text{row}_n)}_{\text{Second term: linear part } k\,\text{row}_j}$$
-
-(in the second determinant, $\text{row}_i$ is replaced by $\text{row}_j$)
-
-#### Step 2: Why the second term is zero
-
-- In the second determinant, $\text{row}_i$ and $\text{row}_j$ are identical.
-- Determinant = 0 if two rows are equal.
-- So only the first term remains:
-
-$$\det(\text{row}_1, \dots, \text{row}_i + k\,\text{row}_j, \dots, \text{row}_n) = \det(\text{row}_1, \dots, \text{row}_i, \dots, \text{row}_n)$$
-
-This shows determinant does not change.
-
-#### Step 3: Concrete 3x3 Example
-
-$$A = \begin{vmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{vmatrix}$$
-
-Let's add $2 \cdot$Row1 to Row2 → new Row2 = $[6\ 9\ 12]$
-
-$$B = \begin{vmatrix} 1 & 2 & 3 \\ 6 & 9 & 12 \\ 7 & 8 & 9 \end{vmatrix}$$
-
 Apply multilinearity:
 
 $$\det(B) = \det(\text{Row1}, \text{Row2} + 2\,\text{Row1}, \text{Row3}) = \det(\text{Row1}, \text{Row2}, \text{Row3}) + 2 \cdot \det(\text{Row1}, \text{Row1}, \text{Row3})$$
@@ -240,17 +243,15 @@ Second term = 0 because Row1 is repeated:
 
 $$\det(B) = \det(\text{Row1}, \text{Row2}, \text{Row3})$$
 
-#### Step 4: Explanation
+Check determinant: $\det(B) = \det(A) = 0$
 
-- The determinant "splits" across sums in one row.
-- Any term with two identical rows = 0.
-- So adding multiples of one row to another does not change the determinant.
+#### Step 6: Conclusion
 
-*A visual diagram showing why adding a multiple of one row to another does not change the determinant.*
+- Adding multiples of one row to another preserves determinant.
+- This is because determinant is linear in rows and vanishes when two rows are equal.
+- This property is fundamental in Gaussian elimination, allowing elimination without changing determinant.
 
----
-
-#### Visual Diagram: Adding Multiple of One Row
+#### Visual diagram and geometric intuition
 
 Note that rows and columns are interchangeable in this geometric interpretation.
 
@@ -275,70 +276,3 @@ $$\det(\text{Row1}, \text{Row2}', \text{Row3}) = \det(\text{Row1}, \text{Row2}, 
 - Row2 slides along direction of Row1
 - Shape (parallelogram or parallelepiped) volume unchanged
 - Determinant = signed volume → remains same
-
-#### Step 5: Conclusion
-
-- Adding a multiple of one row to another
-- Does not change the determinant
-- Explained algebraically and geometrically
-
-## Example
-
-### Triangular determinant - second proof example
-
-*Example for the second proof*
-
-#### Pivot in Gaussian Elimination
-
-- A **pivot** is the first nonzero element in a row (from left to right) used to eliminate entries below it in that column.
-- During Gaussian elimination, we transform a matrix into row echelon form (upper triangular form).
-- The determinant of a matrix equals the product of its pivots, up to sign changes if rows are swapped.
-- For triangular matrices, no row swaps are needed, so the determinant = product of diagonal elements.
-
----
-
-#### Example: Triangular Matrix
-
-Consider a 3x3 lower triangular matrix:
-
-$$A = \begin{vmatrix} 2 & 0 & 0 \\ 3 & 4 & 0 \\ 1 & -2 & 5 \end{vmatrix}$$
-
-We want to compute $\det(A)$ and show the determinant rule holds.
-
-##### Step 1: Identify pivots
-
-Since $A$ is lower triangular, the pivots are the diagonal elements:
-
-- Pivot 1 = $a_{11}$ = 2
-- Pivot 2 = $a_{22}$ = 4
-- Pivot 3 = $a_{33}$ = 5
-
-##### Step 2: Gaussian elimination (for demonstration)
-
-We perform elimination to make entries below the diagonal zero, but they are already zero above the diagonal.
-
-- Row 1 pivot = 2 → no elimination needed (row 2 and 3 already have zeros above column 1 in upper triangular form, but let's simulate). Eliminate below pivot:
-  - row2 = row2 − (3/2)·row1 → new row2 = $[0, 4, 0]$
-  - row3 = row3 − (1/2)·row1 → new row3 = $[0, -2, 5]$
-- Row 2 pivot = 4 → eliminate below:
-  - row3 = row3 − (−2/4)·row2 = row3 + 0.5·row2 → new row3 = $[0, 0, 5]$
-
-Now matrix is upper triangular:
-
-$$U = \begin{vmatrix} 2 & 0 & 0 \\ 0 & 4 & 0 \\ 0 & 0 & 5 \end{vmatrix}$$
-
-##### Step 3: Determinant from pivots
-
-Determinant = product of pivots = $2 \cdot 4 \cdot 5 = 40$
-
-##### Step 4: Verify determinant using original formula
-
-For a lower triangular matrix, determinant = product of diagonal elements:
-
-$$\det(A) = a_{11} \cdot a_{22} \cdot a_{33} = 2 \cdot 4 \cdot 5 = 40 \quad \text{True}$$
-
-##### Step 5: Conclusion
-
-- The pivots in Gaussian elimination are the diagonal elements for triangular matrices.
-- Gaussian elimination provides an algebraic confirmation of the rule (the determinant for triangular matrices (product of diagonal elements)).
-- This method works for upper or lower triangular matrices and scales to any $n \times n$ matrix.

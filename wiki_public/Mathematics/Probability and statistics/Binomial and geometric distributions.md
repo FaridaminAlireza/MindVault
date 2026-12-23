@@ -12,9 +12,6 @@ Index: [[Mathematics/Probability and statistics/index|Probability and statistics
 > [!abstract] ⁂
 > Two of the most used discrete distributions, both built from independent yes/no (**Bernoulli**) trials with success probability $p$: the **binomial** counts successes in $n$ trials, $P(X = k) = \binom{n}{k}p^k(1-p)^{n-k}$; the **geometric** counts trials until the first success, $P(X = k) = (1-p)^{k-1}p$. The note starts with the general definitions of PMF and CDF. Related: [[Binomial theorem]], [[Poisson distribution]].
 
-> [!warning] ⁂ !
-> Geometric distribution (number of the trial with the first success): the support is $k = 1, 2, \dots$, not $k = 0, 1, \dots$, and the parameter range should be $0 < p \le 1$ (with $p = 0$ the first success never happens).
-
 ## Key idea
 
 ### Discrete Random Variables
@@ -56,12 +53,14 @@ where $0 \le P < 1$
 The possibility of k success and  n-k failure with different possible combinations that this can happen.
 
 $$p(k)= p(X=k) =  \binom{n}{k} p^k (1-p)^{n-k}$$
-$$\text{ where } n= 1, 2, ... \quad, 0 <= p < 1 \quad, k = 0,1,..., n$$
+$$\text{ where } n = 1, 2, \dots, \quad 0 \le p \le 1, \quad k = 0, 1, \dots, n$$
+
+⁂✓
 
 ### The Geometric distribution. Geo(p)
 
 $$p(k)=(X=k) = (1-p)^{k-1} p$$
-$$\text{ where }  0 <= p < 1. \quad \text{ For } k = 0,1,...$$
+$$\text{ where } 0 < p \le 1, \quad k = 1, 2, \dots$$
 
 ### Choosing $k$ out of $n$
 

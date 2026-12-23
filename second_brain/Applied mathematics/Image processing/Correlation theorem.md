@@ -6,9 +6,6 @@ subject: Image processing
 
 Index: [[Applied mathematics/Image processing/index|Image processing]]
 
-> [!warning] ⁂ !
-> With the stated definition $(f \star h)(x) = \int f(t)\,h(t+x)\,dt$, the transform is $F^*(u)H(u)$, not $F(u)H^*(u)$; $F H^*$ belongs to $\int f(t+x)h(t)\,dt$. It is a convention mismatch (Gonzalez & Woods use $f^*(t)h(t+x)$, which gives $F^*H$).
-
 *Correlation, convolution, and their Fourier-domain theorems — based on Gonzalez & Woods, Digital Image Processing*
 
 ## Key idea
@@ -19,11 +16,13 @@ Index: [[Applied mathematics/Image processing/index|Image processing]]
 
 For a 1-D continuous signal:
 
-$$(f \star h)(x) = \int f(t)\,h(t + x)\,dt$$
+$$(f \star h)(x) = \int f(t + x)\,h(t)\,dt$$
+
+⁂✓
 
 For discrete signals:
 
-$$(f \star h)[n] = \sum_k f[k]\,h[k + n]$$
+$$(f \star h)[n] = \sum_k f[k + n]\,h[k]$$
 
 The important idea is:
 
@@ -133,8 +132,8 @@ $$(f * h)[n] = \sum_k f[k]\,h[n-k]$$
 
 The important difference is:
 
-- **Correlation:** $h[k + n]$
-- **Convolution:** $h[n - k]$
+- **Correlation:** $\sum_k f[k + n]\,h[k]$ — $h$ is slid along unflipped ⁂✓
+- **Convolution:** $\sum_k f[k]\,h[n - k]$ — $h$ is flipped
 
 The "$-k$" in convolution means that the kernel is effectively FLIPPED before it is shifted across the signal.
 

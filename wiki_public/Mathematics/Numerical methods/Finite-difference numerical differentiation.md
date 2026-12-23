@@ -6,9 +6,6 @@ subject: Numerical methods
 
 Index: [[Mathematics/Numerical methods/index|Numerical methods]]
 
-> [!warning] ⁂ !
-> The three-point formula is written $f''(x) = \frac{f(x-h) - 2f(x) + f(x-h)}{h^2}$; the first term should be $f(x+h)$ (the code and a later line have it right). The Mean Value Theorem line has its order flipped: it should be $\frac{f(b) - f(a)}{b - a} = f'(c)$.
-
 Numerical differentiation is the process of estimating the derivative of a function using discrete data points rather than an explicit function.
 
 This is necessary when the function is unknown or too complex to differentiate analytically.
@@ -110,7 +107,9 @@ For higher accuracy, more data points can be incorporated. For instance, the sec
 
 **Formula:**
 
-$$f''(x) = \frac{f(x-h) - 2f(x) + f(x-h)}{h^2}$$
+$$f''(x) = \frac{f(x+h) - 2f(x) + f(x-h)}{h^2}$$
+
+⁂✓
 
 **Proof using Taylor expansion.** We begin with the Taylor series expansions of a function $f(x)$ around a central point $x$, for points $x+h$ and $x-h$. Here, $h$ is the step size.
 
@@ -145,7 +144,9 @@ def second_diff(f, x, h=1e-5):
 
 Based on Mean Value Theorem:
 
-$$\frac{f(a) - f(b)}{b - a} = f'(c)$$
+$$\frac{f(b) - f(a)}{b - a} = f'(c)$$
+
+⁂✓
 
 $$f(x) = f(a) + f'(\xi)(x - a)$$
 

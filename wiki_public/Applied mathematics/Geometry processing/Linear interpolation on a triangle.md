@@ -13,9 +13,6 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 ![[barycentric.png|560]]
 *Figure: Barycentric coordinates of P: each weight is the area of the sub-triangle opposite that vertex divided by the whole area (blue for A, red for B, green for C); they sum to 1 and interpolate any vertex value linearly: f(P) = λ_A f(A) + λ_B f(B) + λ_C f(C).*
 
-> [!warning] ⁂ !
-> Section 10 says $\nabla\varphi_i = (0, 1/3)$ (correct, since $\varphi_i = y/3$), but the matrix example gives $(0, -1/3)$: with $i = (0,3)$, $j = (0,0)$, $k = (4,0)$ the vertices are clockwise, so $2A$ from the formula is $-12$. The matrix formula needs counter-clockwise vertex order (or the signed area).
-
 *Triangle linear interpolation: basis functions and gradients*
 
 #### 1. What are we trying to calculate?
@@ -156,15 +153,17 @@ $$\nabla u = \frac{1}{2A}\begin{bmatrix} Y_j - Y_k & Y_k - Y_i & Y_i - Y_j \\ X_
 
 **Example.** Consider $i = (0, 3)$, $j = (0, 0)$, $k = (4, 0)$. The triangle's area is 6. Therefore, $2A = 12$. Suppose the vertex values are $u_i = 1$, $u_j = 0$, $u_k = 0$.
 
-$$\nabla u = \frac{1}{12}\begin{bmatrix} 0 - 0 & 0 - 3 & 3 - 0 \\ 0 - 4 & 0 - 0 & 0 - 0 \end{bmatrix}\begin{bmatrix} 1 \\ 0 \\ 0 \end{bmatrix}$$
+$$\nabla u = \frac{1}{12}\begin{bmatrix} 0 - 0 & 0 - 3 & 3 - 0 \\ 4 - 0 & 0 - 4 & 0 - 0 \end{bmatrix}\begin{bmatrix} 1 \\ 0 \\ 0 \end{bmatrix}$$
+
+⁂✓
 
 Only the first column contributes, because $u_i = 1$ and the others are zero. Therefore:
 
-$$\nabla u = \frac{1}{12}\begin{bmatrix} 0 \\ -4 \end{bmatrix} = \begin{bmatrix} 0 \\ -1/3 \end{bmatrix}$$
+$$\nabla u = \frac{1}{12}\begin{bmatrix} 0 \\ 4 \end{bmatrix} = \begin{bmatrix} 0 \\ 1/3 \end{bmatrix}$$
 
 **Geometric meaning:**
 
-- The gradient points downward.
+- The gradient points upward, towards vertex $i$.
 - It is perpendicular to edge $jk$.
 - Its magnitude is 1/3.
 - The function changes by 1 over height 3.

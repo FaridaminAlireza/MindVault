@@ -6,7 +6,7 @@ type: index
 
 Up: [[Mathematics/index|Mathematics]] · [[Home]]
 
-34 topics.
+33 topics.
 
 - [[Angular frequency]]
 - [[Curvature of a curve]]
@@ -23,14 +23,12 @@ Up: [[Mathematics/index|Mathematics]] · [[Home]]
 - [[Hessian and Jacobian]]
 - [[Hessian as a quadratic form]]
 - [[Hyperbolic functions]]
-- [[Integration by substitution (code)]]
 - [[Integration by substitution examples]]
     - [[Integration by substitution examples#Substitution example|Substitution example]]
     - [[Integration by substitution examples#Hyperbolic substitution example|Hyperbolic substitution example]]
 - [[Integration rules]]
     - [[Integration rules#Introduction to integration|Introduction to integration]]
     - [[Integration rules#Fubini for separable functions|Fubini for separable functions]]
-    - [[Integration rules#Separable integration rule|Separable integration rule]]
     - [[Integration rules#2D integral numerical example|2D integral numerical example]]
     - [[Integration rules#Geometric meaning of 2D, 3D and 4D integrals|Geometric meaning of 2D, 3D and 4D integrals]]
 - [[Integration rules and proofs]]

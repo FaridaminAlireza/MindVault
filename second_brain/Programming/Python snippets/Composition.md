@@ -6,10 +6,10 @@ subject: Python snippets
 
 Index: [[Programming/Python snippets/index|Python snippets]]
 
+**Function composition** means combining multiple functions into one, so that the output of one becomes the input of another: $g(f(x))$.
+
 > [!abstract] ⁂
 > Composition is a core idea of [[Functional programming|functional programming]]: build bigger functions from small ones. In maths it is written $(g \circ f)(x) = g(f(x))$ — apply $f$ first, then $g$. Order matters: $g(f(4)) = 18$ but $f(g(4)) = 14$. The code also shows a reusable `compose(g, f)` that returns the combined function.
-
-**Function composition** means combining multiple functions into one, so that the output of one becomes the input of another: $g(f(x))$.
 
 **Example:**
 
@@ -35,7 +35,6 @@ def g(x):
 result = g(f(4))
 print(result)   # 18
 
-
 # We can create a reusable "compose" function:
 
 def compose(g, f):
@@ -50,7 +49,6 @@ def compose(g, f):
 # Usage
 h = compose(g, f)
 print(h(4))   # 18
-
 
 # To chain multiple functions, we can extend the idea:
 
@@ -67,8 +65,6 @@ def h(x): return x - 5
 composed = compose_many(f, g, h)
 print(composed(4))
 
-
-
 # functools provides `partial` and `reduce` but not direct composition.
 # However, you can write elegant pipelines with `map`, `filter`, or
 # functional libraries like `toolz`.
@@ -82,7 +78,6 @@ h = compose(g, f)
 print(h(4))  # 18
 
 # `toolz.compose` automatically builds the function g(f(x)).
-
 
 # Python 3.10+ allows more readable chaining with the "pipe" idea.
 # You can simulate it:

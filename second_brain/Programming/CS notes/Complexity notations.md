@@ -12,9 +12,6 @@ Index: [[Programming/CS notes/index|CS notes]]
 > [!abstract] ⁂
 > Complexity notations describe how an algorithm's running time or memory grows as the input size $n$ grows, ignoring constants and machine details. They let you compare algorithms before running them: an $O(n \log n)$ sort beats an $O(n^2)$ one for large $n$, whatever the hardware. Related: [[Recurrence relations]], [[Common series]].
 
-> [!warning] ⁂ !
-> $O$, $\Omega$ and $\Theta$ are **bounds on a function** (upper, lower, both); they are not the same thing as worst, best and average case. Each case can itself be described with any of the three: e.g. insertion sort's worst case is $\Theta(n^2)$ and its best case is $\Theta(n)$. So "$\Theta$ represents the average" mixes two ideas. Bubble sort's best case $\Omega(n)$ assumes the version that stops early when a pass makes no swaps.
-
 ## Asymptotic notations
 
 Asymptotic notations are mathematical tools used to describe the time complexity or growth rate of algorithms. They help analyze how the running time or space requirement of an algorithm changes with the input size $n$.
@@ -77,7 +74,7 @@ This loop always runs $n$ times → $\Omega(n)$.
 
 ## 3. Theta notation — $\Theta(f(n))$
 
-**Meaning:** Describes the tight bound — when the algorithm's running time is both upper and lower bounded by the same function. It represents the average or exact growth rate.
+**Meaning:** Describes the tight bound — when the algorithm's running time is both upper and lower bounded by the same function. It gives the exact growth rate; this is not the same as the average case. ⁂✓
 
 **Example:**
 
@@ -93,18 +90,22 @@ This loop runs exactly $n$ times in all cases → $\Theta(n)$.
 
 | Notation | Represents | Meaning | Example |
 |---|---|---|---|
-| $O(f(n))$ | Upper bound | Worst-case | $O(n^2)$ |
-| $\Omega(f(n))$ | Lower bound | Best-case | $\Omega(n)$ |
-| $\Theta(f(n))$ | Tight bound | Average/exact | $\Theta(n \log n)$ |
+| $O(f(n))$ | Upper bound | grows at most like $f(n)$ | $O(n^2)$ ⁂✓ |
+| $\Omega(f(n))$ | Lower bound | grows at least like $f(n)$ | $\Omega(n)$ |
+| $\Theta(f(n))$ | Tight bound | grows exactly like $f(n)$ | $\Theta(n \log n)$ |
 
 ## Example summary table
 
 | Algorithm | Best case | Worst case | Average case |
 |---|---|---|---|
-| Linear search | $\Omega(1)$ | $O(n)$ | $\Theta(n)$ |
-| Binary search | $\Omega(1)$ | $O(\log n)$ | $\Theta(\log n)$ |
-| Bubble sort | $\Omega(n)$ | $O(n^2)$ | $\Theta(n^2)$ |
-| Merge sort | $\Omega(n \log n)$ | $O(n \log n)$ | $\Theta(n \log n)$ |
+| Linear search | $\Theta(1)$ | $\Theta(n)$ | $\Theta(n)$ |
+| Binary search | $\Theta(1)$ | $\Theta(\log n)$ | $\Theta(\log n)$ |
+| Bubble sort | $\Theta(n)$\* | $\Theta(n^2)$ | $\Theta(n^2)$ |
+| Merge sort | $\Theta(n \log n)$ | $\Theta(n \log n)$ | $\Theta(n \log n)$ |
+
+\* For the version that stops when a pass makes no swaps.
+
+Each case (best, worst, average) is its own function of $n$, and each can be described with $O$, $\Omega$ or $\Theta$; here every bound is tight, so $\Theta$ is used throughout.
 
 ## Key idea
 

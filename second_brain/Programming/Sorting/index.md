@@ -6,12 +6,11 @@ type: index
 
 Up: [[Programming/index|Programming]] · [[Home]]
 
-11 topics.
+10 topics.
 
 - [[Bubble sort]]
 - [[Count sort]]
 - [[Heap sort]]
-- [[Index sort]]
 - [[Insertion sort]]
 - [[Merge sort]]
 - [[Quick sort]]

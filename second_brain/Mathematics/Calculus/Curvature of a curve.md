@@ -13,9 +13,6 @@ Index: [[Mathematics/Calculus/index|Calculus]]
 ![[curvature_parabola.png|560]]
 *Figure: Osculating circles of y = x²: at the vertex the curve bends sharply (κ = 2, radius 0.5); at x = 1 it bends much less (κ = 2/5^1.5 ≈ 0.18, radius ≈ 5.59).*
 
-> [!warning] ⁂ !
-> Parabola example: 0.5 (at $x = 0$) and 5.590… (at $x = 1$) are **radii of curvature** $\rho = 1/\kappa$, not curvatures. The curvatures are $\kappa(0) = 2$ and $\kappa(1) = 2/5^{3/2} \approx 0.179$.
-
 Curvature is a measure of how sharply a curve bends or changes direction at a specific point.
 
 A line has zero curvature because it does not bend, while a small circle has a large curvature because it changes direction quickly, and a large circle has a small curvature because it changes direction slowly.
@@ -81,8 +78,8 @@ Positive/negative indicates bend direction relative to chosen orientation.
 1. Compute derivatives: $f'(x) = 2x$, $f''(x) = 2$
 2. Plug into curvature formula:
    $$\kappa(x) = \frac{|2|}{(1 + (2x)^2)^{3/2}} = \frac{2}{(1 + 4x^2)^{3/2}}$$
-3. Evaluate at $x = 0$: 0.5
-4. Evaluate at $x = 1$: 5.590169943749475
+3. Evaluate at $x = 0$: $\kappa = 2$ (radius of curvature $\rho = 1/\kappa = 0.5$) ⁂✓
+4. Evaluate at $x = 1$: $\kappa = 2/5^{3/2} \approx 0.179$ (radius $\rho \approx 5.59$)
 
 **Interpretation for the parabola:**
 

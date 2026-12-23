@@ -6,9 +6,6 @@ subject: Sorting
 
 Index: [[Programming/Sorting/index|Sorting]]
 
-> [!warning] ⁂ !
-> "Heapify each node upwards" can mislead: building the heap walks the nodes from the last non-leaf node **back to the root**, but each heapify call moves the value **down** (sift-down) until both children are smaller.
-
 **Heap sort** is a comparison-based sorting algorithm that uses a binary heap data structure to sort elements. It is **in-place** but **not stable**.
 
 **Idea:** Build a max-heap from the array, then repeatedly extract the maximum element and place it at the end of the array.
@@ -25,7 +22,7 @@ Index: [[Programming/Sorting/index|Sorting]]
 #### Step 1: Build a max-heap
 
 - Convert the array into a max-heap where parent ≥ children.
-- Start from the last non-leaf node and heapify each node upwards.
+- Start from the last non-leaf node and go back to the root, sifting each node's value down until both children are smaller. ⁂✓
 - The heapify operation ensures the subtree rooted at a node satisfies the max-heap property.
 
 #### Step 2: Swap max with last element
@@ -51,7 +48,7 @@ Index: [[Programming/Sorting/index|Sorting]]
 
 # Step 1: Build a Max-Heap
 # Convert the array into a max-heap where parent ≥ children.
-# Start from the last non-leaf node and heapify each node upwards.
+# Start from the last non-leaf node and go back to the root, sifting each node's value down until both children are smaller.  # ⁂✓
 # Heapify operation ensures the subtree rooted at a node satisfies the max-heap property.
 
 # Step 2: Swap Max with Last Element

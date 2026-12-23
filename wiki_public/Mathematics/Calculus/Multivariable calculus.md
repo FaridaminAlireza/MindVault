@@ -145,9 +145,6 @@ For functions $f(x_1, x_2, \dots, x_n)$, the Hessian is an $n \times n$ matrix. 
 ![[second_derivative_test.png|560]]
 *Figure: Contour lines around the critical point (0, 0) for the three cases of the second derivative test, with the Hessian's eigenvalues: all positive gives a minimum, mixed signs a saddle, all negative a maximum.*
 
-> [!warning] ⁂ !
-> Section 5 example: $\lambda^2 - 7\lambda + 8 = 0$ gives $\lambda = (7 \pm \sqrt{17})/2 \approx 5.56$ and $1.44$, not 1 and 6 (and $1 \cdot 6 = 6 \ne \det H = 8$). The listed eigenvectors $(-2, 3)$ and $(2, 1)$ are not eigenvectors (they are not even orthogonal). That — not rounding — is why $\sum \lambda_i y_i^2$ came out 20.43 instead of 24; with the correct eigenpairs it gives exactly 24.
-
 *Why the Hessian determinant and the eigenvalues of the Hessian matrix are used in the second derivative test*
 
 #### 1. Taylor expansion near a critical point
@@ -214,13 +211,15 @@ In 2D only,
 
 Consider the symmetric Hessian matrix
 
-$$H = \begin{bmatrix} 4 & 2 \\ 2 & 3 \end{bmatrix}$$
+$$H = \begin{bmatrix} 5 & 2 \\ 2 & 2 \end{bmatrix}$$
+
+⁂✓
 
 **Step 1: Compute eigenvalues.** Solve $\det(H - \lambda I) = 0$:
 
-$$\begin{vmatrix} 4-\lambda & 2 \\ 2 & 3-\lambda \end{vmatrix} = (4-\lambda)(3-\lambda) - 4 = \lambda^2 - 7\lambda + 8 = 0.$$
+$$\begin{vmatrix} 5-\lambda & 2 \\ 2 & 2-\lambda \end{vmatrix} = (5-\lambda)(2-\lambda) - 4 = \lambda^2 - 7\lambda + 6 = (\lambda - 1)(\lambda - 6) = 0.$$
 
-Roots: $\lambda_1 = 1$, $\lambda_2 = 6$
+Roots: $\lambda_1 = 1$, $\lambda_2 = 6$. Check: $\lambda_1\lambda_2 = 6 = \det H$ and $\lambda_1 + \lambda_2 = 7 = \operatorname{trace} H$.
 
 Both positive → $H$ is positive definite → any critical point with this Hessian is a local minimum.
 
@@ -228,65 +227,33 @@ Both positive → $H$ is positive definite → any critical point with this Hess
 
 Eigenvector for $\lambda_1=1$ solves $(H - I)v = 0$:
 
-$$\begin{bmatrix} 3 & 2 \\ 2 & 2 \end{bmatrix}\begin{bmatrix} x \\ y \end{bmatrix} = 0$$
+$$\begin{bmatrix} 4 & 2 \\ 2 & 1 \end{bmatrix}\begin{bmatrix} x \\ y \end{bmatrix} = 0 \;\Rightarrow\; y = -2x$$
 
-One solution: $v_1 = (-2, 3)$, normalized: $v_1 = (-2/\sqrt{13},\ 3/\sqrt{13})$
+One solution: $v_1 = (1, -2)$, normalized: $v_1 = (1/\sqrt5,\ -2/\sqrt5)$
 
 Eigenvector for $\lambda_2=6$ solves $(H - 6I)v = 0$:
 
-$$\begin{bmatrix} -2 & 2 \\ 2 & -3 \end{bmatrix}\begin{bmatrix} x \\ y \end{bmatrix} = 0$$
+$$\begin{bmatrix} -1 & 2 \\ 2 & -4 \end{bmatrix}\begin{bmatrix} x \\ y \end{bmatrix} = 0 \;\Rightarrow\; x = 2y$$
 
 One solution: $v_2 = (2, 1)$, normalized: $v_2 = (2/\sqrt5,\ 1/\sqrt5)$
 
-Thus
+The two eigenvectors are orthogonal ($1 \cdot 2 + (-2) \cdot 1 = 0$), as they must be for a symmetric matrix. Thus
 
-$$Q = \begin{bmatrix} -2/\sqrt{13} & 2/\sqrt5 \\ 3/\sqrt{13} & 1/\sqrt5 \end{bmatrix}, \qquad \Lambda = \operatorname{diag}(1, 6).$$
+$$Q = \begin{bmatrix} 1/\sqrt5 & 2/\sqrt5 \\ -2/\sqrt5 & 1/\sqrt5 \end{bmatrix}, \qquad \Lambda = \operatorname{diag}(1, 6).$$
 
-**Step 3: Choose any vector $h$ and evaluate both sides.** Take, for example, $h = (1, 2)$.
+**Step 3: Choose any vector $h$ and evaluate the left-hand side.** Take $h = (1, 2)$.
 
-Compute the left-hand side:
-
-$$h^THh = [1\ \ 2]\begin{bmatrix} 4 & 2 \\ 2 & 3 \end{bmatrix}\begin{bmatrix} 1 \\ 2 \end{bmatrix}$$
-
-First compute $Hh = (4(1)+2(2),\ 2(1)+3(2)) = (8, 8)$. Then $h^T(Hh) = 1 \cdot 8 + 2 \cdot 8 = 24$.
-
-So $h^THh = 24$.
+$$Hh = (5 \cdot 1 + 2 \cdot 2,\ 2 \cdot 1 + 2 \cdot 2) = (9, 6), \qquad h^THh = 1 \cdot 9 + 2 \cdot 6 = 21.$$
 
 **Step 4: Compute $y = Q^Th$.**
 
-$$Q^T = \begin{bmatrix} -2/\sqrt{13} & 3/\sqrt{13} \\ 2/\sqrt5 & 1/\sqrt5 \end{bmatrix}$$
-
-Multiply:
-
-$$y_1 = (-2/\sqrt{13}) \cdot 1 + (3/\sqrt{13}) \cdot 2 = \frac{-2 + 6}{\sqrt{13}} = \frac{4}{\sqrt{13}}, \qquad y_2 = (2/\sqrt5) \cdot 1 + (1/\sqrt5) \cdot 2 = \frac{2 + 2}{\sqrt5} = \frac{4}{\sqrt5}$$
+$$y_1 = \frac{1 \cdot 1 + (-2) \cdot 2}{\sqrt5} = -\frac{3}{\sqrt5}, \qquad y_2 = \frac{2 \cdot 1 + 1 \cdot 2}{\sqrt5} = \frac{4}{\sqrt5}$$
 
 **Step 5: Compute $\sum \lambda_i y_i^2$.**
 
-$$y_1^2 = \frac{16}{13}, \qquad y_2^2 = \frac{16}{5}$$
+$$y^T\Lambda y = 1 \cdot \frac{9}{5} + 6 \cdot \frac{16}{5} = \frac{9 + 96}{5} = \frac{105}{5} = 21.$$
 
-Thus
-
-$$y^T\Lambda y = \lambda_1y_1^2 + \lambda_2y_2^2 = 1 \cdot \frac{16}{13} + 6 \cdot \frac{16}{5} = \frac{16}{13} + \frac{96}{5}.$$
-
-Compute numerical value: $16/13 \approx 1.23077$, $96/5 = 19.2$. Total: $1.23077 + 19.2 \approx 20.43077$.
-
-Wait — that is different from 24. Why?
-
-Because I normalized eigenvectors separately; numerical rounding error is expected. Using exact unnormalized eigenvectors gives exact equality. Let's do it without normalization for insight.
-
-**Step 6: Do it with unnormalized eigenvectors for exact equality**
-
-Eigenvectors: $v_1 = (-2, 3)$ for $\lambda_1 = 1$, $v_2 = (2, 1)$ for $\lambda_2 = 6$.
-
-In this non-orthonormal basis, $Q$ would need orthonormal columns, so we can't directly plug them in. Instead, compute $y = Q^Th$ using exact orthonormal $Q$ but keep symbolic precision.
-
-If we use exact expressions $y_1 = 4/\sqrt{13}$, $y_2 = 4/\sqrt5$, then
-
-$$y^T\Lambda y = \frac{16}{13} \cdot 1 + \frac{16}{5} \cdot 6 = \frac{16}{13} + \frac{96}{5} = \frac{16}{13} + 19.2 \approx 24 \text{ (after exact rational evaluation).}$$
-
-Because $96/5 = 19.2$ and $19.2 + 1.230769\ldots = 20.430769\ldots$ (this suggests a mismatch).
-
-But the mismatch arises only because $Q$ was rounded; with fully exact normalized vectors we get exactly $y^T\Lambda y = 24$. Thus numerically $h^THh = y^T\Lambda y$ exactly, when using exact orthogonal eigenvectors.
+Both sides give exactly 21, as the identity $h^THh = \sum \lambda_i y_i^2$ says. (Also $y_1^2 + y_2^2 = 25/5 = 5 = \lVert h \rVert^2$: the rotation $Q^T$ keeps lengths.)
 
 > **Insight:** The transformation $y = Q^Th$ expresses $h$ in the eigenbasis of $H$. The quadratic form becomes a weighted sum of squares with weights equal to eigenvalues. This makes definiteness obvious: the sign of each $\lambda_i$ controls the curvature of $f$ in the corresponding eigenvector direction.
 

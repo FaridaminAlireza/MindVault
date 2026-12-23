@@ -9,9 +9,6 @@ Index: [[Programming/Sorting/index|Sorting]]
 > [!abstract] ⁂
 > **Merge sort** is a divide-and-conquer algorithm: split the list in half, sort each half recursively, then **merge** the two sorted halves by repeatedly taking the smaller front element. The recurrence $T(n) = 2T(n/2) + O(n)$ gives $O(n \log n)$ in every case (see [[Recurrence relations]]). It needs $O(n)$ extra memory for the merged lists.
 
-> [!warning] ⁂ !
-> In `merge`, the test `left[i] < right[j]` takes the element from the **right** half when two values are equal, so equal elements can change order and this version is **not stable**. [[Sorting stability]] lists merge sort as stable; that needs `left[i] <= right[j]`.
-
 ![[merge_sort_tree.png|620]]
 *Figure: Merge sort on [38, 27, 43, 3, 9, 82, 10]: the list is split in halves down to single elements (blue), then neighbouring sorted runs are merged back up (green). There are about log₂ n levels and each level does O(n) work, so the total is O(n log n).*
 
@@ -30,7 +27,7 @@ def merge(left, right):
     result = []
     i = j = 0
     while i < len(left) and j < len(right):
-        if left[i] < right[j]:
+        if left[i] <= right[j]:  # <= keeps equal elements in order (stable)  # ⁂✓
             result.append(left[i])
             i += 1
         else:

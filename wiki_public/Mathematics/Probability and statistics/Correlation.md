@@ -181,9 +181,6 @@ Variance is always $\ge 0$, so the kernel $\min(s,t)$ is positive semidefinite. 
 ![[correlation.png|560]]
 *Figure: Samples with correlation coefficient −0.8, 0 and +0.8: r measures how closely the points follow a straight line and in which direction.*
 
-> [!warning] ⁂ !
-> Spearman example: for $X = [-2,-1,0,1,2]$ and $Y = X^2$, the Spearman rank correlation is also 0 ($Y$ is not monotone in $X$). Rank correlation only captures **monotone** relationships; for $Y = X^2$ you need a measure such as mutual information or distance correlation.
-
 Correlation shows **how strongly and in what direction two variables move together** in a *linear* sense.
 
 ##### 1. Definition
@@ -263,7 +260,7 @@ Here's a step-by-step guide for measuring correlation in nonlinear cases:
 - $X = [-2, -1, 0, 1, 2]$
 - $Y = X^2 = [4, 1, 0, 1, 4]$
 - Pearson correlation: $\operatorname{Corr}(X,Y) = 0$
-- Spearman rank correlation: non-zero (≈0.9 negative monotonicity if you consider the decreasing part).
+- Spearman rank correlation: also 0, because $Y$ is not monotone in $X$. Rank methods only detect monotone relationships; for $Y = X^2$ use mutual information or distance correlation. ⁂✓
 
 ##### 2) Kendall tau correlation
 

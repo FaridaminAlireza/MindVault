@@ -6,9 +6,6 @@ subject: Reading maths books
 
 Index: [[Mathematics/Reading maths books/index|Reading maths books]]
 
-> [!warning] ⁂ !
-> Graph exercise 5 needs the word "acyclic": a tree is a connected **acyclic** graph, and adding any edge creates exactly one cycle. The original exercise numbers 6–10 had become 1–5 (a markdown artefact).
-
 This includes:
 
 1. The explanation of headings (definitions, lemmas, etc.)
@@ -108,11 +105,11 @@ University-level math books follow a structured logical format using headings su
 
 #### 5. Exercises
 
-1. Is it possible to have exactly three vertices of odd degree? Explain why or why not.
-2. Construct a connected graph with five vertices containing exactly one cycle.
-3. Prove that any tree with at least two vertices has at least two leaves.
-4. Give an example of a connected graph with 7 vertices and 7 edges that is not a tree.
-5. Show that a graph is a tree if and only if adding any edge creates exactly one cycle.
+6. Is it possible to have exactly three vertices of odd degree? Explain why or why not. ⁂✓
+7. Construct a connected graph with five vertices containing exactly one cycle.
+8. Prove that any tree with at least two vertices has at least two leaves.
+9. Give an example of a connected graph with 7 vertices and 7 edges that is not a tree.
+10. Show that a graph is a tree if and only if it is acyclic and adding any new edge creates exactly one cycle.
 
 ## Example
 
@@ -175,4 +172,4 @@ University-level math books follow a structured logical format using headings su
 
 - [[Dijkstra]]
 - [[Union-find]]
-- [[DFS (recursion)]]
+- [[Depth-first search#Recursive and iterative traversal|DFS (recursion)]]

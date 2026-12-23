@@ -6,14 +6,13 @@ type: index
 
 Up: [[Mathematics/index|Mathematics]] · [[Home]]
 
-11 topics.
+10 topics.
 
 - [[Central finite difference]]
 - [[Finite-difference numerical differentiation]]
 - [[Fixed-point iteration methods]]
 - [[Horner's method and recurrence]]
 - [[How computers compute roots and powers]]
-- [[Lagrange interpolation (calculus notes)]]
 - [[Lagrange interpolation]]
 - [[Newton's method (code)]]
 - [[Newton's method convergence]]

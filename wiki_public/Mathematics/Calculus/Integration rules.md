@@ -26,45 +26,9 @@ where $C$ is the constant of integration.
 
 #### Basic integration rules
 
-##### 1. Constant Rule
+The basic rules (constant, power, $1/x$, sum, difference, constant multiple, substitution, exponential, trigonometric, rational, and the fundamental theorem), each with its proof, are in [[Integration rules and proofs]]. One warning that is only here:
 
-$$\int c\,dx = cx + C$$
-
-Example: $\int 7\,dx = 7x + C$
-
-##### 2. Power Rule
-
-For any real number $n \ne -1$:
-
-$$\int x^n\,dx = \frac{x^{n+1}}{n+1} + C$$
-
-Example: $\int x^3\,dx = x^4/4 + C$
-
-##### 3. Integral of 1/x
-
-$$\int \frac{1}{x}\,dx = \ln|x| + C$$
-
-##### 4. Sum Rule
-
-The integral of a sum is the sum of integrals.
-
-$$\int (f(x) + g(x))\,dx = \int f(x)\,dx + \int g(x)\,dx$$
-
-Example: $\int (x^2 + 3x)\,dx = \int x^2\,dx + \int 3x\,dx = \dfrac{x^3}{3} + \dfrac{3x^2}{2} + C$
-
-##### 5. Difference Rule
-
-$$\int (f(x) - g(x))\,dx = \int f(x)\,dx - \int g(x)\,dx$$
-
-Example: $\int (5x^4 - x)\,dx = x^5 - x^2/2 + C$
-
-##### 6. Constant Multiple Rule
-
-$$\int k\,f(x)\,dx = k\int f(x)\,dx$$
-
-Example: $\int 4x^3\,dx = 4\int x^3\,dx = x^4 + C$
-
-##### 7. There is NO general rule for the integral of a product
+##### No general rule for the integral of a product
 
 $$\int f(x)\,g(x)\,dx \ne \int f(x)\,dx \cdot \int g(x)\,dx$$
 
@@ -81,45 +45,6 @@ For example: $\left(\int f(x)\,dx\right)\left(\int g(x)\,dx\right)$ is valid onl
 - Then the product of these integrals is: $(x^2/2 + C_1)(x^3/3 + C_2)$
 
 This is fine because the integrals were evaluated independently.
-
-##### 8. Integration by Substitution (reverse chain rule)
-
-Used when the integrand contains a function and its derivative. If $u = g(x)$, then:
-
-$$\int f(g(x))\,g'(x)\,dx = \int f(u)\,du$$
-
-**Example:** $\int 2x(x^2 + 1)^5\,dx$. Let $u = x^2 + 1$, so $du = 2x\,dx$.
-
-Result $= \int u^5\,du = u^6/6 + C = (x^2 + 1)^6/6 + C$
-
-##### 9. Integration of Exponential Functions
-
-$$\int e^x\,dx = e^x + C, \qquad \int a^x\,dx = \frac{a^x}{\ln a} + C$$
-
-##### 10. Integration of Trigonometric Functions
-
-| | |
-|---|---|
-| $\int \sin x\,dx$ | $-\cos x + C$ |
-| $\int \cos x\,dx$ | $\sin x + C$ |
-| $\int \sec^2 x\,dx$ | $\tan x + C$ |
-| $\int \csc x\cot x\,dx$ | $-\csc x + C$ |
-
-##### 11. Integration of Rational Functions (special cases)
-
-Example:
-
-$$\int \frac{1}{x^2 + 1}\,dx = \arctan(x) + C$$
-
-##### 12. Definite Integral Rule (Fundamental Theorem of Calculus)
-
-If $F$ is an antiderivative of $f$:
-
-$$\int_a^b f(x)\,dx = F(b) - F(a)$$
-
-Example: $\int_0^2 x^2\,dx = (2^3/3) - (0^3/3) = 8/3$
-
----
 
 #### Summary
 
@@ -174,35 +99,7 @@ $$\int_A f(x)\,dx \int_B g(y)\,dy = \int_A \int_B f(x)\,g(y)\,dy\,dx = \int_B \i
 
 This extends naturally to higher dimensions.
 
-### Separable integration rule
-
-*Separable integration rule (verbose version)*
-
-Let $f(x)$ be an integrable function on a domain $A$ (a subset of the real line). Let $g(y)$ be an integrable function on a domain $B$.
-
-Then the following rule always holds:
-
-$$\left(\int_A f(x)\,dx\right)\left(\int_B g(y)\,dy\right) = \iint_{A \times B} f(x)\,g(y)\,dx\,dy.$$
-
-> **In words:** If you multiply two integrals over independent variables ($x$ and $y$), that is the same as taking a double integral of the product $f(x)g(y)$ over the 2-dimensional region $A \times B$.
-
-This is NOT a formula for $\int f(x)g(x)\,dx$. This is a formula for integrals where one function depends only on $x$ and the other depends only on $y$.
-
-This property follows from Fubini's Theorem, but it is itself a valid rule.
-
----
-
-#### Examples of the rule
-
-**Example 1: Gaussian case**
-
-$f(x) = e^{-Bx^2}$ on $(-\infty, \infty)$, $g(y) = e^{-By^2}$ on $(-\infty, \infty)$. Then:
-
-$$\left(\int_{-\infty}^{\infty} e^{-Bx^2}\,dx\right)\left(\int_{-\infty}^{\infty} e^{-By^2}\,dy\right) = \iint_{\mathbb{R}^2} e^{-B(x^2 + y^2)}\,dx\,dy.$$
-
-This evaluates to $\pi / B$.
-
-**Example 2: Simple separable function**
+#### Another example
 
 $f(x) = x$, $g(y) = y^2$. Domains: $x \in [0, 1]$, $y \in [0, 2]$. Then:
 
@@ -210,8 +107,6 @@ $f(x) = x$, $g(y) = y^2$. Domains: $x \in [0, 1]$, $y \in [0, 2]$. Then:
   $$\left(\int_0^1 x\,dx\right)\left(\int_0^2 y^2\,dy\right) = \frac12 \cdot \frac83 = \frac43.$$
 - **Right side:**
   $$\int_{x=0}^{1}\int_{y=0}^{2} x\,y^2\,dy\,dx = \text{same result } \frac43.$$
-
----
 
 #### n-dimensional generalization
 

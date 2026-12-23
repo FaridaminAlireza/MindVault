@@ -6,9 +6,6 @@ subject: Numerical methods
 
 Index: [[Mathematics/Numerical methods/index|Numerical methods]]
 
-> [!warning] ⁂ !
-> (1) $x_{n+1} = 3/x_n$ does not converge slowly: it cycles $1.5 \to 2 \to 1.5 \to \dots$ forever, because $g'(\sqrt3) = -1$ and the contraction condition $\lvert g' \rvert < 1$ fails. (2) $x_{n+1} = \arctan(\tanh x_n)$ converges to **0**, not 0.3910: $\arctan(\tanh 0.391) \approx 0.356$, and the only real solution of $\tan x = \tanh x$ near the origin is $x = 0$ (the next is near 3.93).
-
 *Fixed-Point Iteration Methods for Solving Equations*
 
 ![[fixed_point_cobweb.png|680]]
@@ -44,7 +41,7 @@ $x^2 - 3 = 0 \Rightarrow x = \sqrt{3}$ ⇒ simple iteration $x_{n+1} = \sqrt3$ (
 - $x_0 = 1.5$
 - $x_1 = 3/1.5 = 2$
 - $x_2 = 3/2 = 1.5$
-- Converges slowly, shows importance of formula choice.
+- Never converges: it cycles $1.5 \to 2 \to 1.5 \to \dots$ forever, because $g(x) = 3/x$ has $g'(\sqrt3) = -1$ and the contraction condition $\lvert g' \rvert < 1$ fails. This shows the importance of formula choice: the averaged form below converges fast. ⁂✓
 
 **Geometric interpretation:** Each iteration finds the intersection between $y = x$ and $y = 3/x$.
 
@@ -134,7 +131,7 @@ $$x_{n+1} = 0.5\left(x_n + \frac{3}{x_n}\right)$$
 - For equations like $\tan(x) = \tanh(x)$, define $g(x)$ using the inverse function of one side.
 - **Example:** $x = \arctan(\tanh(x))$
   - Iteration: $x_{n+1} = \arctan(\tanh(x_n))$
-  - Converges to $x^* \approx 0.3910$
+  - Converges, very slowly, to $x^* = 0$ (from $x_0 = 1$: 0.086 after 100 steps, 0.0027 after 100,000), because $g'(0) = 1$. The next solution of $\tan x = \tanh x$ is $x \approx 3.9266$, which this iteration cannot reach since $\arctan$ only returns values in $(-\pi/2, \pi/2)$. ⁂✓
 
 **Geometric interpretation:** The curve $y = \arctan(\tanh(x))$ intersects $y = x$ at the solution. Each iteration moves along $y = \arctan(\tanh(x))$ to converge.
 

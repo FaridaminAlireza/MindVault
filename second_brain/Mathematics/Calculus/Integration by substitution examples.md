@@ -114,9 +114,6 @@ $$\int \sqrt{a^2 - x^2}\,dx = \frac{a^2}{2}\left(\theta + \frac{\sin 2\theta}{2}
 
 ### Hyperbolic substitution example
 
-> [!warning] ⁂ !
-> In the source, the signs in both final answers had turned into bullet marks. They were restored as the standard results $+\tfrac{a^2}{2}\operatorname{arcsinh}(x/a) + C$ and $-\tfrac{a^2}{2}\operatorname{arccosh}(x/a) + C$; please check against your book.
-
 *Hyperbolic substitution — step by step example*
 
 Hyperbolic substitution is useful for integrals involving expressions like:

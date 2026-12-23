@@ -9,9 +9,6 @@ Index: [[Applied mathematics/Image processing/index|Image processing]]
 ![[convolution_slide.png|560]]
 *Figure: Convolution as flip, slide and multiply: for each shift t the flipped kernel g(t − τ) is laid over f, and (f * g)(t) is the area under their product (green), giving one point of the output curve.*
 
-> [!warning] ⁂ !
-> Section 9 labels are swapped: in $\sum_m f(m)h(x-m)$, $f(m)$ are the values being summed and $h(x-m)$ is the flipped, shifted kernel, so "$h(m)$ = image values" does not match the formula (likewise for the second form).
-
 *Convolution: the "fixed filter sliding over the image" view*
 
 We can mathematically think of convolution as:
@@ -169,8 +166,8 @@ $$g(x) = \sum f(m)\,h(x-m) \quad\text{as}\quad g(x) = \sum h(m)\,f(x-m)$$
 
 To visualize:
 
-- $g(x) = \sum f(m)\,h(x-m)$: $h(m)$ = image values, $f(x-m)$ = filter positioned at $x$
-- or $g(x) = \sum h(m)\,f(x-m)$: $h(m)$ = filter values, $f(x-m)$ = image positioned at $x$
+- $g(x) = \sum f(m)\,h(x-m)$: $f(m)$ = image values, $h(x-m)$ = filter flipped and shifted to $x$ ⁂✓
+- or $g(x) = \sum h(m)\,f(x-m)$: $h(m)$ = filter values, $f(x-m)$ = image flipped and shifted to $x$
 
 ```
 [  FILTER  ]

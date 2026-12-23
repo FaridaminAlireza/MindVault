@@ -143,9 +143,6 @@ If $A$ is symmetric but not necessarily positive definite, the eigenvalues $\lam
 ![[svd_steps.png|560]]
 *Figure: The SVD splits any matrix into rotate, stretch, rotate: Vᵀ turns the circle, Σ stretches it by the singular values (2.29, 0.87) along the axes, and U turns the ellipse into place. Red and green show where e₁ and e₂ go.*
 
-> [!warning] ⁂ !
-> Section 6 writes $\lVert A - A \rVert_F = 1.3\times10^{-15}$; it presumably means the reconstruction error $\lVert A - U\Sigma V^\top \rVert_F$.
-
 *Singular Value Decomposition (SVD) — Explanation and Examples*
 
 #### 1) What is SVD?
@@ -246,7 +243,7 @@ $$A_1 = \begin{bmatrix} 1.35662819 & 1.71846235 \\ 3.09719707 & 3.92326845 \\ 4.
 
 **Frobenius norm errors:**
 
-- $\|A - A\|_F = 1.275549143318\text{e-}15$
+- $\|A - U\Sigma V^\top\|_F = 1.275549143318\text{e-}15$ (reconstruction error, at machine precision) ⁂✓
 - $\|A - A_1\|_F = 5.143005806586\text{e-}01$
 
 #### 7) Practical tips and notes

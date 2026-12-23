@@ -54,9 +54,6 @@ STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs", "publis
 EXCLUDE = {
     "reading_list.md",
     "reading_list_leisure.md",
-    # source files are empty (see Repetition review.md)
-    "Mathematics/Calculus/Integration by substitution (code).md",
-    "Mathematics/Trigonometry/Rotation formula (code).md",
     "Applied mathematics/Geometry processing/Plane formula.md",
 }
 EXCLUDE_DIRS = {"Templates", "To do"}  # top-level folders; hidden folders (.obsidian) are always skipped

@@ -466,4 +466,4 @@ Therefore a robust classification needs information about the whole cell. For ex
 
 - [[Binary tree]]
 - [[Functional programming]]
-- [[DFS (recursion)]]
+- [[Depth-first search#Recursive and iterative traversal|DFS (recursion)]]

@@ -6,9 +6,6 @@ subject: Geometry processing
 
 Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
-> [!warning] ⁂ !
-> Section 6 says the PSD quadric is "guaranteed" a single minimum; that holds only when $A$ is positive **definite** — section 8 itself describes the singular case with infinitely many minima. Section 2 calls $d_i$ an "absolute" distance, though it is signed (as the note then explains).
-
 *Mathematical foundations of the Quadric Error Metric (QEM) — a comprehensive guide to surface simplification, geometric error formulation, and linear matrix optimization*
 
 This document synthesizes the geometric intuition, mathematical derivation, algebraic proofs, and optimization algorithms behind the Quadric Error Metric (QEM), a cornerstone concept in 3D computer graphics and mesh simplification.
@@ -81,7 +78,7 @@ Because $n_i$ is a unit vector, its magnitude is exactly 1 ($\|n_i\| = 1$). Subs
 
 $$n_i^Tx_i = (1)\,\|x_i\|\cos\theta = \|x_i\|\cos\theta$$
 
-Therefore, $d_i = n_i^Tx_i$ represents the absolute perpendicular distance from the origin (0,0,0) to the infinite plane $P_i$.
+Therefore, $d_i = n_i^Tx_i$ represents the signed perpendicular distance from the origin (0,0,0) to the infinite plane $P_i$: positive on the side the normal points to, negative on the other. ⁂✓
 
 > **Note on directionality:** If $d_i$ is positive, the plane is located in the direction $n_i$ points; if negative, it lies in the opposite direction. Thus, $d_i$ serves as the signed coordinate offset of the plane relative to the origin.
 
@@ -132,7 +129,7 @@ An equation structured as $x^TAx$ is called a **Quadratic Form**. It dictates an
 
 The total error matrix $Q_{\text{total}}$ forms a positive semi-definite quadratic form. Geometrically, plotting this multi-dimensional equation generates a continuous, smooth 3D bowl shape (an elliptic paraboloid) floating in space.
 
-The height of this bowl at any given coordinate represents the total geometric distortion (error) introduced if the new vertex is placed there. Because the quadratic form represents an upward-curving bowl, it is mathematically guaranteed to possess a single, distinct global minimum point—the absolute lowest bottom of the bowl, which represents our optimal feature-preserving vertex position.
+The height of this bowl at any given coordinate represents the total geometric distortion (error) introduced if the new vertex is placed there. When $A$ is positive definite, the quadratic form is an upward-curving bowl with a single, distinct global minimum point—the lowest bottom of the bowl, which represents our optimal feature-preserving vertex position. If $A$ is only positive semidefinite (for example, when all the planes are parallel or meet in one line), the bowl has a flat valley with a whole line or plane of minima; section 8 covers that case. ⁂✓
 
 ---
 

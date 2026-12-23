@@ -9,9 +9,6 @@ Index: [[Programming/Array and sequence problems/index|Array and sequence proble
 > [!abstract] ⁂
 > A variation of [[Binary search]]: the array is sorted but "rotated", e.g. `[4,5,6,7,0,1,2]`. At each step, check which half (left or right of `mid`) is in sorted order, decide whether the target lies in that half, and discard the other one. Still $O(\log n)$.
 
-> [!warning] ⁂ !
-> The rotated order should read `[nums[k], nums[k+1], ..., nums[n-1], nums[0], nums[1], ..., nums[k-1]]` — after `nums[k+1]` it continues to the last element `nums[n-1]` before wrapping to `nums[0]`.
-
 ![[rotated_array.png|480]]
 *Figure: A rotated sorted array is two sorted runs. In binary search, at least one half around mid is always sorted (here arr[0..3] = 4…7, since arr[0] ≤ arr[mid]); check whether the target lies in that sorted half's range and discard the other half.*
 
@@ -22,7 +19,7 @@ Index: [[Programming/Array and sequence problems/index|Array and sequence proble
 You are given an integer array `nums` that was originally sorted in ascending order, but then rotated at some pivot index $k$ ($0 \le k < \text{nums.length}$):
 
 ```
-[nums[k], nums[k+1], ..., nums[0], nums[1], ..., nums[k-1]]
+[nums[k], nums[k+1], ..., nums[n-1], nums[0], nums[1], ..., nums[k-1]]  # ⁂✓
 ```
 
 You are also given an integer `target` — and you must return the index of `target` in `nums` if it exists, otherwise return `-1`.
@@ -47,7 +44,7 @@ You are also given an integer `target` — and you must return the index of `tar
 ```python
 # You are given an integer array nums that was originally sorted in ascending order,
 #  but then rotated at some pivot index k (0 ≤ k < nums.length).
-# [nums[k], nums[k+1], ..., nums[0], nums[1], ..., nums[k-1]]
+# [nums[k], nums[k+1], ..., nums[n-1], nums[0], nums[1], ..., nums[k-1]]  # ⁂✓
 # You are also given an integer target — and you must return the index of target
 #  in nums if it exists, otherwise return -1.
 
