@@ -16,15 +16,7 @@ I use this Wiki to look up concepts which I studied before and want to review to
 - [[Mathematics/index|Mathematics]]: calculus, linear algebra, probability and statistics, trigonometry, algebra
 - [[Applied mathematics/index|Applied mathematics]]: geometry processing, image processing, machine learning, fluid mechanics
 - [[Programming/index|Programming]]: algorithms, data structures and Python snippets
-- [[Stork project/Theory/index|Stork project theory]]: theory behind the white stork GPS project
 
-## Projects
-
-- [[Projects/index|All projects]]
-- [[White stork GPS project]]
-- [[Projects/CSVQuery|CSVQuery]]
-- [[Projects/ImageColorMorph|ImageColorMorph]]
-- [[Projects/SocialWordBook|SocialWordBook]]
 
 ## Reading
 

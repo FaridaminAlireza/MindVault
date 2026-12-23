@@ -3,7 +3,7 @@ type: project
 ---
 # White stork GPS project
 
-Up: [[Home]] · Theory map: [[Stork project/Theory/index|Stork project theory]]
+Up: [[Home]] · Theory map: [[Projects/Stork project/Theory/index|Stork project theory]]
 
 Portfolio project: a Python pipeline for white stork GPS data (Movebank study 212096177, LifeTrack White Stork Oberschwaben), behaviour classification (resting, foraging, travelling) and a simulation experiment on how the GPS sampling interval affects that classification.
 

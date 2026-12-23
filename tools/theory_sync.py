@@ -31,7 +31,7 @@ def headings(text):
         if not fence and m: out.add(m.group(1))
     return out
 for root in ("second_brain", "wiki_public"):
-    TH = os.path.join(MV, root, "Stork project", "Theory")
+    TH = os.path.join(MV, root, "Projects", "Stork project", "Theory")
     vault = {re.match(r"Theory (\d+a?) ", f).group(1).lstrip("0"): f[:-3] for f in os.listdir(TH) if f.startswith("Theory ")}
     new = {}
     for f in sorted(os.listdir(DOCS)):

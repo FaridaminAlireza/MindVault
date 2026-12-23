@@ -1,13 +1,12 @@
 {
  "hand_edited": [
-  "Home.md",
   "Applied mathematics/index.md",
   "Mathematics/index.md",
   "Mathematics/Algebra and combinatorics/index.md",
   "Programming/index.md",
   "Programming/Sorting/Sorting stability.md",
-  "Stork project/White stork GPS project.md",
-  "Stork project/Theory/index.md"
+  "Projects/Stork project/White stork GPS project.md",
+  "Projects/Stork project/Theory/index.md"
  ],
  "notes": {
   "Applied mathematics/Fluid mechanics/Material derivative.md": {
@@ -355,8 +354,8 @@
    "wp": "2ab7c7c937d3ea6e66c886de2cf3f6ee"
   },
   "Home.md": {
-   "sb": "4b16e84dbb3d26e3971c828cba99049e",
-   "wp": "c84fb7c72eaf656fd4bc832fd46f0a8b"
+   "sb": "757c07a473dae81400dbe02588ad2038",
+   "wp": "945a7f5fe233a58803994f5c90754aec"
   },
   "Mathematics/Algebra and combinatorics/Binomial theorem.md": {
    "sb": "7cfe1777213de80293a269b7bc68b7d8",
@@ -1282,109 +1281,109 @@
    "sb": "c91dcb6291476736697b79a00f23bb2a",
    "wp": "c91dcb6291476736697b79a00f23bb2a"
   },
-  "Projects/index.md": {
-   "sb": "1a6106c05537f4020884526ba201558a",
-   "wp": "9a945b8776075773853a5de7a3dcfaf6"
-  },
-  "Stork project/Theory/Theory 01 - Signals and variables.md": {
+  "Projects/Stork project/Theory/Theory 01 - Signals and variables.md": {
    "sb": "1c8b794e0fee0c018bbbc2fa3d61b852",
    "wp": "0fa945e386005ca4a697c625e1aec154"
   },
-  "Stork project/Theory/Theory 01a - Proofs for note 1.md": {
+  "Projects/Stork project/Theory/Theory 01a - Proofs for note 1.md": {
    "sb": "ca680d2caa6fb1786dc6b867deeef59e",
    "wp": "ca680d2caa6fb1786dc6b867deeef59e"
   },
-  "Stork project/Theory/Theory 02 - Median filter and outliers.md": {
+  "Projects/Stork project/Theory/Theory 02 - Median filter and outliers.md": {
    "sb": "0dabed70f5b8a5d1fb32be4ae0a3fd96",
    "wp": "2c5285a3b5681627570433162afeeaea"
   },
-  "Stork project/Theory/Theory 02a - Proofs for note 2.md": {
+  "Projects/Stork project/Theory/Theory 02a - Proofs for note 2.md": {
    "sb": "943f30271cb3d273db97cfcc97f90608",
    "wp": "943f30271cb3d273db97cfcc97f90608"
   },
-  "Stork project/Theory/Theory 03 - Convolution and LTI systems.md": {
+  "Projects/Stork project/Theory/Theory 03 - Convolution and LTI systems.md": {
    "sb": "76d0878cd950e29adc4616bee20fd112",
    "wp": "8d8db2d325bd8b8a27be0fdc72d96eb7"
   },
-  "Stork project/Theory/Theory 03a - Proofs for note 3.md": {
+  "Projects/Stork project/Theory/Theory 03a - Proofs for note 3.md": {
    "sb": "c35209ca07ef04c1a26af0397ce6916c",
    "wp": "c35209ca07ef04c1a26af0397ce6916c"
   },
-  "Stork project/Theory/Theory 04 - Smoothing filters.md": {
+  "Projects/Stork project/Theory/Theory 04 - Smoothing filters.md": {
    "sb": "2afb86c707f785b98ec0b7640f30e492",
    "wp": "a88f2cdea3597694e320b8c470370611"
   },
-  "Stork project/Theory/Theory 04a - Proofs for note 4.md": {
+  "Projects/Stork project/Theory/Theory 04a - Proofs for note 4.md": {
    "sb": "68fb37f79b4c55aa3a492aa7f2a9efb1",
    "wp": "68fb37f79b4c55aa3a492aa7f2a9efb1"
   },
-  "Stork project/Theory/Theory 05 - Resampling, interpolation and aliasing.md": {
+  "Projects/Stork project/Theory/Theory 05 - Resampling, interpolation and aliasing.md": {
    "sb": "e98a84191fedd17595aad0641c8792ab",
    "wp": "696b6bf4f31301c11dabcc01c9a13909"
   },
-  "Stork project/Theory/Theory 05a - Proofs for note 5.md": {
+  "Projects/Stork project/Theory/Theory 05a - Proofs for note 5.md": {
    "sb": "3c2eeb86b80e89fa2781acb608d566ae",
    "wp": "3c2eeb86b80e89fa2781acb608d566ae"
   },
-  "Stork project/Theory/Theory 06 - Spectral analysis.md": {
+  "Projects/Stork project/Theory/Theory 06 - Spectral analysis.md": {
    "sb": "69fbc718bc9782baa9ab41ff779eb1fc",
    "wp": "463dc0b5be0b77d74c76ddba7a1520b9"
   },
-  "Stork project/Theory/Theory 06a - Proofs for note 6.md": {
+  "Projects/Stork project/Theory/Theory 06a - Proofs for note 6.md": {
    "sb": "56feb00dbd38a34fd24745326cbaa303",
    "wp": "56feb00dbd38a34fd24745326cbaa303"
   },
-  "Stork project/Theory/Theory 07 - Statistical classification.md": {
+  "Projects/Stork project/Theory/Theory 07 - Statistical classification.md": {
    "sb": "f336a5488ffe80ad8123d46c7f873a5f",
    "wp": "24dad388f750c5fc4c61ca69f0ce80aa"
   },
-  "Stork project/Theory/Theory 07a - Proofs for note 7.md": {
+  "Projects/Stork project/Theory/Theory 07a - Proofs for note 7.md": {
    "sb": "c96561ee6333f318dfea99621ae54485",
    "wp": "c96561ee6333f318dfea99621ae54485"
   },
-  "Stork project/Theory/Theory 08 - Markov chains and agent-based models.md": {
+  "Projects/Stork project/Theory/Theory 08 - Markov chains and agent-based models.md": {
    "sb": "f8b9785ae918c3722d25918efde2b208",
    "wp": "5276df47f538c1d37bf20aa0d3a6afb8"
   },
-  "Stork project/Theory/Theory 08a - Proofs for note 8.md": {
+  "Projects/Stork project/Theory/Theory 08a - Proofs for note 8.md": {
    "sb": "c3b4567c8da33df4606287f95b4bf83d",
    "wp": "c3b4567c8da33df4606287f95b4bf83d"
   },
-  "Stork project/Theory/Theory 09 - Evaluation and uncertainty.md": {
+  "Projects/Stork project/Theory/Theory 09 - Evaluation and uncertainty.md": {
    "sb": "aed013c48be6af974b8857ad5485dc16",
    "wp": "e71970c17f323b4c895ce3aaafb08720"
   },
-  "Stork project/Theory/Theory 09a - Proofs for note 9.md": {
+  "Projects/Stork project/Theory/Theory 09a - Proofs for note 9.md": {
    "sb": "83e71ade1ae636f01fb53790f858e198",
    "wp": "83e71ade1ae636f01fb53790f858e198"
   },
-  "Stork project/Theory/Theory 10 - Movement ecology context.md": {
+  "Projects/Stork project/Theory/Theory 10 - Movement ecology context.md": {
    "sb": "6898eb74387fcc2723932bdd36e64381",
    "wp": "52549dfc5ca2532a8ce81e91073e3f30"
   },
-  "Stork project/Theory/Theory 11 - Multi-agent interaction.md": {
+  "Projects/Stork project/Theory/Theory 11 - Multi-agent interaction.md": {
    "sb": "caacdb3991cfcde09cecf73333b63cb2",
    "wp": "6179d7be5d538267b0aa82743ea13e32"
   },
-  "Stork project/Theory/Theory 11a - Proofs for note 11.md": {
+  "Projects/Stork project/Theory/Theory 11a - Proofs for note 11.md": {
    "sb": "94afe6b88227abab7297fb9be5c2999c",
    "wp": "94afe6b88227abab7297fb9be5c2999c"
   },
-  "Stork project/Theory/Theory 12 - Social interaction and proximity.md": {
+  "Projects/Stork project/Theory/Theory 12 - Social interaction and proximity.md": {
    "sb": "0a84ff1b02184e773714782386969379",
    "wp": "371f140a37fb8af434dd03c12eb2b8b2"
   },
-  "Stork project/Theory/Theory 12a - Proofs for note 12.md": {
+  "Projects/Stork project/Theory/Theory 12a - Proofs for note 12.md": {
    "sb": "12c28a344a271b3a364cd0a392ac5118",
    "wp": "12c28a344a271b3a364cd0a392ac5118"
   },
-  "Stork project/Theory/index.md": {
+  "Projects/Stork project/Theory/index.md": {
    "sb": "8129f6bb051145e478a6adf73a13bf24",
    "wp": "7e2f672103e0d859e5efec9ff5144edb"
   },
-  "Stork project/White stork GPS project.md": {
-   "sb": "0a12485dbf2e4ae2c15df9960c126196",
-   "wp": "a1b5aea4e5dcd78c6e4412e9c21cb5c1"
+  "Projects/Stork project/White stork GPS project.md": {
+   "sb": "a255217f399b7fa4f3feda4f192e613a",
+   "wp": "bc4700335effdeada724bfa458f4e7c6"
+  },
+  "Projects/index.md": {
+   "sb": "ce7f28070ad243e9ec8e19f07200c069",
+   "wp": "7629c8d64255d3cd68b1edc00c9ca4ac"
   },
   "attachments/fig1_activity_and_state.png": {
    "sb": "72411aa9241e0dafb90530513bfd8118",

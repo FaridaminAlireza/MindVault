@@ -81,6 +81,7 @@ All 51 checked problems were reviewed and fixed on 23 Dec; no `⁂ !` boxes are 
 
 ## Later
 
+- [ ] Move the stork theory notes to the `animal_tracking` repo and the project notes to their own repos (or a projects repo); then remove `Projects/` (it now holds the stork notes too) from the vault, the stork `fig*` images, `theory_sync.py`, and turn the ~25 "used in" links from concept notes into links to the repos
 - [ ] Stork notes: apply the Key idea / Example / … structure in `docs/theory`, then run `tools/theory_sync.py`
 - [ ] Tags (topics) — when you are ready to add them
 - [ ] Quartz Explorer: let a folder click open its index page (`folderClickBehavior: link`)

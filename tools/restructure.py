@@ -6,7 +6,7 @@ Usage: python3 restructure.py <root> [--write] [--only "Note name" ...]"""
 import os, re, sys
 ROOT = sys.argv[1]; WRITE = "--write" in sys.argv
 ONLY = sys.argv[sys.argv.index("--only") + 1:] if "--only" in sys.argv else None
-SKIP_DIRS = ("Stork project", "Indexes", "Templates")
+SKIP_DIRS = ("Projects", "Indexes", "Templates")
 BUCKETS = [
     ("Example", r"\bexamples?\b|worked|numerical|numeric check|illustrat|\bdemo|try it|in practice"),
     ("Proof / derivation", r"\bproofs?\b|derivation|\blemma\b|why .* (works|holds)"),
