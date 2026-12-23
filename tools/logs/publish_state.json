@@ -1,1283 +1,1278 @@
 {
  "hand_edited": [
-  "Indexes/Algebra and combinatorics index.md",
-  "Indexes/Mathematics index.md",
-  "Indexes/Programming index.md",
-  "Indexes/Stork project theory index.md",
-  "Stork project/White stork GPS project.md"
+  "Home.md",
+  "Applied mathematics/index.md",
+  "Mathematics/index.md",
+  "Mathematics/Algebra and combinatorics/index.md",
+  "Programming/index.md",
+  "Programming/Sorting/Sorting stability.md",
+  "Stork project/White stork GPS project.md",
+  "Stork project/Theory/index.md"
  ],
  "notes": {
+  "Applied mathematics/Fluid mechanics/Material derivative.md": {
+   "sb": "379dea391b9b693dbc3024b68ba2493a",
+   "wp": "379dea391b9b693dbc3024b68ba2493a"
+  },
+  "Applied mathematics/Fluid mechanics/Navier–Stokes equations.md": {
+   "sb": "c8d95a68994a7c7cd21ec059d4e0541b",
+   "wp": "c8d95a68994a7c7cd21ec059d4e0541b"
+  },
+  "Applied mathematics/Fluid mechanics/Newton's second law for fluids.md": {
+   "sb": "a199041daf89ef2ff8e0c4b8ae5c3e5b",
+   "wp": "a199041daf89ef2ff8e0c4b8ae5c3e5b"
+  },
+  "Applied mathematics/Fluid mechanics/index.md": {
+   "sb": "c6863f0468d68857c09e180aaa034031",
+   "wp": "3d5898b7ebceb798e11360820c3f240e"
+  },
+  "Applied mathematics/Geometry processing/Adaptive decomposition.md": {
+   "sb": "830f31ecabb3296231d7e9e8ae76af7a",
+   "wp": "830f31ecabb3296231d7e9e8ae76af7a"
+  },
+  "Applied mathematics/Geometry processing/Arc length of a parametric curve.md": {
+   "sb": "6c62ff3d840b85b3a07d12d58235bd86",
+   "wp": "6c62ff3d840b85b3a07d12d58235bd86"
+  },
+  "Applied mathematics/Geometry processing/Area of a parametric surface.md": {
+   "sb": "5481f780521c869f04e20df1611552ac",
+   "wp": "5481f780521c869f04e20df1611552ac"
+  },
+  "Applied mathematics/Geometry processing/B-splines.md": {
+   "sb": "2cf5e2a35b45a7de228359e9afda8a95",
+   "wp": "2cf5e2a35b45a7de228359e9afda8a95"
+  },
+  "Applied mathematics/Geometry processing/Bilinear interpolation.md": {
+   "sb": "11a5ac6c94bb5df02382f135b064eb6b",
+   "wp": "11a5ac6c94bb5df02382f135b064eb6b"
+  },
+  "Applied mathematics/Geometry processing/Bézier curves.md": {
+   "sb": "73a660b7948c83a407896b120c2d7b43",
+   "wp": "73a660b7948c83a407896b120c2d7b43"
+  },
+  "Applied mathematics/Geometry processing/Cauchy–Riemann equations.md": {
+   "sb": "7bb35d54034e3cea7c1e03ea9cb52fc4",
+   "wp": "7bb35d54034e3cea7c1e03ea9cb52fc4"
+  },
+  "Applied mathematics/Geometry processing/Conformal maps.md": {
+   "sb": "7432cfdc71c50a7b56411ef09aba0274",
+   "wp": "7432cfdc71c50a7b56411ef09aba0274"
+  },
+  "Applied mathematics/Geometry processing/Conformality condition.md": {
+   "sb": "13b60438c467ce86dc222dbbaeaa4099",
+   "wp": "13b60438c467ce86dc222dbbaeaa4099"
+  },
+  "Applied mathematics/Geometry processing/Conformality of 3D triangle meshes.md": {
+   "sb": "516a535d11bb6884f65521c7d22ebe59",
+   "wp": "516a535d11bb6884f65521c7d22ebe59"
+  },
+  "Applied mathematics/Geometry processing/Constructive solid geometry (CSG).md": {
+   "sb": "353f422c53b06d92e182577d19095522",
+   "wp": "353f422c53b06d92e182577d19095522"
+  },
+  "Applied mathematics/Geometry processing/Convex hull.md": {
+   "sb": "6240ca532d686fefc50352a9975bc29d",
+   "wp": "6240ca532d686fefc50352a9975bc29d"
+  },
+  "Applied mathematics/Geometry processing/Curvature and arc length.md": {
+   "sb": "3d8f54541018a10e7f2074b405b08ee4",
+   "wp": "3d8f54541018a10e7f2074b405b08ee4"
+  },
+  "Applied mathematics/Geometry processing/Curvature derivation.md": {
+   "sb": "028cdbc02e4c24338a287dc9148c8e18",
+   "wp": "028cdbc02e4c24338a287dc9148c8e18"
+  },
+  "Applied mathematics/Geometry processing/Curvature tensor.md": {
+   "sb": "0f96e547f1f3fdcda8f26a8ff3230181",
+   "wp": "0f96e547f1f3fdcda8f26a8ff3230181"
+  },
+  "Applied mathematics/Geometry processing/Discrete Laplacian on meshes.md": {
+   "sb": "7f05d743c4d39405282a07ae581dcac9",
+   "wp": "7f05d743c4d39405282a07ae581dcac9"
+  },
+  "Applied mathematics/Geometry processing/Distance fields.md": {
+   "sb": "307044b6bc248f85d7fa1352ba6411f7",
+   "wp": "307044b6bc248f85d7fa1352ba6411f7"
+  },
+  "Applied mathematics/Geometry processing/Distance-weighted interpolation.md": {
+   "sb": "e2fe5343bc1a3d17074a953580c5d767",
+   "wp": "e2fe5343bc1a3d17074a953580c5d767"
+  },
+  "Applied mathematics/Geometry processing/Finite sampling of surfaces.md": {
+   "sb": "8e65c45852c1bca4e3a3fdc8eb26e537",
+   "wp": "8e65c45852c1bca4e3a3fdc8eb26e537"
+  },
+  "Applied mathematics/Geometry processing/First fundamental form.md": {
+   "sb": "edaed7bb6bd48227dac30c0397062222",
+   "wp": "edaed7bb6bd48227dac30c0397062222"
+  },
+  "Applied mathematics/Geometry processing/Gradient and tangent directions.md": {
+   "sb": "8f3b535e3e3ec5e934c5ea2a107120f4",
+   "wp": "a297f50d107b8e3e6472c14c840725a9"
+  },
+  "Applied mathematics/Geometry processing/Grids and voxels.md": {
+   "sb": "218b81d883a5e68771245a68e044adc3",
+   "wp": "218b81d883a5e68771245a68e044adc3"
+  },
+  "Applied mathematics/Geometry processing/Half-edge data structure.md": {
+   "sb": "ba7dffd8fa8b260523da1f8d82578666",
+   "wp": "ba7dffd8fa8b260523da1f8d82578666"
+  },
+  "Applied mathematics/Geometry processing/Half-edge structure.md": {
+   "sb": "b6a178960c464ab8d7dc479367868581",
+   "wp": "b6a178960c464ab8d7dc479367868581"
+  },
+  "Applied mathematics/Geometry processing/Implicit surface approximation.md": {
+   "sb": "d0237d9003207e316ad62ca8c58a3a69",
+   "wp": "d0237d9003207e316ad62ca8c58a3a69"
+  },
+  "Applied mathematics/Geometry processing/Interpolation error.md": {
+   "sb": "e96504859cf5cda202d13d4ea370d93f",
+   "wp": "e96504859cf5cda202d13d4ea370d93f"
+  },
+  "Applied mathematics/Geometry processing/Jacobian and conformal maps.md": {
+   "sb": "d1402bdf23b42d2116dd59c2700d6c9a",
+   "wp": "d1402bdf23b42d2116dd59c2700d6c9a"
+  },
+  "Applied mathematics/Geometry processing/Jacobian review.md": {
+   "sb": "a856288bb39ed77db90736623b21a87e",
+   "wp": "a856288bb39ed77db90736623b21a87e"
+  },
+  "Applied mathematics/Geometry processing/Least squares conformal maps (LSCM).md": {
+   "sb": "a20c26a15c732c73d6cdab451ebee964",
+   "wp": "a20c26a15c732c73d6cdab451ebee964"
+  },
+  "Applied mathematics/Geometry processing/Linear interpolation on a triangle.md": {
+   "sb": "3c5133981f884ab213254679b4ee1810",
+   "wp": "3c5133981f884ab213254679b4ee1810"
+  },
+  "Applied mathematics/Geometry processing/Marching cubes.md": {
+   "sb": "ec2c670a2b2efa6e9fcae3c4bf319e0f",
+   "wp": "ec2c670a2b2efa6e9fcae3c4bf319e0f"
+  },
+  "Applied mathematics/Geometry processing/Mean value weights.md": {
+   "sb": "50227a4a7471be12a840e8dfba0f0002",
+   "wp": "50227a4a7471be12a840e8dfba0f0002"
+  },
+  "Applied mathematics/Geometry processing/NURBS.md": {
+   "sb": "d6bdce3b9db70bd2edd132a44f875e35",
+   "wp": "d6bdce3b9db70bd2edd132a44f875e35"
+  },
+  "Applied mathematics/Geometry processing/Octrees.md": {
+   "sb": "757008eb33a2d226a7e9e899357eb87a",
+   "wp": "757008eb33a2d226a7e9e899357eb87a"
+  },
+  "Applied mathematics/Geometry processing/Parametric and implicit views.md": {
+   "sb": "1383873172a7a1b40c01d83d5253ae02",
+   "wp": "1383873172a7a1b40c01d83d5253ae02"
+  },
+  "Applied mathematics/Geometry processing/Parametric surfaces.md": {
+   "sb": "8d02b45661a839ea3876421781b0f8fb",
+   "wp": "8d02b45661a839ea3876421781b0f8fb"
+  },
+  "Applied mathematics/Geometry processing/Piecewise representations.md": {
+   "sb": "a58c561b9dba340cce889acc0e1d8ee6",
+   "wp": "a58c561b9dba340cce889acc0e1d8ee6"
+  },
+  "Applied mathematics/Geometry processing/Polygon mesh basic definitions.md": {
+   "sb": "537f3166c0c8e766f4fcc9f1ba93f35d",
+   "wp": "537f3166c0c8e766f4fcc9f1ba93f35d"
+  },
+  "Applied mathematics/Geometry processing/Principal curvatures.md": {
+   "sb": "f4e02d125f52e995a947beabc5b377de",
+   "wp": "f4e02d125f52e995a947beabc5b377de"
+  },
+  "Applied mathematics/Geometry processing/Second fundamental form.md": {
+   "sb": "a8d47c9bb36f567b88545006eb2e1478",
+   "wp": "a8d47c9bb36f567b88545006eb2e1478"
+  },
+  "Applied mathematics/Geometry processing/Spline curves.md": {
+   "sb": "d611e6e3ceb1db71cb93f46fc0f67a75",
+   "wp": "d611e6e3ceb1db71cb93f46fc0f67a75"
+  },
+  "Applied mathematics/Geometry processing/Splines.md": {
+   "sb": "4f48cdd73a6ad7c7e638806ab63c7b5d",
+   "wp": "4f48cdd73a6ad7c7e638806ab63c7b5d"
+  },
+  "Applied mathematics/Geometry processing/Surface curvature.md": {
+   "sb": "65e5af0226910487e286c5e759da34cd",
+   "wp": "65e5af0226910487e286c5e759da34cd"
+  },
+  "Applied mathematics/Geometry processing/Surface tangent.md": {
+   "sb": "ce3b89e42a8a126751ffac4a0fddb339",
+   "wp": "ce3b89e42a8a126751ffac4a0fddb339"
+  },
+  "Applied mathematics/Geometry processing/Surface views.md": {
+   "sb": "0e750742c554788f0be6dcd51f21990a",
+   "wp": "0e750742c554788f0be6dcd51f21990a"
+  },
+  "Applied mathematics/Geometry processing/Trilinear interpolation.md": {
+   "sb": "cf864fc224ed699087c417f95cc38e92",
+   "wp": "cf864fc224ed699087c417f95cc38e92"
+  },
+  "Applied mathematics/Geometry processing/Tutte's embedding theorem.md": {
+   "sb": "2857d3430160cb77515202ff14e21c5a",
+   "wp": "2857d3430160cb77515202ff14e21c5a"
+  },
+  "Applied mathematics/Geometry processing/Vertex clustering.md": {
+   "sb": "2e6aa40511d4b39ceb059a00339c0e80",
+   "wp": "2e6aa40511d4b39ceb059a00339c0e80"
+  },
+  "Applied mathematics/Geometry processing/index.md": {
+   "sb": "8d3ade5050ca1320ea2d054e17c0b486",
+   "wp": "a0d354d0dad4e827d35abeb1ec3bf61d"
+  },
+  "Applied mathematics/Image processing/2D Fourier transform.md": {
+   "sb": "d88d66c2c578a1298ccb480da9771158",
+   "wp": "d88d66c2c578a1298ccb480da9771158"
+  },
+  "Applied mathematics/Image processing/Butterworth filter ringing.md": {
+   "sb": "509fa74bccc0e6a2868ab53e4d921c08",
+   "wp": "509fa74bccc0e6a2868ab53e4d921c08"
+  },
+  "Applied mathematics/Image processing/Convolution - geometric intuition.md": {
+   "sb": "d087d02bb01196ec8368f5d8fb242ead",
+   "wp": "d087d02bb01196ec8368f5d8fb242ead"
+  },
+  "Applied mathematics/Image processing/Convolution and zero padding.md": {
+   "sb": "e6b13df43746d8203a90267b795fb3cc",
+   "wp": "e6b13df43746d8203a90267b795fb3cc"
+  },
+  "Applied mathematics/Image processing/Correlation theorem.md": {
+   "sb": "9305a5289bf4262bb37bbcb2b757c4c2",
+   "wp": "9305a5289bf4262bb37bbcb2b757c4c2"
+  },
+  "Applied mathematics/Image processing/Differentiation in the discrete Fourier transform.md": {
+   "sb": "5881b6476f4bb4d5561b72a9733463cc",
+   "wp": "5881b6476f4bb4d5561b72a9733463cc"
+  },
+  "Applied mathematics/Image processing/Dynamic range compression.md": {
+   "sb": "9c45f99f16ec2570e13b44b514556018",
+   "wp": "9c45f99f16ec2570e13b44b514556018"
+  },
+  "Applied mathematics/Image processing/Electromagnetic spectrum.md": {
+   "sb": "0889dc98026e518ce4b5498cc89e48a1",
+   "wp": "0889dc98026e518ce4b5498cc89e48a1"
+  },
+  "Applied mathematics/Image processing/Fourier transform - negative frequencies.md": {
+   "sb": "0842e18a68f46767d5c994e514ddc349",
+   "wp": "0842e18a68f46767d5c994e514ddc349"
+  },
+  "Applied mathematics/Image processing/Fourier transform - periodicity.md": {
+   "sb": "23480e708483a51c4bf8abb78dda8bf3",
+   "wp": "23480e708483a51c4bf8abb78dda8bf3"
+  },
+  "Applied mathematics/Image processing/Fourier transform - rotation.md": {
+   "sb": "67eb22c28b3eed4bef47da0e792da63d",
+   "wp": "67eb22c28b3eed4bef47da0e792da63d"
+  },
+  "Applied mathematics/Image processing/Fourier transform - scaling.md": {
+   "sb": "5cb965affd8048acdb2449cd199c4ecb",
+   "wp": "5cb965affd8048acdb2449cd199c4ecb"
+  },
+  "Applied mathematics/Image processing/Fourier transform - separability.md": {
+   "sb": "d4d5fa130b0d8ff0979f70db65faefcf",
+   "wp": "d4d5fa130b0d8ff0979f70db65faefcf"
+  },
+  "Applied mathematics/Image processing/Fourier transform - symmetry.md": {
+   "sb": "4213075e5a5eb477caa0ef8e6a83279b",
+   "wp": "4213075e5a5eb477caa0ef8e6a83279b"
+  },
+  "Applied mathematics/Image processing/Fourier transform - translation.md": {
+   "sb": "4902c5d3c55b7cbb88d436a83effbb03",
+   "wp": "4902c5d3c55b7cbb88d436a83effbb03"
+  },
+  "Applied mathematics/Image processing/Homomorphic filtering.md": {
+   "sb": "e078e3b1c28ce1b9fbca08d9006287a9",
+   "wp": "e078e3b1c28ce1b9fbca08d9006287a9"
+  },
+  "Applied mathematics/Image processing/Ideal, Butterworth and Gaussian filters.md": {
+   "sb": "a83f7f3adaaac296111d2a50f169e245",
+   "wp": "a83f7f3adaaac296111d2a50f169e245"
+  },
+  "Applied mathematics/Image processing/Illumination and reflectance.md": {
+   "sb": "f3d5870737fc070003ec3c8e46255a86",
+   "wp": "f3d5870737fc070003ec3c8e46255a86"
+  },
+  "Applied mathematics/Image processing/Implementing the Fourier transform.md": {
+   "sb": "7952cd30edfb3915daaf840c4d88b25e",
+   "wp": "7952cd30edfb3915daaf840c4d88b25e"
+  },
+  "Applied mathematics/Image processing/Inverse Fourier transform via the forward transform.md": {
+   "sb": "9f4cfb123f7c2b980aa3918ddefb3122",
+   "wp": "9f4cfb123f7c2b980aa3918ddefb3122"
+  },
+  "Applied mathematics/Image processing/Laplacian in the frequency domain (continuous).md": {
+   "sb": "ba251fe184838d5068f6dc197ffe97e7",
+   "wp": "ba251fe184838d5068f6dc197ffe97e7"
+  },
+  "Applied mathematics/Image processing/Laplacian in the frequency domain (discrete).md": {
+   "sb": "b9b588f1e7480eeb1b8d3d6f93d08872",
+   "wp": "b9b588f1e7480eeb1b8d3d6f93d08872"
+  },
+  "Applied mathematics/Image processing/Sampling the continuous Laplacian.md": {
+   "sb": "75ae6603081a547bf784561367ca4e2a",
+   "wp": "75ae6603081a547bf784561367ca4e2a"
+  },
+  "Applied mathematics/Image processing/Spatial vs frequency-domain filtering.md": {
+   "sb": "0ea425005f17388ca77328284eb17b08",
+   "wp": "0ea425005f17388ca77328284eb17b08"
+  },
+  "Applied mathematics/Image processing/index.md": {
+   "sb": "c7dcbeadbc74a828023839a2af303dcd",
+   "wp": "be7cdbdf90e6d4375777c160394d0d62"
+  },
+  "Applied mathematics/Machine learning/Kernel functions.md": {
+   "sb": "73e5fe2630c5bf0d4cb6af0296a4faa3",
+   "wp": "73e5fe2630c5bf0d4cb6af0296a4faa3"
+  },
+  "Applied mathematics/Machine learning/Kernels and quadratic forms.md": {
+   "sb": "bac62ad264ceac69a01a6115133c38c0",
+   "wp": "bac62ad264ceac69a01a6115133c38c0"
+  },
+  "Applied mathematics/Machine learning/Kernels and the kernel trick.md": {
+   "sb": "8562898836aad37bdb0759b6623051a4",
+   "wp": "8562898836aad37bdb0759b6623051a4"
+  },
+  "Applied mathematics/Machine learning/Kernels as linear transformations.md": {
+   "sb": "fe387b515e93c1ac0d7dd5db66a74b16",
+   "wp": "fe387b515e93c1ac0d7dd5db66a74b16"
+  },
+  "Applied mathematics/Machine learning/RBF kernel.md": {
+   "sb": "063e15bc9add83b980895820b9f66b26",
+   "wp": "063e15bc9add83b980895820b9f66b26"
+  },
+  "Applied mathematics/Machine learning/Support vector machines.md": {
+   "sb": "6320b3fac1ffc99d8f596f5a398023e9",
+   "wp": "6320b3fac1ffc99d8f596f5a398023e9"
+  },
+  "Applied mathematics/Machine learning/index.md": {
+   "sb": "fb3eba5725c155a3e867776080dcfe26",
+   "wp": "60c52882e2721f53b8b531f22f2693f1"
+  },
+  "Applied mathematics/index.md": {
+   "sb": "bd5471cfb0deae365578d9c84fbd06d7",
+   "wp": "2ab7c7c937d3ea6e66c886de2cf3f6ee"
+  },
   "Home.md": {
-   "sb": "2c0a49fb55e04a671d8018541b1cac6b",
-   "wp": "6a896a06eb8b236ef55ecab34341f5d2"
-  },
-  "Indexes/Algebra and combinatorics index.md": {
-   "sb": "36bf508a6a52574b22bea3120fd4b0a4",
-   "wp": "30d2186ccfa9fe8e314c1332cd368de9"
-  },
-  "Indexes/Array and sequence problems index.md": {
-   "sb": "a884ddb596d56b964486533f97a06b95",
-   "wp": "8b1bbd42b2823a4635a71fdef8e2d50a"
-  },
-  "Indexes/Backtracking index.md": {
-   "sb": "b450c36d0423d005439124a8a5a6df2a",
-   "wp": "83b7037a694ad8d67e18dbe7d013c5e7"
-  },
-  "Indexes/Binary trees index.md": {
-   "sb": "d7be92b284c4c88aff63761c1254fa9e",
-   "wp": "a22f33643729ab506eb13da435983f17"
-  },
-  "Indexes/Bit operations index.md": {
-   "sb": "1b1fda080ddfa908c23cb9afb6edc24a",
-   "wp": "60b5f5627039145559e39fd418c5b0ee"
-  },
-  "Indexes/CS notes index.md": {
-   "sb": "3e784792eeb858233b0fa1ae8806faae",
-   "wp": "5e247208afc24c1420e475398da15e58"
-  },
-  "Indexes/Calculus index.md": {
-   "sb": "2c25067790b55165c6b6b90e3102f822",
-   "wp": "57cb1d026b71d94db28a33e8cee6cddd"
-  },
-  "Indexes/Dynamic programming index.md": {
-   "sb": "a2edb1fbb94f53c5805fbe1d6300416e",
-   "wp": "0ba6456a213b849aed6dff7cddd35c46"
-  },
-  "Indexes/Fluid mechanics index.md": {
-   "sb": "de9d62dffcfac8daea96ed80f3d8ad9e",
-   "wp": "5ce153353d5bf1f46a8e9f3d6c1df95a"
-  },
-  "Indexes/Geometry processing index.md": {
-   "sb": "7815464c48f221fef4e5c6c05bb6b10d",
-   "wp": "11c0c0e6b38943c75c3845d254be8793"
-  },
-  "Indexes/Graph search and path finding index.md": {
-   "sb": "923d5d75f9df5a598ddca9906bd51ceb",
-   "wp": "a006116f992bb2225cd0cb87794faddc"
-  },
-  "Indexes/Greedy algorithms index.md": {
-   "sb": "9202b9bcf394e152bc13a038e8526f7b",
-   "wp": "4b4612476ad494b2fee0aae69d790dd8"
-  },
-  "Indexes/Hash tables and prefix sums index.md": {
-   "sb": "8dd7b6e84d6cdba06ac7796d5d50b18a",
-   "wp": "1bbbb326a5341eaf7af3be8d1f48b2bf"
-  },
-  "Indexes/Image processing index.md": {
-   "sb": "2fa1564fb96061db0604bf3d2da23b6b",
-   "wp": "463b62dd2a107f1f348424dfa2d64355"
-  },
-  "Indexes/Linear algebra index.md": {
-   "sb": "55e23ab9adf52b6862a7ad8850a7a5fa",
-   "wp": "0a86e31b79ea2c7e2847dc2d629cd580"
-  },
-  "Indexes/Linked lists index.md": {
-   "sb": "3d492ecfb191ef0431a49a77386bc82a",
-   "wp": "b6711e59816f74381ee2a1a9496539c6"
-  },
-  "Indexes/Machine learning index.md": {
-   "sb": "5b0e7bdda58b55942a28aff971b602ed",
-   "wp": "bb4cb8148dd0c44da1a03076c905bdb7"
-  },
-  "Indexes/Mathematical algorithms index.md": {
-   "sb": "b75708630d524d87336c94aeb8d78c2b",
-   "wp": "bce18054b08e72040aa72257a01f0fea"
-  },
-  "Indexes/Mathematics index.md": {
-   "sb": "6cbc52bd6247b5ad9f00ae8044c542a8",
-   "wp": "747dfe3f068a6a0ea80ab8c423f66aa3"
-  },
-  "Indexes/Object-oriented Python index.md": {
-   "sb": "1ea08880e406457dd2573ae38c07e805",
-   "wp": "4d311743ee2a0ff8e1761d0c3e4e9356"
-  },
-  "Indexes/Probabilistic algorithms index.md": {
-   "sb": "f06086cbaa24fd973b42f3b58558e865",
-   "wp": "ba58518df643229b941501c9f6f3632a"
-  },
-  "Indexes/Probability and statistics index.md": {
-   "sb": "f036b16a4089b9c3894ff2f731b7440b",
-   "wp": "247f696e3fb6b5473d15c3b17a946202"
-  },
-  "Indexes/Programming index.md": {
-   "sb": "5fa8f60a49b5d4912ca82f3fd87b0a10",
-   "wp": "101223a87af0529e5aed6175f9e1857b"
-  },
-  "Indexes/Python snippets index.md": {
-   "sb": "2b609fd49aaf140db622ed2f9cfe2ef8",
-   "wp": "3afc1389525d8b779e7f96b992f8217f"
-  },
-  "Indexes/Reading maths books index.md": {
-   "sb": "fbef95d0f0745446d2843fdc27fcb867",
-   "wp": "59c2bb01c01bf245f2721eb05e99a9a9"
-  },
-  "Indexes/Recursion index.md": {
-   "sb": "3aefbc8613b194b5ad7ab8ba618a6252",
-   "wp": "223db27074ad40366edf1fcb40830372"
-  },
-  "Indexes/Repetition review.md": {
-   "sb": "8689c72468d3040771adf51fd244b8aa",
-   "wp": "e5e40dd7bff1009720ef78d84689aaf6"
-  },
-  "Indexes/Sorting index.md": {
-   "sb": "d98185c59e6a28451c3e777f4a8796ab",
-   "wp": "519c25d819290763ace4e8db982459d5"
-  },
-  "Indexes/Stork project theory index.md": {
-   "sb": "a57c1b875b7fa084d4617a58a2bcd198",
-   "wp": "23a8febeab36479c4c204625283c2a50"
-  },
-  "Indexes/Trigonometry index.md": {
-   "sb": "285e9e881877eff7aa125afd8e7bf89e",
-   "wp": "ed624c66c890b2b0ff7ba252e1114336"
-  },
-  "Computational mathematics/Algebra and combinatorics/Binomial and geometric distributions.md": {
-   "sb": "d82c9f155908e3a36cd583fb7da76ab0",
-   "wp": "d82c9f155908e3a36cd583fb7da76ab0"
-  },
-  "Computational mathematics/Algebra and combinatorics/Binomial theorem.md": {
-   "sb": "97ebef43bb30cd041843c0bb9e1f93a3",
-   "wp": "97ebef43bb30cd041843c0bb9e1f93a3"
-  },
-  "Computational mathematics/Algebra and combinatorics/Partial fraction decomposition.md": {
-   "sb": "33bb222a96972707f0b788ac334d30f7",
-   "wp": "33bb222a96972707f0b788ac334d30f7"
-  },
-  "Computational mathematics/Algebra and combinatorics/Polynomial division.md": {
-   "sb": "81d9303a70d8d62c871d0007d3141f3a",
-   "wp": "81d9303a70d8d62c871d0007d3141f3a"
-  },
-  "Computational mathematics/Calculus/Angular frequency.md": {
-   "sb": "ab6c3821e45d9b7b60981e58db49e0e9",
-   "wp": "ab6c3821e45d9b7b60981e58db49e0e9"
-  },
-  "Computational mathematics/Calculus/Central finite difference.md": {
-   "sb": "a766c0f305389023e0d5957372e35e52",
-   "wp": "a766c0f305389023e0d5957372e35e52"
-  },
-  "Computational mathematics/Calculus/Circle terms.md": {
-   "sb": "370fbb100231406ac3b865cef55e77a1",
-   "wp": "370fbb100231406ac3b865cef55e77a1"
-  },
-  "Computational mathematics/Calculus/Curvature of a curve.md": {
-   "sb": "6783ceaf43f463bf3fcdfbbe4a4c54c0",
-   "wp": "6783ceaf43f463bf3fcdfbbe4a4c54c0"
-  },
-  "Computational mathematics/Calculus/Differentiability.md": {
-   "sb": "0a9f988fe841d7e027a856b8648237b9",
-   "wp": "0a9f988fe841d7e027a856b8648237b9"
-  },
-  "Computational mathematics/Calculus/Differentiation at a cusp.md": {
-   "sb": "b92c2ebaf145138fec4469a20023c6d6",
-   "wp": "b92c2ebaf145138fec4469a20023c6d6"
-  },
-  "Computational mathematics/Calculus/Ellipse perimeter and arc length.md": {
-   "sb": "8fff729639ed9de24c4839a6c5d9d717",
-   "wp": "8fff729639ed9de24c4839a6c5d9d717"
-  },
-  "Computational mathematics/Calculus/Euler's formula.md": {
-   "sb": "ecd9a7156b07a585d2ae233e6b2c932e",
-   "wp": "ecd9a7156b07a585d2ae233e6b2c932e"
-  },
-  "Computational mathematics/Calculus/Famous inverse functions (code).md": {
-   "sb": "37432f7939bbb3169858cffccf9b5ebd",
-   "wp": "37432f7939bbb3169858cffccf9b5ebd"
-  },
-  "Computational mathematics/Calculus/Finite-difference numerical differentiation.md": {
-   "sb": "97c7a15b957696b9b6383365df855b54",
-   "wp": "97c7a15b957696b9b6383365df855b54"
-  },
-  "Computational mathematics/Calculus/Fixed-point iteration methods.md": {
-   "sb": "daee420d71e780e37c4ca4a3c83d8ac7",
-   "wp": "daee420d71e780e37c4ca4a3c83d8ac7"
-  },
-  "Computational mathematics/Calculus/Fourier series example with period 4.md": {
-   "sb": "02413f0816f791b2894da0e86434f84d",
-   "wp": "02413f0816f791b2894da0e86434f84d"
-  },
-  "Computational mathematics/Calculus/Fourier series symmetry - even and odd harmonics.md": {
-   "sb": "49557868b9c8abde8f96fc022169620d",
-   "wp": "49557868b9c8abde8f96fc022169620d"
-  },
-  "Computational mathematics/Calculus/Gradient and the dot product.md": {
-   "sb": "4cfb35404652c1652ce774ce994f5115",
-   "wp": "4cfb35404652c1652ce774ce994f5115"
-  },
-  "Computational mathematics/Calculus/Hessian and Jacobian.md": {
-   "sb": "75ea83fa1306b327d9d8c96c443cf943",
-   "wp": "75ea83fa1306b327d9d8c96c443cf943"
-  },
-  "Computational mathematics/Calculus/Hessian as a quadratic form.md": {
-   "sb": "b594f5980939fc02cca8c74e3282cd33",
-   "wp": "b594f5980939fc02cca8c74e3282cd33"
-  },
-  "Computational mathematics/Calculus/Horner's method and recurrence.md": {
-   "sb": "d781b9807f87eda3c4df7ec6131aad35",
-   "wp": "d781b9807f87eda3c4df7ec6131aad35"
-  },
-  "Computational mathematics/Calculus/How computers compute roots and powers.md": {
-   "sb": "d700239d91dc2be56e5a55423087dc8a",
-   "wp": "d700239d91dc2be56e5a55423087dc8a"
-  },
-  "Computational mathematics/Calculus/Hyperbolic functions.md": {
-   "sb": "3b981ac5179cfea73196646efe911abf",
-   "wp": "3b981ac5179cfea73196646efe911abf"
-  },
-  "Computational mathematics/Calculus/Integration by substitution examples.md": {
-   "sb": "d76b0960ae117e9265143f23d01ca0da",
-   "wp": "d76b0960ae117e9265143f23d01ca0da"
-  },
-  "Computational mathematics/Calculus/Integration rules and proofs.md": {
-   "sb": "e23f3820c7a0a3e0890d03843b588138",
-   "wp": "e23f3820c7a0a3e0890d03843b588138"
-  },
-  "Computational mathematics/Calculus/Integration rules.md": {
-   "sb": "24a49e2ce9a3a4aa594db79d49fb02d5",
-   "wp": "24a49e2ce9a3a4aa594db79d49fb02d5"
-  },
-  "Computational mathematics/Calculus/Integration vs differentiation of signals.md": {
-   "sb": "a4fa4bd23acb31f2f27a5fa765d7de12",
-   "wp": "a4fa4bd23acb31f2f27a5fa765d7de12"
-  },
-  "Computational mathematics/Calculus/Lagrange interpolation (calculus notes).md": {
-   "sb": "33f0123885f199f39c97e96f224f0299",
-   "wp": "33f0123885f199f39c97e96f224f0299"
-  },
-  "Computational mathematics/Calculus/Law of natural growth.md": {
-   "sb": "c357f481ffc55b1ff83bfea7084dd5ae",
-   "wp": "c357f481ffc55b1ff83bfea7084dd5ae"
-  },
-  "Computational mathematics/Calculus/Linearity definition.md": {
-   "sb": "0fd66726b0739117ee6f5fa9808bc72f",
-   "wp": "0fd66726b0739117ee6f5fa9808bc72f"
-  },
-  "Computational mathematics/Calculus/Multivariable calculus.md": {
-   "sb": "38906c3213806c89dd4a40dae39cff96",
-   "wp": "38906c3213806c89dd4a40dae39cff96"
-  },
-  "Computational mathematics/Calculus/Multivariate chain rule.md": {
-   "sb": "984dd9c0499210afc7006e8aa9eeaa6a",
-   "wp": "984dd9c0499210afc7006e8aa9eeaa6a"
-  },
-  "Computational mathematics/Calculus/Newton's method (code).md": {
-   "sb": "c52a474d78ed1669aa3590cd0e8d5860",
-   "wp": "c52a474d78ed1669aa3590cd0e8d5860"
-  },
-  "Computational mathematics/Calculus/Newton's method convergence.md": {
-   "sb": "54d897684c82f3d56c16d704f64c73f0",
-   "wp": "54d897684c82f3d56c16d704f64c73f0"
-  },
-  "Computational mathematics/Calculus/Particular integral.md": {
-   "sb": "1a37fc946891d8bafebe6cca5fab0e97",
-   "wp": "1a37fc946891d8bafebe6cca5fab0e97"
-  },
-  "Computational mathematics/Calculus/Picturing higher-dimensional integrals.md": {
-   "sb": "c2517d06240f8923133af0cfae65345e",
-   "wp": "c2517d06240f8923133af0cfae65345e"
-  },
-  "Computational mathematics/Calculus/Power identity (code).md": {
-   "sb": "ef5a4a581f74d9e1b6afea81b33f024a",
-   "wp": "ef5a4a581f74d9e1b6afea81b33f024a"
-  },
-  "Computational mathematics/Calculus/Projectile parabola in vertex form.md": {
-   "sb": "f5bd06ca16a6ce9fc2cd4e342caecedf",
-   "wp": "f5bd06ca16a6ce9fc2cd4e342caecedf"
-  },
-  "Computational mathematics/Calculus/Simpson's rule.md": {
-   "sb": "949ddd981359c1d68a1dadff39b5d1c4",
-   "wp": "949ddd981359c1d68a1dadff39b5d1c4"
-  },
-  "Computational mathematics/Calculus/Slope fields.md": {
-   "sb": "611c6e342f0b2bc6f3aee681672a3105",
-   "wp": "611c6e342f0b2bc6f3aee681672a3105"
-  },
-  "Computational mathematics/Calculus/Surface area by integration.md": {
-   "sb": "254aee3bb9ebfb5e87aa8a15c49a768d",
-   "wp": "254aee3bb9ebfb5e87aa8a15c49a768d"
-  },
-  "Computational mathematics/Calculus/Tangent and secant lines.md": {
-   "sb": "90e7b852211262e75f16b1162a510235",
-   "wp": "90e7b852211262e75f16b1162a510235"
-  },
-  "Computational mathematics/Calculus/Taylor and Maclaurin series.md": {
-   "sb": "d1d8f3cb35226f8a005cc61eb5c141cd",
-   "wp": "d1d8f3cb35226f8a005cc61eb5c141cd"
-  },
-  "Computational mathematics/Calculus/Taylor expansion (code).md": {
-   "sb": "5ce2fa35706e8b0e255ed1c78be85625",
-   "wp": "5ce2fa35706e8b0e255ed1c78be85625"
-  },
-  "Computational mathematics/Calculus/Taylor series and the max-min test.md": {
-   "sb": "aae0bab5e8185110deac1e51f049bf1d",
-   "wp": "aae0bab5e8185110deac1e51f049bf1d"
-  },
-  "Computational mathematics/Calculus/The number e.md": {
-   "sb": "d6452c4a6bc65d9639d50d1c4250a97a",
-   "wp": "d6452c4a6bc65d9639d50d1c4250a97a"
-  },
-  "Computational mathematics/Calculus/Trapezoidal rule.md": {
-   "sb": "0e9f413b5bc386a4fabfd8fd62d14942",
-   "wp": "0e9f413b5bc386a4fabfd8fd62d14942"
-  },
-  "Computational mathematics/Fluid mechanics/Material derivative.md": {
-   "sb": "760d796a3a1fc4acfad632feba0808aa",
-   "wp": "760d796a3a1fc4acfad632feba0808aa"
-  },
-  "Computational mathematics/Fluid mechanics/Navier–Stokes equations.md": {
-   "sb": "8290903c27328194a01ff261b6c33e28",
-   "wp": "8290903c27328194a01ff261b6c33e28"
-  },
-  "Computational mathematics/Fluid mechanics/Newton's second law for fluids.md": {
-   "sb": "d7875698899da81e5453637bb8a1b801",
-   "wp": "d7875698899da81e5453637bb8a1b801"
-  },
-  "Computational mathematics/Geometry processing/Adaptive decomposition.md": {
-   "sb": "29191790b6d1b9c526989111dc195b4f",
-   "wp": "29191790b6d1b9c526989111dc195b4f"
-  },
-  "Computational mathematics/Geometry processing/Arc length of a parametric curve.md": {
-   "sb": "7d6eb415765285fc0769c3ebf0f590e1",
-   "wp": "7d6eb415765285fc0769c3ebf0f590e1"
-  },
-  "Computational mathematics/Geometry processing/Area of a parametric surface.md": {
-   "sb": "32f43d2b7460cb192943f842a80c3ca8",
-   "wp": "32f43d2b7460cb192943f842a80c3ca8"
-  },
-  "Computational mathematics/Geometry processing/B-splines.md": {
-   "sb": "8cd7aaf90a750ec1948845e487607adc",
-   "wp": "8cd7aaf90a750ec1948845e487607adc"
-  },
-  "Computational mathematics/Geometry processing/Bilinear interpolation.md": {
-   "sb": "0faa6b664d2ffe7939d79d166dec1ea0",
-   "wp": "0faa6b664d2ffe7939d79d166dec1ea0"
-  },
-  "Computational mathematics/Geometry processing/Bézier curves.md": {
-   "sb": "bcff74f520ded61100601eed0ec6767a",
-   "wp": "bcff74f520ded61100601eed0ec6767a"
-  },
-  "Computational mathematics/Geometry processing/Cauchy–Riemann equations.md": {
-   "sb": "23b3dfffa02f394b73c8df802fdb1f73",
-   "wp": "23b3dfffa02f394b73c8df802fdb1f73"
-  },
-  "Computational mathematics/Geometry processing/Conformal maps.md": {
-   "sb": "0ef173cedb2c636285f229af55bde85d",
-   "wp": "0ef173cedb2c636285f229af55bde85d"
-  },
-  "Computational mathematics/Geometry processing/Conformality condition.md": {
-   "sb": "9648a7c0568b742b0d7901b8b26d3cbd",
-   "wp": "9648a7c0568b742b0d7901b8b26d3cbd"
-  },
-  "Computational mathematics/Geometry processing/Conformality of 3D triangle meshes.md": {
-   "sb": "4099a7cb112bc2142bdda90b6939d963",
-   "wp": "4099a7cb112bc2142bdda90b6939d963"
-  },
-  "Computational mathematics/Geometry processing/Constructive solid geometry (CSG).md": {
-   "sb": "bd63c26a25682417c215837218a41c3f",
-   "wp": "bd63c26a25682417c215837218a41c3f"
-  },
-  "Computational mathematics/Geometry processing/Convex hull.md": {
-   "sb": "0ff1b675535d8ea1f96d3b3365cf81f7",
-   "wp": "0ff1b675535d8ea1f96d3b3365cf81f7"
-  },
-  "Computational mathematics/Geometry processing/Curvature and arc length.md": {
-   "sb": "7cacbaff332fc12036daf70cf5ba0af9",
-   "wp": "7cacbaff332fc12036daf70cf5ba0af9"
-  },
-  "Computational mathematics/Geometry processing/Curvature derivation.md": {
-   "sb": "eb454cf1e72e12ede89c5616642d9283",
-   "wp": "eb454cf1e72e12ede89c5616642d9283"
-  },
-  "Computational mathematics/Geometry processing/Curvature tensor.md": {
-   "sb": "0b7e00aa9303e84732208ee0c6ff2744",
-   "wp": "0b7e00aa9303e84732208ee0c6ff2744"
-  },
-  "Computational mathematics/Geometry processing/Discrete Laplacian on meshes.md": {
-   "sb": "fe48d2e0a2171596fc69cd4e4245c85b",
-   "wp": "fe48d2e0a2171596fc69cd4e4245c85b"
-  },
-  "Computational mathematics/Geometry processing/Distance fields.md": {
-   "sb": "7c1ac2eb18240d73cb67b09cf6503179",
-   "wp": "7c1ac2eb18240d73cb67b09cf6503179"
-  },
-  "Computational mathematics/Geometry processing/Distance-weighted interpolation.md": {
-   "sb": "8fc1455e21d1cfd2318aa7bf6827a846",
-   "wp": "8fc1455e21d1cfd2318aa7bf6827a846"
-  },
-  "Computational mathematics/Geometry processing/Finite sampling of surfaces.md": {
-   "sb": "c9675c7ce82b90758f24ae1c11bd7223",
-   "wp": "c9675c7ce82b90758f24ae1c11bd7223"
-  },
-  "Computational mathematics/Geometry processing/First fundamental form.md": {
-   "sb": "d880b53ac5ec208ce58fb947391c040b",
-   "wp": "d880b53ac5ec208ce58fb947391c040b"
-  },
-  "Computational mathematics/Geometry processing/Gradient and tangent directions.md": {
-   "sb": "06841f4c1282524e5366320e8df0745e",
-   "wp": "5e94a524d0bc719d5810cf535b8fe2f4"
-  },
-  "Computational mathematics/Geometry processing/Grids and voxels.md": {
-   "sb": "f6ff43ead435ccefa2d352b5433544af",
-   "wp": "f6ff43ead435ccefa2d352b5433544af"
-  },
-  "Computational mathematics/Geometry processing/Half-edge data structure.md": {
-   "sb": "d2153a59d9d6021dd0da71a0975ecd1a",
-   "wp": "d2153a59d9d6021dd0da71a0975ecd1a"
-  },
-  "Computational mathematics/Geometry processing/Half-edge structure.md": {
-   "sb": "5bda129dce295f2ed364031801d3b5d2",
-   "wp": "5bda129dce295f2ed364031801d3b5d2"
-  },
-  "Computational mathematics/Geometry processing/Implicit surface approximation.md": {
-   "sb": "9a87c71daeb3d616ad8a6b09e139422e",
-   "wp": "9a87c71daeb3d616ad8a6b09e139422e"
-  },
-  "Computational mathematics/Geometry processing/Interpolation error.md": {
-   "sb": "7dd5108bd616cc5976e076d6a3ba16d0",
-   "wp": "7dd5108bd616cc5976e076d6a3ba16d0"
-  },
-  "Computational mathematics/Geometry processing/Jacobian and conformal maps.md": {
-   "sb": "a5b1d24e903ed58def3dc1d6eb527fd3",
-   "wp": "a5b1d24e903ed58def3dc1d6eb527fd3"
-  },
-  "Computational mathematics/Geometry processing/Jacobian review.md": {
-   "sb": "cf312b2856fcf4a629e00e2b60100f69",
-   "wp": "cf312b2856fcf4a629e00e2b60100f69"
-  },
-  "Computational mathematics/Geometry processing/Least squares conformal maps (LSCM).md": {
-   "sb": "b8a38c015da5d3e7bcb8d3906d5bc436",
-   "wp": "b8a38c015da5d3e7bcb8d3906d5bc436"
-  },
-  "Computational mathematics/Geometry processing/Linear interpolation on a triangle.md": {
-   "sb": "f43f6626cd644366da77938698eddb1e",
-   "wp": "f43f6626cd644366da77938698eddb1e"
-  },
-  "Computational mathematics/Geometry processing/Marching cubes.md": {
-   "sb": "4bc05bafabe0dc09e8fde907b1712861",
-   "wp": "4bc05bafabe0dc09e8fde907b1712861"
-  },
-  "Computational mathematics/Geometry processing/Mean value weights.md": {
-   "sb": "99c77743ef0bc0573ae5a254aa19fa5c",
-   "wp": "99c77743ef0bc0573ae5a254aa19fa5c"
-  },
-  "Computational mathematics/Geometry processing/NURBS.md": {
-   "sb": "6d5db32264db54a0817e7e0bf73f1c26",
-   "wp": "6d5db32264db54a0817e7e0bf73f1c26"
-  },
-  "Computational mathematics/Geometry processing/Octrees.md": {
-   "sb": "b24c42be70389503baad8857a88ebe59",
-   "wp": "b24c42be70389503baad8857a88ebe59"
-  },
-  "Computational mathematics/Geometry processing/Parametric and implicit views.md": {
-   "sb": "a30bb7aee0d6c98cc3fc330751faf29c",
-   "wp": "a30bb7aee0d6c98cc3fc330751faf29c"
-  },
-  "Computational mathematics/Geometry processing/Parametric surfaces.md": {
-   "sb": "9ec5915b8ab6798101d953e1d91b47c0",
-   "wp": "9ec5915b8ab6798101d953e1d91b47c0"
-  },
-  "Computational mathematics/Geometry processing/Piecewise representations.md": {
-   "sb": "922e274b4179c3734778a26aff31e1c5",
-   "wp": "922e274b4179c3734778a26aff31e1c5"
-  },
-  "Computational mathematics/Geometry processing/Polygon mesh basic definitions.md": {
-   "sb": "13e9ef8de73a781d854f0155ada88044",
-   "wp": "13e9ef8de73a781d854f0155ada88044"
-  },
-  "Computational mathematics/Geometry processing/Principal curvatures.md": {
-   "sb": "4ef4b745c183ab94d6381124fafb4d6d",
-   "wp": "4ef4b745c183ab94d6381124fafb4d6d"
-  },
-  "Computational mathematics/Geometry processing/Second fundamental form.md": {
-   "sb": "214115b1e88d55648f5df23ff50394fb",
-   "wp": "214115b1e88d55648f5df23ff50394fb"
-  },
-  "Computational mathematics/Geometry processing/Spline curves.md": {
-   "sb": "b0d2cf9345d5728e1875942dbcae5687",
-   "wp": "b0d2cf9345d5728e1875942dbcae5687"
-  },
-  "Computational mathematics/Geometry processing/Splines.md": {
-   "sb": "4e39ddb56dc40cd32b7c873bd19f9aaf",
-   "wp": "4e39ddb56dc40cd32b7c873bd19f9aaf"
-  },
-  "Computational mathematics/Geometry processing/Surface curvature.md": {
-   "sb": "726fa5f4381e1aef00cc3428bea09ff7",
-   "wp": "726fa5f4381e1aef00cc3428bea09ff7"
-  },
-  "Computational mathematics/Geometry processing/Surface tangent.md": {
-   "sb": "c5add190310ff05c1e50848b630463e7",
-   "wp": "c5add190310ff05c1e50848b630463e7"
-  },
-  "Computational mathematics/Geometry processing/Surface views.md": {
-   "sb": "4163d2adf085505112e1c4a4162fd2c0",
-   "wp": "4163d2adf085505112e1c4a4162fd2c0"
-  },
-  "Computational mathematics/Geometry processing/Trilinear interpolation.md": {
-   "sb": "449e37dba53ff09ac6c89dd1a977bab1",
-   "wp": "449e37dba53ff09ac6c89dd1a977bab1"
-  },
-  "Computational mathematics/Geometry processing/Tutte's embedding theorem.md": {
-   "sb": "0b5941bd70f453943ed515f6431e6f77",
-   "wp": "0b5941bd70f453943ed515f6431e6f77"
-  },
-  "Computational mathematics/Geometry processing/Vertex clustering.md": {
-   "sb": "231f28246f8a7fc65b6611f7d4e343eb",
-   "wp": "231f28246f8a7fc65b6611f7d4e343eb"
-  },
-  "Computational mathematics/Image processing/Butterworth filter ringing.md": {
-   "sb": "5046e8e0f5b833b43ca9b4974136de39",
-   "wp": "5046e8e0f5b833b43ca9b4974136de39"
-  },
-  "Computational mathematics/Image processing/Convolution - geometric intuition.md": {
-   "sb": "e2342eda5a1fc025ef5a13c8448f61f6",
-   "wp": "e2342eda5a1fc025ef5a13c8448f61f6"
-  },
-  "Computational mathematics/Image processing/Convolution and zero padding.md": {
-   "sb": "44b46fe06c1c92b9833ca41455839df4",
-   "wp": "44b46fe06c1c92b9833ca41455839df4"
-  },
-  "Computational mathematics/Image processing/Correlation theorem.md": {
-   "sb": "86206282532885345e8a092b50a9f585",
-   "wp": "86206282532885345e8a092b50a9f585"
-  },
-  "Computational mathematics/Image processing/Differentiation in the discrete Fourier transform.md": {
-   "sb": "958c7f6bed7b0bb2b2c1569de48e262d",
-   "wp": "958c7f6bed7b0bb2b2c1569de48e262d"
-  },
-  "Computational mathematics/Image processing/Dynamic range compression.md": {
-   "sb": "a43c6b408b0ea6c1c297b870b9d1fe46",
-   "wp": "a43c6b408b0ea6c1c297b870b9d1fe46"
-  },
-  "Computational mathematics/Image processing/Electromagnetic spectrum.md": {
-   "sb": "b9cabd7714ef119211dcda0338e043d9",
-   "wp": "b9cabd7714ef119211dcda0338e043d9"
-  },
-  "Computational mathematics/Image processing/Fourier transform - negative frequencies.md": {
-   "sb": "99290358be5d5c0c8b57630268ecc416",
-   "wp": "99290358be5d5c0c8b57630268ecc416"
-  },
-  "Computational mathematics/Image processing/Fourier transform - periodicity.md": {
-   "sb": "caaa87a38f55230fc448c0bc6e1f64eb",
-   "wp": "caaa87a38f55230fc448c0bc6e1f64eb"
-  },
-  "Computational mathematics/Image processing/Fourier transform - rotation.md": {
-   "sb": "cffe6d69d1bc17509e21c02f696ef396",
-   "wp": "cffe6d69d1bc17509e21c02f696ef396"
-  },
-  "Computational mathematics/Image processing/Fourier transform - scaling.md": {
-   "sb": "02eb146293a909e719ec24ae82d82ed2",
-   "wp": "02eb146293a909e719ec24ae82d82ed2"
-  },
-  "Computational mathematics/Image processing/Fourier transform - separability.md": {
-   "sb": "88b2fabef76019a0bb3932ac7a502692",
-   "wp": "88b2fabef76019a0bb3932ac7a502692"
-  },
-  "Computational mathematics/Image processing/Fourier transform - symmetry.md": {
-   "sb": "8d62b9ba57d7943897857eb0c136708e",
-   "wp": "8d62b9ba57d7943897857eb0c136708e"
-  },
-  "Computational mathematics/Image processing/Fourier transform - translation.md": {
-   "sb": "b7f94535747cd818664e0501f03726aa",
-   "wp": "b7f94535747cd818664e0501f03726aa"
-  },
-  "Computational mathematics/Image processing/Homomorphic filtering.md": {
-   "sb": "6ecd3855447ac579ca336f68bfbedb5e",
-   "wp": "6ecd3855447ac579ca336f68bfbedb5e"
-  },
-  "Computational mathematics/Image processing/Ideal, Butterworth and Gaussian filters.md": {
-   "sb": "a6d868419ce8657e013fe5a87e6d9532",
-   "wp": "a6d868419ce8657e013fe5a87e6d9532"
-  },
-  "Computational mathematics/Image processing/Illumination and reflectance.md": {
-   "sb": "1420c599231a7fe7bd2acb36394777ea",
-   "wp": "1420c599231a7fe7bd2acb36394777ea"
-  },
-  "Computational mathematics/Image processing/Implementing the Fourier transform.md": {
-   "sb": "afc8d4e0cc6904e0bab8df23bd166e03",
-   "wp": "afc8d4e0cc6904e0bab8df23bd166e03"
-  },
-  "Computational mathematics/Image processing/Inverse Fourier transform via the forward transform.md": {
-   "sb": "8dd91ae355c0ecfa98cf31447a282a1d",
-   "wp": "8dd91ae355c0ecfa98cf31447a282a1d"
-  },
-  "Computational mathematics/Image processing/Laplacian in the frequency domain (continuous).md": {
-   "sb": "73d4866708c7f5c42127eef16d50e6b6",
-   "wp": "73d4866708c7f5c42127eef16d50e6b6"
-  },
-  "Computational mathematics/Image processing/Laplacian in the frequency domain (discrete).md": {
-   "sb": "78cd39009774069741fe93e2244fc7ca",
-   "wp": "78cd39009774069741fe93e2244fc7ca"
-  },
-  "Computational mathematics/Image processing/Sampling the continuous Laplacian.md": {
-   "sb": "7ffd8bd7aa0e8c823f6eee21e8810fce",
-   "wp": "7ffd8bd7aa0e8c823f6eee21e8810fce"
-  },
-  "Computational mathematics/Image processing/Spatial vs frequency-domain filtering.md": {
-   "sb": "b3fd19385a40a826fdb33ae10413a8c0",
-   "wp": "b3fd19385a40a826fdb33ae10413a8c0"
-  },
-  "Computational mathematics/Linear algebra/2D Fourier transform.md": {
-   "sb": "d5b2ed66973ce7ed997e569f1632f70c",
-   "wp": "d5b2ed66973ce7ed997e569f1632f70c"
-  },
-  "Computational mathematics/Linear algebra/Algebraic properties of matrix operations.md": {
-   "sb": "11d17817e12daac69033566f50d282a6",
-   "wp": "11d17817e12daac69033566f50d282a6"
-  },
-  "Computational mathematics/Linear algebra/Change of basis.md": {
-   "sb": "21c96088953cda7ffc42ec57d8f41651",
-   "wp": "21c96088953cda7ffc42ec57d8f41651"
-  },
-  "Computational mathematics/Linear algebra/Cholesky factorization.md": {
-   "sb": "3660dfa401f9b58ee00921da9b8e56f5",
-   "wp": "3660dfa401f9b58ee00921da9b8e56f5"
-  },
-  "Computational mathematics/Linear algebra/Determinant - geometric interpretation.md": {
-   "sb": "ddff2b31da8ccd3cf1e2ca2cd4deccec",
-   "wp": "ddff2b31da8ccd3cf1e2ca2cd4deccec"
-  },
-  "Computational mathematics/Linear algebra/Determinant and inverse.md": {
-   "sb": "61965cdcb0246f27205ef8d3468719aa",
-   "wp": "61965cdcb0246f27205ef8d3468719aa"
-  },
-  "Computational mathematics/Linear algebra/Determinant of a 2x2 matrix.md": {
-   "sb": "b8a0c92f1fec9592c7eb5957023e72f8",
-   "wp": "b8a0c92f1fec9592c7eb5957023e72f8"
-  },
-  "Computational mathematics/Linear algebra/Determinant of a 3x3 matrix.md": {
-   "sb": "9a4a8e1be9ab0052bf0698aeb600668b",
-   "wp": "9a4a8e1be9ab0052bf0698aeb600668b"
-  },
-  "Computational mathematics/Linear algebra/Determinant properties.md": {
-   "sb": "8c912efb51d728b256cc36451b810008",
-   "wp": "8c912efb51d728b256cc36451b810008"
-  },
-  "Computational mathematics/Linear algebra/Dot and cross products.md": {
-   "sb": "9d8a33be585f034cdabba144863bc182",
-   "wp": "9d8a33be585f034cdabba144863bc182"
-  },
-  "Computational mathematics/Linear algebra/Eigenvalues and the spectral theorem.md": {
-   "sb": "a21f5618bb496101d86c4304e8a215d9",
-   "wp": "a21f5618bb496101d86c4304e8a215d9"
-  },
-  "Computational mathematics/Linear algebra/Ellipse geometry.md": {
-   "sb": "9226ae6c892e49fdd8c23d907175993b",
-   "wp": "9226ae6c892e49fdd8c23d907175993b"
-  },
-  "Computational mathematics/Linear algebra/Hyperplanes.md": {
-   "sb": "9d05e8a31d4c86747d8a0e3efa186c03",
-   "wp": "9d05e8a31d4c86747d8a0e3efa186c03"
-  },
-  "Computational mathematics/Linear algebra/LU decomposition intuition.md": {
-   "sb": "e6e9fe9c2631bf11e8934ac1fe9160a6",
-   "wp": "e6e9fe9c2631bf11e8934ac1fe9160a6"
-  },
-  "Computational mathematics/Linear algebra/LU decomposition.md": {
-   "sb": "3de7213aa92f91fb217f7acb5d17b2d6",
-   "wp": "3de7213aa92f91fb217f7acb5d17b2d6"
-  },
-  "Computational mathematics/Linear algebra/Lagrange interpolation.md": {
-   "sb": "5204e270b17e3ae1846e5cd8d76d3c65",
-   "wp": "5204e270b17e3ae1846e5cd8d76d3c65"
-  },
-  "Computational mathematics/Linear algebra/Linear systems of equations.md": {
-   "sb": "e4b9b78a4861906e554c8ac541a762fe",
-   "wp": "e4b9b78a4861906e554c8ac541a762fe"
-  },
-  "Computational mathematics/Linear algebra/Linear transformations - scaling and rotation.md": {
-   "sb": "0efb39b63766263c042cfd0b9c0755ea",
-   "wp": "0efb39b63766263c042cfd0b9c0755ea"
-  },
-  "Computational mathematics/Linear algebra/Mahalanobis distance.md": {
-   "sb": "d24d57c35aca34f1c992d6c1e73f8bdc",
-   "wp": "d24d57c35aca34f1c992d6c1e73f8bdc"
-  },
-  "Computational mathematics/Linear algebra/Matrices as transformations.md": {
-   "sb": "004611659d4634ce9d9204f281452cb4",
-   "wp": "004611659d4634ce9d9204f281452cb4"
-  },
-  "Computational mathematics/Linear algebra/Orthogonal matrices.md": {
-   "sb": "c16a78a79a6447e67ae974462092d6b0",
-   "wp": "c16a78a79a6447e67ae974462092d6b0"
-  },
-  "Computational mathematics/Linear algebra/Orthonormal bases.md": {
-   "sb": "09135d24257ba4e30467ba22599659a4",
-   "wp": "09135d24257ba4e30467ba22599659a4"
-  },
-  "Computational mathematics/Linear algebra/Principal component analysis (PCA).md": {
-   "sb": "fdc4389495b1e126f9a91105f4dbd093",
-   "wp": "fdc4389495b1e126f9a91105f4dbd093"
-  },
-  "Computational mathematics/Linear algebra/QR decomposition.md": {
-   "sb": "c0e2e82e129e4a6bd8f051e5376a8120",
-   "wp": "c0e2e82e129e4a6bd8f051e5376a8120"
-  },
-  "Computational mathematics/Linear algebra/Quadratic forms.md": {
-   "sb": "9a7ea0d2466b528f6cc854a821358c5e",
-   "wp": "9a7ea0d2466b528f6cc854a821358c5e"
-  },
-  "Computational mathematics/Linear algebra/SVD worked example.md": {
-   "sb": "ab68c624b760346f89758e28d454536b",
-   "wp": "ab68c624b760346f89758e28d454536b"
-  },
-  "Computational mathematics/Linear algebra/Singular value decomposition (SVD).md": {
-   "sb": "970cc859945bd1f3834f8e0ce3f2950b",
-   "wp": "970cc859945bd1f3834f8e0ce3f2950b"
-  },
-  "Computational mathematics/Linear algebra/Solving linear equations (code).md": {
-   "sb": "cfab393cbeedbfc9dc0fc6f0530dd3fc",
-   "wp": "cfab393cbeedbfc9dc0fc6f0530dd3fc"
-  },
-  "Computational mathematics/Linear algebra/Span and rank.md": {
-   "sb": "221eead246ad73a8562eed8ce58141c9",
-   "wp": "221eead246ad73a8562eed8ce58141c9"
-  },
-  "Computational mathematics/Linear algebra/Trace and the matrix inner product.md": {
-   "sb": "5d6da79f500e79438fab667f204a8ee1",
-   "wp": "5d6da79f500e79438fab667f204a8ee1"
-  },
-  "Computational mathematics/Machine learning/Kernel functions.md": {
-   "sb": "29602e4a6f1f2429f353ab6fa14e78cd",
-   "wp": "29602e4a6f1f2429f353ab6fa14e78cd"
-  },
-  "Computational mathematics/Machine learning/Kernels and quadratic forms.md": {
-   "sb": "efb3abea4943e9f9d2481899fbc8d38b",
-   "wp": "efb3abea4943e9f9d2481899fbc8d38b"
-  },
-  "Computational mathematics/Machine learning/Kernels and the kernel trick.md": {
-   "sb": "6c42adbd774a1241b9d456fb877c9439",
-   "wp": "6c42adbd774a1241b9d456fb877c9439"
-  },
-  "Computational mathematics/Machine learning/Kernels as linear transformations.md": {
-   "sb": "fe35c59dea92ace44f56a5894bb5c5b5",
-   "wp": "fe35c59dea92ace44f56a5894bb5c5b5"
-  },
-  "Computational mathematics/Machine learning/RBF kernel.md": {
-   "sb": "1e2595159ca4ec392bf4fd51b1d5b8ce",
-   "wp": "1e2595159ca4ec392bf4fd51b1d5b8ce"
-  },
-  "Computational mathematics/Machine learning/Support vector machines.md": {
-   "sb": "6a8e8ce77a656648c65cc41c70ff37ef",
-   "wp": "6a8e8ce77a656648c65cc41c70ff37ef"
-  },
-  "Computational mathematics/Probability and statistics/Continuous random variables.md": {
-   "sb": "87042a0b676875baeddd0d3050c68708",
-   "wp": "87042a0b676875baeddd0d3050c68708"
-  },
-  "Computational mathematics/Probability and statistics/Correlation.md": {
-   "sb": "be219874bacc7ef23b99c58e777c79f7",
-   "wp": "be219874bacc7ef23b99c58e777c79f7"
-  },
-  "Computational mathematics/Probability and statistics/Covariance and covariance matrices.md": {
-   "sb": "30dbd73d933dc745c7d9d8576c0cfec7",
-   "wp": "30dbd73d933dc745c7d9d8576c0cfec7"
-  },
-  "Computational mathematics/Probability and statistics/Exploratory data analysis.md": {
-   "sb": "235347aeda93bde1c0462a3ed0baafc0",
-   "wp": "235347aeda93bde1c0462a3ed0baafc0"
-  },
-  "Computational mathematics/Probability and statistics/Gaussian integral.md": {
-   "sb": "052197159c05c73cd02ffdc2fd0d1a60",
-   "wp": "052197159c05c73cd02ffdc2fd0d1a60"
-  },
-  "Computational mathematics/Probability and statistics/Histogram moments, uniformity and entropy.md": {
-   "sb": "b19d3e36e44516ab235ad9d98acb91b3",
-   "wp": "b19d3e36e44516ab235ad9d98acb91b3"
-  },
-  "Computational mathematics/Probability and statistics/Law of large numbers.md": {
-   "sb": "bb21ec579ea723f8f5fff4b74a30bc27",
-   "wp": "bb21ec579ea723f8f5fff4b74a30bc27"
-  },
-  "Computational mathematics/Probability and statistics/Monte Carlo estimate of pi (code).md": {
-   "sb": "f38f3f0e7032b116b26e50036f5b504a",
-   "wp": "f38f3f0e7032b116b26e50036f5b504a"
-  },
-  "Computational mathematics/Probability and statistics/Normal distribution (notebook).md": {
-   "sb": "0957b581a3dbb94e94edf66564d7c29b",
-   "wp": "0957b581a3dbb94e94edf66564d7c29b"
-  },
-  "Computational mathematics/Probability and statistics/Normal distribution.md": {
-   "sb": "0120ba108e0357a7ecaed3db9833e9c3",
-   "wp": "0120ba108e0357a7ecaed3db9833e9c3"
-  },
-  "Computational mathematics/Probability and statistics/Poisson distribution.md": {
-   "sb": "25ce1c19fe568fcf8427adceb4836fbe",
-   "wp": "25ce1c19fe568fcf8427adceb4836fbe"
-  },
-  "Computational mathematics/Probability and statistics/Probability definitions.md": {
-   "sb": "cdc33d65eac70fbf26126571b4ec5de4",
-   "wp": "cdc33d65eac70fbf26126571b4ec5de4"
-  },
-  "Computational mathematics/Probability and statistics/Stirling's approximation.md": {
-   "sb": "a4da72cfdd97fb18a0b045853723aa41",
-   "wp": "a4da72cfdd97fb18a0b045853723aa41"
-  },
-  "Computational mathematics/Probability and statistics/Variance and standard deviation.md": {
-   "sb": "d5d29476069f67606aae3c645d1b1019",
-   "wp": "d5d29476069f67606aae3c645d1b1019"
-  },
-  "Computational mathematics/Reading maths books/How maths books are structured.md": {
-   "sb": "cb9d147d5bee9ca383108c69c00d3e94",
-   "wp": "cb9d147d5bee9ca383108c69c00d3e94"
-  },
-  "Computational mathematics/Reading maths books/How to read maths books (example).md": {
-   "sb": "7e29ce6f936248ed5581c4b2b3b50908",
-   "wp": "7e29ce6f936248ed5581c4b2b3b50908"
-  },
-  "Computational mathematics/Trigonometry/Arc length.md": {
-   "sb": "48bfec7707d14e02b06b334590f74f8c",
-   "wp": "48bfec7707d14e02b06b334590f74f8c"
-  },
-  "Computational mathematics/Trigonometry/Circumcircle rule.md": {
-   "sb": "1772879acdc0203fd3053a0478a69038",
-   "wp": "1772879acdc0203fd3053a0478a69038"
-  },
-  "Computational mathematics/Trigonometry/Compound angles.md": {
-   "sb": "52d10ddb1cbef2fcad0b040fb426f278",
-   "wp": "52d10ddb1cbef2fcad0b040fb426f278"
-  },
-  "Computational mathematics/Trigonometry/Cosine rule with vectors.md": {
-   "sb": "3adb4e5f6a87a12a9ba57a1b38bbec93",
-   "wp": "3adb4e5f6a87a12a9ba57a1b38bbec93"
-  },
-  "Computational mathematics/Trigonometry/Cosine rule.md": {
-   "sb": "c168a72e3eb8e938c91f049bd4e2dbf4",
-   "wp": "c168a72e3eb8e938c91f049bd4e2dbf4"
-  },
-  "Computational mathematics/Trigonometry/General solutions of trigonometric equations.md": {
-   "sb": "5a2587da16ede5dbb789e767aed7f0b4",
-   "wp": "5a2587da16ede5dbb789e767aed7f0b4"
-  },
-  "Computational mathematics/Trigonometry/Heron's formula.md": {
-   "sb": "dcdfde8930bb49680c7b0ed1558bf0ff",
-   "wp": "dcdfde8930bb49680c7b0ed1558bf0ff"
-  },
-  "Computational mathematics/Trigonometry/Incircle rule.md": {
-   "sb": "93e14c449d43a52bd58ba10fabeb2303",
-   "wp": "93e14c449d43a52bd58ba10fabeb2303"
-  },
-  "Computational mathematics/Trigonometry/Inscribed angle theorems.md": {
-   "sb": "56b495b89942d2e72e960f228b936cbb",
-   "wp": "56b495b89942d2e72e960f228b936cbb"
-  },
-  "Computational mathematics/Trigonometry/Jacobian of polar coordinates.md": {
-   "sb": "c7ad29c0eeca1370ccab1eb8f9845e6c",
-   "wp": "c7ad29c0eeca1370ccab1eb8f9845e6c"
-  },
-  "Computational mathematics/Trigonometry/Polar coordinates.md": {
-   "sb": "84cdfa9cf704aac4e2750e693220bcab",
-   "wp": "84cdfa9cf704aac4e2750e693220bcab"
-  },
-  "Computational mathematics/Trigonometry/Principal angles.md": {
-   "sb": "4e9191c08266fdb4328c16d28f2b1441",
-   "wp": "4e9191c08266fdb4328c16d28f2b1441"
-  },
-  "Computational mathematics/Trigonometry/Sine and cosine waves.md": {
-   "sb": "856a0eeeceab5a9b631021364e66a01c",
-   "wp": "856a0eeeceab5a9b631021364e66a01c"
-  },
-  "Computational mathematics/Trigonometry/Sine rule.md": {
-   "sb": "16c138ce1f42ddaffa485cbe281c0c00",
-   "wp": "16c138ce1f42ddaffa485cbe281c0c00"
-  },
-  "Computational mathematics/Trigonometry/Trigonometric identities.md": {
-   "sb": "e56c3879eae48ec78617893789d7bf0b",
-   "wp": "e56c3879eae48ec78617893789d7bf0b"
-  },
-  "Computational mathematics/Trigonometry/Trigonometry terminology.md": {
-   "sb": "6689785206df34675bbeca4cb7ed13c8",
-   "wp": "6689785206df34675bbeca4cb7ed13c8"
+   "sb": "2d8cdd40596309fea7ffcf330b6db33e",
+   "wp": "786982270fc0c88efc5bd6352f15a584"
+  },
+  "Mathematics/Algebra and combinatorics/Binomial theorem.md": {
+   "sb": "7cfe1777213de80293a269b7bc68b7d8",
+   "wp": "7cfe1777213de80293a269b7bc68b7d8"
+  },
+  "Mathematics/Algebra and combinatorics/Partial fraction decomposition.md": {
+   "sb": "71ba592050055958cca9379b37932fee",
+   "wp": "71ba592050055958cca9379b37932fee"
+  },
+  "Mathematics/Algebra and combinatorics/Polynomial division.md": {
+   "sb": "bc9ca3819c0915fb5b4c5422ab05f435",
+   "wp": "bc9ca3819c0915fb5b4c5422ab05f435"
+  },
+  "Mathematics/Algebra and combinatorics/index.md": {
+   "sb": "ca1e944ed2a8fd6b24648090c1b9c033",
+   "wp": "21d1355b243ff6a925179ce54868707c"
+  },
+  "Mathematics/Calculus/Angular frequency.md": {
+   "sb": "a1d4b16b31ff0d6bc45dc8d813c81a53",
+   "wp": "a1d4b16b31ff0d6bc45dc8d813c81a53"
+  },
+  "Mathematics/Calculus/Curvature of a curve.md": {
+   "sb": "17f6906eda0f3dbc91f62ad9d0c43815",
+   "wp": "17f6906eda0f3dbc91f62ad9d0c43815"
+  },
+  "Mathematics/Calculus/Differentiability.md": {
+   "sb": "dda2cc8e633e12abdeaf668b3b86128c",
+   "wp": "dda2cc8e633e12abdeaf668b3b86128c"
+  },
+  "Mathematics/Calculus/Differentiation at a cusp.md": {
+   "sb": "186072e2ce331cf1716bf0aa1c0bc2ae",
+   "wp": "186072e2ce331cf1716bf0aa1c0bc2ae"
+  },
+  "Mathematics/Calculus/Ellipse perimeter and arc length.md": {
+   "sb": "cce3aa20039372ab5b574d2ca0dc14d9",
+   "wp": "cce3aa20039372ab5b574d2ca0dc14d9"
+  },
+  "Mathematics/Calculus/Euler's formula.md": {
+   "sb": "fbaf1d1f98eb0289cf3b9845fb5595ff",
+   "wp": "fbaf1d1f98eb0289cf3b9845fb5595ff"
+  },
+  "Mathematics/Calculus/Famous inverse functions (code).md": {
+   "sb": "fdfb23dd28e25ca3d2abfce3c1090d92",
+   "wp": "fdfb23dd28e25ca3d2abfce3c1090d92"
+  },
+  "Mathematics/Calculus/Fourier series example with period 4.md": {
+   "sb": "951aee438ce6fce36ce0d571476cd58f",
+   "wp": "951aee438ce6fce36ce0d571476cd58f"
+  },
+  "Mathematics/Calculus/Fourier series symmetry - even and odd harmonics.md": {
+   "sb": "b4d1a3649dbf526b010c29ef50231de9",
+   "wp": "b4d1a3649dbf526b010c29ef50231de9"
+  },
+  "Mathematics/Calculus/Gradient and the dot product.md": {
+   "sb": "af28313cdcab2b1fea383d095dec29b5",
+   "wp": "af28313cdcab2b1fea383d095dec29b5"
+  },
+  "Mathematics/Calculus/Hessian and Jacobian.md": {
+   "sb": "178a60920ee127f8b07e02e6af6a55ce",
+   "wp": "178a60920ee127f8b07e02e6af6a55ce"
+  },
+  "Mathematics/Calculus/Hessian as a quadratic form.md": {
+   "sb": "1b6e2925f0a9106e602afea541efb477",
+   "wp": "1b6e2925f0a9106e602afea541efb477"
+  },
+  "Mathematics/Calculus/Hyperbolic functions.md": {
+   "sb": "0a37c33e525143d46ba14091a34addb8",
+   "wp": "0a37c33e525143d46ba14091a34addb8"
+  },
+  "Mathematics/Calculus/Integration by substitution examples.md": {
+   "sb": "8254bb33ef3cb09dd2d8afd04a3cb4db",
+   "wp": "8254bb33ef3cb09dd2d8afd04a3cb4db"
+  },
+  "Mathematics/Calculus/Integration rules and proofs.md": {
+   "sb": "c10b13cb50f688c21df7246142cd2679",
+   "wp": "c10b13cb50f688c21df7246142cd2679"
+  },
+  "Mathematics/Calculus/Integration rules.md": {
+   "sb": "dbe4542d8ba0259f4fbdc562969f68ee",
+   "wp": "dbe4542d8ba0259f4fbdc562969f68ee"
+  },
+  "Mathematics/Calculus/Integration vs differentiation of signals.md": {
+   "sb": "189b86cc5bd1ef37c0f48d23c3f8caa5",
+   "wp": "189b86cc5bd1ef37c0f48d23c3f8caa5"
+  },
+  "Mathematics/Calculus/Jacobian of polar coordinates.md": {
+   "sb": "2d7f3f1815c125bcd4a2a220d8895acb",
+   "wp": "2d7f3f1815c125bcd4a2a220d8895acb"
+  },
+  "Mathematics/Calculus/Law of natural growth.md": {
+   "sb": "f706d644a34f57e70936ebac8b6441a1",
+   "wp": "f706d644a34f57e70936ebac8b6441a1"
+  },
+  "Mathematics/Calculus/Linearity definition.md": {
+   "sb": "3976193582df780cd3682586f2d27061",
+   "wp": "3976193582df780cd3682586f2d27061"
+  },
+  "Mathematics/Calculus/Multivariable calculus.md": {
+   "sb": "2e3c3063b1a147eaf4ba9dbb5128b431",
+   "wp": "2e3c3063b1a147eaf4ba9dbb5128b431"
+  },
+  "Mathematics/Calculus/Multivariate chain rule.md": {
+   "sb": "e8f86016dc72fdcf439904806283a95d",
+   "wp": "e8f86016dc72fdcf439904806283a95d"
+  },
+  "Mathematics/Calculus/Particular integral.md": {
+   "sb": "e84d99fda8a24b0f2b1f68d555caddfd",
+   "wp": "e84d99fda8a24b0f2b1f68d555caddfd"
+  },
+  "Mathematics/Calculus/Picturing higher-dimensional integrals.md": {
+   "sb": "9d8fe8a5daf24b3e55c9c28ba5665534",
+   "wp": "9d8fe8a5daf24b3e55c9c28ba5665534"
+  },
+  "Mathematics/Calculus/Power identity (code).md": {
+   "sb": "e5392ec6b1b5accd689c20c0dc5f510c",
+   "wp": "e5392ec6b1b5accd689c20c0dc5f510c"
+  },
+  "Mathematics/Calculus/Projectile parabola in vertex form.md": {
+   "sb": "a8a5fa3c0447e7f72a586fc1b1253a88",
+   "wp": "a8a5fa3c0447e7f72a586fc1b1253a88"
+  },
+  "Mathematics/Calculus/Slope fields.md": {
+   "sb": "e1bd4fcd71b81608f45be63e09ad1a83",
+   "wp": "e1bd4fcd71b81608f45be63e09ad1a83"
+  },
+  "Mathematics/Calculus/Surface area by integration.md": {
+   "sb": "f7530ffda8498e8e4d7d5f8939dd55d3",
+   "wp": "f7530ffda8498e8e4d7d5f8939dd55d3"
+  },
+  "Mathematics/Calculus/Tangent and secant lines.md": {
+   "sb": "c1a620a766e6208cad9699ca1ec02e6d",
+   "wp": "c1a620a766e6208cad9699ca1ec02e6d"
+  },
+  "Mathematics/Calculus/Taylor and Maclaurin series.md": {
+   "sb": "091adce69b079dfa022b7e37851a9596",
+   "wp": "091adce69b079dfa022b7e37851a9596"
+  },
+  "Mathematics/Calculus/Taylor expansion (code).md": {
+   "sb": "963e02c5e277fac677a78b668bc48da9",
+   "wp": "963e02c5e277fac677a78b668bc48da9"
+  },
+  "Mathematics/Calculus/Taylor series and the max-min test.md": {
+   "sb": "e5fbd1109650fb79877fb72af1536bd1",
+   "wp": "e5fbd1109650fb79877fb72af1536bd1"
+  },
+  "Mathematics/Calculus/The number e.md": {
+   "sb": "3128be539b6f556ebfe06284550f5a5a",
+   "wp": "3128be539b6f556ebfe06284550f5a5a"
+  },
+  "Mathematics/Calculus/index.md": {
+   "sb": "56d063ea2ce1fe2e0d5a3ab9c788e67b",
+   "wp": "49c0acdb06c6a222b72619c2f66a8516"
+  },
+  "Mathematics/Linear algebra/Algebraic properties of matrix operations.md": {
+   "sb": "7c1a1c8b4e02e81e32922e7ff163b93d",
+   "wp": "7c1a1c8b4e02e81e32922e7ff163b93d"
+  },
+  "Mathematics/Linear algebra/Change of basis.md": {
+   "sb": "3028494d9f206dd34c923fb65685b5b6",
+   "wp": "3028494d9f206dd34c923fb65685b5b6"
+  },
+  "Mathematics/Linear algebra/Cholesky factorization.md": {
+   "sb": "dbc01244cf2eb4b8a61f55c614cc8298",
+   "wp": "dbc01244cf2eb4b8a61f55c614cc8298"
+  },
+  "Mathematics/Linear algebra/Determinant - geometric interpretation.md": {
+   "sb": "46d1939d7bedf735e0de6128e8beed70",
+   "wp": "46d1939d7bedf735e0de6128e8beed70"
+  },
+  "Mathematics/Linear algebra/Determinant and inverse.md": {
+   "sb": "6f69a38ea95426de05faba3ee328aebb",
+   "wp": "6f69a38ea95426de05faba3ee328aebb"
+  },
+  "Mathematics/Linear algebra/Determinant of a 2x2 matrix.md": {
+   "sb": "07ae327709b2306302de48af48da15d0",
+   "wp": "07ae327709b2306302de48af48da15d0"
+  },
+  "Mathematics/Linear algebra/Determinant of a 3x3 matrix.md": {
+   "sb": "140c2332e038caf2add4c6197f2cfb6e",
+   "wp": "140c2332e038caf2add4c6197f2cfb6e"
+  },
+  "Mathematics/Linear algebra/Determinant properties.md": {
+   "sb": "d73ce886d6f09b4c0730ad09d6ed5540",
+   "wp": "d73ce886d6f09b4c0730ad09d6ed5540"
+  },
+  "Mathematics/Linear algebra/Dot and cross products.md": {
+   "sb": "a0d97d232d276dc03d72b3e1235bc3d3",
+   "wp": "a0d97d232d276dc03d72b3e1235bc3d3"
+  },
+  "Mathematics/Linear algebra/Eigenvalues and the spectral theorem.md": {
+   "sb": "560e262aa22385e5c9f4face89413219",
+   "wp": "560e262aa22385e5c9f4face89413219"
+  },
+  "Mathematics/Linear algebra/Ellipse geometry.md": {
+   "sb": "5d349e51ebe9e816dcc76d690fbe9aef",
+   "wp": "5d349e51ebe9e816dcc76d690fbe9aef"
+  },
+  "Mathematics/Linear algebra/Hyperplanes.md": {
+   "sb": "e8630f1174b247ca45cfaa70930c6cce",
+   "wp": "e8630f1174b247ca45cfaa70930c6cce"
+  },
+  "Mathematics/Linear algebra/LU decomposition intuition.md": {
+   "sb": "e660d4b1682c6c1ad3ee18c9d3241bbf",
+   "wp": "e660d4b1682c6c1ad3ee18c9d3241bbf"
+  },
+  "Mathematics/Linear algebra/LU decomposition.md": {
+   "sb": "98f84acf01e9d2c1c3ad84ca41fe924d",
+   "wp": "98f84acf01e9d2c1c3ad84ca41fe924d"
+  },
+  "Mathematics/Linear algebra/Linear systems of equations.md": {
+   "sb": "f19453851343a7f15f4d54cf7a60e013",
+   "wp": "f19453851343a7f15f4d54cf7a60e013"
+  },
+  "Mathematics/Linear algebra/Linear transformations - scaling and rotation.md": {
+   "sb": "5edb83ae2f3976921fe2890c1635259e",
+   "wp": "5edb83ae2f3976921fe2890c1635259e"
+  },
+  "Mathematics/Linear algebra/Matrices as transformations.md": {
+   "sb": "06049f83fe03d5d19e74d94adc8f77ba",
+   "wp": "06049f83fe03d5d19e74d94adc8f77ba"
+  },
+  "Mathematics/Linear algebra/Orthogonal matrices.md": {
+   "sb": "f76b89a04e5ee936fc08eb1a29ae1d94",
+   "wp": "f76b89a04e5ee936fc08eb1a29ae1d94"
+  },
+  "Mathematics/Linear algebra/Orthonormal bases.md": {
+   "sb": "70b9beb14815ac2c6096c72776844e73",
+   "wp": "70b9beb14815ac2c6096c72776844e73"
+  },
+  "Mathematics/Linear algebra/Principal component analysis (PCA).md": {
+   "sb": "4caab7ff263b8f88155fabb3af7efa2f",
+   "wp": "4caab7ff263b8f88155fabb3af7efa2f"
+  },
+  "Mathematics/Linear algebra/QR decomposition.md": {
+   "sb": "0e4b12ab0c446ea454f1efa58d4825c1",
+   "wp": "0e4b12ab0c446ea454f1efa58d4825c1"
+  },
+  "Mathematics/Linear algebra/Quadratic forms.md": {
+   "sb": "4b164c51b559716cc4bd90be085c7913",
+   "wp": "4b164c51b559716cc4bd90be085c7913"
+  },
+  "Mathematics/Linear algebra/SVD worked example.md": {
+   "sb": "18c8babf5373e7785f629be280afeb21",
+   "wp": "18c8babf5373e7785f629be280afeb21"
+  },
+  "Mathematics/Linear algebra/Singular value decomposition (SVD).md": {
+   "sb": "e496f9f79b7ec75442e84f1d95a2c501",
+   "wp": "e496f9f79b7ec75442e84f1d95a2c501"
+  },
+  "Mathematics/Linear algebra/Solving linear equations (code).md": {
+   "sb": "13eabbe7daf0d2d876456d176fd72407",
+   "wp": "13eabbe7daf0d2d876456d176fd72407"
+  },
+  "Mathematics/Linear algebra/Span and rank.md": {
+   "sb": "e4b19722661aad73e8ef086b61c4d461",
+   "wp": "e4b19722661aad73e8ef086b61c4d461"
+  },
+  "Mathematics/Linear algebra/Trace and the matrix inner product.md": {
+   "sb": "87c6868d4aa7665609cbc2b1b3973703",
+   "wp": "87c6868d4aa7665609cbc2b1b3973703"
+  },
+  "Mathematics/Linear algebra/index.md": {
+   "sb": "b78ad670227825da7f90171e0cbfa6de",
+   "wp": "238303c89e7a3f63f4e39dd0ec9b4265"
+  },
+  "Mathematics/Numerical methods/Central finite difference.md": {
+   "sb": "ccefd95a0b1b6a4bb09e44e307b712d8",
+   "wp": "ccefd95a0b1b6a4bb09e44e307b712d8"
+  },
+  "Mathematics/Numerical methods/Finite-difference numerical differentiation.md": {
+   "sb": "4c7b86e971c7199fa8c4ef9a36e09bc1",
+   "wp": "4c7b86e971c7199fa8c4ef9a36e09bc1"
+  },
+  "Mathematics/Numerical methods/Fixed-point iteration methods.md": {
+   "sb": "02ad1d0a95fced37ec593a3c25f77e8b",
+   "wp": "02ad1d0a95fced37ec593a3c25f77e8b"
+  },
+  "Mathematics/Numerical methods/Horner's method and recurrence.md": {
+   "sb": "bd2171e8d76824c8bb364212cb7c3342",
+   "wp": "bd2171e8d76824c8bb364212cb7c3342"
+  },
+  "Mathematics/Numerical methods/How computers compute roots and powers.md": {
+   "sb": "00f93eb1286a7f3951dc187a74d17909",
+   "wp": "00f93eb1286a7f3951dc187a74d17909"
+  },
+  "Mathematics/Numerical methods/Lagrange interpolation.md": {
+   "sb": "4234cffd659d0cfe4b1f323e8a2d2799",
+   "wp": "4234cffd659d0cfe4b1f323e8a2d2799"
+  },
+  "Mathematics/Numerical methods/Newton's method (code).md": {
+   "sb": "b6ca5faebaf8828ea3bd8556ba612d27",
+   "wp": "b6ca5faebaf8828ea3bd8556ba612d27"
+  },
+  "Mathematics/Numerical methods/Newton's method convergence.md": {
+   "sb": "566839b81f24f925025cc146f322082e",
+   "wp": "566839b81f24f925025cc146f322082e"
+  },
+  "Mathematics/Numerical methods/Simpson's rule.md": {
+   "sb": "1694e2219e3d3013ca3ee9f15ff2f84c",
+   "wp": "1694e2219e3d3013ca3ee9f15ff2f84c"
+  },
+  "Mathematics/Numerical methods/Trapezoidal rule.md": {
+   "sb": "beca44b9a42b4d03b8487f29167c7bcc",
+   "wp": "beca44b9a42b4d03b8487f29167c7bcc"
+  },
+  "Mathematics/Numerical methods/index.md": {
+   "sb": "b8981adadb7373b2011a70d6309dc1f8",
+   "wp": "619ee02ad035a3a45101df94f39e9d2a"
+  },
+  "Mathematics/Probability and statistics/Binomial and geometric distributions.md": {
+   "sb": "c498afe258cf62bfad07a538b574065b",
+   "wp": "c498afe258cf62bfad07a538b574065b"
+  },
+  "Mathematics/Probability and statistics/Continuous random variables.md": {
+   "sb": "6b9e5ee8a41a5ed6ca27be1ec54429d7",
+   "wp": "6b9e5ee8a41a5ed6ca27be1ec54429d7"
+  },
+  "Mathematics/Probability and statistics/Correlation.md": {
+   "sb": "a55479e3f8446752c46e5625e317360b",
+   "wp": "a55479e3f8446752c46e5625e317360b"
+  },
+  "Mathematics/Probability and statistics/Covariance and covariance matrices.md": {
+   "sb": "11bbc665fff2af017dd93e115b50924b",
+   "wp": "11bbc665fff2af017dd93e115b50924b"
+  },
+  "Mathematics/Probability and statistics/Exploratory data analysis.md": {
+   "sb": "45d13d22cc48ad2a36c413532d7ae504",
+   "wp": "45d13d22cc48ad2a36c413532d7ae504"
+  },
+  "Mathematics/Probability and statistics/Gaussian integral.md": {
+   "sb": "5ac5775ff9d11ad57f31ae2787ecdde0",
+   "wp": "5ac5775ff9d11ad57f31ae2787ecdde0"
+  },
+  "Mathematics/Probability and statistics/Histogram moments, uniformity and entropy.md": {
+   "sb": "8c959e29390e6aba240222dbbefae77d",
+   "wp": "8c959e29390e6aba240222dbbefae77d"
+  },
+  "Mathematics/Probability and statistics/Law of large numbers.md": {
+   "sb": "ea074492df4847dac40ac86584558ace",
+   "wp": "ea074492df4847dac40ac86584558ace"
+  },
+  "Mathematics/Probability and statistics/Mahalanobis distance.md": {
+   "sb": "327373ddb4d9df1e906e0f9bc9dca316",
+   "wp": "327373ddb4d9df1e906e0f9bc9dca316"
+  },
+  "Mathematics/Probability and statistics/Monte Carlo estimate of pi (code).md": {
+   "sb": "70e333ab1bcfcf69607006f6d4c99aed",
+   "wp": "70e333ab1bcfcf69607006f6d4c99aed"
+  },
+  "Mathematics/Probability and statistics/Normal distribution (notebook).md": {
+   "sb": "56b1e9594dd32edfbcfd34d8127b4b23",
+   "wp": "56b1e9594dd32edfbcfd34d8127b4b23"
+  },
+  "Mathematics/Probability and statistics/Normal distribution.md": {
+   "sb": "df0f56836bf48ad65c3cf573b88efdd3",
+   "wp": "df0f56836bf48ad65c3cf573b88efdd3"
+  },
+  "Mathematics/Probability and statistics/Poisson distribution.md": {
+   "sb": "fb78a3ea286bc66c6939225daf558471",
+   "wp": "fb78a3ea286bc66c6939225daf558471"
+  },
+  "Mathematics/Probability and statistics/Probability definitions.md": {
+   "sb": "0f60a33965cb0ea860c5f30d12fceac6",
+   "wp": "0f60a33965cb0ea860c5f30d12fceac6"
+  },
+  "Mathematics/Probability and statistics/Stirling's approximation.md": {
+   "sb": "9707e642fabbb21124338bb541f23472",
+   "wp": "9707e642fabbb21124338bb541f23472"
+  },
+  "Mathematics/Probability and statistics/Variance and standard deviation.md": {
+   "sb": "62eb11d640dfde10f049caf1ad4e987e",
+   "wp": "62eb11d640dfde10f049caf1ad4e987e"
+  },
+  "Mathematics/Probability and statistics/index.md": {
+   "sb": "43b4d18480f01a75be5f0688fb1af6bd",
+   "wp": "83a0a2fa0f41f42f380c328539c14063"
+  },
+  "Mathematics/Reading maths books/How maths books are structured.md": {
+   "sb": "2dc88bf2ac2c5c0cff7779b067890448",
+   "wp": "2dc88bf2ac2c5c0cff7779b067890448"
+  },
+  "Mathematics/Reading maths books/How to read maths books (example).md": {
+   "sb": "dbe6fc6bda2127d23cd9c4fd7bb6eb93",
+   "wp": "dbe6fc6bda2127d23cd9c4fd7bb6eb93"
+  },
+  "Mathematics/Reading maths books/index.md": {
+   "sb": "e9fd47261a265cdc9f0ae90a2334e2a2",
+   "wp": "0ec829af7852aa46871899a0a85d1d6f"
+  },
+  "Mathematics/Trigonometry/Arc length.md": {
+   "sb": "3b2dd435c79662de9feb9c3561f971de",
+   "wp": "3b2dd435c79662de9feb9c3561f971de"
+  },
+  "Mathematics/Trigonometry/Circle terms.md": {
+   "sb": "27916f62a66a4cd7285272757dc0c173",
+   "wp": "27916f62a66a4cd7285272757dc0c173"
+  },
+  "Mathematics/Trigonometry/Circumcircle rule.md": {
+   "sb": "3021ee2cf36a2d7e7e96ce4cf90de8e3",
+   "wp": "3021ee2cf36a2d7e7e96ce4cf90de8e3"
+  },
+  "Mathematics/Trigonometry/Compound angles.md": {
+   "sb": "305618e7930091535f5000b9fb6cea88",
+   "wp": "305618e7930091535f5000b9fb6cea88"
+  },
+  "Mathematics/Trigonometry/Cosine rule with vectors.md": {
+   "sb": "6684d9f472868c9a74b7097f54ae0f02",
+   "wp": "6684d9f472868c9a74b7097f54ae0f02"
+  },
+  "Mathematics/Trigonometry/Cosine rule.md": {
+   "sb": "9cca860bad4ed48ede16f2d87d3f8463",
+   "wp": "9cca860bad4ed48ede16f2d87d3f8463"
+  },
+  "Mathematics/Trigonometry/General solutions of trigonometric equations.md": {
+   "sb": "0195720cd6d7bfcbfc91fd9e4ffd89ac",
+   "wp": "0195720cd6d7bfcbfc91fd9e4ffd89ac"
+  },
+  "Mathematics/Trigonometry/Heron's formula.md": {
+   "sb": "8436f66e1848df46696b1020c41a3eb6",
+   "wp": "8436f66e1848df46696b1020c41a3eb6"
+  },
+  "Mathematics/Trigonometry/Incircle rule.md": {
+   "sb": "c8dd3fdd5561e0775a954cd6d6a66277",
+   "wp": "c8dd3fdd5561e0775a954cd6d6a66277"
+  },
+  "Mathematics/Trigonometry/Inscribed angle theorems.md": {
+   "sb": "3f50c3ed179a26e7e0a8186b4d11be45",
+   "wp": "3f50c3ed179a26e7e0a8186b4d11be45"
+  },
+  "Mathematics/Trigonometry/Polar coordinates.md": {
+   "sb": "a0855fef099c3d8e4922abf6d4983f86",
+   "wp": "a0855fef099c3d8e4922abf6d4983f86"
+  },
+  "Mathematics/Trigonometry/Principal angles.md": {
+   "sb": "0d9fed1537984182c68010348560a316",
+   "wp": "0d9fed1537984182c68010348560a316"
+  },
+  "Mathematics/Trigonometry/Sine and cosine waves.md": {
+   "sb": "7784681c3e6f69cc0144e9e6b67fde1d",
+   "wp": "7784681c3e6f69cc0144e9e6b67fde1d"
+  },
+  "Mathematics/Trigonometry/Sine rule.md": {
+   "sb": "b8ce55ef4658458c86561d0f75b2ce30",
+   "wp": "b8ce55ef4658458c86561d0f75b2ce30"
+  },
+  "Mathematics/Trigonometry/Trigonometric identities.md": {
+   "sb": "5b81dd1d21d84907cfece08c18ca030c",
+   "wp": "5b81dd1d21d84907cfece08c18ca030c"
+  },
+  "Mathematics/Trigonometry/Trigonometry terminology.md": {
+   "sb": "077410adbcb312cbdb039658a6fbc779",
+   "wp": "077410adbcb312cbdb039658a6fbc779"
+  },
+  "Mathematics/Trigonometry/index.md": {
+   "sb": "1b5f80edd4345dba66de07851f1eb0f2",
+   "wp": "135cad3e70a1ff0d5cc29dbafcf066b4"
+  },
+  "Mathematics/index.md": {
+   "sb": "de5d3ba197f71eca652963dec15609ad",
+   "wp": "90ea893805f0ff31b8a3154b6cd7ac13"
   },
   "Programming/Array and sequence problems/Container with most water.md": {
-   "sb": "ba39b9d715b80a693d2ab063ba9ffb1c",
-   "wp": "ba39b9d715b80a693d2ab063ba9ffb1c"
+   "sb": "c8b385a420a517467f9aadfe924e4248",
+   "wp": "c8b385a420a517467f9aadfe924e4248"
   },
   "Programming/Array and sequence problems/Largest rectangle in histogram.md": {
-   "sb": "6cdda8085adb1f81a9b5572b840b6fde",
-   "wp": "6cdda8085adb1f81a9b5572b840b6fde"
+   "sb": "4e91712a50e4e165e46b7af9f5a34c38",
+   "wp": "4e91712a50e4e165e46b7af9f5a34c38"
   },
   "Programming/Array and sequence problems/Median of sorted arrays.md": {
-   "sb": "5279513297c63c5dc80fcdb71bbd20a4",
-   "wp": "5279513297c63c5dc80fcdb71bbd20a4"
+   "sb": "83a336e9719070d4e4fdd78d1d606815",
+   "wp": "83a336e9719070d4e4fdd78d1d606815"
   },
   "Programming/Array and sequence problems/Search rotated sorted array.md": {
-   "sb": "6efcc31c5d089b8e1a3be0948708e10c",
-   "wp": "6efcc31c5d089b8e1a3be0948708e10c"
+   "sb": "8a62d05ce8bcc10af15d9da49df73b84",
+   "wp": "8a62d05ce8bcc10af15d9da49df73b84"
   },
   "Programming/Array and sequence problems/Trapping rain water.md": {
-   "sb": "8e8807e08c0cefe8dc194a47f3bfcfb5",
-   "wp": "8e8807e08c0cefe8dc194a47f3bfcfb5"
+   "sb": "41cf05769b62de5f49fd5c8c6845bb96",
+   "wp": "41cf05769b62de5f49fd5c8c6845bb96"
+  },
+  "Programming/Array and sequence problems/index.md": {
+   "sb": "2f0988e0aaf80665ef6d4cb5419502cd",
+   "wp": "88f351f1921a17f346d29d97d5eb4a89"
   },
   "Programming/Backtracking/Flood fill.md": {
-   "sb": "776c5c77a9221f4aa2629a666aa6db1a",
-   "wp": "776c5c77a9221f4aa2629a666aa6db1a"
+   "sb": "5dadf42546b431bba5091061767139e5",
+   "wp": "5dadf42546b431bba5091061767139e5"
   },
   "Programming/Backtracking/Permutations (backtracking).md": {
-   "sb": "208269d5785f2df2d747798e2c6d2cb4",
-   "wp": "208269d5785f2df2d747798e2c6d2cb4"
+   "sb": "b837447d18663fa0881606e1dc0bd079",
+   "wp": "b837447d18663fa0881606e1dc0bd079"
   },
   "Programming/Backtracking/Subsets (backtracking).md": {
-   "sb": "c01968703239e54db0154e9e25f56c30",
-   "wp": "c01968703239e54db0154e9e25f56c30"
+   "sb": "29981cebe2cf451331ef77e6b5ccaadf",
+   "wp": "29981cebe2cf451331ef77e6b5ccaadf"
+  },
+  "Programming/Backtracking/index.md": {
+   "sb": "37b09648b86022b3dc62d02863a0bceb",
+   "wp": "fb4a0eedb9eb12e23ce020ba9157b740"
   },
   "Programming/Binary trees/Binary tree height.md": {
-   "sb": "257a5c72950bf73279576b1902239b02",
-   "wp": "257a5c72950bf73279576b1902239b02"
+   "sb": "fe5acf52312e9b822fe2ac430ee18817",
+   "wp": "fe5acf52312e9b822fe2ac430ee18817"
   },
   "Programming/Binary trees/Binary tree.md": {
-   "sb": "2a1a21dbce21dcc840fa6330a46cc3a7",
-   "wp": "2a1a21dbce21dcc840fa6330a46cc3a7"
+   "sb": "ba9c1955ec971f1af896826056338e5c",
+   "wp": "ba9c1955ec971f1af896826056338e5c"
+  },
+  "Programming/Binary trees/index.md": {
+   "sb": "9202a628923efac8d882af5878d0eea2",
+   "wp": "dc3506e74712fab5500cd52c53128711"
   },
   "Programming/Bit operations/Binary division.md": {
-   "sb": "03668178f1d6751e240f1b082ae994ac",
-   "wp": "03668178f1d6751e240f1b082ae994ac"
+   "sb": "d93e0d55ae90afa27bfb62ebe1859486",
+   "wp": "d93e0d55ae90afa27bfb62ebe1859486"
   },
   "Programming/Bit operations/Binary fraction.md": {
-   "sb": "6e31798da2fa6d651960dfb335e7d98b",
-   "wp": "6e31798da2fa6d651960dfb335e7d98b"
+   "sb": "53afa9d70883a6550d4b88fd5e739af6",
+   "wp": "53afa9d70883a6550d4b88fd5e739af6"
   },
   "Programming/Bit operations/Binary multiply.md": {
-   "sb": "21bf00e9c677c947f7936d12e8641fd5",
-   "wp": "21bf00e9c677c947f7936d12e8641fd5"
+   "sb": "ff7f31c2e239185b0ced18c052beee68",
+   "wp": "ff7f31c2e239185b0ced18c052beee68"
   },
   "Programming/Bit operations/Binary subtract.md": {
-   "sb": "1c9ea699a2dcd2216373bb9fda70afde",
-   "wp": "1c9ea699a2dcd2216373bb9fda70afde"
+   "sb": "c17ef1cf0faa0cd0f11b7f2ea2ba2c60",
+   "wp": "c17ef1cf0faa0cd0f11b7f2ea2ba2c60"
   },
   "Programming/Bit operations/Binary sum.md": {
-   "sb": "e932cb012ae85278a6b5acbf715c3618",
-   "wp": "e932cb012ae85278a6b5acbf715c3618"
+   "sb": "a941c070ac22fbfa029e35034c41a83f",
+   "wp": "a941c070ac22fbfa029e35034c41a83f"
   },
   "Programming/Bit operations/Counting 1 bits.md": {
-   "sb": "d2a8b7e940d62821b3bf51ef30a6ec6e",
-   "wp": "d2a8b7e940d62821b3bf51ef30a6ec6e"
+   "sb": "3d1a325a5737bb4627e1d84a4c5bf297",
+   "wp": "3d1a325a5737bb4627e1d84a4c5bf297"
+  },
+  "Programming/Bit operations/index.md": {
+   "sb": "9403cbcfbe4d0bf9481cff0ddf9cedaf",
+   "wp": "f5e8faed442ecbe582a09fa07ce64974"
   },
   "Programming/CS notes/CPython interpreter.md": {
-   "sb": "ab01ce5885760e6722a1fc5cfec6b227",
-   "wp": "ab01ce5885760e6722a1fc5cfec6b227"
+   "sb": "21b1587d21cb2b22a27be9ed3a4f798d",
+   "wp": "21b1587d21cb2b22a27be9ed3a4f798d"
   },
   "Programming/CS notes/Complexity notations.md": {
-   "sb": "a69d09ac426de6c7b777a311e69c5df4",
-   "wp": "a69d09ac426de6c7b777a311e69c5df4"
+   "sb": "3155884c0dfee7ab36c94a770f882119",
+   "wp": "3155884c0dfee7ab36c94a770f882119"
   },
   "Programming/CS notes/Example of Redis RDB and S3.md": {
-   "sb": "2d49dfe5adf78a880270ca886e46847e",
-   "wp": "2d49dfe5adf78a880270ca886e46847e"
-  },
-  "Programming/CS notes/Modular arithmetic.md": {
-   "sb": "5c525ac6408f636d8d19ea0a8866f548",
-   "wp": "5c525ac6408f636d8d19ea0a8866f548"
+   "sb": "0b5bc2d467d533236cb9de634623d882",
+   "wp": "0b5bc2d467d533236cb9de634623d882"
   },
   "Programming/CS notes/Network protocols.md": {
-   "sb": "7769bc7e0aa75a62d8aa47e5706d6768",
-   "wp": "7769bc7e0aa75a62d8aa47e5706d6768"
+   "sb": "8fe2c7c52508b0afd7c77b3b04811c28",
+   "wp": "8fe2c7c52508b0afd7c77b3b04811c28"
   },
   "Programming/CS notes/Recurrence relations.md": {
-   "sb": "3021883a117742ab69c654122edfedbf",
-   "wp": "3021883a117742ab69c654122edfedbf"
+   "sb": "0860ca5856e76c3aba8e798d657fe6d8",
+   "wp": "0860ca5856e76c3aba8e798d657fe6d8"
   },
-  "Programming/CS notes/Top-down vs bottom-up.md": {
-   "sb": "1c69c64c4596d7dde87e75bdc986d491",
-   "wp": "1c69c64c4596d7dde87e75bdc986d491"
-  },
-  "Programming/Dynamic programming/Fast power.md": {
-   "sb": "8966e481f883c87fc008d24d8bd188a9",
-   "wp": "8966e481f883c87fc008d24d8bd188a9"
+  "Programming/CS notes/index.md": {
+   "sb": "20099e8066353274de741c42eed2001a",
+   "wp": "a6bec21d982d7ea7050dd6e1079680a6"
   },
   "Programming/Dynamic programming/House robber.md": {
-   "sb": "74e431cf19b776a651da8789556c650b",
-   "wp": "74e431cf19b776a651da8789556c650b"
+   "sb": "9bbf09311274588384350bf39ebf4f3d",
+   "wp": "9bbf09311274588384350bf39ebf4f3d"
   },
   "Programming/Dynamic programming/Knapsack.md": {
-   "sb": "513c534c3af169c0671f439a40c13464",
-   "wp": "513c534c3af169c0671f439a40c13464"
+   "sb": "d259b44d5e71f5966cbd62164a210357",
+   "wp": "d259b44d5e71f5966cbd62164a210357"
   },
   "Programming/Dynamic programming/Longest common substring.md": {
-   "sb": "a228bae34a7c7e3e61f378a6afeab1d1",
-   "wp": "a228bae34a7c7e3e61f378a6afeab1d1"
+   "sb": "e85d88c1476f1fbcd8ac6f436faf5dbb",
+   "wp": "e85d88c1476f1fbcd8ac6f436faf5dbb"
   },
   "Programming/Dynamic programming/Max profit.md": {
-   "sb": "1732b58b22267a110d0f3581d46c54ac",
-   "wp": "1732b58b22267a110d0f3581d46c54ac"
+   "sb": "cfeee6fd0d27a4b6e1c7b7afb6cd8d6a",
+   "wp": "cfeee6fd0d27a4b6e1c7b7afb6cd8d6a"
   },
   "Programming/Dynamic programming/Min coin change (dynamic programming).md": {
-   "sb": "88a69418ad634f76b5685cf98131429d",
-   "wp": "88a69418ad634f76b5685cf98131429d"
+   "sb": "e8dd89dd8419e49e4a6e85c095588805",
+   "wp": "e8dd89dd8419e49e4a6e85c095588805"
   },
-  "Programming/Dynamic programming/Tower of Hanoi.md": {
-   "sb": "1624a093168f530bbb1462127e6aad54",
-   "wp": "1624a093168f530bbb1462127e6aad54"
+  "Programming/Dynamic programming/Top-down vs bottom-up.md": {
+   "sb": "a74a3ebb39cf9f9e4211ae6321a46cc2",
+   "wp": "a74a3ebb39cf9f9e4211ae6321a46cc2"
+  },
+  "Programming/Dynamic programming/index.md": {
+   "sb": "230a657a576d1ae90c287b139c9b11ce",
+   "wp": "9618cb5e51a7f63c151203c33a10bfc8"
   },
   "Programming/Graph search and path finding/A-star search.md": {
-   "sb": "46d48b188ec3e6f39eab390360d34e31",
-   "wp": "46d48b188ec3e6f39eab390360d34e31"
+   "sb": "a4d5aeb261c43930c660bee346f0ddf1",
+   "wp": "a4d5aeb261c43930c660bee346f0ddf1"
   },
   "Programming/Graph search and path finding/Breadth-first search.md": {
-   "sb": "2f86a5e684ba5d36de7525859cd5f0d6",
-   "wp": "2f86a5e684ba5d36de7525859cd5f0d6"
+   "sb": "87ff6684b61b07484947739f27b6f45b",
+   "wp": "87ff6684b61b07484947739f27b6f45b"
   },
   "Programming/Graph search and path finding/Depth-first search.md": {
-   "sb": "64556e429723c29626039924a7f1b319",
-   "wp": "64556e429723c29626039924a7f1b319"
+   "sb": "0f06c3e3d11aa7c227a41ac9477d54cf",
+   "wp": "0f06c3e3d11aa7c227a41ac9477d54cf"
   },
   "Programming/Graph search and path finding/Dijkstra.md": {
-   "sb": "0fb49397545ec08a061ef696a6c25018",
-   "wp": "0fb49397545ec08a061ef696a6c25018"
+   "sb": "b7ee1146393b5474b7c04308ad2c9f03",
+   "wp": "b7ee1146393b5474b7c04308ad2c9f03"
   },
   "Programming/Graph search and path finding/Minimum spanning tree.md": {
-   "sb": "7029c5866d8e92736c1bdf14d474eb00",
-   "wp": "7029c5866d8e92736c1bdf14d474eb00"
+   "sb": "4e9838067facce5a3a5f2dce0a9195ab",
+   "wp": "4e9838067facce5a3a5f2dce0a9195ab"
   },
   "Programming/Graph search and path finding/Union-find.md": {
-   "sb": "bf2451d64148d502b1154e3bff7d4deb",
-   "wp": "bf2451d64148d502b1154e3bff7d4deb"
+   "sb": "4003a43e53f9c776ed545f8052ab5c18",
+   "wp": "4003a43e53f9c776ed545f8052ab5c18"
+  },
+  "Programming/Graph search and path finding/index.md": {
+   "sb": "6f6223d54407ef3d279bca778c55114d",
+   "wp": "2f731e2b89b4cb37704c3e5e6a6449d2"
   },
   "Programming/Greedy algorithms/Activity selection.md": {
-   "sb": "d40c702276b071512ab4383796fe7821",
-   "wp": "d40c702276b071512ab4383796fe7821"
+   "sb": "ffcf81086c8c16e77e472046c5437b4a",
+   "wp": "ffcf81086c8c16e77e472046c5437b4a"
   },
   "Programming/Greedy algorithms/Fractional knapsack.md": {
-   "sb": "27f22d469a0b03abb318874b92c85cfc",
-   "wp": "27f22d469a0b03abb318874b92c85cfc"
+   "sb": "32324f6a030bac737bf72660ca4631c9",
+   "wp": "32324f6a030bac737bf72660ca4631c9"
   },
   "Programming/Greedy algorithms/Greedy approach.md": {
-   "sb": "fc00698761cb8ca06bd34aa63e3e1a4d",
-   "wp": "fc00698761cb8ca06bd34aa63e3e1a4d"
+   "sb": "33468a71fa6f7af2f17d2de658461d30",
+   "wp": "33468a71fa6f7af2f17d2de658461d30"
   },
   "Programming/Greedy algorithms/Min coin change.md": {
-   "sb": "2d70c665455007a38e832e0dc93ba663",
-   "wp": "2d70c665455007a38e832e0dc93ba663"
+   "sb": "0d073e6c9b2f415bec61cafcf53bbb72",
+   "wp": "0d073e6c9b2f415bec61cafcf53bbb72"
+  },
+  "Programming/Greedy algorithms/index.md": {
+   "sb": "5ce3f81bf160ffe886e201a06c17e3e4",
+   "wp": "6c1b4a2c4265391c80620afe55c03e2e"
   },
   "Programming/Hash tables and prefix sums/2D prefix sum.md": {
-   "sb": "a2a3834b7591965f985a6ec45751245f",
-   "wp": "a2a3834b7591965f985a6ec45751245f"
+   "sb": "a2bf147263360613813a51ac0c1daa46",
+   "wp": "a2bf147263360613813a51ac0c1daa46"
   },
   "Programming/Hash tables and prefix sums/Counting with hash tables.md": {
-   "sb": "2b6bdf1bb66384018d3e72e219a464af",
-   "wp": "2b6bdf1bb66384018d3e72e219a464af"
+   "sb": "8e70fd31bb21af5bec85266e5de58c5e",
+   "wp": "8e70fd31bb21af5bec85266e5de58c5e"
   },
   "Programming/Hash tables and prefix sums/Cumulative statistic.md": {
-   "sb": "b0727f587cf5850b252d18a24171d48a",
-   "wp": "b0727f587cf5850b252d18a24171d48a"
+   "sb": "09949655d49ff30eadf3d391c3e01df5",
+   "wp": "09949655d49ff30eadf3d391c3e01df5"
   },
   "Programming/Hash tables and prefix sums/Find duplicates.md": {
-   "sb": "0e20298957ace28fab4605995af4b3fd",
-   "wp": "0e20298957ace28fab4605995af4b3fd"
+   "sb": "90867c47d6fbecf5e7e7b93a2e6f9287",
+   "wp": "90867c47d6fbecf5e7e7b93a2e6f9287"
   },
   "Programming/Hash tables and prefix sums/Optimizing repeated queries.md": {
-   "sb": "17b99460dabb61a5fb9524a2c016c3a4",
-   "wp": "17b99460dabb61a5fb9524a2c016c3a4"
+   "sb": "2fd4201bd3747aed24eb49ad7f29aac7",
+   "wp": "2fd4201bd3747aed24eb49ad7f29aac7"
   },
   "Programming/Hash tables and prefix sums/Prefix sum.md": {
-   "sb": "e79370f08e9ab46f4dd1087484784513",
-   "wp": "e79370f08e9ab46f4dd1087484784513"
+   "sb": "8a459dbc224666d65fc7de4485bd8c01",
+   "wp": "8a459dbc224666d65fc7de4485bd8c01"
   },
   "Programming/Hash tables and prefix sums/Range sum.md": {
-   "sb": "a9c64fb3a96981eef147dbc3de6455ad",
-   "wp": "a9c64fb3a96981eef147dbc3de6455ad"
+   "sb": "4156e71eaa8cccce4ec35950558fcfad",
+   "wp": "4156e71eaa8cccce4ec35950558fcfad"
   },
   "Programming/Hash tables and prefix sums/Subarray with max sum.md": {
-   "sb": "e33e3445292f15be1b3348e115c7740e",
-   "wp": "e33e3445292f15be1b3348e115c7740e"
+   "sb": "3bd898315da197d25f3c6db911550f63",
+   "wp": "3bd898315da197d25f3c6db911550f63"
   },
   "Programming/Hash tables and prefix sums/Subarray with sum k.md": {
-   "sb": "d2ab9d6cd0eabc756fc3af5b9ed896c3",
-   "wp": "d2ab9d6cd0eabc756fc3af5b9ed896c3"
+   "sb": "b76f1b78f749eb5e667ce8bc8d9b1b5b",
+   "wp": "b76f1b78f749eb5e667ce8bc8d9b1b5b"
+  },
+  "Programming/Hash tables and prefix sums/index.md": {
+   "sb": "0111f852a1f048d6ff525b340065f21d",
+   "wp": "5d4a5d8dcccebf1dd4b53865c7b3a69f"
   },
   "Programming/Linked lists/Floyd cycle detection.md": {
-   "sb": "ff55c4364653d09de3e5cb38ccbb2b7f",
-   "wp": "ff55c4364653d09de3e5cb38ccbb2b7f"
+   "sb": "64202fe7aefac8268237e00cfbbb553b",
+   "wp": "64202fe7aefac8268237e00cfbbb553b"
   },
   "Programming/Linked lists/Linked list.md": {
-   "sb": "3cb94aff6f8f3ed0046037642a8afdb3",
-   "wp": "3cb94aff6f8f3ed0046037642a8afdb3"
+   "sb": "367fdc340aa4fcc69809982aac6aa6ab",
+   "wp": "367fdc340aa4fcc69809982aac6aa6ab"
+  },
+  "Programming/Linked lists/index.md": {
+   "sb": "c5b7e6eaf8970c325ebb55af7a1b6c5d",
+   "wp": "f2c6c38ed815366d86355a5c8cf7674c"
   },
   "Programming/Mathematical algorithms/Common series.md": {
-   "sb": "937d050b722d2bf8d2da9b0474d084c0",
-   "wp": "937d050b722d2bf8d2da9b0474d084c0"
+   "sb": "c247cc71b00f31e755fe54594099e0a1",
+   "wp": "c247cc71b00f31e755fe54594099e0a1"
+  },
+  "Programming/Mathematical algorithms/Fast power.md": {
+   "sb": "9a858e777e1a4f483ee82afedd8506d4",
+   "wp": "9a858e777e1a4f483ee82afedd8506d4"
+  },
+  "Programming/Mathematical algorithms/Modular arithmetic.md": {
+   "sb": "206d28a27c6374893f2685788b69a93d",
+   "wp": "206d28a27c6374893f2685788b69a93d"
   },
   "Programming/Mathematical algorithms/Primality test.md": {
-   "sb": "6fe43b3286a28e46a89137d53352e62b",
-   "wp": "6fe43b3286a28e46a89137d53352e62b"
+   "sb": "1753cd36fac5c7b338ff3f570cad0b59",
+   "wp": "1753cd36fac5c7b338ff3f570cad0b59"
+  },
+  "Programming/Mathematical algorithms/index.md": {
+   "sb": "5e0f457bc4cc425d3d91488fb0e03728",
+   "wp": "b1292ecc9df5ad080882d50fa60b6b5e"
   },
   "Programming/Object-oriented Python/Abstract classes.md": {
-   "sb": "93786579c6ea672a90e76bf71571d261",
-   "wp": "93786579c6ea672a90e76bf71571d261"
+   "sb": "1366dae82984b7d942e3baa7a6f78075",
+   "wp": "1366dae82984b7d942e3baa7a6f78075"
   },
   "Programming/Object-oriented Python/Dunder method examples.md": {
-   "sb": "0701aead1be0776a6ed43f49b9c0b71d",
-   "wp": "0701aead1be0776a6ed43f49b9c0b71d"
+   "sb": "8c359e5858037d1f4c3025ee4d1c51b8",
+   "wp": "8c359e5858037d1f4c3025ee4d1c51b8"
   },
   "Programming/Object-oriented Python/Dunder methods.md": {
-   "sb": "c6e3eafa6c2ee913da47d38c29d9ea00",
-   "wp": "c6e3eafa6c2ee913da47d38c29d9ea00"
+   "sb": "39da2591812c863efa762dcff41b5b92",
+   "wp": "39da2591812c863efa762dcff41b5b92"
   },
   "Programming/Object-oriented Python/Inheritance.md": {
-   "sb": "adb44830d1a6874d829b14e158185099",
-   "wp": "adb44830d1a6874d829b14e158185099"
+   "sb": "2ded58cb6b575903fcc01b5a75259ac1",
+   "wp": "2ded58cb6b575903fcc01b5a75259ac1"
+  },
+  "Programming/Object-oriented Python/index.md": {
+   "sb": "898a744db5552923e7b9904d5812c956",
+   "wp": "b6d97273aa519bb731f397541338820b"
   },
   "Programming/Probabilistic algorithms/Travelling salesman.md": {
-   "sb": "4997aab9cacc753c706104f09b5112ea",
-   "wp": "4997aab9cacc753c706104f09b5112ea"
+   "sb": "e3aac5aafa3b435c2459ad3de662c766",
+   "wp": "e3aac5aafa3b435c2459ad3de662c766"
+  },
+  "Programming/Probabilistic algorithms/index.md": {
+   "sb": "00b343cee2d265664e54913afaa80d94",
+   "wp": "caed0d92cfd1e0288a3971d4f7d085e0"
   },
   "Programming/Python snippets/AST.md": {
-   "sb": "16f135431d7a95efa24111cbccee2ce3",
-   "wp": "16f135431d7a95efa24111cbccee2ce3"
+   "sb": "5dcbb1d7c80907d7c0c683852e472d6a",
+   "wp": "5dcbb1d7c80907d7c0c683852e472d6a"
   },
   "Programming/Python snippets/Array vs list.md": {
-   "sb": "39522303825c505a2d976c4026dd00df",
-   "wp": "39522303825c505a2d976c4026dd00df"
+   "sb": "df4388d54685833251a76601a25b2e3a",
+   "wp": "df4388d54685833251a76601a25b2e3a"
   },
   "Programming/Python snippets/CSV reader.md": {
-   "sb": "08f3f57cf8fcd4b535ef56a28bb02cb5",
-   "wp": "08f3f57cf8fcd4b535ef56a28bb02cb5"
+   "sb": "1dfccb1b24a16cd23c379e60d8a5802d",
+   "wp": "1dfccb1b24a16cd23c379e60d8a5802d"
   },
   "Programming/Python snippets/Closure.md": {
-   "sb": "b6631a641cb457e2d531a5684d0d89ba",
-   "wp": "b6631a641cb457e2d531a5684d0d89ba"
+   "sb": "dadc67e4277fa1264c51db88af0a90a9",
+   "wp": "dadc67e4277fa1264c51db88af0a90a9"
   },
   "Programming/Python snippets/Composition.md": {
-   "sb": "86ddb462785d441ac6e2e339f048a9c8",
-   "wp": "86ddb462785d441ac6e2e339f048a9c8"
+   "sb": "5a3930afdc74e2e9d83e4ff4fa8b33ec",
+   "wp": "5a3930afdc74e2e9d83e4ff4fa8b33ec"
   },
   "Programming/Python snippets/Context manager.md": {
-   "sb": "40cb2310d3058735f83a34d6c1b25e20",
-   "wp": "40cb2310d3058735f83a34d6c1b25e20"
+   "sb": "094b5c4b31da351af2c15d5531df74c3",
+   "wp": "094b5c4b31da351af2c15d5531df74c3"
   },
   "Programming/Python snippets/Counter.md": {
-   "sb": "f8f5315e3bfb2887f11498476ff09079",
-   "wp": "f8f5315e3bfb2887f11498476ff09079"
+   "sb": "0f39a6cbe81084bce7144c1fef1c47ab",
+   "wp": "0f39a6cbe81084bce7144c1fef1c47ab"
   },
   "Programming/Python snippets/Decorator.md": {
-   "sb": "cd564c4b8daf65b1bd431d4a9e9ce691",
-   "wp": "cd564c4b8daf65b1bd431d4a9e9ce691"
+   "sb": "104cb17e3c108a4aadd37e80afc2b4fc",
+   "wp": "104cb17e3c108a4aadd37e80afc2b4fc"
   },
   "Programming/Python snippets/Deque.md": {
-   "sb": "6bd16a31d323a2e5a3df5b829c3bd60b",
-   "wp": "6bd16a31d323a2e5a3df5b829c3bd60b"
+   "sb": "5f8ee8f93f1f53bcfe3a7ccd97f55e11",
+   "wp": "5f8ee8f93f1f53bcfe3a7ccd97f55e11"
   },
   "Programming/Python snippets/Functional programming.md": {
-   "sb": "7ef5a5578d0510445074b6a871c97bb0",
-   "wp": "7ef5a5578d0510445074b6a871c97bb0"
+   "sb": "8445f4069fcffe261670b7e3f1793ad4",
+   "wp": "8445f4069fcffe261670b7e3f1793ad4"
   },
   "Programming/Python snippets/Functor.md": {
-   "sb": "fd23c0c221270445256915afa2759497",
-   "wp": "fd23c0c221270445256915afa2759497"
+   "sb": "a6022d0197df4f7fb5a4b14e9401227c",
+   "wp": "a6022d0197df4f7fb5a4b14e9401227c"
   },
   "Programming/Python snippets/Heapq module.md": {
-   "sb": "e5fc943a53ece90e757c85017750de9d",
-   "wp": "e5fc943a53ece90e757c85017750de9d"
+   "sb": "e5eb0066054b8de51dfb66f4e6b492f4",
+   "wp": "e5eb0066054b8de51dfb66f4e6b492f4"
   },
   "Programming/Python snippets/Lambda.md": {
-   "sb": "3aaf13f609e176bfc791ae009b096e34",
-   "wp": "3aaf13f609e176bfc791ae009b096e34"
+   "sb": "a9b85db753ea5dab96d0373536cce88d",
+   "wp": "a9b85db753ea5dab96d0373536cce88d"
   },
   "Programming/Python snippets/Lazy evaluation.md": {
-   "sb": "f16ed7b97b46927dcd3d9a4c02298864",
-   "wp": "f16ed7b97b46927dcd3d9a4c02298864"
+   "sb": "028e5e335a4a50aea2689dab30f2a6e5",
+   "wp": "028e5e335a4a50aea2689dab30f2a6e5"
   },
   "Programming/Python snippets/List initialization.md": {
-   "sb": "fd377cd2fb34ea8b0ab47fd30f024a81",
-   "wp": "fd377cd2fb34ea8b0ab47fd30f024a81"
+   "sb": "472aa49d05ba97c764420a8328877a06",
+   "wp": "472aa49d05ba97c764420a8328877a06"
   },
   "Programming/Python snippets/Measure memory.md": {
-   "sb": "e1314391070c3086548401aa2213ac26",
-   "wp": "e1314391070c3086548401aa2213ac26"
+   "sb": "57a7bc62cb175ce649569d29e9c28054",
+   "wp": "57a7bc62cb175ce649569d29e9c28054"
   },
   "Programming/Python snippets/N-dimensional arrays.md": {
-   "sb": "7b823b3e81489a178277bb3a8714cd39",
-   "wp": "7b823b3e81489a178277bb3a8714cd39"
+   "sb": "f1838f174d1405cc53e229ccf996a0f1",
+   "wp": "f1838f174d1405cc53e229ccf996a0f1"
   },
   "Programming/Python snippets/Numpy arrays.md": {
-   "sb": "97f0c146f83ab2093c5e223ed395233b",
-   "wp": "97f0c146f83ab2093c5e223ed395233b"
+   "sb": "65c6b33db395f2bfc872f356ad0bda39",
+   "wp": "65c6b33db395f2bfc872f356ad0bda39"
   },
   "Programming/Python snippets/Pandas library.md": {
-   "sb": "f7260bf5227957391c65eb1b8b86c199",
-   "wp": "f7260bf5227957391c65eb1b8b86c199"
+   "sb": "007938f1481df9af8890cf333a104d28",
+   "wp": "007938f1481df9af8890cf333a104d28"
   },
   "Programming/Python snippets/Queue.md": {
-   "sb": "6887795e5ac5d232e65852acec7aea80",
-   "wp": "6887795e5ac5d232e65852acec7aea80"
+   "sb": "bbad0befa66bc4634e617376db8cede8",
+   "wp": "bbad0befa66bc4634e617376db8cede8"
   },
   "Programming/Python snippets/Reverse dictionary.md": {
-   "sb": "7ce9e0b239e9ac8db341da483dec98c5",
-   "wp": "7ce9e0b239e9ac8db341da483dec98c5"
+   "sb": "6b3bd6225096536295638e21dd1e6bb1",
+   "wp": "6b3bd6225096536295638e21dd1e6bb1"
   },
   "Programming/Python snippets/Reverse words.md": {
-   "sb": "3a68c4ddf0c6e5541c2926d21d8acb9f",
-   "wp": "3a68c4ddf0c6e5541c2926d21d8acb9f"
+   "sb": "34e24937134faab1166773755112082c",
+   "wp": "34e24937134faab1166773755112082c"
   },
   "Programming/Python snippets/Slicing.md": {
-   "sb": "93d626704c1e44f4abe86ffa91dff176",
-   "wp": "93d626704c1e44f4abe86ffa91dff176"
+   "sb": "f8fa6ead9f085816f523851c427df737",
+   "wp": "f8fa6ead9f085816f523851c427df737"
   },
   "Programming/Python snippets/Substring check.md": {
-   "sb": "68c8098c5572d49c0f0d356fc1f58949",
-   "wp": "68c8098c5572d49c0f0d356fc1f58949"
+   "sb": "4d1a13f1f906e40f9bac6eeb05243aaa",
+   "wp": "4d1a13f1f906e40f9bac6eeb05243aaa"
   },
   "Programming/Python snippets/Swapping.md": {
-   "sb": "706e945bb76078083c67bc2c3ffa61a2",
-   "wp": "706e945bb76078083c67bc2c3ffa61a2"
+   "sb": "ed94df596d53af9a6e26f687c1c96607",
+   "wp": "ed94df596d53af9a6e26f687c1c96607"
+  },
+  "Programming/Python snippets/index.md": {
+   "sb": "c4ce73576723db467484474eb895ba36",
+   "wp": "0a23047f51254937f1809fdd6619cbbf"
   },
   "Programming/Recursion/Binary search.md": {
-   "sb": "00d6d1c5b368359e7ae1422431ab53c5",
-   "wp": "00d6d1c5b368359e7ae1422431ab53c5"
-  },
-  "Programming/Recursion/DFS (recursion).md": {
-   "sb": "f074d4f39595aadb340f14601d91aad9",
-   "wp": "f074d4f39595aadb340f14601d91aad9"
+   "sb": "851fe55440a44c2e1f81afcaba227dfb",
+   "wp": "851fe55440a44c2e1f81afcaba227dfb"
   },
   "Programming/Recursion/Fibonacci.md": {
-   "sb": "3640a178888f67dd3aabf13ad02419ad",
-   "wp": "3640a178888f67dd3aabf13ad02419ad"
+   "sb": "08767b92d2e39fb004bec636311b9e40",
+   "wp": "08767b92d2e39fb004bec636311b9e40"
   },
   "Programming/Recursion/Flatten list.md": {
-   "sb": "44a6335218cde6317dd016732ba266a1",
-   "wp": "44a6335218cde6317dd016732ba266a1"
+   "sb": "539bbaf00e2ee9a4972d06f498a70c83",
+   "wp": "539bbaf00e2ee9a4972d06f498a70c83"
+  },
+  "Programming/Recursion/Tower of Hanoi.md": {
+   "sb": "4abde8f191868988b006381b03288b15",
+   "wp": "4abde8f191868988b006381b03288b15"
+  },
+  "Programming/Recursion/index.md": {
+   "sb": "31964ac3752fdbf632e693ffdc201b7d",
+   "wp": "b9ee2e3607076dcd46ebe678f65a2ca1"
   },
   "Programming/Sorting/Bubble sort.md": {
-   "sb": "17fa582e3248f05ac09e750d14454a32",
-   "wp": "17fa582e3248f05ac09e750d14454a32"
+   "sb": "78741c893b5aefcb3680a11cfa0696fa",
+   "wp": "78741c893b5aefcb3680a11cfa0696fa"
   },
   "Programming/Sorting/Count sort.md": {
-   "sb": "68d314eaca0860f30462badb80bba96f",
-   "wp": "68d314eaca0860f30462badb80bba96f"
+   "sb": "800377ce3861a4c7fd374175c4bb189a",
+   "wp": "800377ce3861a4c7fd374175c4bb189a"
   },
   "Programming/Sorting/Heap sort.md": {
-   "sb": "c766c3f47e22087663593478ff4901c2",
-   "wp": "c766c3f47e22087663593478ff4901c2"
-  },
-  "Programming/Sorting/Index sort.md": {
-   "sb": "2daad4a6bdb890daea54b78dfb3b608f",
-   "wp": "2daad4a6bdb890daea54b78dfb3b608f"
+   "sb": "c5f10284dc6014aab17dbafd5c601e3b",
+   "wp": "c5f10284dc6014aab17dbafd5c601e3b"
   },
   "Programming/Sorting/Insertion sort.md": {
-   "sb": "fb8b50fb241c345931e222c1556ce826",
-   "wp": "fb8b50fb241c345931e222c1556ce826"
+   "sb": "2fdde644502831cddc0998d79ec68c18",
+   "wp": "2fdde644502831cddc0998d79ec68c18"
   },
   "Programming/Sorting/Merge sort.md": {
-   "sb": "7adca4920a6d5dbcf6a52b5627a6f8d7",
-   "wp": "7adca4920a6d5dbcf6a52b5627a6f8d7"
+   "sb": "1d4e2c0f6388b2cc766a551a96ab1c7a",
+   "wp": "1d4e2c0f6388b2cc766a551a96ab1c7a"
   },
   "Programming/Sorting/Quick sort.md": {
-   "sb": "e6d21d163a0fa6d4667b22a20a8dd97e",
-   "wp": "e6d21d163a0fa6d4667b22a20a8dd97e"
+   "sb": "ca9423dc46039960012acc03edc5c3f6",
+   "wp": "ca9423dc46039960012acc03edc5c3f6"
   },
   "Programming/Sorting/Radix sort.md": {
-   "sb": "220a749088188298020f9fc99c89650a",
-   "wp": "220a749088188298020f9fc99c89650a"
+   "sb": "0ac6586131dbc451d94860bbf51f88b2",
+   "wp": "0ac6586131dbc451d94860bbf51f88b2"
   },
   "Programming/Sorting/Selection sort.md": {
-   "sb": "6b65c9be2e53015b4a29eaba395b2baa",
-   "wp": "6b65c9be2e53015b4a29eaba395b2baa"
+   "sb": "a6d9f6d732ceef260dc41f4c9cb80070",
+   "wp": "a6d9f6d732ceef260dc41f4c9cb80070"
   },
   "Programming/Sorting/Sorting comparability.md": {
-   "sb": "c80981ed8dc9e00765b61eaa42c48b5a",
-   "wp": "c80981ed8dc9e00765b61eaa42c48b5a"
+   "sb": "cac45f1db28f22b5870bb78cef9e36fa",
+   "wp": "cac45f1db28f22b5870bb78cef9e36fa"
   },
   "Programming/Sorting/Sorting stability.md": {
-   "sb": "d9c2e8cc912324ce79f99ea371de54a2",
-   "wp": "d9c2e8cc912324ce79f99ea371de54a2"
+   "sb": "6259cb42d965dfa40f9a2347519eca08",
+   "wp": "176820b4494e3f65487ea15fcbb186bc"
+  },
+  "Programming/Sorting/index.md": {
+   "sb": "822c19e28a608d79050eea7613726709",
+   "wp": "b25430983bda2e7bdebfaa46c595e1b5"
+  },
+  "Programming/index.md": {
+   "sb": "1437b0c4f69fd7ad4f838a9f7889e570",
+   "wp": "7929b18d7e3b8093280425f966c81f3e"
+  },
+  "Repetition review.md": {
+   "sb": "909d3d8159c9cafa018f9fbe31d974b6",
+   "wp": "909d3d8159c9cafa018f9fbe31d974b6"
   },
   "Stork project/Theory/Theory 01 - Signals and variables.md": {
    "sb": "1c8b794e0fee0c018bbbc2fa3d61b852",
@@ -1371,9 +1366,13 @@
    "sb": "12c28a344a271b3a364cd0a392ac5118",
    "wp": "12c28a344a271b3a364cd0a392ac5118"
   },
+  "Stork project/Theory/index.md": {
+   "sb": "8129f6bb051145e478a6adf73a13bf24",
+   "wp": "7e2f672103e0d859e5efec9ff5144edb"
+  },
   "Stork project/White stork GPS project.md": {
-   "sb": "340e6cf163d79158b647d07c7a1abafe",
-   "wp": "68f33031fda4eed8305cbdb712fa17ac"
+   "sb": "0a12485dbf2e4ae2c15df9960c126196",
+   "wp": "a1b5aea4e5dcd78c6e4412e9c21cb5c1"
   },
   "attachments/fig1_activity_and_state.png": {
    "sb": "72411aa9241e0dafb90530513bfd8118",
@@ -1419,9 +1418,25 @@
    "sb": "1a5001824763f6329b31e94739ef8b69",
    "wp": "1a5001824763f6329b31e94739ef8b69"
   },
+  "attachments/illustrations/activity_selection.png": {
+   "sb": "996007fa0f1106526cc3d09ca44bed1d",
+   "wp": "996007fa0f1106526cc3d09ca44bed1d"
+  },
   "attachments/illustrations/aliasing_sine.png": {
    "sb": "8ffe30da861a123f62c93937b3310297",
    "wp": "8ffe30da861a123f62c93937b3310297"
+  },
+  "attachments/illustrations/angular_frequency.png": {
+   "sb": "87cd834adc24015a39a3bc93ba9b2971",
+   "wp": "87cd834adc24015a39a3bc93ba9b2971"
+  },
+  "attachments/illustrations/arc_length_circle.png": {
+   "sb": "bfac7ae7429c8c603d4d7f962637849c",
+   "wp": "bfac7ae7429c8c603d4d7f962637849c"
+  },
+  "attachments/illustrations/astar_vs_dijkstra.png": {
+   "sb": "f3bbcc08c04f89f8209489db558fe454",
+   "wp": "f3bbcc08c04f89f8209489db558fe454"
   },
   "attachments/illustrations/barycentric.png": {
    "sb": "dc6947c24b0303a1c7b92c8a9555c277",
@@ -1439,9 +1454,17 @@
    "sb": "a477b8189856f322c6cc48de1bda945f",
    "wp": "a477b8189856f322c6cc48de1bda945f"
   },
+  "attachments/illustrations/binary_addition.png": {
+   "sb": "fb9b8d6daa8daa47716892faf6c3f659",
+   "wp": "fb9b8d6daa8daa47716892faf6c3f659"
+  },
   "attachments/illustrations/binary_search.png": {
    "sb": "5f5560424efee857f75d7a09f7b52d8d",
    "wp": "5f5560424efee857f75d7a09f7b52d8d"
+  },
+  "attachments/illustrations/binary_tree.png": {
+   "sb": "803b5e1c3226c788fccf349be606af43",
+   "wp": "803b5e1c3226c788fccf349be606af43"
   },
   "attachments/illustrations/binomial_geometric.png": {
    "sb": "1023fe7c86cb1f42058e97453b1fac62",
@@ -1451,6 +1474,14 @@
    "sb": "d3bbd2f85b1e7d3cd412da9a0ffb4652",
    "wp": "d3bbd2f85b1e7d3cd412da9a0ffb4652"
   },
+  "attachments/illustrations/bubble_sort_passes.png": {
+   "sb": "35902d6082371b42ff241ac7fbc57f9e",
+   "wp": "35902d6082371b42ff241ac7fbc57f9e"
+  },
+  "attachments/illustrations/chain_rule_tree.png": {
+   "sb": "b916fef4a528fb45f2581914386206a0",
+   "wp": "b916fef4a528fb45f2581914386206a0"
+  },
   "attachments/illustrations/change_of_basis.png": {
    "sb": "7a74540c39b09d5dda3616ff41218a1d",
    "wp": "7a74540c39b09d5dda3616ff41218a1d"
@@ -1459,13 +1490,49 @@
    "sb": "19b384069b6a0db4e6efe57801d4153c",
    "wp": "19b384069b6a0db4e6efe57801d4153c"
   },
+  "attachments/illustrations/circle_area_slices.png": {
+   "sb": "4ac37918dc9fdef62de211f9231522a5",
+   "wp": "4ac37918dc9fdef62de211f9231522a5"
+  },
+  "attachments/illustrations/circle_parts.png": {
+   "sb": "66c0e92160429cee082f584f1a781bd5",
+   "wp": "66c0e92160429cee082f584f1a781bd5"
+  },
+  "attachments/illustrations/circle_power_point.png": {
+   "sb": "8f40d62a8145f9f13f869021de8dc409",
+   "wp": "8f40d62a8145f9f13f869021de8dc409"
+  },
+  "attachments/illustrations/circular_convolution.png": {
+   "sb": "c739b1fe6fce41563e58e410bfc402a7",
+   "wp": "c739b1fe6fce41563e58e410bfc402a7"
+  },
+  "attachments/illustrations/circumcircle.png": {
+   "sb": "fab0165e52b0ae3092735e8e1e1dbde3",
+   "wp": "fab0165e52b0ae3092735e8e1e1dbde3"
+  },
+  "attachments/illustrations/coin_change_dp.png": {
+   "sb": "3ab184ea013d7b9691e1192c8f4a7ec4",
+   "wp": "3ab184ea013d7b9691e1192c8f4a7ec4"
+  },
   "attachments/illustrations/complexity_growth.png": {
    "sb": "55190cf71a48dfd3e8f167124cd10f7c",
    "wp": "55190cf71a48dfd3e8f167124cd10f7c"
   },
+  "attachments/illustrations/compound_angles.png": {
+   "sb": "b297646c82cf9248e79ce4a857665a82",
+   "wp": "b297646c82cf9248e79ce4a857665a82"
+  },
   "attachments/illustrations/compound_growth.png": {
    "sb": "a05243cf7de4654e81b8f3b5d4de489e",
    "wp": "a05243cf7de4654e81b8f3b5d4de489e"
+  },
+  "attachments/illustrations/conformal_map.png": {
+   "sb": "b57fe1affd24fb27bdbe32b653ba8935",
+   "wp": "b57fe1affd24fb27bdbe32b653ba8935"
+  },
+  "attachments/illustrations/container_water.png": {
+   "sb": "e9f0040032073967f74fd94e5c47ec88",
+   "wp": "e9f0040032073967f74fd94e5c47ec88"
   },
   "attachments/illustrations/convex_hull.png": {
    "sb": "5459a12d2344e14d319064bb312767e8",
@@ -1483,9 +1550,25 @@
    "sb": "6bcfd51dafd0a8591cafe450078c5451",
    "wp": "6bcfd51dafd0a8591cafe450078c5451"
   },
+  "attachments/illustrations/cosine_rule_vectors.png": {
+   "sb": "bade6724cc07e5e34e4619306b1857fa",
+   "wp": "bade6724cc07e5e34e4619306b1857fa"
+  },
+  "attachments/illustrations/count_sort.png": {
+   "sb": "d068b5ed4effe17f0a58431cec753bb6",
+   "wp": "d068b5ed4effe17f0a58431cec753bb6"
+  },
+  "attachments/illustrations/covariance.png": {
+   "sb": "bb7e2f99df12ac749b7c11eef2459741",
+   "wp": "bb7e2f99df12ac749b7c11eef2459741"
+  },
   "attachments/illustrations/crw_kappa.png": {
    "sb": "8be3626d7865c044fc6b00ae19e37bda",
    "wp": "8be3626d7865c044fc6b00ae19e37bda"
+  },
+  "attachments/illustrations/csg.png": {
+   "sb": "ecef80a0a24eea749173c90fc1aefff3",
+   "wp": "ecef80a0a24eea749173c90fc1aefff3"
   },
   "attachments/illustrations/curvature_parabola.png": {
    "sb": "6befab1c8c84a7b53cec504a8760e9a1",
@@ -1495,13 +1578,37 @@
    "sb": "9ac565bf5a8c1e7b8e72d0d5a7b7f03d",
    "wp": "9ac565bf5a8c1e7b8e72d0d5a7b7f03d"
   },
+  "attachments/illustrations/cyclic_quadrilateral.png": {
+   "sb": "ac7fe3e09dd2b6cff6ecdf3fbd0e21c7",
+   "wp": "ac7fe3e09dd2b6cff6ecdf3fbd0e21c7"
+  },
+  "attachments/illustrations/deque_vs_list.png": {
+   "sb": "480159e8e2555063f8dd773ad42c112d",
+   "wp": "480159e8e2555063f8dd773ad42c112d"
+  },
+  "attachments/illustrations/det3_volume.png": {
+   "sb": "ae4578d2aab9013493cd39457114cae2",
+   "wp": "ae4578d2aab9013493cd39457114cae2"
+  },
   "attachments/illustrations/determinant_area.png": {
    "sb": "4b650fa732e02bfa61cae5021a1324fc",
    "wp": "4b650fa732e02bfa61cae5021a1324fc"
   },
+  "attachments/illustrations/differentiability.png": {
+   "sb": "0911dd4f563ef1507861b53221647503",
+   "wp": "0911dd4f563ef1507861b53221647503"
+  },
   "attachments/illustrations/dijkstra.png": {
    "sb": "e32a3173d896b0ae5aba289a1a3292a0",
    "wp": "e32a3173d896b0ae5aba289a1a3292a0"
+  },
+  "attachments/illustrations/distance_field.png": {
+   "sb": "233eee84ae60661910cc09b04fb1d5b2",
+   "wp": "233eee84ae60661910cc09b04fb1d5b2"
+  },
+  "attachments/illustrations/divisor_pairs.png": {
+   "sb": "ddf9b660c75d3dff32bccefaaa4c2b5e",
+   "wp": "ddf9b660c75d3dff32bccefaaa4c2b5e"
   },
   "attachments/illustrations/dot_projection.png": {
    "sb": "7ce9d9e528ff158c3a4c545e1efbde5b",
@@ -1511,9 +1618,41 @@
    "sb": "9646ed929b457ad7ab765fa0e4919963",
    "wp": "9646ed929b457ad7ab765fa0e4919963"
   },
+  "attachments/illustrations/ellipse_geometry.png": {
+   "sb": "78422af5c10c28993f5a45e8f3401ec1",
+   "wp": "78422af5c10c28993f5a45e8f3401ec1"
+  },
+  "attachments/illustrations/em_spectrum.png": {
+   "sb": "55091bf534aa9e3cd10025f8bb6cef60",
+   "wp": "55091bf534aa9e3cd10025f8bb6cef60"
+  },
   "attachments/illustrations/euler_formula.png": {
    "sb": "ce63fe2cf2ceed4aed788ef48e142a1a",
    "wp": "ce63fe2cf2ceed4aed788ef48e142a1a"
+  },
+  "attachments/illustrations/fibonacci_tree.png": {
+   "sb": "a004f4ee54f349c9970e5262cd91ed35",
+   "wp": "a004f4ee54f349c9970e5262cd91ed35"
+  },
+  "attachments/illustrations/finite_differences.png": {
+   "sb": "578b33af9bc2df377d193b609e82176d",
+   "wp": "578b33af9bc2df377d193b609e82176d"
+  },
+  "attachments/illustrations/fixed_point_cobweb.png": {
+   "sb": "5f7bec39aaa9f0ae7014f0f9d214df99",
+   "wp": "5f7bec39aaa9f0ae7014f0f9d214df99"
+  },
+  "attachments/illustrations/flood_fill.png": {
+   "sb": "7399344cd1935d99b6315ac59ad1a505",
+   "wp": "7399344cd1935d99b6315ac59ad1a505"
+  },
+  "attachments/illustrations/floyd_cycle.png": {
+   "sb": "b68fe20733758afe4a14791d64df9ddf",
+   "wp": "b68fe20733758afe4a14791d64df9ddf"
+  },
+  "attachments/illustrations/fourier_half_period.png": {
+   "sb": "94be578d39102efda9d944145e4718a2",
+   "wp": "94be578d39102efda9d944145e4718a2"
   },
   "attachments/illustrations/fourier_period4.png": {
    "sb": "04febae94bd3d5b3435f7f3d31ec61e8",
@@ -1523,6 +1662,10 @@
    "sb": "e525796960ee94608ef01b853774077e",
    "wp": "e525796960ee94608ef01b853774077e"
   },
+  "attachments/illustrations/gaussian_integral.png": {
+   "sb": "410407967f884bfd6fc3119e37df1e96",
+   "wp": "410407967f884bfd6fc3119e37df1e96"
+  },
   "attachments/illustrations/gradient_contours.png": {
    "sb": "54c81420d812a4a34a02a67686fc48c7",
    "wp": "54c81420d812a4a34a02a67686fc48c7"
@@ -1531,13 +1674,33 @@
    "sb": "a93bb3494be26a0e4ca349d895d33181",
    "wp": "a93bb3494be26a0e4ca349d895d33181"
   },
+  "attachments/illustrations/halfedge.png": {
+   "sb": "9ce0854fb4a939e014780eb0798dec39",
+   "wp": "9ce0854fb4a939e014780eb0798dec39"
+  },
+  "attachments/illustrations/hanoi.png": {
+   "sb": "0585edb3738aca90bc4050f0b3c3089d",
+   "wp": "0585edb3738aca90bc4050f0b3c3089d"
+  },
+  "attachments/illustrations/heap_array.png": {
+   "sb": "605ae56361e51b1c74eb08549fc9ba16",
+   "wp": "605ae56361e51b1c74eb08549fc9ba16"
+  },
   "attachments/illustrations/highpass_filters.png": {
    "sb": "163420313d724bf479c6b8e5a8a49032",
    "wp": "163420313d724bf479c6b8e5a8a49032"
   },
+  "attachments/illustrations/histogram_moments.png": {
+   "sb": "9ffc3c9e307630d99cd7c3d9cd6be033",
+   "wp": "9ffc3c9e307630d99cd7c3d9cd6be033"
+  },
   "attachments/illustrations/homomorphic_filter.png": {
    "sb": "cbbd7d8ade4394fd3ec5f0df13a222a2",
    "wp": "cbbd7d8ade4394fd3ec5f0df13a222a2"
+  },
+  "attachments/illustrations/house_robber.png": {
+   "sb": "5ea53906bd81591732852dcf4f4dfeff",
+   "wp": "5ea53906bd81591732852dcf4f4dfeff"
   },
   "attachments/illustrations/hyperbolic.png": {
    "sb": "7ea014e3078068ebcb464499c93bc5aa",
@@ -1547,17 +1710,65 @@
    "sb": "f41af688a503a82ecede6d7c9e51481a",
    "wp": "f41af688a503a82ecede6d7c9e51481a"
   },
+  "attachments/illustrations/illumination_reflectance.png": {
+   "sb": "19daa2a1dbff03b51815e76d20cd84ea",
+   "wp": "19daa2a1dbff03b51815e76d20cd84ea"
+  },
+  "attachments/illustrations/incircle.png": {
+   "sb": "d41a4e26134ede86a53d46c67f26b501",
+   "wp": "d41a4e26134ede86a53d46c67f26b501"
+  },
   "attachments/illustrations/inscribed_angle.png": {
    "sb": "b155843217b7d3fbe37afc753a320d5e",
    "wp": "b155843217b7d3fbe37afc753a320d5e"
+  },
+  "attachments/illustrations/insertion_sort_steps.png": {
+   "sb": "89be3557215f5eb5aeab117cd2c0eb87",
+   "wp": "89be3557215f5eb5aeab117cd2c0eb87"
+  },
+  "attachments/illustrations/kde_bumps.png": {
+   "sb": "a4ae42e39076d8791bf4aeccaa62fa4f",
+   "wp": "a4ae42e39076d8791bf4aeccaa62fa4f"
+  },
+  "attachments/illustrations/kernel_trick.png": {
+   "sb": "d7c261baabe7d9c6bbfebdb16cdda320",
+   "wp": "d7c261baabe7d9c6bbfebdb16cdda320"
+  },
+  "attachments/illustrations/knapsack_table.png": {
+   "sb": "4eeb068985ce9e2879d8ee045d5be818",
+   "wp": "4eeb068985ce9e2879d8ee045d5be818"
   },
   "attachments/illustrations/lagrange_interp.png": {
    "sb": "106db57e7235691e8ed29de1564a47f0",
    "wp": "106db57e7235691e8ed29de1564a47f0"
   },
+  "attachments/illustrations/laplacian_stencil.png": {
+   "sb": "5fa8fcaf32faab69d6f95971b50332e6",
+   "wp": "5fa8fcaf32faab69d6f95971b50332e6"
+  },
+  "attachments/illustrations/largest_rectangle.png": {
+   "sb": "ac3fac6a3f256f0462e2353315664540",
+   "wp": "ac3fac6a3f256f0462e2353315664540"
+  },
+  "attachments/illustrations/lcs_substring_table.png": {
+   "sb": "710bef3dbd8f5000af225ca78e52b96d",
+   "wp": "710bef3dbd8f5000af225ca78e52b96d"
+  },
+  "attachments/illustrations/linear_systems.png": {
+   "sb": "2cb8c55f593b3c0032832ccf2b28231d",
+   "wp": "2cb8c55f593b3c0032832ccf2b28231d"
+  },
+  "attachments/illustrations/linked_list.png": {
+   "sb": "b32ab08d5d4309766440c3269ab2c28f",
+   "wp": "b32ab08d5d4309766440c3269ab2c28f"
+  },
   "attachments/illustrations/lln_dice.png": {
    "sb": "05087e1261d730e7b11132671e97a933",
    "wp": "05087e1261d730e7b11132671e97a933"
+  },
+  "attachments/illustrations/log_transform.png": {
+   "sb": "73d6da108de3ebbeef73349c5b358987",
+   "wp": "73d6da108de3ebbeef73349c5b358987"
   },
   "attachments/illustrations/lowpass_filters.png": {
    "sb": "73d3d8813838c08b97d9cfd9fb2cb5ac",
@@ -1571,17 +1782,53 @@
    "sb": "0f5974731b5afd40d79c5fa31d1250ea",
    "wp": "0f5974731b5afd40d79c5fa31d1250ea"
   },
+  "attachments/illustrations/marching_squares.png": {
+   "sb": "1265240fda39ca2722cf446ec05451c7",
+   "wp": "1265240fda39ca2722cf446ec05451c7"
+  },
   "attachments/illustrations/markov_states.png": {
    "sb": "464738be67ea867aacd840fd48b15d4c",
    "wp": "464738be67ea867aacd840fd48b15d4c"
+  },
+  "attachments/illustrations/matrix_transform.png": {
+   "sb": "3ad756328d0ef1b5e80ff9ac9ce46f45",
+   "wp": "3ad756328d0ef1b5e80ff9ac9ce46f45"
+  },
+  "attachments/illustrations/median_partition.png": {
+   "sb": "c89b1280c96e6172154159f705a8b2e4",
+   "wp": "c89b1280c96e6172154159f705a8b2e4"
   },
   "attachments/illustrations/median_vs_mean_spike.png": {
    "sb": "462a81108d02f1da9f1c451d7565de6d",
    "wp": "462a81108d02f1da9f1c451d7565de6d"
   },
+  "attachments/illustrations/merge_sort_tree.png": {
+   "sb": "dc4db9eb3f81e02d00555d9259dce466",
+   "wp": "dc4db9eb3f81e02d00555d9259dce466"
+  },
+  "attachments/illustrations/mesh_manifold.png": {
+   "sb": "50e7f19312efdf7792f9af912df088f7",
+   "wp": "50e7f19312efdf7792f9af912df088f7"
+  },
+  "attachments/illustrations/modular_clock.png": {
+   "sb": "0ae7825ffa0f5619d4ad0bb0fcd96361",
+   "wp": "0ae7825ffa0f5619d4ad0bb0fcd96361"
+  },
   "attachments/illustrations/monte_carlo_pi.png": {
    "sb": "85851f7059d90e55d78d516f55e6f033",
    "wp": "85851f7059d90e55d78d516f55e6f033"
+  },
+  "attachments/illustrations/mst_kruskal.png": {
+   "sb": "0a1d161c895e5bd330ec7ee2d2da7671",
+   "wp": "0a1d161c895e5bd330ec7ee2d2da7671"
+  },
+  "attachments/illustrations/ndarray_axes.png": {
+   "sb": "d76281acb60dc13e31e43bde8209ba17",
+   "wp": "d76281acb60dc13e31e43bde8209ba17"
+  },
+  "attachments/illustrations/network_layers.png": {
+   "sb": "c1ebbe620199708ffff3559ed93cab1d",
+   "wp": "c1ebbe620199708ffff3559ed93cab1d"
   },
   "attachments/illustrations/newton_method.png": {
    "sb": "9cc72c91e8e45461d33edb1df8856399",
@@ -1591,9 +1838,33 @@
    "sb": "87dd9bcc9089b5da2d7ebe79f76adebc",
    "wp": "87dd9bcc9089b5da2d7ebe79f76adebc"
   },
+  "attachments/illustrations/number_e.png": {
+   "sb": "97ec2533675548b80a5d4e56a68e5ba1",
+   "wp": "97ec2533675548b80a5d4e56a68e5ba1"
+  },
+  "attachments/illustrations/nurbs_weights.png": {
+   "sb": "7fdb2f6287f54bf052de02511e502c99",
+   "wp": "7fdb2f6287f54bf052de02511e502c99"
+  },
+  "attachments/illustrations/parametric_arc_length.png": {
+   "sb": "84abc8398da5ef441291c260e823d3fd",
+   "wp": "84abc8398da5ef441291c260e823d3fd"
+  },
+  "attachments/illustrations/pascal_triangle.png": {
+   "sb": "461f2586002cb7a98cf815c5177b5bed",
+   "wp": "461f2586002cb7a98cf815c5177b5bed"
+  },
   "attachments/illustrations/pca.png": {
    "sb": "45a6ca852abd06e7b7f34ed2c5699764",
    "wp": "45a6ca852abd06e7b7f34ed2c5699764"
+  },
+  "attachments/illustrations/pdf_area.png": {
+   "sb": "4424ba0c29672d3a1222001c4efa9bb6",
+   "wp": "4424ba0c29672d3a1222001c4efa9bb6"
+  },
+  "attachments/illustrations/permutations_tree.png": {
+   "sb": "e68a39506e3043ed9f0355afaff353d8",
+   "wp": "e68a39506e3043ed9f0355afaff353d8"
   },
   "attachments/illustrations/poisson.png": {
    "sb": "0d5e7a593f7eaf703b6f604d985fb901",
@@ -1603,9 +1874,29 @@
    "sb": "b742f869764e66d5179c6228f23657f2",
    "wp": "b742f869764e66d5179c6228f23657f2"
   },
+  "attachments/illustrations/polar_jacobian.png": {
+   "sb": "967665d448c416899eb8cf5c4b1bc0fe",
+   "wp": "967665d448c416899eb8cf5c4b1bc0fe"
+  },
   "attachments/illustrations/prefix_sum.png": {
    "sb": "2420a5a0f4548e04070ec4307cdf2a04",
    "wp": "2420a5a0f4548e04070ec4307cdf2a04"
+  },
+  "attachments/illustrations/prefix_sum_2d.png": {
+   "sb": "ca6e7a6e92571f5c13ea43a92b6ad129",
+   "wp": "ca6e7a6e92571f5c13ea43a92b6ad129"
+  },
+  "attachments/illustrations/principal_angles.png": {
+   "sb": "ba4d3519f22e700720a082aa9aef92db",
+   "wp": "ba4d3519f22e700720a082aa9aef92db"
+  },
+  "attachments/illustrations/principal_curvatures.png": {
+   "sb": "e0dde4eec8252924bc25b8db7b1366dc",
+   "wp": "e0dde4eec8252924bc25b8db7b1366dc"
+  },
+  "attachments/illustrations/projectile.png": {
+   "sb": "34d203ded636a4bbc5d46ee6c37cf546",
+   "wp": "34d203ded636a4bbc5d46ee6c37cf546"
   },
   "attachments/illustrations/quadratic_forms.png": {
    "sb": "e0d285fc8d026ebdad85b63b632f3aef",
@@ -1615,9 +1906,29 @@
    "sb": "a8b80e3df3c802e388d337231a8f5fc9",
    "wp": "a8b80e3df3c802e388d337231a8f5fc9"
   },
+  "attachments/illustrations/quick_sort_partition.png": {
+   "sb": "855586adb10215190f263eb08d04aefa",
+   "wp": "855586adb10215190f263eb08d04aefa"
+  },
+  "attachments/illustrations/radix_sort.png": {
+   "sb": "c7a457a35502bbfdf6b9572480776cd8",
+   "wp": "c7a457a35502bbfdf6b9572480776cd8"
+  },
+  "attachments/illustrations/rbf_kernel.png": {
+   "sb": "1b1d156677d1155f6db3bf468012618b",
+   "wp": "1b1d156677d1155f6db3bf468012618b"
+  },
+  "attachments/illustrations/recurrence_tree.png": {
+   "sb": "ddc100a29fc6ae276c08fe87475549fd",
+   "wp": "ddc100a29fc6ae276c08fe87475549fd"
+  },
   "attachments/illustrations/ringing_profiles.png": {
    "sb": "07adc70424e73c437b30f008fdb2cabb",
    "wp": "07adc70424e73c437b30f008fdb2cabb"
+  },
+  "attachments/illustrations/rotated_array.png": {
+   "sb": "298f1ef4fbc2c0b1c9d5f07ee8078e60",
+   "wp": "298f1ef4fbc2c0b1c9d5f07ee8078e60"
   },
   "attachments/illustrations/scale_rotate.png": {
    "sb": "ee2705ffe5edbb9def948ab0e8390917",
@@ -1627,45 +1938,133 @@
    "sb": "d7a0b4f61c3b066eef0951e5f40c0da4",
    "wp": "d7a0b4f61c3b066eef0951e5f40c0da4"
   },
+  "attachments/illustrations/selection_sort_steps.png": {
+   "sb": "21ac257452fbe64930f419593777de69",
+   "wp": "21ac257452fbe64930f419593777de69"
+  },
   "attachments/illustrations/simpson_rule.png": {
    "sb": "ad61f8e9b16c5551db1052cb66fd3dfb",
    "wp": "ad61f8e9b16c5551db1052cb66fd3dfb"
+  },
+  "attachments/illustrations/sine_rule.png": {
+   "sb": "cb2354c90612a1c956e7a04b59d15a30",
+   "wp": "cb2354c90612a1c956e7a04b59d15a30"
   },
   "attachments/illustrations/sine_wave.png": {
    "sb": "d1a63375b43217a194b21901286978ba",
    "wp": "d1a63375b43217a194b21901286978ba"
   },
+  "attachments/illustrations/slicing_indices.png": {
+   "sb": "75a87ba80a82f557bc8ba91bf30270d1",
+   "wp": "75a87ba80a82f557bc8ba91bf30270d1"
+  },
   "attachments/illustrations/slope_field.png": {
    "sb": "6ce1343f5a2e80c3bb65787e4376b826",
    "wp": "6ce1343f5a2e80c3bb65787e4376b826"
+  },
+  "attachments/illustrations/sorting_stability.png": {
+   "sb": "1feae6cb76b8729218230497d69e9950",
+   "wp": "1feae6cb76b8729218230497d69e9950"
+  },
+  "attachments/illustrations/span_plane.png": {
+   "sb": "280e32dd68a92621d2900c9e33b85aa2",
+   "wp": "280e32dd68a92621d2900c9e33b85aa2"
   },
   "attachments/illustrations/stirling.png": {
    "sb": "f48aaf20adebcf8cd745bfbccef8ee24",
    "wp": "f48aaf20adebcf8cd745bfbccef8ee24"
   },
+  "attachments/illustrations/subsets_tree.png": {
+   "sb": "d6e711691e6167858f5df8e3d839c207",
+   "wp": "d6e711691e6167858f5df8e3d839c207"
+  },
+  "attachments/illustrations/surface_of_revolution.png": {
+   "sb": "90736315313e8902b241cd2767297eda",
+   "wp": "90736315313e8902b241cd2767297eda"
+  },
+  "attachments/illustrations/surface_patch_area.png": {
+   "sb": "7bd0747acc9917ec7bf7c545d75ccad4",
+   "wp": "7bd0747acc9917ec7bf7c545d75ccad4"
+  },
   "attachments/illustrations/svd_steps.png": {
    "sb": "74c30bc9b4d0a2aac7d5934d43345ebe",
    "wp": "74c30bc9b4d0a2aac7d5934d43345ebe"
+  },
+  "attachments/illustrations/svm_margin.png": {
+   "sb": "5bdd9dde011aaf0c231dc9dc766d1e2f",
+   "wp": "5bdd9dde011aaf0c231dc9dc766d1e2f"
   },
   "attachments/illustrations/tangent_secant.png": {
    "sb": "dbbee6e9c104d10c0ac90e3e78e39c08",
    "wp": "dbbee6e9c104d10c0ac90e3e78e39c08"
   },
+  "attachments/illustrations/taylor_exp.png": {
+   "sb": "158454888517c2c770f963e36a8fac6d",
+   "wp": "158454888517c2c770f963e36a8fac6d"
+  },
   "attachments/illustrations/taylor_sin.png": {
    "sb": "df3d5caeb80367e3df54f564732644f4",
    "wp": "df3d5caeb80367e3df54f564732644f4"
+  },
+  "attachments/illustrations/topdown_bottomup.png": {
+   "sb": "3296d5518d9cde30ad0a68100c53d0e3",
+   "wp": "3296d5518d9cde30ad0a68100c53d0e3"
   },
   "attachments/illustrations/trapezoidal_rule.png": {
    "sb": "1c51deed0fa97d2f1330969c5ad5cca6",
    "wp": "1c51deed0fa97d2f1330969c5ad5cca6"
   },
+  "attachments/illustrations/trapping_rain_water.png": {
+   "sb": "3022ec30675735485d06bb9dd893c418",
+   "wp": "3022ec30675735485d06bb9dd893c418"
+  },
+  "attachments/illustrations/trig_general_solutions.png": {
+   "sb": "8651064f51f7bb77b91aa45404451bac",
+   "wp": "8651064f51f7bb77b91aa45404451bac"
+  },
+  "attachments/illustrations/trig_terminology.png": {
+   "sb": "ae1e95f83e73368001622e4c11112f7b",
+   "wp": "ae1e95f83e73368001622e4c11112f7b"
+  },
+  "attachments/illustrations/trilinear.png": {
+   "sb": "3949e07f5a7eb60a441cddc70f4a3787",
+   "wp": "3949e07f5a7eb60a441cddc70f4a3787"
+  },
+  "attachments/illustrations/tsp_annealing.png": {
+   "sb": "5e29014dfe0971f97032920993641e9c",
+   "wp": "5e29014dfe0971f97032920993641e9c"
+  },
+  "attachments/illustrations/tutte_embedding.png": {
+   "sb": "77921d961d7c4794fbe91d4767f80805",
+   "wp": "77921d961d7c4794fbe91d4767f80805"
+  },
+  "attachments/illustrations/twos_complement_wheel.png": {
+   "sb": "812358b61c7af4146ba3139566c65ef5",
+   "wp": "812358b61c7af4146ba3139566c65ef5"
+  },
+  "attachments/illustrations/union_find.png": {
+   "sb": "921882881e14a7b4482374c7fbd317aa",
+   "wp": "921882881e14a7b4482374c7fbd317aa"
+  },
+  "attachments/illustrations/unit_circle_identity.png": {
+   "sb": "8d98cbd05a860c5828509f530c23c7fd",
+   "wp": "8d98cbd05a860c5828509f530c23c7fd"
+  },
   "attachments/illustrations/variance_spread.png": {
    "sb": "a33f57157dfed2e5a8711e474edbf072",
    "wp": "a33f57157dfed2e5a8711e474edbf072"
   },
+  "attachments/illustrations/venn_events.png": {
+   "sb": "4b45ce5911dda9b19f7ab5d41af792d4",
+   "wp": "4b45ce5911dda9b19f7ab5d41af792d4"
+  },
   "attachments/illustrations/von_mises_storks.png": {
    "sb": "a94feb0e97c66ffa87b6d20b693dd12a",
    "wp": "a94feb0e97c66ffa87b6d20b693dd12a"
+  },
+  "attachments/illustrations/zero_crossing.png": {
+   "sb": "775319c290187bf506639529818086b3",
+   "wp": "775319c290187bf506639529818086b3"
   }
  }
 }
