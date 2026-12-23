@@ -6,9 +6,6 @@ subject: Geometry processing
 
 Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
-> [!abstract] ⁂
-> Basic vocabulary for working with polygon meshes: **topology** (how vertices, edges and faces connect), **manifold** versus **non-manifold** meshes (whether every small neighbourhood looks like a disc), and **polygon soup** (faces with no connectivity at all). The second half explains angle-weighted pseudo-normals, which give a reliable inside/outside test for points near a mesh. Next: [[Half-edge structure]].
-
 ![[mesh_manifold.png|660]]
 *Figure: Mesh vocabulary: vertices, edges and faces (left). In a manifold mesh every edge borders at most two faces and every vertex neighbourhood is a single fan; an edge shared by three faces (middle) or two faces touching at one vertex (right) is non-manifold.*
 
@@ -284,3 +281,6 @@ The one-ring is important because it describes the local neighbourhood around a 
 For a manifold interior vertex, the one-ring faces form a closed cycle around the vertex. If the vertex has valence $n$, it normally has $n$ neighbouring vertices and $n$ incident triangular faces. (The word interior means that the vertex is not on the boundary of the mesh.)
 
 For a boundary vertex, the one-ring is not closed: the incident faces form a chain rather than a complete cycle.
+
+> [!abstract] ⁂
+> Basic vocabulary for working with polygon meshes: **topology** (how vertices, edges and faces connect), **manifold** versus **non-manifold** meshes (whether every small neighbourhood looks like a disc), and **polygon soup** (faces with no connectivity at all). The second half explains angle-weighted pseudo-normals, which give a reliable inside/outside test for points near a mesh. Next: [[Half-edge structure]].

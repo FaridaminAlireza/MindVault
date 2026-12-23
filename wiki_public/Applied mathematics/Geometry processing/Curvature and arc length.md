@@ -13,9 +13,6 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
 ### Curvature and arc-length parameterization
 
-> [!abstract] ⁂
-> Curvature measures how quickly a curve turns. To define it independently of how fast we travel along the curve, we first re-parameterize by **arc length** $s$, so that the tangent vector has length 1 everywhere; then curvature is simply the length of the second derivative, $\kappa(s) = \lVert x''(s) \rVert$. This note builds that step by step. Prerequisites: [[Arc length of a parametric curve]]. Next: [[Curvature and arc length#Proof that x''(s) = κ(s) n(s)|Proof that x''(s) = κ(s) n(s)]], [[Curvature of a curve#Curvature of a curve - definition|Curvature of a curve - definition]].
-
 #### 1. What is a parametric curve?
 
 A curve can be represented by a vector-valued function
@@ -260,6 +257,9 @@ This is different from a circle, whose curvature stays constant everywhere.
 #### 13. One-sentence summary
 
 > Arc length gives us a parameter that measures actual distance traveled; therefore $x'(s)$ is a unit tangent, $x''(s)$ measures how that tangent changes per unit distance, and the magnitude $\|x''(s)\|$ is the curvature of the curve.
+
+> [!abstract] ⁂
+> Curvature measures how quickly a curve turns. To define it independently of how fast we travel along the curve, we first re-parameterize by **arc length** $s$, so that the tangent vector has length 1 everywhere; then curvature is simply the length of the second derivative, $\kappa(s) = \lVert x''(s) \rVert$. This note builds that step by step. Prerequisites: [[Arc length of a parametric curve]]. Next: [[Curvature and arc length#Proof that x''(s) = κ(s) n(s)|Proof that x''(s) = κ(s) n(s)]], [[Curvature of a curve#Curvature of a curve - definition|Curvature of a curve - definition]].
 
 ## Proof / derivation
 

@@ -84,9 +84,6 @@ Determinant of $A$ equals product of $\ell_{ii}^2 = 2^2 \cdot 1^2 \cdot 3^2 = 36
 
 ### Cholesky factorization - geometric interpretation
 
-> [!abstract] ⁂
-> Why does every symmetric positive definite matrix $A$ factor as $A = LL^\top$ with $L$ lower triangular? The geometric view: $A$ is a table of inner products (a Gram matrix) of some vectors, and Cholesky finds coordinates for those vectors in which each new vector adds only one new direction — which is exactly what [[Orthogonal matrices#Gram–Schmidt orthogonalization|Gram–Schmidt]] does. The note then proves existence and uniqueness. Start with [[Cholesky factorization#Cholesky factorization - introduction|Cholesky factorization - introduction]].
-
 #### Visual / geometric interpretation (intuition)
 
 Think of a symmetric positive-definite matrix $A$ as encoding **inner products** between some list of vectors $v_1, \dots, v_n$ in Euclidean space. Concretely, there exist vectors (not unique) so that
@@ -192,3 +189,6 @@ Two things must be shown for this plan to succeed:
 - So after this step the first row and column of $LL^T$ match those of $A$.
 
 This completes the base case. Everything is explicit and correct; note the diagonal entry is positive because $A$ is positive-definite.
+
+> [!abstract] ⁂
+> Why does every symmetric positive definite matrix $A$ factor as $A = LL^\top$ with $L$ lower triangular? The geometric view: $A$ is a table of inner products (a Gram matrix) of some vectors, and Cholesky finds coordinates for those vectors in which each new vector adds only one new direction — which is exactly what [[Orthogonal matrices#Gram–Schmidt orthogonalization|Gram–Schmidt]] does. The note then proves existence and uniqueness. Start with [[Cholesky factorization#Cholesky factorization - introduction|Cholesky factorization - introduction]].

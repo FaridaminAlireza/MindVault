@@ -6,9 +6,6 @@ subject: Geometry processing
 
 Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
-> [!abstract] ⁂
-> To compute a smooth function value at a mesh vertex from its neighbours (for interpolation, mesh parameterization or deformation), we need weights. Cotangent weights (see [[Discrete Laplacian on meshes]]) can be negative on obtuse triangles; **mean value weights** $w_{ij} = \frac{\tan(\alpha_{ij}/2) + \tan(\beta_{ij}/2)}{\lVert x_j - x_i \rVert}$ are always positive. This note explains where the formula comes from: the mean value theorem for harmonic functions, applied around a circle. Related: [[Tutte's embedding theorem]].
-
 ![[tutte_embedding.png|640]]
 *Figure: Tutte's embedding on a small triangulated disc: the boundary vertices (red) are pinned to a convex polygon, and every interior vertex (blue) is moved to the average of its neighbours, a linear system. Tutte's theorem guarantees the result has no flipped or overlapping triangles; mean value weights replace the plain average for better shapes.*
 
@@ -209,6 +206,9 @@ These formulas have different normalizations and meanings, so their numerical va
 10. Under suitable assumptions, this averaging property helps establish that a mesh mapping is one-to-one.
 
 > **Central distinction:** Mean value weights encode local geometry using positive angular contributions. Cotangent weights arise naturally from the energy of piecewise-linear functions on triangles.
+
+> [!abstract] ⁂
+> To compute a smooth function value at a mesh vertex from its neighbours (for interpolation, mesh parameterization or deformation), we need weights. Cotangent weights (see [[Discrete Laplacian on meshes]]) can be negative on obtuse triangles; **mean value weights** $w_{ij} = \frac{\tan(\alpha_{ij}/2) + \tan(\beta_{ij}/2)}{\lVert x_j - x_i \rVert}$ are always positive. This note explains where the formula comes from: the mean value theorem for harmonic functions, applied around a circle. Related: [[Tutte's embedding theorem]].
 
 ## Example
 

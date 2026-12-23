@@ -6,14 +6,12 @@ subject: Python snippets
 
 Index: [[Programming/Python snippets/index|Python snippets]]
 
-> [!abstract] ⁂
-> Dictionaries keep insertion order (Python 3.7+), so to "sort a dict by value" you sort its `(key, value)` pairs with `sorted(d.items(), key=lambda item: item[1])` and build a new dict from them. Add `reverse=True` **inside `sorted(...)`** for descending order.
-
 ## Key idea
 
 ### Sort dict by value
 
-
+> [!abstract] ⁂
+> Dictionaries keep insertion order (Python 3.7+), so to "sort a dict by value" you sort its `(key, value)` pairs with `sorted(d.items(), key=lambda item: item[1])` and build a new dict from them. Add `reverse=True` **inside `sorted(...)`** for descending order.
 
 ## Code
 

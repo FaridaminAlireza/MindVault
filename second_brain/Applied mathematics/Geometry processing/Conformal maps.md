@@ -13,9 +13,6 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
 ### Conformal maps and the gradient in a triangle
 
-> [!abstract] ⁂
-> Two building blocks for mesh parameterization in one note. **Part I** explains conformal maps — maps that preserve angles locally, acting like a rotation plus uniform scaling — and their link to the Cauchy–Riemann equations. **Part II** derives the constant gradient of a linear function on one triangle, which is what turns those conditions into equations on a mesh. Together they lead to [[Least squares conformal maps (LSCM)]] and the [[Discrete Laplacian on meshes]].
-
 #### Part I. Conformal maps
 
 ##### 1. Big picture
@@ -583,3 +580,6 @@ For a function of two or more variables, the gradient is a vector of partial der
 $$\nabla f\cdot v = 0$$
 
 > So the gradient is perpendicular to the tangent directions of the level set. The derivative and tangent slope are equal in the one-variable graph setting, but the gradient vector and level-set tangent vector have different roles.
+
+> [!abstract] ⁂
+> Two building blocks for mesh parameterization in one note. **Part I** explains conformal maps — maps that preserve angles locally, acting like a rotation plus uniform scaling — and their link to the Cauchy–Riemann equations. **Part II** derives the constant gradient of a linear function on one triangle, which is what turns those conditions into equations on a mesh. Together they lead to [[Least squares conformal maps (LSCM)]] and the [[Discrete Laplacian on meshes]].

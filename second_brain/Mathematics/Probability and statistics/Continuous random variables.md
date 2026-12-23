@@ -6,9 +6,6 @@ subject: Probability and statistics
 
 Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
-> [!abstract] ⁂
-> A **continuous** random variable takes values in an interval, so any single value has probability 0; probabilities come from areas under a **density** $f(x)$: $P(a \le X \le b) = \int_a^b f(x)\,dx$. The note defines the distribution function $F(x) = P(X \le x)$ and the uniform distribution. Related: [[Normal distribution]], [[Probability definitions]].
-
 ![[pdf_area.png|540]]
 *Figure: A continuous random variable gives probabilities as areas under its density: for the standard normal, P(-0.5 ≤ X ≤ 1.2) = 0.576. The area over a single point is 0.*
 
@@ -64,6 +61,9 @@ Suppose a bus is scheduled to arrive at a random time between 10:00 AM and 10:30
 That is, $X \sim U(0, 30)$, and the probability density function is:
 
 $$f(x) = \frac{1}{30}, \quad \text{for } 0 \leq x \leq 30$$
+
+> [!abstract] ⁂
+> A **continuous** random variable takes values in an interval, so any single value has probability 0; probabilities come from areas under a **density** $f(x)$: $P(a \le X \le b) = \int_a^b f(x)\,dx$. The note defines the distribution function $F(x) = P(X \le x)$ and the uniform distribution. Related: [[Normal distribution]], [[Probability definitions]].
 
 ## Code
 

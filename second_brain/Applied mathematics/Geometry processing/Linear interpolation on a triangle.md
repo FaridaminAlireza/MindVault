@@ -206,9 +206,6 @@ We add these contributions to estimate the value at point $P$.
 
 ### Gradient in a triangle
 
-> [!abstract] ⁂
-> On a triangle mesh, a function is stored as values at the vertices and interpolated linearly inside each triangle, so its gradient is constant per triangle. That gradient is a weighted sum of the gradients of the three **hat (basis) functions**, one per vertex. This note shows why one function has one gradient while the three basis functions have three different gradients, and why a basis gradient has magnitude $1/h$ (one over the triangle's height). The full derivation is in [[Conformal maps#Conformal maps and the gradient in a triangle|Conformal maps and the gradient in a triangle]]; see also [[Linear interpolation on a triangle#Barycentric linear interpolation on a triangle|Barycentric linear interpolation on a triangle]].
-
 #### 1. Same function, same gradient
 
 Suppose the vertex values are $u_i = 5$, $u_j = 2$, $u_k = 8$. These values define one function, $u$. Inside the triangle, $u$ is linear. Therefore, its gradient is constant.
@@ -284,3 +281,6 @@ $$|\nabla\varphi_i| = \frac1h$$
 - **Gradient magnitude:** the size of that rate.
 
 In this particular case, the gradient points perpendicular to the opposite edge.
+
+> [!abstract] ⁂
+> On a triangle mesh, a function is stored as values at the vertices and interpolated linearly inside each triangle, so its gradient is constant per triangle. That gradient is a weighted sum of the gradients of the three **hat (basis) functions**, one per vertex. This note shows why one function has one gradient while the three basis functions have three different gradients, and why a basis gradient has magnitude $1/h$ (one over the triangle's height). The full derivation is in [[Conformal maps#Conformal maps and the gradient in a triangle|Conformal maps and the gradient in a triangle]]; see also [[Linear interpolation on a triangle#Barycentric linear interpolation on a triangle|Barycentric linear interpolation on a triangle]].

@@ -9,9 +9,6 @@ Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 ![[determinant_area.png|560]]
 *Figure: The determinant as an area scale: A maps the unit square to the parallelogram spanned by its columns, whose area is |det A| = 2.5.*
 
-> [!abstract] ⁂
-> The determinant of a square matrix is the factor by which the matrix scales **areas** (2D) or **volumes** (3D) — with a negative sign when it also flips orientation. This single picture explains the main facts: $\det(AB) = \det A \det B$, and $\det A = 0$ exactly when the matrix squashes space into a lower dimension, so it cannot be inverted. Related: [[Determinant of a 2x2 matrix]], [[Determinant and inverse]], [[Determinant properties]].
-
 ## Key idea
 
 ### 1. Only square matrices have a determinant
@@ -314,6 +311,9 @@ INFORMATION IS LOST
      v
 MATRIX IS NOT INVERTIBLE
 ```
+
+> [!abstract] ⁂
+> The determinant of a square matrix is the factor by which the matrix scales **areas** (2D) or **volumes** (3D) — with a negative sign when it also flips orientation. This single picture explains the main facts: $\det(AB) = \det A \det B$, and $\det A = 0$ exactly when the matrix squashes space into a lower dimension, so it cannot be inverted. Related: [[Determinant of a 2x2 matrix]], [[Determinant and inverse]], [[Determinant properties]].
 
 ## Example
 

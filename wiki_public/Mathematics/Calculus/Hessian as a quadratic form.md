@@ -6,9 +6,6 @@ subject: Calculus
 
 Index: [[Mathematics/Calculus/index|Calculus]]
 
-> [!abstract] ⁂
-> The **Hessian** $H$ (matrix of second partial derivatives) describes the curvature of a function of several variables near a point, through the quadratic form $\mathbf{h}^\top H \mathbf{h}$ that appears in the second-order Taylor term. This note defines quadratic forms, connects them to the Hessian and works examples. Next: [[Multivariable calculus#Second derivative test - Hessian determinant and eigenvalues|Second derivative test - Hessian determinant and eigenvalues]]; see [[Quadratic forms]].
-
 ![[quadratic_forms.png|620]]
 *Figure: Level sets of the quadratic form xᵀAx: when both eigenvalues are positive they are ellipses (axes along the eigenvectors); with eigenvalues of opposite sign they are hyperbolas.*
 
@@ -54,7 +51,8 @@ $$Q(x) = \sum_{i,j,k} a_{ijk}\, x_i\, x_j\, x_k$$
 - Represented by a 3D tensor $A_{ijk}$
 - Symmetric: $a_{ijk} = a_{jik} = \dots$ (all permutations)
 
----
+> [!abstract] ⁂
+> The **Hessian** $H$ (matrix of second partial derivatives) describes the curvature of a function of several variables near a point, through the quadratic form $\mathbf{h}^\top H \mathbf{h}$ that appears in the second-order Taylor term. This note defines quadratic forms, connects them to the Hessian and works examples. Next: [[Multivariable calculus#Second derivative test - Hessian determinant and eigenvalues|Second derivative test - Hessian determinant and eigenvalues]]; see [[Quadratic forms]].
 
 ## Example
 

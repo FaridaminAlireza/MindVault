@@ -6,9 +6,6 @@ subject: Recursion
 
 Index: [[Programming/Recursion/index|Recursion]]
 
-> [!abstract] ⁂
-> A classic recursion puzzle. To move $n$ disks from rod A to rod C: move the top $n-1$ disks to B, move the largest disk to C, then move the $n-1$ disks from B onto C. The move count satisfies $T(n) = 2T(n-1) + 1$, so $T(n) = 2^n - 1$ — exponential (see [[Recurrence relations]]).
-
 ![[hanoi.png|620]]
 *Figure: Tower of Hanoi with 3 disks: move the top n − 1 disks to the spare peg, move the largest disk, then move the n − 1 disks on top of it. The move count satisfies T(n) = 2T(n − 1) + 1, so T(n) = 2ⁿ − 1 (7 moves here).*
 
@@ -26,6 +23,9 @@ Move all disks to the third rod (destination), following these rules:
 2. You can only move the top disk of any rod.
 3. No larger disk may be placed on top of a smaller disk.
 
+> [!abstract] ⁂
+> A classic recursion puzzle. To move $n$ disks from rod A to rod C: move the top $n-1$ disks to B, move the largest disk to C, then move the $n-1$ disks from B onto C. The move count satisfies $T(n) = 2T(n-1) + 1$, so $T(n) = 2^n - 1$ — exponential (see [[Recurrence relations]]).
+
 ## Code
 
 ```python
@@ -37,7 +37,6 @@ Move all disks to the third rod (destination), following these rules:
 # You can move only one disk at a time.
 # You can only move the top disk of any rod.
 # No larger disk may be placed on top of a smaller disk.
-
 
 def tower_of_hanoi(n, S1,S2,S3):
     global stack_counter
@@ -75,7 +74,6 @@ tower_of_hanoi(n, S1,S2,S3)
 # forming a complete binary recursion tree with n levels. Hence, the number of
 # operations (moves) grows exponentially with the number of disks.
 
-
 # Number of Stack Calls:
 # If we only count actual moves (disk transfers),
 # the number of moves is: 2^n - 1
@@ -85,7 +83,6 @@ tower_of_hanoi(n, S1,S2,S3)
 #  C(n) = 2 * C(n - 1) + 1, with C(0) = 1, 
 # Solving this recurrence gives: C(n) = 2^(n + 1) - 1
 # So the total number of function calls (stack activations) = 2^(n + 1) - 1.
-
 
 # By expanding (unrolling) the recurrence T(n) = 2 * T(n - 1) + 1 for different n values, 
 # we notice emerging the pattern T(n) = 2^n - 1

@@ -9,9 +9,6 @@ Index: [[Applied mathematics/Image processing/index|Image processing]]
 ![[ft_scaling.png|560]]
 *Figure: The scaling property: a box 4 times wider has a spectrum 4 times narrower (the sinc's first zero moves from 1/8 to 1/32). Stretching in space compresses in frequency.*
 
-> [!abstract] ⁂
-> **Scaling property:** squeezing an image in space spreads its spectrum, and stretching it concentrates the spectrum: $f(ax, by) \Leftrightarrow \frac{1}{\lvert ab \rvert}F(u/a, v/b)$. This is the frequency-domain side of the uncertainty principle — a signal cannot be narrow in both space and frequency.
-
 ## Key idea
 
 ### Fourier transform scaling property
@@ -162,6 +159,9 @@ The two important consequences are:
 
 1. Spatial scaling by $a,b$ produces inverse frequency scaling by $1/a, 1/b$.
 2. The change of variables produces the amplitude factor $1/|ab|$.
+
+> [!abstract] ⁂
+> **Scaling property:** squeezing an image in space spreads its spectrum, and stretching it concentrates the spectrum: $f(ax, by) \Leftrightarrow \frac{1}{\lvert ab \rvert}F(u/a, v/b)$. This is the frequency-domain side of the uncertainty principle — a signal cannot be narrow in both space and frequency.
 
 ## Example
 

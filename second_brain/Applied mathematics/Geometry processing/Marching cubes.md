@@ -13,9 +13,6 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
 ### Marching cubes - method
 
-> [!abstract] ⁂
-> **Marching cubes** turns an implicit surface $f(x,y,z) = c$ (for example, a level of a CT scan or a [[Distance fields|signed distance field]]) into a triangle mesh. The space is divided into small cubes; for each cube, the signs of $f - c$ at its 8 corners decide which edges the surface crosses, linear interpolation places a vertex on each crossed edge, and a precomputed table says how to connect those vertices into triangles. Related: [[Marching cubes#Marching cubes lookup table|Marching cubes lookup table]], [[Grids and voxels]].
-
 #### Goal
 
 Marching Cubes is an algorithm for extracting a triangle mesh from an implicit surface. Given a scalar field $f(x,y,z)$ and an isovalue $c$, the desired surface is:
@@ -239,3 +236,6 @@ The number of triangles varies by configuration.
 | More complicated configurations | several |
 
 In the standard Marching Cubes construction, a single cube can produce at most 5 triangles. Thus the lookup table is essentially a compact description of all possible local surface patches that can occur inside one cube.
+
+> [!abstract] ⁂
+> **Marching cubes** turns an implicit surface $f(x,y,z) = c$ (for example, a level of a CT scan or a [[Distance fields|signed distance field]]) into a triangle mesh. The space is divided into small cubes; for each cube, the signs of $f - c$ at its 8 corners decide which edges the surface crosses, linear interpolation places a vertex on each crossed edge, and a precomputed table says how to connect those vertices into triangles. Related: [[Marching cubes#Marching cubes lookup table|Marching cubes lookup table]], [[Grids and voxels]].

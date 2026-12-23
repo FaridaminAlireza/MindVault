@@ -6,9 +6,6 @@ subject: Geometry processing
 
 Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
-> [!abstract] ⁂
-> The **half-edge data structure** stores a polygon mesh so that neighbourhood questions (which faces surround this vertex? what is across this edge?) are answered in constant time per step. Each edge is split into two directed half-edges, one for each adjacent face, and each half-edge points to its twin, the next half-edge around its face, its face and its start vertex. See also [[Half-edge data structure#Half-edge data structure - concept|Half-edge data structure - concept]], [[Half-edge data structure#Half-edge example|Half-edge example]], [[Polygon mesh basic definitions]].
-
 ![[halfedge.png|500]]
 *Figure: Half-edge data structure: the edge v0–v1 is split into two directed half-edges, h (inside the upper face) and its twin (inside the lower face). Each half-edge stores its origin vertex, its twin, the next half-edge around its face and that face, so walking around a face or a vertex takes constant time per step.*
 
@@ -172,3 +169,5 @@ Therefore a geometric vertex can have multiple corners, and consequently texture
 
 > This is especially important at texture seams or sharp edges, where the same geometric vertex may need different attributes for different faces.
 
+> [!abstract] ⁂
+> The **half-edge data structure** stores a polygon mesh so that neighbourhood questions (which faces surround this vertex? what is across this edge?) are answered in constant time per step. Each edge is split into two directed half-edges, one for each adjacent face, and each half-edge points to its twin, the next half-edge around its face, its face and its start vertex. See also [[Half-edge data structure#Half-edge data structure - concept|Half-edge data structure - concept]], [[Half-edge data structure#Half-edge example|Half-edge example]], [[Polygon mesh basic definitions]].

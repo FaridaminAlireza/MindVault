@@ -6,9 +6,6 @@ subject: Image processing
 
 Index: [[Applied mathematics/Image processing/index|Image processing]]
 
-> [!abstract] ⁂
-> **Rotation property:** rotating an image by an angle $\theta_0$ rotates its Fourier spectrum by the same angle. The note proves it by writing both the image and its transform in polar coordinates. Related: [[Fourier transform - translation]], [[Fourier transform - scaling]].
-
 ## Key idea
 
 ### Rotation
@@ -151,3 +148,6 @@ The difference is simply the sign convention used to describe the rotation. The 
 Rotate the image, $f(r,\theta) \to f(r,\theta-\theta_0)$, and the Fourier transform rotates by the same angle:
 
 $$F(w,\varphi) \to F(w,\varphi-\theta_0)$$
+
+> [!abstract] ⁂
+> **Rotation property:** rotating an image by an angle $\theta_0$ rotates its Fourier spectrum by the same angle. The note proves it by writing both the image and its transform in polar coordinates. Related: [[Fourier transform - translation]], [[Fourier transform - scaling]].

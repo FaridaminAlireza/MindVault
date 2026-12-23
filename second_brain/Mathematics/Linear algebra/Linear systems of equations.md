@@ -6,9 +6,6 @@ subject: Linear algebra
 
 Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
-> [!abstract] ⁂
-> A **linear system** $A\mathbf{x} = \mathbf{b}$ is a set of equations in which every unknown appears only to the first power, multiplied by a constant. This note explains what "linear" means — the unknowns must enter linearly, though the data may be non-linear functions (which is why polynomial fitting is a linear problem) — then solves an example with LU factorization. Related: [[LU decomposition]], [[Solving linear equations (code)]].
-
 ![[linear_systems.png|660]]
 *Figure: Two linear equations in two unknowns are two lines: they meet once (one solution, det A ≠ 0), are parallel (no solution), or coincide (infinitely many). In n unknowns the same three cases hold for hyperplanes.*
 
@@ -152,6 +149,9 @@ So:
 - $L$ stores the multipliers from elimination.
 - $U$ is the upper-triangular matrix from Gaussian elimination.
 - $y$ is an intermediate variable that links $b$ and $x$.
+
+> [!abstract] ⁂
+> A **linear system** $A\mathbf{x} = \mathbf{b}$ is a set of equations in which every unknown appears only to the first power, multiplied by a constant. This note explains what "linear" means — the unknowns must enter linearly, though the data may be non-linear functions (which is why polynomial fitting is a linear problem) — then solves an example with LU factorization. Related: [[LU decomposition]], [[Solving linear equations (code)]].
 
 ## Example
 

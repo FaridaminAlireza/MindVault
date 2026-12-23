@@ -6,9 +6,6 @@ subject: Greedy algorithms
 
 Index: [[Programming/Greedy algorithms/index|Greedy algorithms]]
 
-> [!abstract] ⁂
-> A greedy algorithm never reconsiders a choice, which makes it simple and fast — but it is only correct when the problem has the two properties described below. When it doesn't, [[Top-down vs bottom-up|dynamic programming]] is usually the alternative (compare the greedy and DP versions of coin change: [[Min coin change]], [[Min coin change (dynamic programming)]]).
-
 ## Key idea
 
 ### 1. Definition
@@ -37,3 +34,6 @@ A **greedy algorithm** is a problem-solving approach that makes the locally opti
 3. Make the best local choice at each step.
 4. Check constraints (e.g., capacity, non-overlapping activities).
 5. Stop when done or when no more valid choices exist.
+
+> [!abstract] ⁂
+> A greedy algorithm never reconsiders a choice, which makes it simple and fast — but it is only correct when the problem has the two properties described below. When it doesn't, [[Top-down vs bottom-up|dynamic programming]] is usually the alternative (compare the greedy and DP versions of coin change: [[Min coin change]], [[Min coin change (dynamic programming)]]).

@@ -6,16 +6,16 @@ subject: Python snippets
 
 Index: [[Programming/Python snippets/index|Python snippets]]
 
-> [!abstract] ⁂
-> Ways to create a list: literal brackets, the `list()` constructor, repetition with `*`, and list comprehensions.
->
-> The key pitfall is shown in the code: `[[]] * 3` makes **three references to the same inner list**, so changing one changes all three. For nested lists, use a comprehension: `[[] for _ in range(3)]`.
-
 ## Key idea
 
 ### Basic list initialization
 
 #### Empty list
+
+> [!abstract] ⁂
+> Ways to create a list: literal brackets, the `list()` constructor, repetition with `*`, and list comprehensions.
+>
+> The key pitfall is shown in the code: `[[]] * 3` makes **three references to the same inner list**, so changing one changes all three. For nested lists, use a comprehension: `[[] for _ in range(3)]`.
 
 ## Code
 
@@ -31,7 +31,6 @@ lst2 = [1, 2, 3, 4]
 # Using list() constructor
 lst3 = list()           # empty
 lst4 = list([1, 2, 3]) # from iterable
-
 
 # -> Using repetition * to initialize lists
 
@@ -53,12 +52,10 @@ lst7 = [[] for _ in range(3)]
 lst7[0].append(1)
 print(lst7)  # [[1], [], []]
 
-
 # -> Using list() with iterables
 #  list() constructor can convert any iterable to a list.
 lst8 = list(range(5))  # [0, 1, 2, 3, 4]
 lst9 = list("hello")   # ['h', 'e', 'l', 'l', 'o']
-
 
 # Using unpacking * (Python 3.5+)
 # You can unpack elements from other lists into a new list:
@@ -68,7 +65,6 @@ c = [*a, *b]  # [1, 2, 3, 4]
 # Works with other iterables
 s = "hi"
 d = [*s, 1, 2]  # ['h', 'i', 1, 2]
-
 
 # -> Avoid * with mutable default values in functions:
 def add_item(item, lst=[]):  # BAD
@@ -112,7 +108,6 @@ def add_item(item, lst=None):
 
 # 4. Correct and safe pattern
 # To avoid this, use `None` as a sentinel value and create a new list inside.
-
 
 # In summary
 # - Default arguments are evaluated once at definition time.

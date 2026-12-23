@@ -6,11 +6,6 @@ subject: Python snippets
 
 Index: [[Programming/Python snippets/index|Python snippets]]
 
-> [!abstract] ⁂
-> **Functional programming** is a style that builds programs from functions that behave like mathematical functions: same input, same output, no hidden changes to anything else. Python is not a purely functional language, but it supports the style well.
->
-> The code walks through the main characteristics: pure functions, immutability, recursion, and higher-order functions such as `map`, `filter` and `reduce`. Related: [[Lambda]], [[Closure]], [[Composition]], [[Lazy evaluation]], [[Functor]].
-
 ## Key idea
 
 ### Functional programming characteristics
@@ -18,6 +13,11 @@ Index: [[Programming/Python snippets/index|Python snippets]]
 1. **Pure functions:** no side effects, deterministic.
    - Always return the same output for the same input.
    - Do not produce side effects (no modifying globals, printing, or I/O inside).
+
+> [!abstract] ⁂
+> **Functional programming** is a style that builds programs from functions that behave like mathematical functions: same input, same output, no hidden changes to anything else. Python is not a purely functional language, but it supports the style well.
+>
+> The code walks through the main characteristics: pure functions, immutability, recursion, and higher-order functions such as `map`, `filter` and `reduce`. Related: [[Lambda]], [[Closure]], [[Composition]], [[Lazy evaluation]], [[Functor]].
 
 ## Code
 
@@ -29,7 +29,6 @@ Index: [[Programming/Python snippets/index|Python snippets]]
 # - Do not produce side effects (no modifying globals, printing, or I/O inside).
 def square(x):
     return x * x  # Always same output, no side effects
-
 
 # 2. Immutability:	Return new lists/dicts/tuples instead of modifying
 # Do not modify data after creation.
@@ -44,7 +43,6 @@ lst2 = lst + [4] # Functional
 def factorial(n):
     return 1 if n == 0 else n * factorial(n - 1)
 
-
 # 4. Higher-order functions: map, filter, reduce, sorted(key=…)
 # Functions that take other functions as arguments or return functions.
 # - Examples: map, filter, reduce, sorted(key=...)
@@ -58,7 +56,6 @@ result = []
 for x in lst: # not functional
     result.append(x*2)
 result = list(map(lambda x: x*2, lst)) # Functional
-
 
 # 6. First-class functions: Pass functions as arguments, return functions
 # Functions can be passed, returned, and stored in variables.
@@ -78,7 +75,6 @@ apply_twice(lambda x: x+2, 5)
 my_tuple = (1, 2, 3)
 new_tuple = my_tuple + (4,)  # create new tuple, 
 
-
 # Some practical examples:
 
 # Ex 1. Fibonacci (memoized recursive, practical for large n)
@@ -95,13 +91,11 @@ def fibonacci(n):
 # First 50 Fibonacci numbers
 print([fibonacci(i) for i in range(50)])
 
-
 # Ex 2. Factorial using recursion
 def factorial(n):
     return 1 if n == 0 else n * factorial(n - 1)
 
 print([factorial(i) for i in range(10)])
-
 
 # Ex 3. Flatten a nested list (recursive)
 def flatten(lst):
@@ -110,7 +104,6 @@ def flatten(lst):
 
 nested = [1, [2, [3, 4], 5], 6]
 print(flatten(nested))
-
 
 # Ex 4. Map, Filter, Reduce with a dataset
 from functools import reduce
@@ -131,7 +124,6 @@ print("Ages:", ages)
 print("Adults:", adults)
 print("Total age:", total_age)
 
-
 #Ex 5. Prime numbers (recursive check)
 def is_prime(n, i=2):
     if n <= 2:
@@ -144,7 +136,6 @@ def is_prime(n, i=2):
 
 primes = list(filter(is_prime, range(2, 30)))
 print(primes)
-
 
 #Ex 6. Generate combinations of a list (functional style)
 from functools import reduce
@@ -159,7 +150,6 @@ def combinations(lst, r):
 
 print(combinations([1,2,3,4], 2))
 
-
 # Ex 7. Functional quicksort (immutable)
 def quicksort(lst):
     if not lst:
@@ -170,7 +160,6 @@ def quicksort(lst):
     return quicksort(less) + [pivot] + quicksort(greater)
 
 print(quicksort([5,3,8,1,2,7,4,6]))
-
 
 # tail call optimization (TCO)
 
@@ -187,7 +176,6 @@ print(quicksort([5,3,8,1,2,7,4,6]))
 # - Python does NOT implement TCO, so tail recursion still consumes stack frames and 
 # may hit RecursionError.
 
-
 #Ex 8
 
 # Not tail-recursive
@@ -196,7 +184,6 @@ def factorial(n):
         return 1
     else:
         return n * factorial(n-1)  # multiplication happens AFTER recursion
-
 
 # Not tail-recursive
 def factorial(n):
@@ -223,7 +210,6 @@ def factorial_iter(n):
     return acc
 
 print(factorial_iter(10000))
-
 
 # Ex 9. An example of stream processors
 def naturals():
@@ -252,11 +238,9 @@ result = take(5, square(naturals()))
 # (Haskell, Scala, etc.).
 #Useful for Streaming data transformations (ETL, ML pipelines)
 
-
 print(list(result))
 # When we iterate over result, at that moment, 
 # Python starts pulling values through the chain — on demand.
-
 
 # Ex 10. linked list implementation with functional programing
 # we can represent a list as nested tuples or dataclasses — like Lisp-style lists
@@ -282,12 +266,9 @@ def to_pylist(lst):
 def prepend(x, lst): # This never mutates — it just returns a new list.
     return cons(x, lst)
 
-
 # Example
 lst = cons(1, cons(2, cons(3, None)))
 print(to_pylist(lst))  # [1, 2, 3]
-
-
 
 # In compilers, interpreters, or analyzers 
 # (e.g., Abstract syntax tree(AST) transformations in ast or lib2to3),

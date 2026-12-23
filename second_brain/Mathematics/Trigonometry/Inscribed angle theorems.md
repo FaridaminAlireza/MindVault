@@ -9,9 +9,6 @@ Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 ![[inscribed_angle.png|560]]
 *Figure: The inscribed angle theorem: an angle at P on the circle subtending arc AB is half the central angle AOB (here 70° and 140°), wherever P lies on the major arc.*
 
-> [!abstract] ⁂
-> The **inscribed angle theorem**: an angle drawn from a point on a circle to two other points on the circle is **half the central angle** that subtends the same arc. Consequences: all inscribed angles on the same arc are equal, and an angle inscribed in a semicircle is a right angle (Thales). The proof splits into three cases depending on where the circle's centre lies.
-
 ## Key idea
 
 ### Key terms
@@ -29,6 +26,9 @@ Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 > The central angle subtending a given chord equals twice any inscribed angle that subtends the same chord.
 
 In the usual notation (circle center $O$, chord $BC$, point $A$ on the circle), the appropriate central angle $BOC = 2 \times$ angle $BAC$.
+
+> [!abstract] ⁂
+> The **inscribed angle theorem**: an angle drawn from a point on a circle to two other points on the circle is **half the central angle** that subtends the same arc. Consequences: all inscribed angles on the same arc are equal, and an angle inscribed in a semicircle is a right angle (Thales). The proof splits into three cases depending on where the circle's centre lies.
 
 ## Proof / derivation
 

@@ -6,9 +6,6 @@ subject: Probability and statistics
 
 Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
-> [!abstract] ⁂
-> Applications of the **normal (Gaussian) distribution** $N(\mu, \sigma^2)$. It appears everywhere because of the central limit theorem: sums of many small independent effects are approximately normal. Theory: [[Normal distribution]], [[Gaussian integral#Normal distribution and the Gaussian integral derivation|Normal distribution and the Gaussian integral derivation]].
-
 ## Key idea
 
 ### Applications
@@ -33,6 +30,9 @@ where:
 2.  $\mu$ is the mean
 3. $\sigma^2$ is the variance
 
+> [!abstract] ⁂
+> Applications of the **normal (Gaussian) distribution** $N(\mu, \sigma^2)$. It appears everywhere because of the central limit theorem: sums of many small independent effects are approximately normal. Theory: [[Normal distribution]], [[Gaussian integral#Normal distribution and the Gaussian integral derivation|Normal distribution and the Gaussian integral derivation]].
+
 ## Code
 
 ```python
@@ -42,7 +42,6 @@ import math
 import numpy as np
 import matplotlib.pyplot as plt
 import scipy.stats as scipy_stats
-
 
 def display_plot(plt):
     plt.legend()

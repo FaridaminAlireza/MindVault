@@ -6,9 +6,6 @@ subject: Geometry processing
 
 Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
-> [!abstract] ⁂
-> A **spline** joins several low-degree polynomial pieces so that the whole curve passes through given data points and is smooth where the pieces meet. For a **cubic spline**, position, slope and second derivative all match at each joint ($C^2$). This note derives the equations for the unknown second derivatives $M_i$ and solves a small example. Related: [[Splines]], [[B-splines]] (a control-point version that does not interpolate), [[Lagrange interpolation]] (one high-degree polynomial instead).
-
 ![[bspline_basis.png|560]]
 *Figure: Uniform cubic B-spline basis functions: each is non-zero over only four knot intervals (local control), all are shifted copies, and where four overlap they sum to 1 (partition of unity).*
 
@@ -274,6 +271,9 @@ Given the points $(x_0, y_0), \dots, (x_n, y_n)$:
 
 4. **Step 4:** Add two boundary conditions. For a natural spline: $M_0 = 0$, $M_n = 0$.
 5. **Step 5:** Solve the resulting tridiagonal system for the $M_i$, then evaluate each cubic piece $S_i(x)$ from $M_i$, $M_{i+1}$, $y_i$, $y_{i+1}$ and $h_i$. ⁂✓
+
+> [!abstract] ⁂
+> A **spline** joins several low-degree polynomial pieces so that the whole curve passes through given data points and is smooth where the pieces meet. For a **cubic spline**, position, slope and second derivative all match at each joint ($C^2$). This note derives the equations for the unknown second derivatives $M_i$ and solves a small example. Related: [[Splines]], [[B-splines]] (a control-point version that does not interpolate), [[Lagrange interpolation]] (one high-degree polynomial instead).
 
 ## Example
 

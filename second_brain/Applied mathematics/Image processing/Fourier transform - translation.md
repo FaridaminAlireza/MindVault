@@ -6,9 +6,6 @@ subject: Image processing
 
 Index: [[Applied mathematics/Image processing/index|Image processing]]
 
-> [!abstract] ⁂
-> **Translation property:** shifting an image in space only changes the **phase** of its Fourier transform (multiplication by $e^{-j2\pi(ux_0/M + vy_0/N)}$), not its magnitude; and multiplying an image by such a complex exponential shifts its spectrum. The second fact is used to move the zero frequency to the centre of the displayed spectrum.
-
 ## Key idea
 
 ### Fourier transform translation properties
@@ -202,6 +199,9 @@ Shift to the right:
 ```
 
 $g(x,y) = f(x-x_0, y-y_0)$: the object's shape and intensity values stay the same, but its $(x,y)$ coordinates change.
+
+> [!abstract] ⁂
+> **Translation property:** shifting an image in space only changes the **phase** of its Fourier transform (multiplication by $e^{-j2\pi(ux_0/M + vy_0/N)}$), not its magnitude; and multiplying an image by such a complex exponential shifts its spectrum. The second fact is used to move the zero frequency to the centre of the displayed spectrum.
 
 ## Example
 

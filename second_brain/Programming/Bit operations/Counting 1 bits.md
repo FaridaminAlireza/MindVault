@@ -6,9 +6,6 @@ subject: Bit operations
 
 Index: [[Programming/Bit operations/index|Bit operations]]
 
-> [!abstract] ⁂
-> The number of 1 bits in a number's binary form is called its *population count* or *Hamming weight*. Besides counting each number separately, there is an $O(n)$ dynamic-programming trick for all numbers $0 \dots n$: `ans[i] = ans[i >> 1] + (i & 1)` — the count for $i$ equals the count for $i$ without its last bit, plus that last bit.
-
 ## Key idea
 
 ### Problem
@@ -18,6 +15,9 @@ Given an integer `n`, return an array `ans` of length `n + 1` such that `ans[i]`
 ### Approaches
 
 **Approach 1:** counting the number of 1s for each number.
+
+> [!abstract] ⁂
+> The number of 1 bits in a number's binary form is called its *population count* or *Hamming weight*. Besides counting each number separately, there is an $O(n)$ dynamic-programming trick for all numbers $0 \dots n$: `ans[i] = ans[i >> 1] + (i & 1)` — the count for $i$ equals the count for $i$ without its last bit, plus that last bit.
 
 ## Example
 
@@ -78,7 +78,6 @@ def count_ones(n):
 
 print(count_ones(5))
 
-
 # Approach 2: Using dynamic programming and bit operations i >> 1 and i & 1
 
 # i >> 1 — right shift by 1: it drops the least-significant bit (LSB).
@@ -92,7 +91,6 @@ print(count_ones(5))
 # So i >> 1 gives the number with the last bit removed;
 # i & 1 tells you whether that removed bit was 1.
 
-
 def count_ones_dp(n):
     result = [0] * (n+1)
     for i in range(1, n+1):
@@ -101,7 +99,6 @@ def count_ones_dp(n):
     return result
 
 print(count_ones_dp(5))
-
 
 #Approach 3. By looking at the pattern of repeatition
 
@@ -138,7 +135,6 @@ def count_ones_offset(n):
     return bits
 
 print(count_ones_offset(5))
-
 
 # count ones for a given number
 # called as Hamming Weight / Popcount

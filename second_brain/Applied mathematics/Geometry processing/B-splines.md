@@ -9,9 +9,6 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 ![[bspline_basis.png|560]]
 *Figure: Uniform cubic B-spline basis functions: each is non-zero over only four knot intervals (local control), all are shifted copies, and where four overlap they sum to 1 (partition of unity).*
 
-> [!abstract] ⁂
-> A single [[Bézier curves|Bézier curve]] uses all its control points everywhere, so moving one point changes the whole curve, and many points mean a high degree. **B-splines** fix both problems: the curve is built from low-degree pieces, and each control point only influences a few neighbouring pieces (local support). A **knot vector** decides where the pieces join and how smoothly. Next: [[NURBS]]; compare [[Spline curves]].
-
 ## Key idea
 
 ### 1. Why do we need B-splines?
@@ -325,3 +322,6 @@ Bézier → B-spline → NURBS
 - **NURBS** extend B-splines further by introducing weights and rational basis functions.
 
 This progression is important in CAD because many sophisticated curve and surface representations are based on these ideas.
+
+> [!abstract] ⁂
+> A single [[Bézier curves|Bézier curve]] uses all its control points everywhere, so moving one point changes the whole curve, and many points mean a high degree. **B-splines** fix both problems: the curve is built from low-degree pieces, and each control point only influences a few neighbouring pieces (local support). A **knot vector** decides where the pieces join and how smoothly. Next: [[NURBS]]; compare [[Spline curves]].

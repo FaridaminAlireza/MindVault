@@ -404,9 +404,6 @@ $$\frac12(f_{12} + f_{21})h_1h_2 = \frac12(2f_{12})h_1h_2 = f_{12}h_1h_2.$$
 
 ### Why we may introduce the path variable t
 
-> [!abstract] ⁂
-> A step in deriving the multivariate Taylor expansion: to expand $f(\mathbf{a} + \mathbf{h})$, look only along the straight line from $\mathbf{a}$ to $\mathbf{a} + \mathbf{h}$, written $g(t) = f(\mathbf{a} + t\mathbf{h})$ for $0 \le t \le 1$. That turns a several-variable problem into an ordinary one-variable Taylor expansion of $g$. Used in [[Multivariable calculus#Multivariate Taylor expansion of a C2 function|Multivariate Taylor expansion of a C2 function]].
-
 #### Why are we allowed to introduce the variable *t*?
 
 We start with a multivariable function:
@@ -511,3 +508,6 @@ We perform the Taylor expansion at $t = 0$ and evaluate at $t = 1$.
 - Use 1D Taylor expansion of $g(t)$ around $t = 0$.
 - Compute $g'(0)$ and $g''(0)$ using chain rule → gives gradient and Hessian terms.
 - This produces the multivariable Taylor expansion.
+
+> [!abstract] ⁂
+> A step in deriving the multivariate Taylor expansion: to expand $f(\mathbf{a} + \mathbf{h})$, look only along the straight line from $\mathbf{a}$ to $\mathbf{a} + \mathbf{h}$, written $g(t) = f(\mathbf{a} + t\mathbf{h})$ for $0 \le t \le 1$. That turns a several-variable problem into an ordinary one-variable Taylor expansion of $g$. Used in [[Multivariable calculus#Multivariate Taylor expansion of a C2 function|Multivariate Taylor expansion of a C2 function]].

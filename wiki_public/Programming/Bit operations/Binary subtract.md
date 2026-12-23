@@ -6,9 +6,6 @@ subject: Bit operations
 
 Index: [[Programming/Bit operations/index|Bit operations]]
 
-> [!abstract] ⁂
-> CPUs do not have separate circuits for subtraction: they compute $A - B$ as $A + (-B)$, where $-B$ is stored in **two's complement** form (invert the bits, add 1). This note explains why that works — arithmetic in $n$ bits is arithmetic modulo $2^n$ (see [[Modular arithmetic]]) — with 8-bit and 64-bit examples.
-
 ![[twos_complement_wheel.png|420]]
 *Figure: Four-bit two's complement as a wheel: going around is arithmetic modulo 16, so −3 is stored as 16 − 3 = 13 = 1101 (invert 0011 and add 1). Subtracting 3 is then the same as adding 1101: 5 + 13 = 18 ≡ 2 (0010), with the overflow bit dropped.*
 
@@ -71,6 +68,9 @@ so subtraction via two's complement works natively in 64-bit registers.
    ```
    Result = 0
 
+> [!abstract] ⁂
+> CPUs do not have separate circuits for subtraction: they compute $A - B$ as $A + (-B)$, where $-B$ is stored in **two's complement** form (invert the bits, add 1). This note explains why that works — arithmetic in $n$ bits is arithmetic modulo $2^n$ (see [[Modular arithmetic]]) — with 8-bit and 64-bit examples.
+
 ## Example
 
 ### Example representation
@@ -126,7 +126,6 @@ The discarded carry is the "wrap-around" of modulo $2^n$ arithmetic.
 # to use the same adder circuitry for both addition and 
 # subtraction efficiently.
 
-
 # Example representation
 # Computers store negative numbers using this two’s complement system.
 # Given an n-bit binary number B:
@@ -140,7 +139,6 @@ The discarded carry is the "wrap-around" of modulo $2^n$ arithmetic.
 # When added to B:
 #     00001101 + 11110011 = 1 00000000  → discard overflow → 00000000 (0)
 # The discarded carry is the “wrap-around” of modulo 2^n arithmetic.
-
 
 # on a current MacBook Pro (with Apple Silicon), 
 # integers in the CPU registers for arithmetic operations are 64-bit,
@@ -164,8 +162,6 @@ The discarded carry is the "wrap-around" of modulo $2^n$ arithmetic.
 # ------------------------------------------------
 # 1 0000000000000000000000000000000000000000000000000000000000000000  (overflow ignored)
 # Result = 0 
-
-
 
 def negate_num(a, bit_size):
     num = a 
@@ -195,15 +191,12 @@ def positive_num(a,bit_size):
 def bitwise_subtract(a,b, bit_size):
     return positive_num(a,bit_size) + negate_num(b, bit_size) & ((1 << bit_size) - 1)
 
-
 # Example, the bit lenght is 4 (can hold 0-15 values)
 nbits = int(2**3).bit_length()
 print(nbits) # bit_size = 4
 print(bitwise_subtract(10,5,nbits))
 print(bitwise_subtract(10, negate_num(5,nbits),nbits))
 print(bitwise_subtract(10, negate_num(6,nbits),nbits))
-
-
 
 # conceptually, floating-point subtraction (A - B) 
 # is handled under the hood in a way very similar to addition,
@@ -217,7 +210,6 @@ print(bitwise_subtract(10, negate_num(6,nbits),nbits))
 # * s = sign bit
 # * m = mantissa (or significand)
 # * e = exponent
-
 
 # -- Subtraction as addition of a negative
 
@@ -252,7 +244,6 @@ print(bitwise_subtract(10, negate_num(6,nbits),nbits))
 # significant digits may cancel, leading to catastrophic cancellation.
 # Overflow/underflow: Adding very large or very small numbers 
 # may exceed the representable range.
-
 
 # So, under the hood:
 # A - B becomes A + (-B)

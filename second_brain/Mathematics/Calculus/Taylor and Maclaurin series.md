@@ -9,9 +9,6 @@ Index: [[Mathematics/Calculus/index|Calculus]]
 ![[taylor_sin.png|560]]
 *Figure: Maclaurin polynomials of sin x of degree 1, 3, 5 and 7: the approximation is exact at 0 and improves away from it as terms are added.*
 
-> [!abstract] ⁂
-> A **Taylor series** writes a smooth function as an infinite polynomial around a point $a$: $f(x) = \sum_n \frac{f^{(n)}(a)}{n!}(x-a)^n$; with $a = 0$ it is called a **Maclaurin series**. This note covers convergent and divergent series, the binomial expansion and the series for $\sin$ and $\cos$. Related: [[Taylor expansion (code)]], [[Taylor series and the max-min test]].
-
 ## Key idea
 
 ### Divergent and Convergent Series
@@ -171,20 +168,20 @@ Below is a plot showing how the Taylor series approximations for $\sin(x)$ and $
 
 This confirms that the series expansions truly represent the full functions.
 
+> [!abstract] ⁂
+> A **Taylor series** writes a smooth function as an infinite polynomial around a point $a$: $f(x) = \sum_n \frac{f^{(n)}(a)}{n!}(x-a)^n$; with $a = 0$ it is called a **Maclaurin series**. This note covers convergent and divergent series, the binomial expansion and the series for $\sin$ and $\cos$. Related: [[Taylor expansion (code)]], [[Taylor series and the max-min test]].
+
 ## Code
 
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
 
-
 A = 1 # Amplitude
 f = 2 # Frequency in Hz
 
 T = 1 / f # Period (time for one complete cycle)
 t = np.linspace(0, 2*T, 1000)  # Time array for 2 periods
-
-
 
 plt.figure(figsize=(10, 6))
 plt.subplot(2, 1, 1)
@@ -201,7 +198,6 @@ plt.title("Sine Wave")
 plt.xlabel("Time (s)")
 plt.ylabel("Amplitude")
 plt.legend()
-
 
 plt.subplot(2, 1, 2)
 

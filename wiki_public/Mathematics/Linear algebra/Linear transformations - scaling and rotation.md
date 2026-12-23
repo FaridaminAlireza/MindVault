@@ -13,9 +13,6 @@ Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 ![[scale_rotate.png|560]]
 *Figure: A shape under a scaling matrix (stretches x by 1.8, shrinks y to 0.6, area × 1.08 = det) and under a rotation matrix (angles and lengths kept, det = 1).*
 
-> [!abstract] ⁂
-> The basic 2D linear transformations and their matrices: **scaling** (stretch along the axes), **rotation**, **shear**, **reflection**, and their combinations by matrix multiplication. Each is defined by where it sends the two basis vectors, which become the matrix's columns. Related: [[Matrices as transformations]], [[Linear transformations - scaling and rotation]].
-
 #### 1. Scaling Transformation
 
 Scaling changes the size of a vector along each axis.
@@ -581,3 +578,6 @@ R = cosθ*I + sinθ*[u]_x + (1−cosθ)*(u*u^T)
 - why quaternions encode the same rotation
 - how to derive rotation matrices from quaternion multiplication
 - how to combine rotations cleanly without gimbal lock
+
+> [!abstract] ⁂
+> The basic 2D linear transformations and their matrices: **scaling** (stretch along the axes), **rotation**, **shear**, **reflection**, and their combinations by matrix multiplication. Each is defined by where it sends the two basis vectors, which become the matrix's columns. Related: [[Matrices as transformations]], [[Linear transformations - scaling and rotation]].

@@ -6,9 +6,6 @@ subject: Probability and statistics
 
 Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
-> [!abstract] ⁂
-> The formal starting point of probability: a **sample space** $\Omega$ (all possible outcomes), **events** (subsets of $\Omega$), and a **probability function** $P$ that assigns each event a number in $[0, 1]$ with $P(\Omega) = 1$ and additivity for disjoint events. The note then builds product sample spaces for repeated independent experiments, with a biased-coin example.
-
 ### Sample spaces:
 Sample spaces are sets that contain all the possible outcomes of an experiment or random process we are analyzing.
 
@@ -83,6 +80,9 @@ Then the probability of an outcome $(\omega_1, \omega_2, \dots, \omega_n)$ is th
 $$P((\omega_1, \omega_2, \dots, \omega_n)) = p_1 \cdot p_2 \cdot \dots \cdot p_n$$
 
 where each $\omega_i$ has probability $p_i$.
+
+> [!abstract] ⁂
+> The formal starting point of probability: a **sample space** $\Omega$ (all possible outcomes), **events** (subsets of $\Omega$), and a **probability function** $P$ that assigns each event a number in $[0, 1]$ with $P(\Omega) = 1$ and additivity for disjoint events. The note then builds product sample spaces for repeated independent experiments, with a biased-coin example.
 
 ## Example
 

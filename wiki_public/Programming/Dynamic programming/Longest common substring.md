@@ -6,11 +6,6 @@ subject: Dynamic programming
 
 Index: [[Programming/Dynamic programming/index|Dynamic programming]]
 
-> [!abstract] ⁂
-> A **substring** is contiguous (unlike a *subsequence*). Dynamic programming: let $dp[i][j]$ be the length of the longest common substring that **ends** at `S1[i]` and `S2[j]`. If the characters match, $dp[i][j] = 1 + dp[i-1][j-1]$; otherwise it is 0. The largest entry gives the length, and its position gives the substring. Time and memory $O(nm)$.
->
-> Note: the function is named `LCS`, which usually means longest common *subsequence*, a different problem.
-
 ![[lcs_substring_table.png|400]]
 *Figure: Longest common substring of "ABABC" and "BABCA": dp[i][j] is the length of the common substring ending at both characters — 1 + the diagonal value on a match, otherwise 0. The largest entry, 4, ends the answer "BABC" (its diagonal run is in bold).*
 
@@ -24,6 +19,11 @@ Given two strings:
 - `S2` of length $m$
 
 Find the longest substring that appears in both `S1` and `S2`.
+
+> [!abstract] ⁂
+> A **substring** is contiguous (unlike a *subsequence*). Dynamic programming: let $dp[i][j]$ be the length of the longest common substring that **ends** at `S1[i]` and `S2[j]`. If the characters match, $dp[i][j] = 1 + dp[i-1][j-1]$; otherwise it is 0. The largest entry gives the length, and its position gives the substring. Time and memory $O(nm)$.
+>
+> Note: the function is named `LCS`, which usually means longest common *subsequence*, a different problem.
 
 ## Code
 
@@ -51,7 +51,6 @@ def LCS(str1, str2):
 s1 = "abcdf"
 s2 = "zbcdf"
 print(LCS(s1,s2))
-
 
 # Time complexity: O(n × m)
 # We must compare every pair of positions from s1 and s2.

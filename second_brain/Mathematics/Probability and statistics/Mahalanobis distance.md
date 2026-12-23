@@ -13,7 +13,6 @@ Index: [[Mathematics/Probability and statistics/index|Probability and statistics
 ![[mahalanobis.png|560]]
 *Figure: Two points at the same Euclidean distance 2 (dashed circle) from the mean: along the data's main direction the Mahalanobis distance is small, across it large. Its level sets are the ellipses of the covariance.*
 
-
 #### Introduction
 
 The Mahalanobis distance between two vectors $x$ and $y$ (with respect to a covariance matrix $\Sigma$) is defined by
@@ -305,9 +304,6 @@ q = float(u.dot(u))                   # squared Mahalanobis
 4. Interpret component contribution via eigenvalues: contribution = $\sum$ (projection² / eigenvalue).
 
 ### SPD matrices and vectors
-
-> [!abstract] ⁂
-> A symmetric positive definite (SPD) matrix — such as a covariance matrix — acts on any vector in a simple way: split the vector along the matrix's orthogonal eigenvectors, stretch each part by its (positive) eigenvalue, and add the parts back. No other directions are involved. This note states that fact, explains why, and checks it on a small numerical example. Related: [[Mahalanobis distance#What eigen-decomposition means|What eigen-decomposition means]], [[Eigenvalues and the spectral theorem]].
 
 #### ✔ FACT: An SPD matrix transforms *any* vector only through its eigenvector directions
 
@@ -756,6 +752,9 @@ So $d_M = \sqrt{18/7} \approx 1.603$ (Which equals the manual result 18/7 under 
 
 > **Final scalar formula:**
 > $$d_M^2 = \frac{1}{1-\rho^2} \left(\frac{x_1^2}{\sigma_1^2} - \frac{2\rho\, x_1 x_2}{\sigma_1\sigma_2} + \frac{x_2^2}{\sigma_2^2}\right)$$
+
+> [!abstract] ⁂
+> A symmetric positive definite (SPD) matrix — such as a covariance matrix — acts on any vector in a simple way: split the vector along the matrix's orthogonal eigenvectors, stretch each part by its (positive) eigenvalue, and add the parts back. No other directions are involved. This note states that fact, explains why, and checks it on a small numerical example. Related: [[Mahalanobis distance#What eigen-decomposition means|What eigen-decomposition means]], [[Eigenvalues and the spectral theorem]].
 
 ## Related
 

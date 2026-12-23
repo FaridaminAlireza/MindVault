@@ -10,9 +10,6 @@ Index: [[Mathematics/Probability and statistics/index|Probability and statistics
 
 ### Variance, covariance and covariance functions
 
-> [!abstract] ⁂
-> **Variance** measures how much one random variable spreads around its mean; **covariance** measures how two variables move together. For a random process $X(t)$, the **covariance function** $C(s, t) = \operatorname{Cov}(X(s), X(t))$ does the same for values at two times — for Brownian motion it is $\min(s, t)$. Related: [[Covariance and covariance matrices]], [[Kernel functions]].
-
 #### 1. Basic definitions
 
 **Variance** of a random variable $X$:
@@ -343,6 +340,9 @@ $$\operatorname{Corr}(B_s, B_t) = \frac{s}{\sqrt{s\,t}} = \sqrt{s/t}$$
 - $\operatorname{Corr}(B_s, B_t) = \sqrt{\min(s,t)/\max(s,t)}$
 - Perfect correlation at same time, decreasing as gap increases
 - Linear correlation arises naturally from Gaussian property of Brownian motion
+
+> [!abstract] ⁂
+> **Variance** measures how much one random variable spreads around its mean; **covariance** measures how two variables move together. For a random process $X(t)$, the **covariance function** $C(s, t) = \operatorname{Cov}(X(s), X(t))$ does the same for values at two times — for Brownian motion it is $\min(s, t)$. Related: [[Covariance and covariance matrices]], [[Kernel functions]].
 
 ## Related
 

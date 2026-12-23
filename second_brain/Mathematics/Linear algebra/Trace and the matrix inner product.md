@@ -10,9 +10,6 @@ Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
 ### Trace of a matrix
 
-> [!abstract] ⁂
-> The **trace** of a square matrix is the sum of its diagonal entries; it also equals the sum of its eigenvalues. This note shows how the trace turns into an **inner product between matrices**, $\langle X, Y \rangle = \operatorname{tr}(X^\top Y)$ (and its weighted form $\operatorname{tr}(X^\top A Y)$), and how to read that sum through the columns of $X$ and $Y$. Related: [[Trace and the matrix inner product]], [[Trace and the matrix inner product#Trace inner product worked example|Trace inner product worked example]].
-
 #### Concept of Trace
 
 - For a square matrix $M$:
@@ -141,6 +138,9 @@ $$\operatorname{trace}(X^T Y) = 2 + 4 + 1 = 7$$
 - This is why in statistics, ML, or signal processing, $X$ and $Y$ are aligned datasets, same observations in rows, features in columns (or vice versa depending on convention)
 
 > **One-liner:** Trace works because it only sums matching columns; for it to be meaningful, $X$ and $Y$ must be aligned along these corresponding columns, either as observations or features across compatible domains.
+
+> [!abstract] ⁂
+> The **trace** of a square matrix is the sum of its diagonal entries; it also equals the sum of its eigenvalues. This note shows how the trace turns into an **inner product between matrices**, $\langle X, Y \rangle = \operatorname{tr}(X^\top Y)$ (and its weighted form $\operatorname{tr}(X^\top A Y)$), and how to read that sum through the columns of $X$ and $Y$. Related: [[Trace and the matrix inner product]], [[Trace and the matrix inner product#Trace inner product worked example|Trace inner product worked example]].
 
 ## Example
 

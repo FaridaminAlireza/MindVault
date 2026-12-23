@@ -6,9 +6,6 @@ subject: Linear algebra
 
 Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
-> [!abstract] ⁂
-> For $A = \begin{bmatrix} a & b \\ c & d \end{bmatrix}$, $\det A = ad - bc$. This note proves that $\lvert ad - bc \rvert$ is the **area of the parallelogram** spanned by the two column vectors, starting from area $= \lvert u \rvert \lvert v \rvert \sin\theta$. The sign tells whether the second vector is counter-clockwise (positive) or clockwise (negative) from the first. Next: [[Determinant of a 3x3 matrix]].
-
 ## Key idea
 
 ### Why the 2D Determinant Gives the Parallelogram Area
@@ -81,3 +78,6 @@ $$\begin{vmatrix} u_x & v_x \\ u_y & v_y \end{vmatrix} = u_x v_y - u_y v_x$$
 - Negative determinant → $v$ is clockwise from $u$
 
 Thus, the determinant encodes both area (magnitude) and orientation (sign). The formula Area = $|u_x v_y - u_y v_x|$ comes naturally from projecting $v$ perpendicular to $u$ and using base × height. It also explains why the determinant gives the signed area of the parallelogram spanned by two 2D vectors.
+
+> [!abstract] ⁂
+> For $A = \begin{bmatrix} a & b \\ c & d \end{bmatrix}$, $\det A = ad - bc$. This note proves that $\lvert ad - bc \rvert$ is the **area of the parallelogram** spanned by the two column vectors, starting from area $= \lvert u \rvert \lvert v \rvert \sin\theta$. The sign tells whether the second vector is counter-clockwise (positive) or clockwise (negative) from the first. Next: [[Determinant of a 3x3 matrix]].

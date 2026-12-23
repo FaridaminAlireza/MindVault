@@ -6,9 +6,6 @@ subject: Graph search and path finding
 
 Index: [[Programming/Graph search and path finding/index|Graph search and path finding]]
 
-> [!abstract] ⁂
-> Given a connected, weighted, undirected graph, a **minimum spanning tree (MST)** connects all vertices with the smallest possible total edge weight. This note defines spanning trees, lists applications, and explains **Kruskal's algorithm**, which uses [[Union-find]] to detect cycles. (Prim's algorithm, which grows one tree from a start vertex with a priority queue, is the other standard method.)
-
 ![[mst_kruskal.png|560]]
 *Figure: Kruskal's algorithm on a 6-vertex graph: take edges from lightest to heaviest and keep one only if union-find says its ends are in different trees. The result (red) has V − 1 = 5 edges and total weight 11; grey edges would close a cycle.*
 
@@ -64,6 +61,9 @@ This local decision — picking the lightest available edge — leads to a Minim
 
 #### Without using the Union-Find method
 
+> [!abstract] ⁂
+> Given a connected, weighted, undirected graph, a **minimum spanning tree (MST)** connects all vertices with the smallest possible total edge weight. This note defines spanning trees, lists applications, and explains **Kruskal's algorithm**, which uses [[Union-find]] to detect cycles. (Prim's algorithm, which grows one tree from a start vertex with a priority queue, is the other standard method.)
+
 ## Code
 
 ```python
@@ -95,7 +95,6 @@ This local decision — picking the lightest available edge — leads to a Minim
 # the MST is unique. Spanning trees are foundational in networks, optimization,
 # and algorithm design.
 
-
 # Kruskal’s Algorithm: 
 # Add edges in increasing weight order while avoiding cycles.
 # Steps:
@@ -108,7 +107,6 @@ This local decision — picking the lightest available edge — leads to a Minim
 # If an edge connects vertices from different sets → include it and merge the sets.
 # If an edge connects vertices in the same set → skip it (would form a cycle).
 
-
 # Complexity: O(ElogE)
 
 # This is a greedy algorithm as it makes a locally optimal choice at each step,
@@ -118,7 +116,6 @@ This local decision — picking the lightest available edge — leads to a Minim
 # This local decision — picking the lightest available edge — leads to
 # a Minimum Spanning Tree (MST) because it keeps costs as low as 
 # possible at each step and avoids cycles to maintain a valid tree.
-
 
 # without using Union-Find method
 def MST (adj):
@@ -191,7 +188,6 @@ adj = [
 ]
 print(MST(adj))
 
-
 # using Union-Find (Disjoint Set)
 class DisjointSet:
     def __init__(self, vertices):
@@ -240,7 +236,6 @@ def kruskal(vertices, edges):
 
     return mst, total_weight
 
-
 vertices = ['A', 'B', 'C', 'D']
 edges = [
     (1, 'A', 'B'),
@@ -253,8 +248,6 @@ mst, total_weight = kruskal(vertices, edges)
 print("Edges in MST:", mst)
 print("Total weight:", total_weight)
 
-
-
 # Prim’s Algorithm
 # Steps (simple version using adjacency matrix):
     # Pick a starting node.
@@ -262,7 +255,6 @@ print("Total weight:", total_weight)
     # Repeat until all nodes are included:
         # Find the minimum-weight edge connecting MST to a node outside MST.
         # Add that edge and node to MST.
-
 
 def prim_mst(adj):
 
@@ -289,7 +281,6 @@ def prim_mst(adj):
             selected[v] = True
 
     return mst
-
 
 # Example graph (adjacency matrix)
 adj = [

@@ -6,9 +6,6 @@ subject: Greedy algorithms
 
 Index: [[Programming/Greedy algorithms/index|Greedy algorithms]]
 
-> [!abstract] ⁂
-> Unlike the [[Knapsack|0/1 knapsack]], items can be split here, and that makes a [[Greedy approach|greedy]] rule optimal: take items in order of **value per unit weight** until the bag is full, taking a fraction of the last one. Cost $O(n \log n)$ for the sort.
-
 ## Key idea
 
 ### Problem
@@ -25,6 +22,9 @@ Items have weight and value. Knapsack has capacity $W$.
    - If the whole item fits → take it.
    - Else → take the fraction to fill remaining capacity.
 
+> [!abstract] ⁂
+> Unlike the [[Knapsack|0/1 knapsack]], items can be split here, and that makes a [[Greedy approach|greedy]] rule optimal: take items in order of **value per unit weight** until the bag is full, taking a fraction of the last one. Cost $O(n \log n)$ for the sort.
+
 ## Code
 
 ```python
@@ -38,7 +38,6 @@ Items have weight and value. Knapsack has capacity $W$.
 # Take items in order:
 # If the whole item fits → take it.
 # Else → take the fraction to fill remaining capacity.
-
 
 def fractional_knapsack(weights, values, capacity):
     n = len(values)

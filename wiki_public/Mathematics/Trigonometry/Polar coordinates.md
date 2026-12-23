@@ -13,7 +13,6 @@ Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 ![[polar.png|560]]
 *Figure: Polar coordinates describe a point by its distance r from the origin and its angle θ; curves become functions r(θ), such as a four-petal rose and a spiral.*
 
-
 #### Introduction to polar coordinates
 
 Polar coordinates are an alternative way of describing the position of a point in the plane. Instead of using horizontal ($x$) and vertical ($y$) distances like in Cartesian coordinates, polar coordinates describe a point using:
@@ -97,9 +96,6 @@ Polar coordinates are important because they simplify many mathematical problems
 > Polar coordinates are important because they give a more natural representation for problems where circular geometry is present, making equations simpler and easier to work with.
 
 ### Arc length in polar coordinates - parametric vs Cartesian
-
-> [!abstract] ⁂
-> How long is a curved path? Cut it into tiny straight pieces: each has length $\sqrt{dx^2 + dy^2}$, and adding them up gives an integral. Written with a parameter $t$ this is $\int \sqrt{x'(t)^2 + y'(t)^2}\,dt$; the Cartesian formula $\int \sqrt{1 + y'(x)^2}\,dx$ is the special case $t = x$, and the polar formula $\int \sqrt{r^2 + (dr/d\theta)^2}\,d\theta$ follows the same way. See also [[Arc length of a parametric curve]], [[Polar coordinates]].
 
 #### Parametric vs Cartesian arc-length
 
@@ -249,6 +245,9 @@ This completes the algebraic derivation.
 - For polar $r = r(\theta)$, write $x = r(\theta)\cos\theta$, $y = r(\theta)\sin\theta$, compute $dx/d\theta$ and $dy/d\theta$, then
   $$(dx/d\theta)^2 + (dy/d\theta)^2 = (dr/d\theta)^2 + r^2,$$
   so $L = \int_{\theta_1}^{\theta_2} \sqrt{r(\theta)^2 + (dr/d\theta)^2}\,d\theta$.
+
+> [!abstract] ⁂
+> How long is a curved path? Cut it into tiny straight pieces: each has length $\sqrt{dx^2 + dy^2}$, and adding them up gives an integral. Written with a parameter $t$ this is $\int \sqrt{x'(t)^2 + y'(t)^2}\,dt$; the Cartesian formula $\int \sqrt{1 + y'(x)^2}\,dx$ is the special case $t = x$, and the polar formula $\int \sqrt{r^2 + (dr/d\theta)^2}\,d\theta$ follows the same way. See also [[Arc length of a parametric curve]], [[Polar coordinates]].
 
 ## Example
 

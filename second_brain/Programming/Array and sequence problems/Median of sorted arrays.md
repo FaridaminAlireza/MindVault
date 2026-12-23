@@ -6,9 +6,6 @@ subject: Array and sequence problems
 
 Index: [[Programming/Array and sequence problems/index|Array and sequence problems]]
 
-> [!abstract] ⁂
-> The **median** is the middle value of a sorted list (or the average of the two middle values when the length is even). Merging both arrays would take $O(m + n)$. The $O(\log(\min(m, n)))$ method binary-searches a cut in the shorter array so that the left parts of both arrays together contain half the elements and every left element is $\le$ every right element; the median then comes from the values on either side of the cut. Related: [[Binary search]].
-
 ![[median_partition.png|600]]
 *Figure: Median of two sorted arrays by partition: cut A after 4 values and B after 2, so the left parts (blue) hold 6 of the 11 values and every left value ≤ every right value (A_left ≤ B_right and B_left ≤ A_right). With an odd total the median is max(left) = 11. Binary search on the cut in the shorter array takes O(log min(m, n)).*
 
@@ -20,6 +17,9 @@ Given two sorted arrays `nums1` and `nums2` of sizes $m$ and $n$, find the media
 
 > The overall run time complexity should be $O(\log(\min(m, n)))$.
 
+> [!abstract] ⁂
+> The **median** is the middle value of a sorted list (or the average of the two middle values when the length is even). Merging both arrays would take $O(m + n)$. The $O(\log(\min(m, n)))$ method binary-searches a cut in the shorter array so that the left parts of both arrays together contain half the elements and every left element is $\le$ every right element; the median then comes from the values on either side of the cut. Related: [[Binary search]].
+
 ## Code
 
 ```python
@@ -28,7 +28,6 @@ Given two sorted arrays `nums1` and `nums2` of sizes $m$ and $n$, find the media
 #  The overall run time complexity should be O(log(min(m, n))).
 
 import math
-
 
 def get_median(arr_1, arr_2):
 
@@ -43,14 +42,12 @@ def get_median(arr_1, arr_2):
     else:      
         median_index = [ ((combined_length + 1) // 2)  - 1]
 
-
     if not arr_1:
         median = sum([arr_2[i] for i in median_index]) / len(median_index)
         return median
     elif not arr_2:
         median = sum([arr_1[i] for i in median_index]) / len(median_index)
         return median
-
 
     indx_1 = indx_2 = merge_position = 0
     median_values = []
@@ -88,8 +85,6 @@ def get_median(arr_1, arr_2):
 
 # Space complexity O(1) if we store only the required median values.
 
-
-
 nums1 = [1, 3]
 nums2 = [2]
 print(get_median(nums1, nums2)) # outputs 2
@@ -98,21 +93,17 @@ nums1 = [1, 2]
 nums2 = [3, 4]
 print(get_median(nums1, nums2)) # outputs 2.5
 
-
 nums1 = [1, 3, 5, 7]
 nums2 = [2, 4]
 print(get_median(nums1, nums2)) # outputs 3.5
-
 
 nums1 = [1]
 nums2 = [2]
 print(get_median(nums1, nums2)) # outputs 1.5
 
-
 nums1 = [1]
 nums2 = []
 print(get_median(nums1, nums2)) # outputs 1
-
 
 print(get_median([1, 3], [2]))          # 2.0
 print(get_median([1, 2], [3, 4]))       # 2.5

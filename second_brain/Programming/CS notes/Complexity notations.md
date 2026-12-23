@@ -9,9 +9,6 @@ Index: [[Programming/CS notes/index|CS notes]]
 ![[complexity_growth.png|560]]
 *Figure: Growth of common complexity classes: for n = 20, log₂ n ≈ 4.3, n log n ≈ 86, n² = 400 and 2ⁿ ≈ 1 million, which is why the class matters more than constant factors for large inputs.*
 
-> [!abstract] ⁂
-> Complexity notations describe how an algorithm's running time or memory grows as the input size $n$ grows, ignoring constants and machine details. They let you compare algorithms before running them: an $O(n \log n)$ sort beats an $O(n^2)$ one for large $n$, whatever the hardware. Related: [[Recurrence relations]], [[Common series]].
-
 ## Asymptotic notations
 
 Asymptotic notations are mathematical tools used to describe the time complexity or growth rate of algorithms. They help analyze how the running time or space requirement of an algorithm changes with the input size $n$.
@@ -117,3 +114,5 @@ $$T(n) = 3n^2 + 5n + 10 \;\rightarrow\; O(n^2)$$
 
 As $n$ grows, $n^2$ dominates the growth, so constant factors (3, 5, 10) are ignored.
 
+> [!abstract] ⁂
+> Complexity notations describe how an algorithm's running time or memory grows as the input size $n$ grows, ignoring constants and machine details. They let you compare algorithms before running them: an $O(n \log n)$ sort beats an $O(n^2)$ one for large $n$, whatever the hardware. Related: [[Recurrence relations]], [[Common series]].

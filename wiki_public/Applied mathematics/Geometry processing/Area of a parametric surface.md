@@ -119,9 +119,6 @@ Thus, $(u,v)$ are coordinates in the parameter domain, while $(x,y,z)$ are coord
 
 ### First fundamental form, covariance and anisotropy
 
-> [!abstract] ⁂
-> The [[First fundamental form]] $I = \begin{bmatrix} E & F \\ F & G \end{bmatrix}$ is a symmetric positive definite matrix, just like a covariance matrix, and can be read the same way: its eigenvectors give the directions in which the parameterization stretches most and least, and its eigenvalues give how much. Equal eigenvalues mean the map stretches all directions equally (isotropic, i.e. conformal); unequal ones mean anisotropy. Prerequisites: [[Covariance and covariance matrices]], [[Eigenvalues and the spectral theorem]].
-
 #### 1. First fundamental form
 
 For a surface parametrization $x(u,v)$, the tangent vectors are $x_u$ and $x_v$. The first fundamental form is
@@ -291,6 +288,9 @@ $$\sigma_1 = \frac{E+G}{2} + \frac{\sqrt{(E-G)^2 + 4F^2}}{2}, \qquad \sigma_2 = 
 These are the two eigenvalues of the first fundamental form $I$.
 
 > **Important:** the square root applies to the entire expression $(E-G)^2 + 4F^2$. Also, these $\sigma_1$ and $\sigma_2$ are the eigenvalues of $I$, so the corresponding principal stretching factors are $\sqrt{\sigma_1}$ and $\sqrt{\sigma_2}$.
+
+> [!abstract] ⁂
+> The [[First fundamental form]] $I = \begin{bmatrix} E & F \\ F & G \end{bmatrix}$ is a symmetric positive definite matrix, just like a covariance matrix, and can be read the same way: its eigenvectors give the directions in which the parameterization stretches most and least, and its eigenvalues give how much. Equal eigenvalues mean the map stretches all directions equally (isotropic, i.e. conformal); unequal ones mean anisotropy. Prerequisites: [[Covariance and covariance matrices]], [[Eigenvalues and the spectral theorem]].
 
 ## Related
 

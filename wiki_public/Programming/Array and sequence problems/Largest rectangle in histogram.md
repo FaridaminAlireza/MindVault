@@ -6,9 +6,6 @@ subject: Array and sequence problems
 
 Index: [[Programming/Array and sequence problems/index|Array and sequence problems]]
 
-> [!abstract] ⁂
-> The brute force tries every pair of bars ($O(n^2)$). The standard $O(n)$ solution keeps a **stack of bar indices with increasing heights**: when a lower bar arrives, the taller bars on the stack can no longer extend to the right, so their largest rectangle (height × width to the previous lower bar) is computed and they are popped. Related: [[Trapping rain water]].
-
 ![[largest_rectangle.png|500]]
 *Figure: Largest rectangle in the histogram [2, 1, 5, 6, 2, 3]: bars 2 to 3 share height 5, giving area 10. The monotonic-stack solution finds it by popping a bar when a lower one arrives; the popped bar's rectangle extends from the bar below it on the stack to the current index.*
 
@@ -23,6 +20,9 @@ You are given an array of integers `heights[]` representing the height of bars i
 ### Approach
 
 Approach using a **monotonic stack**: keep the indices of bars in increasing height. When a lower bar arrives, each taller bar on the stack can no longer extend to the right, so pop it and compute its rectangle: its height times the width between the bar below it on the stack and the current index. Each bar is pushed and popped once, so the whole scan is $O(n)$. ⁂✓
+
+> [!abstract] ⁂
+> The brute force tries every pair of bars ($O(n^2)$). The standard $O(n)$ solution keeps a **stack of bar indices with increasing heights**: when a lower bar arrives, the taller bars on the stack can no longer extend to the right, so their largest rectangle (height × width to the previous lower bar) is computed and they are popped. Related: [[Trapping rain water]].
 
 ## Code
 

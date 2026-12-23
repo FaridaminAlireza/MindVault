@@ -9,9 +9,6 @@ Index: [[Mathematics/Calculus/index|Calculus]]
 ![[compound_growth.png|560]]
 *Figure: Growth of 1 unit at 10 % a year: simple interest is linear; compounding more often approaches the continuous law of growth e^(rt) (2.72 after 10 years vs 2.59 yearly).*
 
-> [!abstract] ⁂
-> Many quantities grow (or decay) at a rate proportional to their size: $dy/dt = ky$, whose solution is $y = y_0 e^{kt}$. The note arrives there through compound interest — compounding more and more often gives continuous growth and the number $e$ — and then connects it to the **exponential distribution** and its memoryless property. Related: [[The number e]].
-
 ## Key idea
 
 ### Compound Interest Law of growth
@@ -162,6 +159,9 @@ $$P(T > t) = e^{-\lambda t}$$
 This gives the probability that the event has not yet occurred by time $t$.
 
 Such expressions naturally arise in processes involving random waiting times, where events occur independently and continuously at a constant average rate.
+
+> [!abstract] ⁂
+> Many quantities grow (or decay) at a rate proportional to their size: $dy/dt = ky$, whose solution is $y = y_0 e^{kt}$. The note arrives there through compound interest — compounding more and more often gives continuous growth and the number $e$ — and then connects it to the **exponential distribution** and its memoryless property. Related: [[The number e]].
 
 ## Code
 

@@ -9,9 +9,6 @@ Index: [[Mathematics/Probability and statistics/index|Probability and statistics
 ![[binomial_geometric.png|560]]
 *Figure: Left: the binomial distribution counts successes in a fixed number of trials (mean np = 3). Right: the geometric distribution counts trials until the first success, P(k) = (1 − p)^(k−1) p, mean 1/p ≈ 3.3.*
 
-> [!abstract] ⁂
-> Two of the most used discrete distributions, both built from independent yes/no (**Bernoulli**) trials with success probability $p$: the **binomial** counts successes in $n$ trials, $P(X = k) = \binom{n}{k}p^k(1-p)^{n-k}$; the **geometric** counts trials until the first success, $P(X = k) = (1-p)^{k-1}p$. The note starts with the general definitions of PMF and CDF. Related: [[Binomial theorem]], [[Poisson distribution]].
-
 ## Key idea
 
 ### Discrete Random Variables
@@ -138,6 +135,9 @@ This confirms the memoryless nature of the geometric distribution.
 This implies that even after observing a consecutive number of failures, the probability of success on the next trial remains $p$.
 
 This **memoryless property** is a unique characteristic of the **geometric** and **exponential** distributions.
+
+> [!abstract] ⁂
+> Two of the most used discrete distributions, both built from independent yes/no (**Bernoulli**) trials with success probability $p$: the **binomial** counts successes in $n$ trials, $P(X = k) = \binom{n}{k}p^k(1-p)^{n-k}$; the **geometric** counts trials until the first success, $P(X = k) = (1-p)^{k-1}p$. The note starts with the general definitions of PMF and CDF. Related: [[Binomial theorem]], [[Poisson distribution]].
 
 ## Code
 

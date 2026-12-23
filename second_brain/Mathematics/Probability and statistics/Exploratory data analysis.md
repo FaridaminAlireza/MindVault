@@ -6,9 +6,6 @@ subject: Probability and statistics
 
 Index: [[Mathematics/Probability and statistics/index|Probability and statistics]]
 
-> [!abstract] ⁂
-> Tools for looking at data before modelling it: **kernel density estimates** (a smooth histogram made by placing a small bump at every data point), empirical **quantiles**, and related summaries. Related: [[Histogram moments, uniformity and entropy]], [[Kernel functions]].
-
 ![[kde_bumps.png|540]]
 *Figure: Kernel density estimate of 12 data points: a Gaussian bump of width h = 0.45 sits on each point (grey), each with area 1/n, and their sum (blue) is a smooth density. A larger h smooths more; a smaller h follows individual points.*
 
@@ -87,12 +84,14 @@ A **box-and-whisker plot** (commonly known as a **boxplot**) is a graphical repr
 
 While boxplots are concise and effective for comparing multiple datasets side by side, they do not reveal features such as **multiple modes (peaks)** in the data. For more detailed distribution insights, visualizations like **histograms** or **kernel density estimates** are preferred.
 
+> [!abstract] ⁂
+> Tools for looking at data before modelling it: **kernel density estimates** (a smooth histogram made by placing a small bump at every data point), empirical **quantiles**, and related summaries. Related: [[Histogram moments, uniformity and entropy]], [[Kernel functions]].
+
 ## Code
 
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
-
 
 def display_plot(plt):
     plt.legend()
@@ -109,7 +108,6 @@ n = [i * 0.001 for i in range(-2000,2000)]
 xpoints = np.array(n)
 kernel_epanechnikov = np.array([epanechnikov_kernel(x) for x in n])
 kernel_triweight = np.array([triweight_kernel(x) for x in n])
-
 
 plt.plot(xpoints, kernel_epanechnikov, label= 'epanechnikov_kernel')
 plt.plot(xpoints, kernel_triweight, label= 'kernel_triweight')
@@ -136,12 +134,10 @@ h = 1
 
 kernel_values = np.zeros_like(n)
 
-
 for i, x in enumerate(n):
     
     u = np.abs(x - n) / h
     kernel_values[i] = np.sum(epanechnikov_kernel(u)) / (len(n) * h)
-
 
 plt.plot(n, kernel_values, label="Epanechnikov Kernel")
 plt.title("Kernel Density Estimate")

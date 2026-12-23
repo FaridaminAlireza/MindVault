@@ -6,9 +6,6 @@ subject: Machine learning
 
 Index: [[Applied mathematics/Machine learning/index|Machine learning]]
 
-> [!abstract] ⁂
-> A kernel $K(x, y)$ computes a dot product $\langle\phi(x), \phi(y)\rangle$ of feature vectors without building them. This note explains why such a kernel is linear in the feature space: linear combinations of feature vectors, the quadratic form $\alpha^\top K \alpha = \lVert \sum_i \alpha_i \phi(x_i) \rVert^2 \ge 0$ that makes every kernel matrix positive semi-definite, and worked examples. Context: [[Kernels and the kernel trick]], [[Kernels and quadratic forms]].
-
 ## Key idea
 
 ### 1. What precisely is a linear combination of feature vectors
@@ -272,6 +269,9 @@ Gram matrix with self-similarity $K_G(x_1,x_1)=1$, $K_G(x_2,x_2)=1$:
 $$K = \begin{bmatrix} 1 & 0.018315 \\ 0.018315 & 1 \end{bmatrix}$$
 
 This matrix is PSD (eigenvalues $1\pm0.018315$ positive).
+
+> [!abstract] ⁂
+> A kernel $K(x, y)$ computes a dot product $\langle\phi(x), \phi(y)\rangle$ of feature vectors without building them. This note explains why such a kernel is linear in the feature space: linear combinations of feature vectors, the quadratic form $\alpha^\top K \alpha = \lVert \sum_i \alpha_i \phi(x_i) \rVert^2 \ge 0$ that makes every kernel matrix positive semi-definite, and worked examples. Context: [[Kernels and the kernel trick]], [[Kernels and quadratic forms]].
 
 ## Example
 

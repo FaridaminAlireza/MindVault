@@ -6,9 +6,6 @@ subject: Calculus
 
 Index: [[Mathematics/Calculus/index|Calculus]]
 
-> [!abstract] ⁂
-> Despite the title, this note covers two integral applications: the **root mean square (RMS)** value of a function over an interval, $\sqrt{\frac{1}{b-a}\int_a^b f(x)^2\,dx}$, and the **surface area of revolution**, $A = 2\pi\int_a^b f(x)\sqrt{1 + f'(x)^2}\,dx$ for the surface made by spinning $y = f(x)$ around the $x$-axis.
-
 ![[surface_of_revolution.png|460]]
 *Figure: Surface of revolution of y = √x on [0, 1] about the x-axis: each thin band has circumference 2πf(x) and slant width ds = √(1 + f′(x)²) dx, so A = 2π∫ f √(1 + f′²) dx = (π/6)(5√5 − 1) ≈ 5.330.*
 
@@ -55,3 +52,6 @@ $$S = 2\pi\int_a^b y\sqrt{1 + \left(\frac{dy}{dx}\right)^2}\,dx$$
    $$S = \frac{\pi}{4}\int_1^5 u^{1/2}\,du = \frac{\pi}{4}\cdot\frac{2}{3}\left(5^{3/2} - 1\right) = \frac{\pi}{6}\left(5^{3/2} - 1\right)$$
 
 > **Final Answer:** $S = \dfrac{\pi}{6}\left(5^{3/2} - 1\right)$
+
+> [!abstract] ⁂
+> Despite the title, this note covers two integral applications: the **root mean square (RMS)** value of a function over an interval, $\sqrt{\frac{1}{b-a}\int_a^b f(x)^2\,dx}$, and the **surface area of revolution**, $A = 2\pi\int_a^b f(x)\sqrt{1 + f'(x)^2}\,dx$ for the surface made by spinning $y = f(x)$ around the $x$-axis.

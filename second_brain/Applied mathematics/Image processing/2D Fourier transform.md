@@ -6,9 +6,6 @@ subject: Image processing
 
 Index: [[Applied mathematics/Image processing/index|Image processing]]
 
-> [!abstract] ⁂
-> The **2D discrete Fourier transform** writes an image as a sum of 2D waves (sinusoidal patterns with a horizontal and a vertical frequency). Because the 2D DFT is **separable**, it can be computed as 1D DFTs over every row and then every column. This note gives the formulas, the separability argument, frequency resolution and the power spectrum. Applications: [[Spatial vs frequency-domain filtering]]; properties: [[Fourier transform - separability]].
-
 ## Key idea
 
 ### 1. 1D Discrete Fourier Transform (DFT)
@@ -184,3 +181,6 @@ This is why Fourier spectra are usually displayed after centering.
 **But, Why DC Is Normally in the Corner.** The DFT stores frequencies using indices $0,1,2,\dots,M-1$ and $0,1,2,\dots,N-1$. The DC component is $F(0,0)$, which is the first element of the array. Therefore when displayed as an image, DC appears in the upper-left corner.
 
 This is an indexing convention, not a physical property.
+
+> [!abstract] ⁂
+> The **2D discrete Fourier transform** writes an image as a sum of 2D waves (sinusoidal patterns with a horizontal and a vertical frequency). Because the 2D DFT is **separable**, it can be computed as 1D DFTs over every row and then every column. This note gives the formulas, the separability argument, frequency resolution and the power spectrum. Applications: [[Spatial vs frequency-domain filtering]]; properties: [[Fourier transform - separability]].

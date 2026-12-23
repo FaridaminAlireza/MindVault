@@ -187,12 +187,12 @@ The intersection plane determines the tangent direction of the curve at the poin
 
 > **Main takeaway:** We do not need to find the whole intersection curve. We only need its tangent direction at the point, because the surface and that tangent direction uniquely determine its normal curvature.
 
+> [!abstract] ⁂
+> The [[First fundamental form]] measures lengths and angles *within* a surface but cannot tell a flat sheet from a cylinder. The **second fundamental form** measures how the surface **bends** in 3D: how fast it curves away from its tangent plane, in the direction of the normal. This note builds it from the normal vector and normal curvature and proves the formula $\kappa_n = \frac{L\,du^2 + 2M\,du\,dv + N\,dv^2}{E\,du^2 + 2F\,du\,dv + G\,dv^2}$. Next: [[Principal curvatures]], [[Curvature tensor]].
+
 ## Proof / derivation
 
 ### Second fundamental form - concepts and proof
-
-> [!abstract] ⁂
-> The [[First fundamental form]] measures lengths and angles *within* a surface but cannot tell a flat sheet from a cylinder. The **second fundamental form** measures how the surface **bends** in 3D: how fast it curves away from its tangent plane, in the direction of the normal. This note builds it from the normal vector and normal curvature and proves the formula $\kappa_n = \frac{L\,du^2 + 2M\,du\,dv + N\,dv^2}{E\,du^2 + 2F\,du\,dv + G\,dv^2}$. Next: [[Principal curvatures]], [[Curvature tensor]].
 
 #### 1. Starting point: the first fundamental form
 

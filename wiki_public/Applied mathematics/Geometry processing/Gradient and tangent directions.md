@@ -10,9 +10,6 @@ Index: [[Applied mathematics/Geometry processing/index|Geometry processing]]
 
 ### Gradient, tangent directions and the zero dot product
 
-> [!abstract] ⁂
-> Why is the gradient perpendicular to a level curve or level surface? Moving along the level set does not change the function's value, so the directional derivative $\nabla f \cdot \mathbf{t}$ in any tangent direction $\mathbf{t}$ must be zero — and a zero dot product means perpendicular. This note works through that argument with 2D and 3D examples. It is why $\nabla f$ gives the normal of an implicit surface (see [[Distance fields]], Plane formula).
-
 #### 1. The main idea
 
 Suppose a function $f$ assigns a number to each point in space. A level set contains all points where the function has the same value:
@@ -180,3 +177,6 @@ A level set consists of points where $f$ has a constant value. Moving along the 
 $$\nabla f\cdot v = 0$$
 
 > Therefore, at a regular point, the gradient is perpendicular to all tangent directions. This works in 2D, 3D, and $n$ dimensions.
+
+> [!abstract] ⁂
+> Why is the gradient perpendicular to a level curve or level surface? Moving along the level set does not change the function's value, so the directional derivative $\nabla f \cdot \mathbf{t}$ in any tangent direction $\mathbf{t}$ must be zero — and a zero dot product means perpendicular. This note works through that argument with 2D and 3D examples. It is why $\nabla f$ gives the normal of an implicit surface (see [[Distance fields]], Plane formula).

@@ -6,9 +6,6 @@ subject: Numerical methods
 
 Index: [[Mathematics/Numerical methods/index|Numerical methods]]
 
-> [!abstract] ⁂
-> Given $n+1$ points with distinct $x$ values, there is exactly one polynomial of degree at most $n$ that passes through all of them. **Lagrange's formula** writes it directly as a weighted sum of basis polynomials $\ell_i(x)$, each equal to 1 at its own point and 0 at all the others. This note gives the formula, the linear and quadratic cases, two numerical examples, and a proof. Related: [[Spline curves]] (piecewise instead of one high-degree polynomial).
-
 ![[lagrange_interp.png|560]]
 *Figure: Lagrange interpolation: the polynomial is a weighted sum of basis polynomials, each equal to 1 at its own point and 0 at the others, so it passes through every data point.*
 
@@ -90,13 +87,15 @@ This is the Lagrange form of any quadratic polynomial.
 - **Practical note:** the Lagrange form is explicit and conceptually simple, but for numerical work with many nodes it can be inefficient; alternatives include Newton form (divided differences) or barycentric Lagrange for stable evaluation.
 - The Lagrange formula gives a polynomial of degree $\le n$ that matches all values. Because the matching polynomial is unique, the Lagrange one must be the polynomial. Therefore the Lagrange polynomial is guaranteed to represent the original polynomial exactly.
 
-
 ### Why each basis polynomial is 1 at its own point
 
 - **Numerator:** product of $(x - x_j)$ for $j \ne i$ → zero at all points except $x_i$
 - **Denominator:** numerator evaluated at $x_i$ → normalizes to 1
 - At $x=x_i$, numerator = denominator → $L_i(x_i)=1$
 - At $x=x_j$, $j \ne i$, numerator contains $(x_j-x_j)=0$ → $L_i(x_j)=0$
+
+> [!abstract] ⁂
+> Given $n+1$ points with distinct $x$ values, there is exactly one polynomial of degree at most $n$ that passes through all of them. **Lagrange's formula** writes it directly as a weighted sum of basis polynomials $\ell_i(x)$, each equal to 1 at its own point and 0 at all the others. This note gives the formula, the linear and quadratic cases, two numerical examples, and a proof. Related: [[Spline curves]] (piecewise instead of one high-degree polynomial).
 
 ## Example
 
@@ -133,7 +132,6 @@ P(x) &= 5L_0(x) + 9L_1(x) \\
 $$
 
 **Check:** $P(1)=5$, $P(3)=9$
-
 
 ## Proof / derivation
 

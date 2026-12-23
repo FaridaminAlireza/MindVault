@@ -6,11 +6,6 @@ subject: Python snippets
 
 Index: [[Programming/Python snippets/index|Python snippets]]
 
-> [!abstract] ⁂
-> A **lambda** is a small anonymous function written in one expression: `lambda x: x + 1`. It is handy as a short argument, e.g. `sorted(items, key=lambda t: t[1])`.
->
-> The notes and code below explain when *not* to use one: when the expression gets long, when you need several statements, or when clear stack traces matter (a lambda shows up only as `<lambda>`). Related: [[Functional programming]], [[Closure]].
-
 ## Key idea
 
 ### Notes on lambda usage
@@ -18,6 +13,11 @@ Index: [[Programming/Python snippets/index|Python snippets]]
 > If your lambda gets longer than a single simple expression, it's better to define a proper function.
 
 #### Hard to read
+
+> [!abstract] ⁂
+> A **lambda** is a small anonymous function written in one expression: `lambda x: x + 1`. It is handy as a short argument, e.g. `sorted(items, key=lambda t: t[1])`.
+>
+> The notes and code below explain when *not* to use one: when the expression gets long, when you need several statements, or when clear stack traces matter (a lambda shows up only as `<lambda>`). Related: [[Functional programming]], [[Closure]].
 
 ## Code
 
@@ -42,13 +42,11 @@ lambda x: x + 1         # OK
 # Lambdas don’t have a name — stack traces just show <lambda>,
 # making debugging harder in large codebases.
 
-
 # Functional (lambda)
 result = list(map(lambda x: x**2, range(5)))
 
 # Pythonic (comprehension)
 result = [x**2 for x in range(5)]
-
 
 #Usage For short, one-off functions
 words = ["python", "is", "awesome"]

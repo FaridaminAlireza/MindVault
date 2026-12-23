@@ -205,12 +205,12 @@ is "total amount of something accumulated over all space and over time."
 - A triple integral computes a 4D hypervolume.
 - A 4D integral can be interpreted as "space + time accumulation" in applied science.
 
+> [!abstract] ⁂
+> Small numerical examples of double and triple integrals over rectangles and boxes, computed both exactly and by splitting into cells — to make the definition (sum of value × area or volume over small cells) concrete. Related: [[Integration rules#Geometric meaning of 2D, 3D and 4D integrals|Geometric meaning of 2D, 3D and 4D integrals]], [[Integration rules#Fubini for separable functions|Fubini for separable functions]].
+
 ## Example
 
 ### 2D integral numerical example
-
-> [!abstract] ⁂
-> Small numerical examples of double and triple integrals over rectangles and boxes, computed both exactly and by splitting into cells — to make the definition (sum of value × area or volume over small cells) concrete. Related: [[Integration rules#Geometric meaning of 2D, 3D and 4D integrals|Geometric meaning of 2D, 3D and 4D integrals]], [[Integration rules#Fubini for separable functions|Fubini for separable functions]].
 
 #### 2D example (numerical)
 

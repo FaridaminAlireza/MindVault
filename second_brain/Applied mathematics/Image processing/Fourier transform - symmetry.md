@@ -6,9 +6,6 @@ subject: Image processing
 
 Index: [[Applied mathematics/Image processing/index|Image processing]]
 
-> [!abstract] ⁂
-> For a **real** image, the Fourier transform is conjugate-symmetric, $F(-u, -v) = F^*(u, v)$: the magnitude spectrum is symmetric about the origin, so half of it carries all the information. The note explains why, and what the **phase** encodes.
-
 ## Key idea
 
 ### Why is there symmetry around the origin?
@@ -56,3 +53,6 @@ Therefore:
 | Magnitude spectrum | $\lvert F(-u,-v)\rvert = \lvert F(u,v)\rvert$ | symmetry around the origin |
 
 > So when we say that the Fourier spectrum of a real image is symmetric around the origin, we usually mean that its MAGNITUDE spectrum is symmetric.
+
+> [!abstract] ⁂
+> For a **real** image, the Fourier transform is conjugate-symmetric, $F(-u, -v) = F^*(u, v)$: the magnitude spectrum is symmetric about the origin, so half of it carries all the information. The note explains why, and what the **phase** encodes.

@@ -6,9 +6,6 @@ subject: CS notes
 
 Index: [[Programming/CS notes/index|CS notes]]
 
-> [!abstract] ⁂
-> A **recurrence relation** expresses an algorithm's running time in terms of its running time on smaller inputs, e.g. merge sort's $T(n) = 2T(n/2) + n$. Solving the recurrence — by expanding it, drawing a recursion tree, or the Master Theorem — gives the closed-form complexity, here $\Theta(n \log n)$. Prerequisites: [[Complexity notations]], [[Common series]].
-
 ![[recurrence_tree.png|600]]
 *Figure: Recursion tree for T(n) = 2T(n/2) + n (merge sort): level d has 2ᵈ subproblems of size n/2ᵈ, so every level costs n in total, and there are log₂ n levels. Summing gives T(n) = Θ(n log n).*
 
@@ -125,6 +122,9 @@ The same pattern generalizes to the recurrence $T(n) = a\,T(n/b) + f(n)$; repeat
 $$T(n) = a^i \cdot T(n / b^i) + \sum_{j=0}^{i-1} a^j \cdot f(n / b^j)$$
 
 which forms the basis for the Master Theorem.
+
+> [!abstract] ⁂
+> A **recurrence relation** expresses an algorithm's running time in terms of its running time on smaller inputs, e.g. merge sort's $T(n) = 2T(n/2) + n$. Solving the recurrence — by expanding it, drawing a recursion tree, or the Master Theorem — gives the closed-form complexity, here $\Theta(n \log n)$. Prerequisites: [[Complexity notations]], [[Common series]].
 
 ## Related
 

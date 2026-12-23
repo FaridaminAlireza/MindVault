@@ -6,9 +6,6 @@ subject: Dynamic programming
 
 Index: [[Programming/Dynamic programming/index|Dynamic programming]]
 
-> [!abstract] ⁂
-> "Best time to buy and sell a stock" (one buy, one sell). Instead of checking every buy–sell pair ($O(n^2)$), scan once and remember the cheapest price so far: the best profit for selling today is today's price minus that minimum. $O(n)$ time, $O(1)$ memory.
-
 ## Key idea
 
 ### Problem
@@ -21,6 +18,9 @@ You're given an array `prices[]` where `prices[i]` is the price of a stock on da
 - Track the maximum profit if you sold on each day (`max_profit`).
 
 > This is actually a 1D DP problem, because each day depends only on previous information.
+
+> [!abstract] ⁂
+> "Best time to buy and sell a stock" (one buy, one sell). Instead of checking every buy–sell pair ($O(n^2)$), scan once and remember the cheapest price so far: the best profit for selling today is today's price minus that minimum. $O(n)$ time, $O(1)$ memory.
 
 ## Code
 
@@ -52,7 +52,6 @@ def max_profit_v1(prices):
 #  Time complexity: O(n)
 #  Space complexity: O(1)
 
-
 def max_profit_v2(nums):
 
     max_ls = [nums[0]]
@@ -70,10 +69,8 @@ def max_profit_v2(nums):
 
     return max(diff)
 
-
 #  Time complexity: O(n^2)
 #  Space complexity: O(n)
-
 
 prices = [7,1,5,3,6,4]
 print(max_profit_v1(prices))

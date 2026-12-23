@@ -9,9 +9,6 @@ Index: [[Mathematics/Numerical methods/index|Numerical methods]]
 ![[trapezoidal_rule.png|560]]
 *Figure: The trapezoidal rule replaces the curve between neighbouring samples by straight lines and adds the trapezoid areas.*
 
-> [!abstract] ⁂
-> Two classic ways to approximate a definite integral from samples: the **trapezoidal rule** (join the points with straight lines; error $O(h^2)$) and **Simpson's rule** (join each three points with a parabola; error $O(h^4)$), with examples and a proof of Simpson's rule. It overlaps with [[Simpson's rule]] and [[Simpson's rule#Numerical integration and Simpson's rule|Numerical integration and Simpson's rule]].
-
 ## Key idea
 
 ### Trapezoidal Rule
@@ -70,6 +67,9 @@ $$f(x) = \sin(x)$$
 
 Let's use $n = 4$ subdivisions (since $n$ must be even).
 
+> [!abstract] ⁂
+> Two classic ways to approximate a definite integral from samples: the **trapezoidal rule** (join the points with straight lines; error $O(h^2)$) and **Simpson's rule** (join each three points with a parabola; error $O(h^4)$), with examples and a proof of Simpson's rule. It overlaps with [[Simpson's rule]] and [[Simpson's rule#Numerical integration and Simpson's rule|Numerical integration and Simpson's rule]].
+
 ## Code
 
 ```python
@@ -119,7 +119,6 @@ plt.xlabel('x')
 plt.ylabel('f(x)')
 plt.legend()
 plt.show()
-
 
 import numpy as np
 

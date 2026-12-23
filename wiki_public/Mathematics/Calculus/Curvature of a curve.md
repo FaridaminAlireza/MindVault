@@ -113,12 +113,12 @@ So curvature is constant and equals reciprocal of radius. **Radius of curvature 
 - Curvature is used in geometry, computer graphics, path planning (robots/vehicles), interpolation (creating smooth splines), differential geometry, and physics (motion on curved paths).
 - In design and manufacturing, curvature continuity (C2 continuity) is important for visually smooth transitions.
 
+> [!abstract] ⁂
+> A collection of the curvature formulas for the common ways of writing a curve: the intrinsic definition $\kappa = \lVert dT/ds \rVert$, a parametric plane curve, a graph $y = f(x)$ (giving $\kappa = \lvert f'' \rvert / (1 + f'^2)^{3/2}$), and a space curve ($\kappa = \lVert r' \times r'' \rVert / \lVert r' \rVert^3$). Background: [[Curvature of a curve#Curvature of a curve - definition|Curvature of a curve - definition]].
+
 ## Example
 
 ### Curvature examples
-
-> [!abstract] ⁂
-> A collection of the curvature formulas for the common ways of writing a curve: the intrinsic definition $\kappa = \lVert dT/ds \rVert$, a parametric plane curve, a graph $y = f(x)$ (giving $\kappa = \lvert f'' \rvert / (1 + f'^2)^{3/2}$), and a space curve ($\kappa = \lVert r' \times r'' \rVert / \lVert r' \rVert^3$). Background: [[Curvature of a curve#Curvature of a curve - definition|Curvature of a curve - definition]].
 
 #### 1. Intrinsic definition (vector form)
 

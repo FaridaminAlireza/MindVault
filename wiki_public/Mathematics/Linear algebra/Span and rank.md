@@ -199,9 +199,6 @@ The coefficients $(v \cdot u_1)$ and $(v \cdot u_2)$ are the vector's coordinate
 
 ### The zero vector
 
-> [!abstract] ⁂
-> The **zero vector** $\mathbf{0}$ has every component equal to 0. It is the identity for vector addition ($\mathbf{v} + \mathbf{0} = \mathbf{v}$), it belongs to every subspace, and it has no direction. Because of that, any set of vectors that contains $\mathbf{0}$ is linearly dependent (see [[Span and rank#Span, rank and linear independence|Span, rank and linear independence]]).
-
 #### Zero vector
 
 A **zero vector** is the vector whose all components are zero.
@@ -239,6 +236,9 @@ It's the point at the origin of the coordinate system — where all components a
 In diagrams, it's represented by a dot at the origin (not an arrow), since it has no direction and zero length.
 
 > **Summary:** The zero vector is the additive identity in vector spaces, has zero magnitude, and is contained in every subspace.
+
+> [!abstract] ⁂
+> The **zero vector** $\mathbf{0}$ has every component equal to 0. It is the identity for vector addition ($\mathbf{v} + \mathbf{0} = \mathbf{v}$), it belongs to every subspace, and it has no direction. Because of that, any set of vectors that contains $\mathbf{0}$ is linearly dependent (see [[Span and rank#Span, rank and linear independence|Span, rank and linear independence]]).
 
 ## Related
 

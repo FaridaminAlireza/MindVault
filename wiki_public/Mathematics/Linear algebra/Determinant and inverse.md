@@ -6,9 +6,6 @@ subject: Linear algebra
 
 Index: [[Mathematics/Linear algebra/index|Linear algebra]]
 
-> [!abstract] ⁂
-> A square matrix has an inverse **exactly when its determinant is non-zero**. Geometrically, $\det A = 0$ means $A$ flattens space (a nonzero volume becomes zero volume), so different inputs land on the same output and the map cannot be undone. This note gives the intuition, the definition of the inverse, 2D and 3D examples, and a proof via linear dependence of the columns. See [[Determinant - geometric interpretation]].
-
 ## Key idea
 
 ### Why a Matrix with Determinant 0 Has No Inverse
@@ -117,3 +114,6 @@ Then: $\det(A) = 2 \times 3 = 6$. So:
 
 > **Important insight:** If you take many vectors forming a shape, $x_1, x_2, x_3$ forming a cube/parallelepiped, then:
 > $$\text{volume}(Ax_1, Ax_2, Ax_3) = |\det(A)| \times \text{volume}(x_1, x_2, x_3)$$
+
+> [!abstract] ⁂
+> A square matrix has an inverse **exactly when its determinant is non-zero**. Geometrically, $\det A = 0$ means $A$ flattens space (a nonzero volume becomes zero volume), so different inputs land on the same output and the map cannot be undone. This note gives the intuition, the definition of the inverse, 2D and 3D examples, and a proof via linear dependence of the columns. See [[Determinant - geometric interpretation]].

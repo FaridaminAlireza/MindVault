@@ -13,9 +13,6 @@ Index: [[Mathematics/Trigonometry/index|Trigonometry]]
 
 ### Arc length in trigonometry and polar coordinates
 
-> [!abstract] ⁂
-> Arc length starts with the circle: an arc of angle $\theta$ (in radians) on a circle of radius $r$ has length $s = r\theta$ — this is what makes radians the natural angle unit. The note builds from there to the general arc-length integral and its polar form. Related: [[Arc length]], [[Polar coordinates]].
-
 #### 1. Basic idea of arc length on a circle
 
 An arc is simply a part of the circumference of a circle.
@@ -143,3 +140,6 @@ $$L = 2\left[\frac12\left(\theta\sqrt{\theta^2+1} + \ln\left(\theta + \sqrt{\the
 ### Parametric vs Cartesian arc length
 
 This part (parametric vs Cartesian arc length and the step-by-step proof of the polar formula) is in [[Polar coordinates#Arc length in polar coordinates - parametric vs Cartesian|Polar coordinates]]; the same text used to be in both notes.
+
+> [!abstract] ⁂
+> Arc length starts with the circle: an arc of angle $\theta$ (in radians) on a circle of radius $r$ has length $s = r\theta$ — this is what makes radians the natural angle unit. The note builds from there to the general arc-length integral and its polar form. Related: [[Arc length]], [[Polar coordinates]].

@@ -6,9 +6,6 @@ subject: Array and sequence problems
 
 Index: [[Programming/Array and sequence problems/index|Array and sequence problems]]
 
-> [!abstract] ⁂
-> A classic array problem that shows the **two-pointer** technique: start with the widest container and move inwards, always discarding the shorter line, because it can never be part of a larger container. This reduces $O(n^2)$ pairs to one $O(n)$ pass with $O(1)$ memory.
-
 ![[container_water.png|540]]
 *Figure: Container with most water for height = [1, 8, 6, 2, 5, 4, 8, 3, 7]: the best pair is index 1 and 8, holding min(8, 7) × 7 = 49. The two-pointer scan starts at the ends and always moves the shorter line inwards.*
 
@@ -39,6 +36,9 @@ $$\text{max area} = \max_{i<j}\; \min(\text{height}[i], \text{height}[j]) \cdot 
 3. Move the pointer pointing to the shorter line, because moving the taller line cannot increase the area.
 4. Repeat while left < right. ⁂✓
 
+> [!abstract] ⁂
+> A classic array problem that shows the **two-pointer** technique: start with the widest container and move inwards, always discarding the shorter line, because it can never be part of a larger container. This reduces $O(n^2)$ pairs to one $O(n)$ pass with $O(1)$ memory.
+
 ## Code
 
 ```python
@@ -63,7 +63,6 @@ $$\text{max area} = \max_{i<j}\; \min(\text{height}[i], \text{height}[j]) \cdot 
     # because moving the taller line cannot increase the area.
     # Repeat while left < right.  # ⁂✓
 
-
 def max_area(height):
 
     ptr_1_idx = 0
@@ -80,7 +79,6 @@ def max_area(height):
             ptr_2_idx -= 1
         
     return max_capacity
-
 
 # In every iteration one of the two cases can occur:
 
